@@ -1,61 +1,59 @@
-# Archivo del discurso político
+# Archivo del discurso
 
-**Todo lo que dicen en público los candidatos a las elecciones generales del 29 de noviembre de 2026, transcrito, con quién lo dijo y enlace al segundo exacto de la fuente.** Desde el día de la convocatoria (5 de octubre de 2026).
+A searchable archive of what the five main candidates said in public before Spain's general election of 29 November 2026. Every quote links to the second it was said.
 
-🔗 **Web:** https://gerritsxd.com/discurso/ · **Juego diario:** [¿Quién lo dijo?](https://gerritsxd.com/discurso/juego.html) · **Plan:** [ROADMAP.md](ROADMAP.md)
+[Open the archive](https://gerritsxd.com/discurso/) (in Spanish) | [README en español](README.es.md)
 
-> Transcripción automática, sin revisar. Comprueba siempre la fuente: cada frase enlaza al original.
+![The home page of the archive, with a search box and links to search, ask, analyse and play](docs/home.jpg)
 
-## Por qué
+## Why
 
-El discurso político llega troceado: un corte de 20 segundos en el telediario, un titular, un clip en redes. Casi nadie transcribe los mítines, las entrevistas de radio de las 8 de la mañana ni las ruedas de prensa completas, y lo que existe está repartido entre cadenas y partidos. Este proyecto es un archivo abierto de **lo que se dijo de verdad**, verificable por cualquiera, para el derecho a la información y para que nadie tenga el monopolio de lo que se recuerda.
+Political speech mostly reaches people as a 20-second clip or a headline. Hardly anyone transcribes the rallies, the radio interviews at eight in the morning or the whole press conference. This archive keeps the full text, so anyone can check what was said.
 
-## Qué ofrece hoy
+## What you can do with it
 
-- **Buscador** de todo lo dicho por los candidatos, con la pregunta del entrevistador como contexto y enlace al minuto exacto de la fuente.
-- **Transcripciones completas** de cada aparición, con cada intervención atribuida a quien habla.
-- **¿Quién lo dijo?**: 5 frases reales al día, adivina el candidato. Solo frases con contenido (cada una puntuada por un editor automático).
-- **Análisis**: promesas, cifras, ataques, descalificaciones y posturas de cada candidato, cada una con su cita literal comprobada; posibles contradicciones (casi siempre cifras que no cuadran), tono de cada candidato y quién ataca a quién. Clasificación automática con DeepSeek.
-- **Pregunta al archivo**: una pregunta en lenguaje normal («¿qué ha prometido Feijóo sobre vivienda?») y una respuesta corta escrita solo con frases del archivo, cada una enlazada.
-- **Datos abiertos**: un JSON por aparición y una API de solo lectura (`/discurso/api/search`, `/stats`, `/item/<id>`, `/daily`, `/claims`, `/contradictions`, `/attacks`, `/tone`).
+It holds 215 recordings from 1 September to 9 November 2026. That is about 140 hours of audio, and in 47 of them a candidate is speaking. The candidates are Santiago Abascal, Ada Colau, Alberto Núñez Feijóo, Irene Montero and Pedro Sánchez.
 
-Cobertura a 25 de octubre de 2026: **72 apariciones, ~55 h de audio** (5–24 oct) de Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal, Ada Colau e Irene Montero (el líder de cada partido nacional): mítines, declaraciones, entrevistas de radio y televisión. El objetivo es la cobertura completa: todo lo que dicen en público, no una selección.
+- Search every word and see who said it, when, and the question that came before it.
+- Read whole transcripts with the name of each speaker.
+- List each candidate's promises, figures, attacks and positions, each with its quote and source.
+- Ask a question and get a short answer made only from quotes in the archive.
+- Guess who said five real sentences a day.
+- Use the data. There is one JSON file per recording in [`data/items`](data/items), and a read-only API.
 
-## Lo que viene
+## How it works
 
-El valor está en lo que se puede sacar del archivo (detalle en [ROADMAP.md](ROADMAP.md)):
+1. A server looks for new recordings on the channels of the parties and the government, public television, radio stations and parliament.
+2. My PC downloads the audio. Whisper large-v3 writes down the words, and pyannote marks where each voice starts and stops.
+3. The program compares each voice with voiceprints of the candidates. It adds a name only when the match is clear. Everyone else is an "unidentified speaker".
+4. The text goes into SQLite with full-text search, a static website and a small API.
+5. A language model (DeepSeek) picks out promises, figures, attacks and positions. The code throws away any statement whose quote isn't in the transcript word for word. It kept 9,864 statements and threw away 80.
 
-1. **Promesómetro**: cada promesa, por candidato y tema, con la fuente. Durante la campaña, el mapa de lo que se promete; después del 29N, la lista con la que pedir cuentas.
-2. **Mismo candidato, distinto discurso**: qué dice cada uno según dónde y ante quién habla.
-3. **Las cifras de la semana**: de qué hablan, de qué no, y a quién atacan.
-4. **Frases para verificar**: afirmaciones con datos, listas para los verificadores.
-5. **Los debates** (16, 23 y 26 de noviembre), transcritos a la mañana siguiente.
+All the language model work so far cost $3.75.
 
-## Cómo funciona
+## How good it is
 
-```
-descubrir apariciones → descargar audio → Whisper large-v3 → pyannote (quién habla cuándo)
-  → huellas de voz (qué candidato es) → base de datos SQLite + búsqueda → web y API
-```
+**The words.** I compared one government statement with its official text, and 11.4% of the words differ. The official text is edited, so the real error is lower. One recording is a small test.
 
-- **Fuentes**: canales oficiales de los partidos y de La Moncloa, RTVE Play, radio (SER, COPE, Onda Cero, RNE, esRadio y emisoras regionales), Congreso, TV3. Solo fuentes oficiales o de medios, nunca subidas anónimas (los imitadores también suenan como el original).
-- **Quién habla**: la voz de cada candidato se compara con su huella de voz. Solo se atribuye una frase si la coincidencia es clara; si no, aparece como «hablante sin identificar». Una cita mal atribuida es el peor error posible, así que el sistema prefiere no poner nombre a equivocarse.
-- **Precisión medida**: Whisper sobre una declaración oficial de La Moncloa, 11,4 % de diferencia con la transcripción oficial (que está editada: la diferencia real es menor). Huellas de voz: el mismo candidato en otro estudio y otra emisora da una similitud de 0,96; personas distintas, como mucho 0,40.
-- **Atribución revisada**: en una muestra aleatoria de 102 intervenciones con nombre, ninguna estaba atribuida a otra persona; un 5 % incluye unas palabras de otro hablante en un extremo ([eval/ATTRIBUTION.md](eval/ATTRIBUTION.md)).
+**The names.** Claude checked a random sample of 102 turns by reading each one in context. 95 were right, 5 were right but had a few words from another voice at one end, and 2 couldn't be decided. None had the wrong person. Nobody has checked them by listening yet. The method and its limits are in [eval/ATTRIBUTION.md](eval/ATTRIBUTION.md).
 
-Detalles técnicos: [ARCHITECTURE.md](ARCHITECTURE.md) · Cómo ejecutarlo: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
+The first version accepted a match from 0.55 similarity, and it gave two other voices at rallies Ada Colau's name. The limit is now 0.65, and the best match has to beat the second best by 0.10.
 
-## Principios
+**The coverage.** From 5 to 26 October the archive has 80 of the 86 appearances I know about. From 27 October to 9 November it has at most 39 of 76. It ends there, so the last weeks of the campaign and the debates are missing.
 
-- **Se publica texto, marcas de tiempo y enlaces a la fuente.** Nunca audio ni vídeo.
-- **Neutralidad**: mismo trato para todos los candidatos, orden alfabético, sin colores de partido.
-- **Privacidad**: sin cookies, sin analítica, sin registros de visitas. Las huellas de voz son datos biométricos y nunca se publican.
-- **Correcciones públicas**: cualquier error se corrige y queda registrado.
+## Rules
 
-## Licencias
+- The archive publishes text, times and links to the source. It never publishes audio or video.
+- Every candidate gets the same treatment, in alphabetical order and without party colours.
+- The website has no cookies and no analytics.
+- Voiceprints are biometric data, so they stay private.
 
-Código: [MIT](LICENSE). Transcripciones y datos: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Las fuentes originales pertenecen a sus autores; aquí solo se cita y se enlaza.
+## Run it
 
----
+[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) explains how to run each part, and [ARCHITECTURE.md](ARCHITECTURE.md) explains why it is built this way. You need a PC with an NVIDIA card for the transcription.
 
-*English: an open archive of everything Spain's 2026 general-election candidates say in public, transcribed with speaker attribution and second-precise links to the original source. Whisper + pyannote + voiceprints, SQLite full-text search, static site and read-only API. See [ROADMAP.md](ROADMAP.md) and [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).*
+I built this with Claude Code.
+
+## Licence
+
+The code is [MIT](LICENSE). The transcripts and the data are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The recordings belong to the people who made them.
