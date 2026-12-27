@@ -1,0 +1,169 @@
+{
+ "id": "2026-10-29-abascal-e8b203",
+ "date": "2026-10-29",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "elDiarioes YouTube",
+ "title": "Abascal sobre el Gobierno: \"Siguen sin dar explicaciones de las catástrofes que han provocado\"",
+ "url": "https://www.youtube.com/watch?v=AZN-nO5glNA",
+ "language": "es",
+ "duration_s": 124.93,
+ "sha256": "b9daa687297c5da572eb28dc24122a792c2c7aed5e029066cda1cff6fddef958",
+ "fetched_at": "2026-10-29T19:21:50+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-29T19:23:21+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.83, next 0.39",
+   "talk_s": 90.1
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 115.06,
+   "label": "SPEAKER_00",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Quiero en primer lugar enviar mi pésame a los familiares de los muertos en el accidente ferroviario gravísimo que se ha producido esta mañana y quiero mandar un abrazo muy fuerte a los heridos y a todas esas personas que aún no saben cuál es la situación de sus familiares. Un abrazo también a todos los españoles que estos días tienen que tomar el tren. Quería, en primer lugar, enviar ese pésame, pero también manifestar mi absoluta rabia ante un gobierno que es una organización criminal, ante un gobierno que lo ha destruido absolutamente todo, ante un gobierno que ha destruido las infraestructuras en España, para gastarse el dinero de los impuestos de los españoles en señoritas de compañía, en fanatismos ideológicos, En una invasión mantenida con los impuestos de la gente y para llevarse mordidas y joyas. Padecemos hoy otra tragedia de la que ya conoceremos sus causas. Pero lo que ya puedo decirles es que no vamos a creer ninguna de las explicaciones de este gobierno que aún no ha dado explicaciones ni de Adamud, ni de La Pagón, ni de muchas de las otras tragedias que está padeciendo nuestro pueblo. Pero tenemos claro quién es el responsable, por sus corrupciones y por su fanatismo ideológico. Y hoy volvemos a decir que la corrupción mata y que el fanatismo ideológico mata. Repito mi denuncia de que este gobierno es una organización criminal que ha estado saqueando a los españoles, traicionándoles y poniendo en riesgo tanto a España, en Ceuta, como a los españoles permanentemente. Y por eso pienso que Sánchez ni siquiera debería haberse presentado a estas elecciones y que no debería esperar al 1 de diciembre para ponerse a disposición judicial.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     64,
+     4.8
+    ],
+    [
+     142,
+     10.6
+    ],
+    [
+     197,
+     16.7
+    ],
+    [
+     258,
+     19.3
+    ],
+    [
+     274,
+     20.3
+    ],
+    [
+     329,
+     24.0
+    ],
+    [
+     355,
+     26.0
+    ],
+    [
+     399,
+     29.0
+    ],
+    [
+     469,
+     35.6
+    ],
+    [
+     554,
+     41.6
+    ],
+    [
+     632,
+     46.3
+    ],
+    [
+     702,
+     50.7
+    ],
+    [
+     782,
+     55.3
+    ],
+    [
+     816,
+     59.9
+    ],
+    [
+     850,
+     62.8
+    ],
+    [
+     881,
+     65.1
+    ],
+    [
+     914,
+     66.8
+    ],
+    [
+     981,
+     71.6
+    ],
+    [
+     1037,
+     75.2
+    ],
+    [
+     1108,
+     79.3
+    ],
+    [
+     1116,
+     79.7
+    ],
+    [
+     1183,
+     84.6
+    ],
+    [
+     1212,
+     86.1
+    ],
+    [
+     1253,
+     88.5
+    ],
+    [
+     1294,
+     92.6
+    ],
+    [
+     1320,
+     94.3
+    ],
+    [
+     1393,
+     98.0
+    ],
+    [
+     1472,
+     103.8
+    ],
+    [
+     1505,
+     106.0
+    ],
+    [
+     1546,
+     108.2
+    ],
+    [
+     1620,
+     112.9
+    ]
+   ]
+  }
+ ]
+}

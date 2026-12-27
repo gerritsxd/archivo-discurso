@@ -1,0 +1,1135 @@
+{
+ "id": "2026-11-09-abascal-d94fe0",
+ "date": "2026-11-09",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "Cadena SER - La Ventana",
+ "title": "La Ventana a las 16h | La \"opacidad\" de TVE y 'La Revuelta' respecto a la entrevista a Santiago Abascal y la polémica del público",
+ "url": "https://prisa-es.mc.tritondigital.com/LA_VENTANA_SEC_LA_VENTANA_A_LAS_16H_SER_PODCAST_1531_P/media/playser/audio/202611/09/5198972.mp3?dest=la_ventana",
+ "language": "es",
+ "duration_s": 509.57,
+ "sha256": "e78501e3e7e1ec41e59b8c4a822273d0855816e16fb2aa58f023b685bd0f7353",
+ "fetched_at": "2026-11-10T08:12:51+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T09:37:35+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.45 < 0.65",
+   "talk_s": 42.9
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.45 < 0.65",
+   "talk_s": 218.2
+  },
+  "SPEAKER_06": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 15s of speech",
+   "talk_s": 15.0
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.36 < 0.65",
+   "talk_s": 113.8
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "unknown",
+   "reason": "best sim 0.35 < 0.65",
+   "talk_s": 73.9
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "decision": "too_short",
+   "reason": "only 8s of speech",
+   "talk_s": 8.4
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 7",
+   "decision": "too_short",
+   "reason": "only 19s of speech",
+   "talk_s": 19.3
+  }
+ },
+ "turns": [
+  {
+   "start": 1.39,
+   "end": 3.99,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "SER PODCAST",
+   "marks": [
+    [
+     0,
+     1.4
+    ]
+   ]
+  },
+  {
+   "start": 31.93,
+   "end": 46.51,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Que, supuestamente, subrayo de supuestamente, se va a cambiar todo el público, o el público habitual, no se sabe muy bien por qué. A ver, el propio Ibrón Gano, el jueves, cuando anunció la visita del líder de Vox, ya dejó entrever algo, ¿eh?",
+   "marks": [
+    [
+     0,
+     31.9
+    ],
+    [
+     79,
+     35.9
+    ],
+    [
+     131,
+     39.6
+    ],
+    [
+     133,
+     39.9
+    ],
+    [
+     200,
+     43.8
+    ]
+   ]
+  },
+  {
+   "start": 46.73,
+   "end": 63.4,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "El lunes en la revuelta, nunca pensé que diría esto, Santiago Abascal. Todo este público va a venir una máquina de nieve, se lo va a llevar todo el público así, ¡fuá! Ah, claro, nada, por supuesto, este público imposible, claro.",
+   "marks": [
+    [
+     0,
+     46.7
+    ],
+    [
+     71,
+     56.9
+    ],
+    [
+     128,
+     59.2
+    ],
+    [
+     167,
+     61.3
+    ],
+    [
+     188,
+     62.1
+    ]
+   ]
+  },
+  {
+   "start": 63.88,
+   "end": 64.58,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Y va a",
+   "marks": [
+    [
+     0,
+     63.9
+    ]
+   ]
+  },
+  {
+   "start": 64.38,
+   "end": 70.22,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "meter los que le sobran en horizonte, los meten aquí. Pues, no vas muy desencaminado.",
+   "marks": [
+    [
+     0,
+     64.4
+    ],
+    [
+     54,
+     66.6
+    ],
+    [
+     63,
+     68.7
+    ]
+   ]
+  },
+  {
+   "start": 70.72,
+   "end": 74.28,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "No vas muy desencaminado. Radio Valencia, María Alacubech, buenas tardes.",
+   "marks": [
+    [
+     0,
+     70.7
+    ],
+    [
+     26,
+     72.3
+    ]
+   ]
+  },
+  {
+   "start": 74.34,
+   "end": 79.38,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Hola, buenas tardes compañeros, ¿qué tal? ¿Cómo estáis? A ver, ¿qué ha pasado con el",
+   "marks": [
+    [
+     0,
+     74.3
+    ],
+    [
+     42,
+     76.1
+    ],
+    [
+     56,
+     76.3
+    ],
+    [
+     71,
+     77.7
+    ]
+   ]
+  },
+  {
+   "start": 79.38,
+   "end": 80.24,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "público de la revuelta?",
+   "marks": [
+    [
+     0,
+     79.4
+    ]
+   ]
+  },
+  {
+   "start": 80.4,
+   "end": 179.6,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Qué suponemos o qué sabemos que ha pasado? No, no, has hecho muy bien lo de supuestamente porque yo estoy encendida y enfadada a partes iguales con esta opacidad y esta falta de claridad en este asunto. El supuesto cambio de público lo sabemos por dimes y diretes y por un tuit que un tipo que había, que se llama Bernat, que estaba de público hoy en la revuelta, recibió un comunicado por parte del programa en el que se decía claramente que no podía asistir y que se posponía su visita. Tras esa publicación, se arma lo que se arma, yo, a mí, Francino, ya solo me falta llamar directamente a Santiago Abascal para preguntarle, porque yo he llamado a todo el mundo, he llamado a La Revuelta, he llamado a Televisión Española, he llamado a El Terrat, y, sinceramente, no puede ser que nos remitan a, no, Broncano lo va a explicar esta noche, claro, faltaría más que nos lo explicara, pero a mí me molesta, me molesta porque además, ¿sabéis qué pasa? ¿Qué pasa? Que esa especie de opacidad lo que hace es opacar y eclipsar lo importante, ¿no? Que es, bueno, yo quiero saber, por ejemplo, la pregunta que tenemos todos, señora Abascal, ¿realmente qué hay de cierto en esa idea suya de su partido de si que gana las elecciones entrará con la motosierra? O tantas otras preguntas similares que nos cuenten exactamente cuál es su ideología que responda en un entorno que no es propicio para él, ¿no? Entonces yo quiero saberlo, simplemente, más allá de si es correcto invitarlo o no, si han sido excesivamente prudentes desde Televisión Española, porque no es verdad que la Junta Electoral lo obligue a esto.",
+   "marks": [
+    [
+     0,
+     80.4
+    ],
+    [
+     44,
+     82.7
+    ],
+    [
+     62,
+     83.2
+    ],
+    [
+     130,
+     87.1
+    ],
+    [
+     196,
+     91.2
+    ],
+    [
+     204,
+     91.8
+    ],
+    [
+     265,
+     96.8
+    ],
+    [
+     315,
+     99.8
+    ],
+    [
+     387,
+     104.8
+    ],
+    [
+     447,
+     107.7
+    ],
+    [
+     490,
+     111.3
+    ],
+    [
+     515,
+     112.7
+    ],
+    [
+     567,
+     115.7
+    ],
+    [
+     651,
+     120.4
+    ],
+    [
+     707,
+     123.9
+    ],
+    [
+     782,
+     129.1
+    ],
+    [
+     843,
+     133.4
+    ],
+    [
+     907,
+     137.0
+    ],
+    [
+     951,
+     138.2
+    ],
+    [
+     962,
+     138.4
+    ],
+    [
+     978,
+     138.9
+    ],
+    [
+     1043,
+     144.6
+    ],
+    [
+     1112,
+     147.6
+    ],
+    [
+     1181,
+     152.4
+    ],
+    [
+     1240,
+     156.2
+    ],
+    [
+     1252,
+     156.7
+    ],
+    [
+     1323,
+     161.2
+    ],
+    [
+     1387,
+     165.2
+    ],
+    [
+     1396,
+     165.7
+    ],
+    [
+     1455,
+     170.1
+    ],
+    [
+     1543,
+     176.8
+    ]
+   ]
+  },
+  {
+   "start": 179.86,
+   "end": 183.02,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "No, el programa de entretenimiento no tiene ninguna obligación legal de invitar a nadie.",
+   "marks": [
+    [
+     0,
+     179.9
+    ]
+   ]
+  },
+  {
+   "start": 183.72,
+   "end": 195.16,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Lo que pasa es que la interpretación puede ser... Entonces, yo estoy enfadada, Carles, John, Isaías, que lo sepáis, porque... John también.",
+   "marks": [
+    [
+     0,
+     183.7
+    ],
+    [
+     50,
+     187.7
+    ],
+    [
+     69,
+     188.7
+    ],
+    [
+     126,
+     194.4
+    ]
+   ]
+  },
+  {
+   "start": 195.66,
+   "end": 216.08,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, me molesta. Estoy esperando porque es muy imprevisible este programa y no sé si al final nos vamos a desayunar o merendar o cenar esta noche con que era toda una maniobra también de generar expectación.",
+   "marks": [
+    [
+     0,
+     195.7
+    ],
+    [
+     16,
+     197.6
+    ],
+    [
+     75,
+     206.1
+    ],
+    [
+     128,
+     209.9
+    ]
+   ]
+  },
+  {
+   "start": 216.08,
+   "end": 218.92,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Yo, francamente, no lo sé porque",
+   "marks": [
+    [
+     0,
+     216.1
+    ]
+   ]
+  },
+  {
+   "start": 218.92,
+   "end": 224.04,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "me pasa un poco como a Mariola, que tenemos unos cuantos contactos comunes",
+   "marks": [
+    [
+     0,
+     218.9
+    ],
+    [
+     67,
+     223.6
+    ]
+   ]
+  },
+  {
+   "start": 224.04,
+   "end": 226.32,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "que no sueltan prenda.",
+   "marks": [
+    [
+     0,
+     224.0
+    ]
+   ]
+  },
+  {
+   "start": 228.0,
+   "end": 264.76,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Espera, John, es que mucho más importante que eso. Es decir, vale, yo puedo tener una información confidencial fruto de lo que tú dices, pero claro, yo no quiero usar eso. Yo quiero una fuente oficial que es la tele pública o quien sea de ese contubernio que me explique No, ha pasado esto, ahora acaba de salir una noticia, Vox ha entregado la lista de asistentes ¿Dónde está eso? ¿Quién lo ha dicho? ¿Por qué se sabe? O sea, veo la lista, la tengo, Televisión Española va a hacer un comunicado No sé, es que de verdad que ya no estamos en otros tiempos Es raro, es",
+   "marks": [
+    [
+     0,
+     228.0
+    ],
+    [
+     51,
+     230.4
+    ],
+    [
+     67,
+     231.2
+    ],
+    [
+     137,
+     235.0
+    ],
+    [
+     172,
+     237.6
+    ],
+    [
+     201,
+     239.9
+    ],
+    [
+     259,
+     245.4
+    ],
+    [
+     325,
+     249.4
+    ],
+    [
+     382,
+     252.9
+    ],
+    [
+     392,
+     253.3
+    ],
+    [
+     402,
+     254.4
+    ],
+    [
+     420,
+     256.3
+    ],
+    [
+     444,
+     257.6
+    ],
+    [
+     510,
+     261.0
+    ]
+   ]
+  },
+  {
+   "start": 264.76,
+   "end": 265.4,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "raro, efectivamente",
+   "marks": [
+    [
+     0,
+     264.8
+    ]
+   ]
+  },
+  {
+   "start": 265.4,
+   "end": 267.64,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Claro, es raro, es raro Si",
+   "marks": [
+    [
+     0,
+     265.4
+    ]
+   ]
+  },
+  {
+   "start": 267.64,
+   "end": 336.2,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "esto es así, es decir, si Abascal impone un determinado público, es una forma de censura, por el que un programa como La Revuelta no puede entrar, porque si algo tiene La Revuelta es que el público forma parte del programa. O sea, Broncano arranca cada día su programa y los 15 primeros 20 minutos son una interacción con su público. Y el público se manifiesta a favor o en contra de lo que está escuchando de los invitados. Entonces, si se ha transigido con el público, es como si hubiera dicho a Abascal, oiga, yo vengo a su programa pero no viene Grissom, perdóneme, usted viene a mi casa. ¿Le apetece? Bien. Pues si no le apetece, no venga. Pero usted no me puede imponer condiciones. Entonces, haciendo la salvedad de que son muy sorprendentes y de que, a ver, yo creo que la pregunta de la motosierra, si no es la primera, va a ser la segunda, Mariola. Yo de eso no tengo ninguna duda, ¿no? Pero lo otro sí que conviene que sea aclarado, porque si es así, yo creo que la revuelta no actuaría bien, porque de Abascal ya damos, por supuesto, que él intentara imponer.",
+   "marks": [
+    [
+     0,
+     267.6
+    ],
+    [
+     68,
+     274.3
+    ],
+    [
+     130,
+     278.1
+    ],
+    [
+     190,
+     281.5
+    ],
+    [
+     224,
+     283.9
+    ],
+    [
+     260,
+     286.4
+    ],
+    [
+     325,
+     291.5
+    ],
+    [
+     334,
+     292.1
+    ],
+    [
+     384,
+     294.9
+    ],
+    [
+     425,
+     297.1
+    ],
+    [
+     455,
+     299.3
+    ],
+    [
+     516,
+     302.3
+    ],
+    [
+     584,
+     306.1
+    ],
+    [
+     593,
+     306.7
+    ],
+    [
+     606,
+     307.8
+    ],
+    [
+     612,
+     308.4
+    ],
+    [
+     645,
+     310.4
+    ],
+    [
+     689,
+     312.4
+    ],
+    [
+     723,
+     315.1
+    ],
+    [
+     778,
+     317.8
+    ],
+    [
+     834,
+     320.6
+    ],
+    [
+     859,
+     321.6
+    ],
+    [
+     897,
+     324.9
+    ],
+    [
+     957,
+     329.0
+    ],
+    [
+     1022,
+     333.8
+    ]
+   ]
+  },
+  {
+   "start": 336.96,
+   "end": 339.82,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Isaias, ¿usted ha elegido el público que hay hoy aquí?",
+   "marks": [
+    [
+     0,
+     337.0
+    ]
+   ]
+  },
+  {
+   "start": 339.94,
+   "end": 343.14,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, sí, por eso te digo, o sea, que aclarar eso es fundamental. Mariela, lo que está claro",
+   "marks": [
+    [
+     0,
+     339.9
+    ],
+    [
+     51,
+     342.2
+    ],
+    [
+     64,
+     342.2
+    ]
+   ]
+  },
+  {
+   "start": 343.14,
+   "end": 362.46,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "es que Broncano hoy no puede jugar a eso del despistado que se hace siempre, como que no sé el invitado que me traen, improviso las preguntas, etcétera, ¿no? Porque, desde luego, sabe perfectamente a quién va a tener esta tarde, supongo que como siempre... Se juega mucho más él que Abascal.",
+   "marks": [
+    [
+     0,
+     343.1
+    ],
+    [
+     60,
+     350.8
+    ],
+    [
+     118,
+     353.9
+    ],
+    [
+     158,
+     356.6
+    ],
+    [
+     206,
+     359.5
+    ],
+    [
+     257,
+     361.5
+    ],
+    [
+     272,
+     361.8
+    ]
+   ]
+  },
+  {
+   "start": 363.04,
+   "end": 374.96,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Exacto. Se jugó mucho, que por cierto, el otro día Pedro Almodóvar pidió estar en primera fila de la entrevista. Sí, eso también, ojalá, pero es que eso es potestad de la dirección del programa, eso no pasa nada.",
+   "marks": [
+    [
+     0,
+     363.0
+    ],
+    [
+     8,
+     363.4
+    ],
+    [
+     67,
+     365.8
+    ],
+    [
+     113,
+     367.7
+    ],
+    [
+     137,
+     370.1
+    ],
+    [
+     199,
+     374.7
+    ]
+   ]
+  },
+  {
+   "start": 374.86,
+   "end": 389.22,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Y luego hay otra cosa muy importante que no se nos puede olvidar, Broncano es un cómico, yo creo que esto le está sobrepasando, os lo digo de verdad, conociéndole un poco como le conozco, y yo a él no le pido lo que le pediría a Silvia Enchaurrondo, es que ya no estoy hablando del",
+   "marks": [
+    [
+     0,
+     374.9
+    ],
+    [
+     57,
+     377.0
+    ],
+    [
+     128,
+     380.7
+    ],
+    [
+     190,
+     384.8
+    ],
+    [
+     236,
+     387.4
+    ]
+   ]
+  },
+  {
+   "start": 389.22,
+   "end": 390.04,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "contenido de la",
+   "marks": [
+    [
+     0,
+     389.2
+    ]
+   ]
+  },
+  {
+   "start": 389.52,
+   "end": 412.74,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "entrevista, no, estoy hablando de lo otro, de las condiciones. O sea, estoy hablando de que empezamos, Francino, acuérdate, empezamos aceptando las cuotas de los partidos y los informativos, seguimos aceptando preguntas sin, esas ruedas de prensa sin preguntas, y ahora también condiciones para venir a un programa, como decíais a ellas, usted venía a mi casa, va a aceptarlas, ese público gamberro va a aceptarlo, y si no, no venga.",
+   "marks": [
+    [
+     0,
+     389.5
+    ],
+    [
+     63,
+     393.4
+    ],
+    [
+     70,
+     393.6
+    ],
+    [
+     158,
+     398.1
+    ],
+    [
+     240,
+     403.1
+    ],
+    [
+     316,
+     406.5
+    ],
+    [
+     378,
+     410.1
+    ]
+   ]
+  },
+  {
+   "start": 412.46,
+   "end": 414.7,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Espérate un momentito a ver qué explicación va a broncar, ¿no?",
+   "marks": [
+    [
+     0,
+     412.5
+    ]
+   ]
+  },
+  {
+   "start": 415.02,
+   "end": 416.86,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "No, pero es que, no, porque",
+   "marks": [
+    [
+     0,
+     415.0
+    ]
+   ]
+  },
+  {
+   "start": 416.86,
+   "end": 418.02,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "estoy enfadada,",
+   "marks": [
+    [
+     0,
+     416.9
+    ]
+   ]
+  },
+  {
+   "start": 418.08,
+   "end": 418.94,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Carlos.",
+   "marks": [
+    [
+     0,
+     418.1
+    ]
+   ]
+  },
+  {
+   "start": 419.32,
+   "end": 459.82,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Quién lo diría? Mariola, que yo creo que en este tipo de programas, en este tipo de programas y en la revuelta concretamente, el que se juega más y el que está más nervioso en principio es el invitado, no Broncano. Broncano está en su salsa y ya está, porque a Broncano lo que le interesa es hacer su programa. El problema es este otro, ¿no? O sea, el problema es que él no pretende hacer otro tipo de cosas. Y si han transigido con lo del público, ya han empezado a hacer otro tipo de cosas. Entonces, yo creo que si Broncano está, digamos, en su posición, estoy convencido de que va a ser una entrevista divertida y sustanciosa, en donde Abascal, bueno, pues puede quedar bien o mal, esto ya depende de... Claro, es que",
+   "marks": [
+    [
+     0,
+     419.3
+    ],
+    [
+     17,
+     419.9
+    ],
+    [
+     58,
+     421.8
+    ],
+    [
+     130,
+     425.7
+    ],
+    [
+     187,
+     428.7
+    ],
+    [
+     216,
+     430.6
+    ],
+    [
+     247,
+     432.3
+    ],
+    [
+     312,
+     435.5
+    ],
+    [
+     343,
+     438.0
+    ],
+    [
+     369,
+     439.2
+    ],
+    [
+     410,
+     443.2
+    ],
+    [
+     430,
+     444.6
+    ],
+    [
+     487,
+     447.1
+    ],
+    [
+     494,
+     447.3
+    ],
+    [
+     559,
+     451.3
+    ],
+    [
+     632,
+     455.4
+    ],
+    [
+     695,
+     458.5
+    ],
+    [
+     709,
+     459.1
+    ]
+   ]
+  },
+  {
+   "start": 459.66,
+   "end": 460.48,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "depende de quién lo mire.",
+   "marks": [
+    [
+     0,
+     459.7
+    ]
+   ]
+  },
+  {
+   "start": 460.66,
+   "end": 462.08,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y que tendrá",
+   "marks": [
+    [
+     0,
+     460.7
+    ]
+   ]
+  },
+  {
+   "start": 462.08,
+   "end": 464.74,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "una audiencia, ya veremos.",
+   "marks": [
+    [
+     0,
+     462.1
+    ]
+   ]
+  },
+  {
+   "start": 465.18,
+   "end": 476.62,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Pese a que los comentarios, si tú entras en las redes, los comentarios son abrumadoramente en contra de yo, hoy no veo la... Eso es mentira, porque lo vamos a ver todos. Todos los que estamos aquí hablando, lo vamos a ver.",
+   "marks": [
+    [
+     0,
+     465.2
+    ],
+    [
+     59,
+     467.9
+    ],
+    [
+     125,
+     472.5
+    ],
+    [
+     129,
+     472.8
+    ],
+    [
+     170,
+     474.2
+    ],
+    [
+     192,
+     475.0
+    ]
+   ]
+  },
+  {
+   "start": 481.58,
+   "end": 489.14,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Para no perderte ningún episodio, síguenos en la aplicación o la web de la SER, Podium Podcast o tu plataforma de audio favorita.",
+   "marks": [
+    [
+     0,
+     481.6
+    ],
+    [
+     69,
+     485.8
+    ]
+   ]
+  },
+  {
+   "start": 506.62,
+   "end": 509.12,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 7",
+   "text": "Centroparks.nl. Siga la naturaleza. Centroparks.",
+   "marks": [
+    [
+     0,
+     506.6
+    ],
+    [
+     16,
+     507.2
+    ],
+    [
+     36,
+     508.5
+    ]
+   ]
+  }
+ ]
+}

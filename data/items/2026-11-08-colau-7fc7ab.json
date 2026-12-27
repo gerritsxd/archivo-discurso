@@ -1,0 +1,2115 @@
+{
+ "id": "2026-11-08-colau-7fc7ab",
+ "date": "2026-11-08",
+ "expected_person": "Ada Colau",
+ "kind": "other",
+ "outlet": "RTVE Play - Al cielo con ella",
+ "title": "Ada Colau: \"Gobierne quien gobierne, debe haber una ciudadanía organizada\"",
+ "url": "https://www.rtve.es/play/videos/al-cielo-con-ella/ada-colau-gobierne-quien-gobierne-debe-haber-ciudadania-organizada/17301120/",
+ "language": "es",
+ "duration_s": 929.69,
+ "sha256": "fa1fdf614f0fa6800c1f7e3ed5b8e250c2eaef47e6f36b5d08013fa461677992",
+ "fetched_at": "2026-11-10T08:12:04+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:27:21+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "sim 0.90, next 0.37",
+   "talk_s": 579.9
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.45 < 0.65",
+   "talk_s": 228.0
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.1
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 3.52,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pues nada, que siga igual de bien. Por favor, un aplauso enorme para Ada Colau.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     35,
+     1.5
+    ],
+    [
+     64,
+     2.7
+    ]
+   ]
+  },
+  {
+   "start": 3.74,
+   "end": 4.84,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Y a ver qué pasa, Ada, ¿cómo estás?",
+   "marks": [
+    [
+     0,
+     3.7
+    ]
+   ]
+  },
+  {
+   "start": 13.04,
+   "end": 21.9,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muy bien, muy contenta de estar aquí. Oye, un aplauso, por favor. Gracias. Te diré que no mucha gente ha repetido en este programa, ¿eh?",
+   "marks": [
+    [
+     0,
+     13.0
+    ],
+    [
+     38,
+     14.6
+    ],
+    [
+     66,
+     17.5
+    ],
+    [
+     75,
+     19.0
+    ]
+   ]
+  },
+  {
+   "start": 22.96,
+   "end": 23.48,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Ah, no, qué honor.",
+   "marks": [
+    [
+     0,
+     23.0
+    ]
+   ]
+  },
+  {
+   "start": 23.7,
+   "end": 44.58,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "No, no, no, yo creo que eres la segunda o así, creo que no ha repetido mucha gente más. Pues la primera creo que fue Tony Acosta, de hecho. Y luego se quedó de colaboradora, ¿te imaginas? ¿Te imaginas? Vale, primera pregunta. ¿Podemos decir que Rufián es la Gary Halliwell de la política española?",
+   "marks": [
+    [
+     0,
+     23.7
+    ],
+    [
+     52,
+     26.3
+    ],
+    [
+     88,
+     28.2
+    ],
+    [
+     113,
+     30.1
+    ],
+    [
+     140,
+     32.0
+    ],
+    [
+     178,
+     34.6
+    ],
+    [
+     188,
+     35.2
+    ],
+    [
+     202,
+     36.8
+    ],
+    [
+     226,
+     39.1
+    ],
+    [
+     258,
+     41.4
+    ]
+   ]
+  },
+  {
+   "start": 45.54,
+   "end": 59.17,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "A ver, bueno, yo creo que Gabriel Rufián había generado mucho hype y había estado mucho tiempo hablando de la unidad a la izquierda.",
+   "marks": [
+    [
+     0,
+     45.5
+    ],
+    [
+     67,
+     54.9
+    ]
+   ]
+  },
+  {
+   "start": 63.51,
+   "end": 70.39,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y además, cuando tú viniste aquí, dijiste que no volverías a la política jamás. ¿Eres tú Amaya Montero?",
+   "marks": [
+    [
+     0,
+     63.5
+    ],
+    [
+     64,
+     67.9
+    ],
+    [
+     80,
+     68.9
+    ]
+   ]
+  },
+  {
+   "start": 76.18,
+   "end": 144.9,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Entiendo, entiendo que me lo digas. He estado mucho tiempo diciendo que no. Sí, sí, hace ya... Mira, ahora, en mayo próximo, hará cuatro años que dejé de ser alcaldesa. Y en estos años me han propuesto varias veces el volver a primera línea y he dicho que no, Pero ha pasado unas cuantas cosas últimamente. ¿Por qué has dicho que sí ahora? Pues he dicho que sí porque pasó lo de Mari Carmen y han salido cientos de miles de personas a decir que se acabó y queremos que se haga efectivo el derecho a la vivienda y acabar con la especulación. Llevo toda mi vida luchando por eso. Fruto de lo de Mari Carmen y de los decretos que tumbaron PP, Vox y Junts, se acabaron convocando elecciones. Entonces, había un clamor, digamos, de que había que hacer una unidad de la izquierda para que no gane el facherío, para que no haya un neofascismo en España el próximo 29 de noviembre. Y me dijeron que yo era una persona de consenso para promover que hubiera una candidatura de 15 formaciones políticas y que fuéramos todas juntas. Y entonces, bueno, me costó un poco, pero pensé, bueno, pues el momento es ahora. O sea, si puedo ser útil en un momento tan difícil, es verdad que sería más amable volver a la política en un momento más fácil.",
+   "marks": [
+    [
+     0,
+     76.2
+    ],
+    [
+     36,
+     77.8
+    ],
+    [
+     72,
+     79.2
+    ],
+    [
+     76,
+     79.6
+    ],
+    [
+     95,
+     80.7
+    ],
+    [
+     137,
+     82.8
+    ],
+    [
+     169,
+     84.2
+    ],
+    [
+     192,
+     85.6
+    ],
+    [
+     256,
+     88.7
+    ],
+    [
+     307,
+     94.1
+    ],
+    [
+     326,
+     94.9
+    ],
+    [
+     340,
+     95.7
+    ],
+    [
+     379,
+     99.4
+    ],
+    [
+     441,
+     102.9
+    ],
+    [
+     499,
+     105.8
+    ],
+    [
+     541,
+     108.2
+    ],
+    [
+     569,
+     109.5
+    ],
+    [
+     578,
+     111.5
+    ],
+    [
+     623,
+     113.8
+    ],
+    [
+     688,
+     118.5
+    ],
+    [
+     704,
+     119.2
+    ],
+    [
+     764,
+     122.5
+    ],
+    [
+     824,
+     125.3
+    ],
+    [
+     874,
+     128.1
+    ],
+    [
+     891,
+     129.0
+    ],
+    [
+     964,
+     132.2
+    ],
+    [
+     1021,
+     135.1
+    ],
+    [
+     1040,
+     136.3
+    ],
+    [
+     1103,
+     140.1
+    ],
+    [
+     1158,
+     142.4
+    ],
+    [
+     1221,
+     144.4
+    ]
+   ]
+  },
+  {
+   "start": 145.48,
+   "end": 146.72,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Este es un poco",
+   "marks": [
+    [
+     0,
+     145.5
+    ]
+   ]
+  },
+  {
+   "start": 146.72,
+   "end": 147.18,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "complicado.",
+   "marks": [
+    [
+     0,
+     146.7
+    ]
+   ]
+  },
+  {
+   "start": 147.4,
+   "end": 164.9,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "De eso te iba a comentar. Núñez Varela acuñó un término que se llama acantilado de cristal. ¿Lo has escuchado? No, no lo había escuchado. Pues se refiere a cuando algo es un marrón, ningún hombre quiere cogerlo y entonces ponen a una mujer al frente. ¿Te suena? Bueno.",
+   "marks": [
+    [
+     0,
+     147.4
+    ],
+    [
+     26,
+     148.5
+    ],
+    [
+     60,
+     151.0
+    ],
+    [
+     92,
+     152.5
+    ],
+    [
+     111,
+     153.6
+    ],
+    [
+     127,
+     154.1
+    ],
+    [
+     138,
+     154.6
+    ],
+    [
+     196,
+     159.6
+    ],
+    [
+     251,
+     162.9
+    ],
+    [
+     262,
+     164.4
+    ]
+   ]
+  },
+  {
+   "start": 167.46,
+   "end": 228.12,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Yo la verdad es que tengo claro que nos jugamos mucho ahora, Ahora, nos jugamos muchísimo y que no podemos, o sea, que ya estamos viendo lo que está diciendo la extrema derecha que quiere hacer, recortar pensiones, bajar su el domínimo, cargarse a servicios públicos, motosierra de mi ley, retroceder en derechos y libertades, así que si podemos ayudar hay que hacerlo. Yo creo que es el momento de comprometerse y es verdad, es un momento complicado, pero oye, yo creo que podemos hacer historia y darle un vuelco a las encuestas, están pasando cosas también muy chulas. En Brasil, parecía que Bolsonaro, la extrema derecha, iba a ganar, a Lula le hicieron una guerra sucia terrible, Meta utilizó las redes contra él, y parecía que iba a perder, y sin embargo se movilizó la gente y ¡pam!, ganó Lula. Y luego Serbia, y luego Trump acaba de ser derrotado por una fuertísima movilización, así que la cuestión es que la historia, al final, la escribe la gente. Eso desde luego. La gente tiene la última palabra y si la gente se organiza, tiene el poder.",
+   "marks": [
+    [
+     0,
+     167.5
+    ],
+    [
+     61,
+     173.1
+    ],
+    [
+     122,
+     175.4
+    ],
+    [
+     195,
+     178.0
+    ],
+    [
+     282,
+     183.8
+    ],
+    [
+     353,
+     188.0
+    ],
+    [
+     370,
+     188.7
+    ],
+    [
+     415,
+     190.8
+    ],
+    [
+     482,
+     194.2
+    ],
+    [
+     552,
+     197.0
+    ],
+    [
+     572,
+     197.8
+    ],
+    [
+     630,
+     201.3
+    ],
+    [
+     698,
+     205.5
+    ],
+    [
+     753,
+     208.3
+    ],
+    [
+     802,
+     211.5
+    ],
+    [
+     818,
+     213.0
+    ],
+    [
+     892,
+     218.9
+    ],
+    [
+     952,
+     223.6
+    ],
+    [
+     959,
+     224.2
+    ],
+    [
+     976,
+     225.0
+    ],
+    [
+     1014,
+     226.6
+    ]
+   ]
+  },
+  {
+   "start": 228.42,
+   "end": 231.46,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Es que a ver, lo de las fake news contigo es fuerte.",
+   "marks": [
+    [
+     0,
+     228.4
+    ]
+   ]
+  },
+  {
+   "start": 231.74,
+   "end": 232.4,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Yo me he",
+   "marks": [
+    [
+     0,
+     231.7
+    ]
+   ]
+  },
+  {
+   "start": 232.06,
+   "end": 259.64,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "apuntado aquí a algunas increíbles. Han dicho que habías autorizado que se pusieran carteles de Stalin en las paradas de autobús de Barcelona. Esta no la conocía. Me encanta. Han dicho que querías poner un toque de queda por las noches a los hombres. También esa me falta. Que te digo, qué pena que no sea verdad. ¿Cuál es tu bulo favorito de ti misma?",
+   "marks": [
+    [
+     0,
+     232.1
+    ],
+    [
+     36,
+     234.0
+    ],
+    [
+     75,
+     236.4
+    ],
+    [
+     143,
+     239.8
+    ],
+    [
+     148,
+     239.9
+    ],
+    [
+     163,
+     240.7
+    ],
+    [
+     175,
+     241.9
+    ],
+    [
+     212,
+     244.0
+    ],
+    [
+     251,
+     246.1
+    ],
+    [
+     273,
+     247.1
+    ],
+    [
+     314,
+     255.1
+    ],
+    [
+     326,
+     256.2
+    ]
+   ]
+  },
+  {
+   "start": 260.46,
+   "end": 320.86,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Mira, tengo tantos que cuesta mucho elegir, me cuesta mucho elegir, mucho, mucho, mucho. A ver, yo qué sé, es que han habido tan marcianos, aparte de que me han atribuido casas de lujo por toda Barcelona y sigo viviendo de alquiler toda mi vida. Pero yo qué sé, es que llegaron a decir en la última campaña electoral municipal, el bulo era que yo había empadronado a 2.000 personas magrebíes, que las había traído yo personalmente desde Marruecos, y a todas las había empadronado en único piso de Nou Barris. Adán,",
+   "marks": [
+    [
+     0,
+     260.5
+    ],
+    [
+     75,
+     265.5
+    ],
+    [
+     89,
+     266.4
+    ],
+    [
+     129,
+     268.6
+    ],
+    [
+     194,
+     271.7
+    ],
+    [
+     246,
+     276.4
+    ],
+    [
+     258,
+     277.3
+    ],
+    [
+     328,
+     281.0
+    ],
+    [
+     393,
+     288.0
+    ],
+    [
+     462,
+     291.9
+    ],
+    [
+     509,
+     320.1
+    ]
+   ]
+  },
+  {
+   "start": 320.9,
+   "end": 324.66,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿es posible hablar de control fronterizo sin deshumanización?",
+   "marks": [
+    [
+     0,
+     320.9
+    ]
+   ]
+  },
+  {
+   "start": 325.92,
+   "end": 367.14,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "¿Tiene que ser posible hacer cualquier política sin deshumanizar a nadie? ¿En democracia? Estamos perdidas si somos tolerantes con discursos que deshumanizan a las personas. Una persona es una persona con nombre y apellidos, con padres, madres, con una historia de vida, con unos deseos legítimos de prosperar y una persona merece una oportunidad siempre. ¿Cómo les pasó a nuestros abuelos o padres que tuvieron que emigrar por motivos económicos o para huir de una dictadura terrible? Entonces, no se puede deshumanizar nunca porque entonces estamos toda la sociedad perdida.",
+   "marks": [
+    [
+     0,
+     325.9
+    ],
+    [
+     74,
+     332.6
+    ],
+    [
+     78,
+     333.1
+    ],
+    [
+     90,
+     334.0
+    ],
+    [
+     164,
+     339.6
+    ],
+    [
+     174,
+     340.4
+    ],
+    [
+     237,
+     344.3
+    ],
+    [
+     310,
+     350.6
+    ],
+    [
+     356,
+     354.7
+    ],
+    [
+     382,
+     355.8
+    ],
+    [
+     454,
+     360.3
+    ],
+    [
+     486,
+     363.0
+    ],
+    [
+     534,
+     365.4
+    ]
+   ]
+  },
+  {
+   "start": 372.58,
+   "end": 394.7,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hay una cosa que me da muchísima rabia cuando la escucho, que es cuando hablan diciendo que los extranjeros no se hacen nuestra cultura, que rompen el mobiliario y resulta que no están hablando de gris borrachos, que están hablando de gente que se está buscando la vida. Digo, ¿tengo yo que escuchar Sweet Caroline todos los veranos? ¿Qué he hecho yo mal en la vida para esto?",
+   "marks": [
+    [
+     0,
+     372.6
+    ],
+    [
+     62,
+     376.6
+    ],
+    [
+     137,
+     381.6
+    ],
+    [
+     202,
+     386.7
+    ],
+    [
+     271,
+     389.8
+    ],
+    [
+     334,
+     393.4
+    ],
+    [
+     342,
+     393.7
+    ]
+   ]
+  },
+  {
+   "start": 394.94,
+   "end": 405.82,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "No, no, y tú hablas de los gris, pero también podemos hablar de esos grandísimos especuladores que se compran una vivienda por medio millón de euros y nos expulsan de nuestros barrios. Claro. Y a esos extranjeros no oigo que los",
+   "marks": [
+    [
+     0,
+     394.9
+    ],
+    [
+     61,
+     396.9
+    ],
+    [
+     140,
+     402.1
+    ],
+    [
+     185,
+     403.9
+    ],
+    [
+     192,
+     404.3
+    ],
+    [
+     201,
+     404.7
+    ]
+   ]
+  },
+  {
+   "start": 405.82,
+   "end": 407.18,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "deshumanicen nadie, ¿no?",
+   "marks": [
+    [
+     0,
+     405.8
+    ]
+   ]
+  },
+  {
+   "start": 408.02,
+   "end": 426.58,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Entonces, y esos están creando grandes desórdenes e inseguridades en nuestros barrios, ¿no? Desahucios, subida del precio de la vivienda. Yolanda, entonces claramente hay una estrategia de la extrema derecha que creo que desde la izquierda no tenemos que secundar, que es esa diferencia que al final es puro clasismo, puro clasismo.",
+   "marks": [
+    [
+     0,
+     408.0
+    ],
+    [
+     87,
+     412.1
+    ],
+    [
+     92,
+     413.3
+    ],
+    [
+     138,
+     414.9
+    ],
+    [
+     171,
+     418.0
+    ],
+    [
+     240,
+     420.4
+    ],
+    [
+     303,
+     424.4
+    ]
+   ]
+  },
+  {
+   "start": 426.96,
+   "end": 431.22,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué podemos hacer con los millonarios que vienen a comprarse las casas de nuestros barrios y a expulsarnos de ellas?",
+   "marks": [
+    [
+     0,
+     427.0
+    ],
+    [
+     72,
+     429.6
+    ]
+   ]
+  },
+  {
+   "start": 431.22,
+   "end": 478.99,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Pues prohibir las compras especulativas directamente, cortar por lo sano, prohibir las compras especulativas, que la vivienda sea para vivir, la vivienda es uno de los principales factores de desigualdad en España ahora mismo, se han hecho mejoras estos años, por ejemplo la subida del salario mínimo, pero claro, si todo se te va a la vivienda, porque suben los precios de forma desorbitada sin ningún control ni límite, que no solo de los inquilinos, también es el problema de los pequeños propietarios, Aquí el problema son los grandes propietarios y los grandes especuladores. Ahí está el problema. Y ahí yo creo que hay que ir ya sin contemplaciones. Bueno, yo creo que hay movilizaciones masivas que lo están pidiendo. El sindicato de inquilinos lo ha planteado y yo estoy completamente de acuerdo que el próximo gobierno, prioridad máxima, es acabar con la especulación y que las viviendas sean para vivir.",
+   "marks": [
+    [
+     0,
+     431.2
+    ],
+    [
+     87,
+     436.7
+    ],
+    [
+     161,
+     444.9
+    ],
+    [
+     234,
+     448.3
+    ],
+    [
+     307,
+     451.2
+    ],
+    [
+     363,
+     453.8
+    ],
+    [
+     434,
+     457.4
+    ],
+    [
+     511,
+     460.2
+    ],
+    [
+     581,
+     463.5
+    ],
+    [
+     590,
+     463.9
+    ],
+    [
+     603,
+     464.5
+    ],
+    [
+     639,
+     465.9
+    ],
+    [
+     656,
+     466.6
+    ],
+    [
+     725,
+     469.1
+    ],
+    [
+     796,
+     472.8
+    ],
+    [
+     877,
+     477.9
+    ]
+   ]
+  },
+  {
+   "start": 484.15,
+   "end": 495.43,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Tú sabes muchísimo de movilizaciones porque no solamente te has dedicado a la política, también has sido activista. Más tiempo activista, de hecho. Y yo mi pregunta era, ¿cómo se consiguen más cosas? ¿Desde dentro o desde fuera?",
+   "marks": [
+    [
+     0,
+     484.1
+    ],
+    [
+     75,
+     487.7
+    ],
+    [
+     116,
+     489.6
+    ],
+    [
+     148,
+     490.8
+    ],
+    [
+     150,
+     491.1
+    ],
+    [
+     200,
+     494.3
+    ],
+    [
+     216,
+     495.1
+    ]
+   ]
+  },
+  {
+   "start": 495.95,
+   "end": 544.25,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "En los dos lados, no son contradictorias. O sea, yo que he sido alcaldesa agradecía que hubiera una ciudadanía activa, exigente, crítica y organizada que, por ejemplo, pidiera que avanzáramos en el derecho a la vivienda. Porque gracias a que había movilización, yo tenía más poder dentro de la institución para convencer a otros partidos políticos, por ejemplo, de regular, de enfrentarme a los fondos buitres y ponerle multas, o de regular el 30% 30% y que cualquier privado que hiciera un nuevo edificio en Barcelona, el 30% tiene que ser vivienda protegida. Pues para hacer eso, que nos decían que era una medida comunista, porque había una movilización fuerte en la calle, lo podías hacer, porque había un contrapoder. Gobierne quien gobierne, para que la sociedad avance tiene que haber una ciudadanía organizada y movilizada. Entonces, quien está dentro de la institución va a tener más presión y más fuerza para poder avanzar.",
+   "marks": [
+    [
+     0,
+     495.9
+    ],
+    [
+     42,
+     498.5
+    ],
+    [
+     59,
+     499.7
+    ],
+    [
+     150,
+     504.9
+    ],
+    [
+     221,
+     507.9
+    ],
+    [
+     291,
+     511.2
+    ],
+    [
+     374,
+     515.4
+    ],
+    [
+     441,
+     519.5
+    ],
+    [
+     491,
+     521.9
+    ],
+    [
+     561,
+     525.7
+    ],
+    [
+     627,
+     528.5
+    ],
+    [
+     701,
+     532.8
+    ],
+    [
+     723,
+     533.9
+    ],
+    [
+     782,
+     537.3
+    ],
+    [
+     832,
+     539.6
+    ],
+    [
+     863,
+     541.1
+    ],
+    [
+     925,
+     543.6
+    ]
+   ]
+  },
+  {
+   "start": 544.97,
+   "end": 562.71,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Oye, además ahora que tanto se habla de las pensiones, yo veo que está muy tal, claro, si se les subiera los impuestos a la gente que más tiene, pues no habría ningún problema con las pensiones. Pues sí, claro. Yo, de repente, esto no es una pregunta, es un comentario.",
+   "marks": [
+    [
+     0,
+     545.0
+    ],
+    [
+     62,
+     550.1
+    ],
+    [
+     121,
+     554.8
+    ],
+    [
+     184,
+     557.5
+    ],
+    [
+     195,
+     558.3
+    ],
+    [
+     211,
+     559.4
+    ],
+    [
+     252,
+     561.6
+    ]
+   ]
+  },
+  {
+   "start": 563.29,
+   "end": 598.79,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "No, no, es que esta semana ha sido un placer porque me invitaron a hacer una conferencia, una organización que se llama Foro de Nueva Economía y es una conferencia que se hace hace muchos años en Madrid y la organizan en el RITS. Entonces, como me invitaron a hacer una conferencia sobre economía, pues pensaba, pues el RITS es un buen sitio para presentar el impuesto Tax the RITS. Había gente de organizaciones civiles, ONGs, había sindicatos, había gente de partidos políticos y había personas del mundo de la empresa que me escucharon educadamente.",
+   "marks": [
+    [
+     0,
+     563.3
+    ],
+    [
+     55,
+     569.0
+    ],
+    [
+     128,
+     573.7
+    ],
+    [
+     193,
+     577.1
+    ],
+    [
+     230,
+     580.4
+    ],
+    [
+     258,
+     582.8
+    ],
+    [
+     328,
+     584.9
+    ],
+    [
+     383,
+     588.0
+    ],
+    [
+     395,
+     588.6
+    ],
+    [
+     482,
+     595.2
+    ]
+   ]
+  },
+  {
+   "start": 600.27,
+   "end": 601.45,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Con una sonrisa en la cara.",
+   "marks": [
+    [
+     0,
+     600.3
+    ]
+   ]
+  },
+  {
+   "start": 601.91,
+   "end": 609.01,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Sí, es que es de sentido común. Es que tener que defender lo evidente es una de las cosas que más cuesta",
+   "marks": [
+    [
+     0,
+     601.9
+    ],
+    [
+     32,
+     604.7
+    ],
+    [
+     58,
+     606.6
+    ]
+   ]
+  },
+  {
+   "start": 609.01,
+   "end": 609.57,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "y desgasta.",
+   "marks": [
+    [
+     0,
+     609.0
+    ]
+   ]
+  },
+  {
+   "start": 610.43,
+   "end": 637.13,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Porque es como decir, a ver, estamos hablando de que la desigualdad ha crecido más que nunca en España. Una cifra. Un 50% de la población acumula el 7% de la riqueza del país. Un 1% de la población acumula el 26% de la riqueza del país. Eso es una barbaridad. Y nosotros tenemos que financiar la educación pública, la sanidad pública, las pensiones dignas. ¿Y eso cómo se hace? Redistribuyendo la riqueza.",
+   "marks": [
+    [
+     0,
+     610.4
+    ],
+    [
+     68,
+     613.8
+    ],
+    [
+     104,
+     615.1
+    ],
+    [
+     115,
+     617.5
+    ],
+    [
+     122,
+     619.0
+    ],
+    [
+     176,
+     622.2
+    ],
+    [
+     219,
+     626.4
+    ],
+    [
+     237,
+     627.6
+    ],
+    [
+     260,
+     629.5
+    ],
+    [
+     293,
+     631.4
+    ],
+    [
+     357,
+     634.4
+    ],
+    [
+     369,
+     635.1
+    ],
+    [
+     378,
+     636.0
+    ]
+   ]
+  },
+  {
+   "start": 637.35,
+   "end": 653.5,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero esto no es radical, esto es el ABC de la socialdemocracia. Ahora que has dicho lo de educación pública, que tenemos una compañera en el público con la camiseta de la huelga de los profesores. ¿Qué pasa con la educación? ¿Por qué no se les da lo que piden?",
+   "marks": [
+    [
+     0,
+     637.4
+    ],
+    [
+     64,
+     641.4
+    ],
+    [
+     135,
+     644.0
+    ],
+    [
+     197,
+     650.6
+    ],
+    [
+     225,
+     652.1
+    ],
+    [
+     250,
+     653.1
+    ]
+   ]
+  },
+  {
+   "start": 654.96,
+   "end": 771.26,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Bueno, aquí en Madrid claramente creo que tenéis una gobernadora que se llama señora Ayuso, que lo público en general no le gusta, parece, y que no le da prioridad en absoluto. y yo creo que igualmente, o sea, aunque haya una señora Ayuso en la Comunidad de Madrid que no le guste ni la vivienda pública, ni la educación pública, ni la sanidad pública, pues necesitamos un Estado más fuerte que, por ejemplo, suba los impuestos a los ricos para redistribuir la riqueza y disminuir la desigualdad y poner todas las maestras que se necesitan en las escuelas, igual que todos los profesionales sanitarios y para tener un parque de vivienda público que necesita la población, eso se tiene que hacer sí o sí, Es que si no, se va a romper la sociedad. Es que si no, la situación es inaguantable. La gente que trabaja, que se esfuerza cada día, que tiene un salario digno, pero que no llega a final de mes, porque se le va todo con el precio de la vivienda y con los servicios públicos que se debilitan si no tienen los recursos suficientes. Entonces, claramente, redistribuir la riqueza es la pieza clave para reducir la desigualdad y garantizar los mínimos de una vida digna al conjunto de la población. Para mí eso, cuando escuchamos a la derecha, estos días que no tenemos que escuchar tantas veces, qué pereza, y escuchamos que recortes, austeridad, pero luego hablan todo el rato, se llenan la boca de orgullo, de patria. ¿Qué es la patria? La patria son las bibliotecas, las escuelas, los hospitales, son nuestra gente trabajadora que cuando se hace mayor tiene todo el derecho a tener una jubilación digna, con una pensión digna. A mí eso es lo que me daría orgullo, poder decir, oye, en España se ponen unos buenos impostos a los ricos para que el conjunto de la sociedad, porque además esa riqueza de los ricos la han hecho gracias al trabajo del conjunto de la sociedad, que no les ha caído del cielo la riqueza. Entonces, es lógico que devuelvan a la sociedad parte de lo que les ha dado. Por lo tanto, a mí me gustaría sentirme orgullosa de España porque aquí se redistribuye la riqueza y se pone el dinero donde toca, que es en los servicios públicos, en la vivienda, en las pensiones.",
+   "marks": [
+    [
+     0,
+     655.0
+    ],
+    [
+     72,
+     659.3
+    ],
+    [
+     139,
+     663.1
+    ],
+    [
+     177,
+     665.9
+    ],
+    [
+     191,
+     666.8
+    ],
+    [
+     258,
+     669.5
+    ],
+    [
+     321,
+     672.5
+    ],
+    [
+     396,
+     676.0
+    ],
+    [
+     469,
+     679.8
+    ],
+    [
+     540,
+     683.3
+    ],
+    [
+     615,
+     688.0
+    ],
+    [
+     685,
+     692.3
+    ],
+    [
+     726,
+     695.2
+    ],
+    [
+     746,
+     696.0
+    ],
+    [
+     790,
+     697.5
+    ],
+    [
+     793,
+     697.6
+    ],
+    [
+     859,
+     700.9
+    ],
+    [
+     913,
+     703.4
+    ],
+    [
+     970,
+     705.7
+    ],
+    [
+     1035,
+     709.1
+    ],
+    [
+     1057,
+     710.2
+    ],
+    [
+     1129,
+     714.0
+    ],
+    [
+     1199,
+     717.3
+    ],
+    [
+     1262,
+     721.1
+    ],
+    [
+     1348,
+     727.4
+    ],
+    [
+     1410,
+     731.7
+    ],
+    [
+     1421,
+     733.3
+    ],
+    [
+     1440,
+     734.5
+    ],
+    [
+     1475,
+     736.2
+    ],
+    [
+     1556,
+     740.8
+    ],
+    [
+     1624,
+     743.7
+    ],
+    [
+     1631,
+     744.0
+    ],
+    [
+     1681,
+     746.8
+    ],
+    [
+     1743,
+     750.1
+    ],
+    [
+     1808,
+     752.6
+    ],
+    [
+     1875,
+     755.8
+    ],
+    [
+     1917,
+     757.9
+    ],
+    [
+     1937,
+     759.2
+    ],
+    [
+     1994,
+     762.2
+    ],
+    [
+     2061,
+     765.0
+    ],
+    [
+     2125,
+     768.5
+    ]
+   ]
+  },
+  {
+   "start": 771.3,
+   "end": 772.1,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Para mí eso sería",
+   "marks": [
+    [
+     0,
+     771.3
+    ]
+   ]
+  },
+  {
+   "start": 772.1,
+   "end": 772.86,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "orgullo de país.",
+   "marks": [
+    [
+     0,
+     772.1
+    ]
+   ]
+  },
+  {
+   "start": 775.01,
+   "end": 798.91,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Ada, quiero jugar contigo a un juego que lo hemos titulado... A ver, jueguecitos. Joder, Ada, como he leído el título, se me va la bolengua. Lo hemos titulado Velasco Lau. ¡Hombre! Me esperaba menos. Vale, yo te digo una frase y tú me tienes que decir si la ha dicho la derecha o la izquierda. Ya super punto si me dices quién la ha dicho, claro.",
+   "marks": [
+    [
+     0,
+     775.0
+    ],
+    [
+     62,
+     778.3
+    ],
+    [
+     64,
+     779.0
+    ],
+    [
+     82,
+     780.7
+    ],
+    [
+     128,
+     782.7
+    ],
+    [
+     141,
+     783.3
+    ],
+    [
+     172,
+     786.0
+    ],
+    [
+     181,
+     787.9
+    ],
+    [
+     200,
+     791.8
+    ],
+    [
+     206,
+     792.3
+    ],
+    [
+     255,
+     794.8
+    ],
+    [
+     294,
+     796.4
+    ],
+    [
+     312,
+     797.6
+    ]
+   ]
+  },
+  {
+   "start": 800.05,
+   "end": 801.53,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Soy malísima para estos juegos.",
+   "marks": [
+    [
+     0,
+     800.0
+    ]
+   ]
+  },
+  {
+   "start": 801.63,
+   "end": 802.29,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Que no, hombre, si esto es facilísimo.",
+   "marks": [
+    [
+     0,
+     801.6
+    ]
+   ]
+  },
+  {
+   "start": 803.11,
+   "end": 803.57,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "A ver, a ver.",
+   "marks": [
+    [
+     0,
+     803.1
+    ]
+   ]
+  },
+  {
+   "start": 803.57,
+   "end": 808.63,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Venga, la primera. La vivienda es un derecho, pero también un bien de mercado.",
+   "marks": [
+    [
+     0,
+     803.6
+    ],
+    [
+     19,
+     804.6
+    ],
+    [
+     67,
+     808.2
+    ]
+   ]
+  },
+  {
+   "start": 809.79,
+   "end": 820.42,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "A ver, lo habrá dicho la derecha, pero lo podría haber dicho el Partido Socialista. ¿No sabes? Esto fue sonado, ¿eh? Fue sonado.",
+   "marks": [
+    [
+     0,
+     809.8
+    ],
+    [
+     61,
+     812.7
+    ],
+    [
+     84,
+     816.8
+    ],
+    [
+     95,
+     818.1
+    ],
+    [
+     117,
+     819.8
+    ]
+   ]
+  },
+  {
+   "start": 820.62,
+   "end": 821.0,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Ah, pues no",
+   "marks": [
+    [
+     0,
+     820.6
+    ]
+   ]
+  },
+  {
+   "start": 821.0,
+   "end": 822.4,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "me acuerdo, pero que el Partido Socialista.",
+   "marks": [
+    [
+     0,
+     821.0
+    ]
+   ]
+  },
+  {
+   "start": 822.44,
+   "end": 825.22,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Esto lo dijo Ábalos. Claro, es que ves.",
+   "marks": [
+    [
+     0,
+     822.4
+    ],
+    [
+     21,
+     824.3
+    ]
+   ]
+  },
+  {
+   "start": 825.48,
+   "end": 827.2,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "O sea, sería algo de derechas,",
+   "marks": [
+    [
+     0,
+     825.5
+    ]
+   ]
+  },
+  {
+   "start": 827.2,
+   "end": 828.3,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "pero que en",
+   "marks": [
+    [
+     0,
+     827.2
+    ]
+   ]
+  },
+  {
+   "start": 828.3,
+   "end": 830.76,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "vivienda el Partido Socialista nos ha fallado en vivienda.",
+   "marks": [
+    [
+     0,
+     828.3
+    ]
+   ]
+  },
+  {
+   "start": 830.76,
+   "end": 836.2,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Siguiente frase. ¿El feminismo de verdad es por el que lucharon nuestras abuelas y nuestras madres?",
+   "marks": [
+    [
+     0,
+     830.8
+    ],
+    [
+     17,
+     831.8
+    ],
+    [
+     73,
+     834.8
+    ]
+   ]
+  },
+  {
+   "start": 837.42,
+   "end": 847.9,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "El feminismo de verdad. El de verdad, no el de mentira. Claro, eso lo podríamos haber dicho tú y yo en serio, pero lo podría decir la derecha para decir que el de ahora no es de verdad.",
+   "marks": [
+    [
+     0,
+     837.4
+    ],
+    [
+     24,
+     839.4
+    ],
+    [
+     56,
+     841.8
+    ],
+    [
+     63,
+     842.4
+    ],
+    [
+     118,
+     845.2
+    ],
+    [
+     175,
+     847.6
+    ]
+   ]
+  },
+  {
+   "start": 848.12,
+   "end": 852.02,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Esto lo dijo Feijóo. El que es feminista porque creció con mujeres.",
+   "marks": [
+    [
+     0,
+     848.1
+    ],
+    [
+     21,
+     850.0
+    ]
+   ]
+  },
+  {
+   "start": 852.4,
+   "end": 853.12,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Ese mismo.",
+   "marks": [
+    [
+     0,
+     852.4
+    ]
+   ]
+  },
+  {
+   "start": 853.12,
+   "end": 863.85,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¡Ese mismo! Otra. Cuando te llaman fascista, sabes que lo estás haciendo bien. ¡Guau!",
+   "marks": [
+    [
+     0,
+     853.1
+    ],
+    [
+     12,
+     859.3
+    ],
+    [
+     18,
+     860.1
+    ],
+    [
+     73,
+     863.1
+    ],
+    [
+     79,
+     863.6
+    ]
+   ]
+  },
+  {
+   "start": 864.87,
+   "end": 867.85,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Eso es Vox. ¿Eso es Vox?",
+   "marks": [
+    [
+     0,
+     864.9
+    ],
+    [
+     12,
+     867.1
+    ]
+   ]
+  },
+  {
+   "start": 869.31,
+   "end": 870.07,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Alguien lo ha dicho",
+   "marks": [
+    [
+     0,
+     869.3
+    ]
+   ]
+  },
+  {
+   "start": 870.07,
+   "end": 873.93,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "por ahí por el público. Es Ayuso, es verdad. Pero lo ha",
+   "marks": [
+    [
+     0,
+     870.1
+    ],
+    [
+     24,
+     871.8
+    ],
+    [
+     45,
+     873.4
+    ]
+   ]
+  },
+  {
+   "start": 873.77,
+   "end": 875.01,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "dicho mucha gente esto ya, ¿eh?",
+   "marks": [
+    [
+     0,
+     873.8
+    ]
+   ]
+  },
+  {
+   "start": 875.15,
+   "end": 876.23,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Lo han normalizado.",
+   "marks": [
+    [
+     0,
+     875.1
+    ]
+   ]
+  },
+  {
+   "start": 876.49,
+   "end": 877.69,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, lo han normalizado eso.",
+   "marks": [
+    [
+     0,
+     876.5
+    ]
+   ]
+  },
+  {
+   "start": 877.69,
+   "end": 903.43,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Es que ese es el problema, que empieza Vox y si no se le paran los pies lo dice Ayuso Y luego ya se normaliza y parece que es una opinión más. Es muy heavy que se pueda banalizar el fascismo. O sea, el fascismo hay que recordar asesinó a millones de personas. Cada vez que te dicen esto es el fascismo asesinó a millones de personas. Entonces, ¿cómo puedes normalizar y hacer broma sobre que te llamen fascista? Porque fascismo quiere decir asesinaron a millones de personas. Es muy heavy.",
+   "marks": [
+    [
+     0,
+     877.7
+    ],
+    [
+     51,
+     880.0
+    ],
+    [
+     100,
+     883.2
+    ],
+    [
+     143,
+     885.8
+    ],
+    [
+     160,
+     887.2
+    ],
+    [
+     192,
+     888.7
+    ],
+    [
+     228,
+     889.9
+    ],
+    [
+     260,
+     891.4
+    ],
+    [
+     290,
+     892.8
+    ],
+    [
+     334,
+     894.9
+    ],
+    [
+     370,
+     897.4
+    ],
+    [
+     412,
+     899.5
+    ],
+    [
+     452,
+     901.2
+    ],
+    [
+     476,
+     902.4
+    ]
+   ]
+  },
+  {
+   "start": 904.01,
+   "end": 911.33,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "En el caso de una persona de izquierdas, ¿cuál sería el equivalente a esto? De si me llaman no sé qué es que lo estoy haciendo bien.",
+   "marks": [
+    [
+     0,
+     904.0
+    ],
+    [
+     68,
+     908.2
+    ],
+    [
+     76,
+     908.8
+    ],
+    [
+     112,
+     910.6
+    ]
+   ]
+  },
+  {
+   "start": 911.33,
+   "end": 919.67,
+   "label": "SPEAKER_01",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "No voy a entrar en el juego porque con el fascismo no se juega, no hay equiparación de fascismo. Tienes toda la razón. No hay equiparación de fascismo. Un aplauso, por favor. ¿Es fascismo o democracia?",
+   "marks": [
+    [
+     0,
+     911.3
+    ],
+    [
+     54,
+     913.5
+    ],
+    [
+     97,
+     915.0
+    ],
+    [
+     119,
+     915.9
+    ],
+    [
+     122,
+     916.0
+    ],
+    [
+     152,
+     916.6
+    ],
+    [
+     175,
+     918.0
+    ]
+   ]
+  },
+  {
+   "start": 922.07,
+   "end": 927.49,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Toda la razón. Ada, me ha encantado tenerte aquí de nuevo. Un aplauso, por favor, para Ada Colau.",
+   "marks": [
+    [
+     0,
+     922.1
+    ],
+    [
+     15,
+     923.1
+    ],
+    [
+     59,
+     925.3
+    ],
+    [
+     62,
+     925.6
+    ]
+   ]
+  }
+ ]
+}

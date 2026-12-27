@@ -1,0 +1,2681 @@
+{
+ "id": "2026-10-27-abascal-b103c3",
+ "date": "2026-10-27",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "🔴 EXCLUSIVA Telemadrid: ENTREVISTA a SANTIAGO ABASCAL tras el GESTO PATRIOTA para BLINDAR el SENADO",
+ "url": "https://www.youtube.com/watch?v=PZ3Om16OU5c",
+ "language": "es",
+ "duration_s": 1804.24,
+ "sha256": "0728bc0c9e2c1ec271c0c7a83b61a9c7f277ea74280c6aa886eb62fb47d3eeee",
+ "fetched_at": "2026-10-28T07:37:27+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T08:50:17+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.86, next 0.48",
+   "talk_s": 1206.5
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.27 < 0.65",
+   "talk_s": 476.8
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 13s of speech",
+   "talk_s": 12.6
+  }
+ },
+ "turns": [
+  {
+   "start": 8.72,
+   "end": 35.96,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Saludos y muy buenas noches a todos. Empezamos aquí la segunda de las entrevistas electorales que realiza Telemadrid con motivo de las elecciones generales convocadas para el próximo día 29 de noviembre. Ya saben que los cabezas de lista por la circunscripción de Madrid están todos convocados aquí a los estudios de Telemadrid y hoy tenemos con nosotros a Santiago Abascal, que es el cabeza de lista por Vox, al que ya saludamos en directo a esta hora en Talavera de la Reina. Don Santiago Abascal, buenas noches.",
+   "marks": [
+    [
+     0,
+     8.7
+    ],
+    [
+     37,
+     10.6
+    ],
+    [
+     66,
+     12.1
+    ],
+    [
+     156,
+     16.6
+    ],
+    [
+     204,
+     19.6
+    ],
+    [
+     221,
+     20.1
+    ],
+    [
+     299,
+     24.4
+    ],
+    [
+     366,
+     28.3
+    ],
+    [
+     420,
+     31.1
+    ],
+    [
+     478,
+     34.2
+    ],
+    [
+     482,
+     34.6
+    ]
+   ]
+  },
+  {
+   "start": 36.3,
+   "end": 39.85,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Muy buenas noches.",
+   "marks": [
+    [
+     0,
+     36.3
+    ]
+   ]
+  },
+  {
+   "start": 39.85,
+   "end": 53.35,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Bueno, está en Talavera porque Vox acaba de celebrar uno de los mítines importantes, uno de los actos políticos importantes de la campaña donde han presentado los candidatos electorales. Es una de las noches, digamos, señaladas en el calendario, ¿no?",
+   "marks": [
+    [
+     0,
+     39.9
+    ],
+    [
+     64,
+     43.5
+    ],
+    [
+     144,
+     47.5
+    ],
+    [
+     187,
+     50.5
+    ],
+    [
+     228,
+     52.5
+    ]
+   ]
+  },
+  {
+   "start": 56.51,
+   "end": 74.63,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Sí, es un día muy importante para nosotros porque hemos podido presentar a la sociedad española todos nuestros candidatos tanto al Congreso como al Senado y lo hemos hecho en un acto multitudinario en Talavera de la Reina En el que, desgraciadamente, muchas personas no han podido entrar y cientos de talaveranos se han quedado a las puertas de este acto.",
+   "marks": [
+    [
+     0,
+     56.5
+    ],
+    [
+     73,
+     59.8
+    ],
+    [
+     148,
+     64.0
+    ],
+    [
+     213,
+     67.8
+    ],
+    [
+     288,
+     71.0
+    ],
+    [
+     350,
+     74.3
+    ]
+   ]
+  },
+  {
+   "start": 75.13,
+   "end": 131.65,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Bueno, hay muchas noticias también, lógicamente, señora Abascal, queremos comentar la marcha de la campaña y también las propuestas más importantes que Vox realiza en su programa electoral. Ya sabemos que los partidos esperan a la campaña electoral técnicamente para presentar sus ideas generales a los candidatos, pero seguro que algún adelanto podemos hacer de la filosofía con la que Vox se presenta a estas elecciones. Antes de nada, y respetando la máxima actualidad, Laura Gómez lo comentaba ahora en el informativo, queremos pedirle un primer comentario sobre los gravísimos incidentes que hoy, una vez más, se han producido esta tarde en Bilbao. Había una intervención, un acto convocado con Vito Quiles, se han concentrado centenares de radicales, han impedido la celebración del acto, que se ha tenido que suspender. Vamos a ver de inmediato las imágenes. Bueno, son imágenes de fuego, imágenes de, casi podríamos decir, de destrucción en las calles. ¿Qué tiene Vox que decir a esto que ya se repite de manera recurrente en lo que llevamos de pre-campaña, prácticamente todos los días?",
+   "marks": [
+    [
+     0,
+     75.1
+    ],
+    [
+     93,
+     80.0
+    ],
+    [
+     164,
+     84.6
+    ],
+    [
+     190,
+     85.6
+    ],
+    [
+     231,
+     87.8
+    ],
+    [
+     320,
+     92.1
+    ],
+    [
+     387,
+     95.4
+    ],
+    [
+     423,
+     97.3
+    ],
+    [
+     454,
+     99.1
+    ],
+    [
+     540,
+     103.3
+    ],
+    [
+     615,
+     106.8
+    ],
+    [
+     654,
+     108.8
+    ],
+    [
+     686,
+     110.7
+    ],
+    [
+     770,
+     115.5
+    ],
+    [
+     827,
+     117.7
+    ],
+    [
+     835,
+     118.1
+    ],
+    [
+     866,
+     119.5
+    ],
+    [
+     909,
+     122.0
+    ],
+    [
+     961,
+     124.9
+    ],
+    [
+     980,
+     126.0
+    ],
+    [
+     1037,
+     129.4
+    ]
+   ]
+  },
+  {
+   "start": 134.58,
+   "end": 201.46,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, yo tengo que decir que no es casualidad. Hoy es en Bilbao, el otro día en La Coruña en nuestro acto, también en Menorca, este fin de semana en Barcelona con saqueadores de comercios, con gente incendiando contenedores y practicando la violencia. La violencia es en Francia, que está en llamas, y también en algunas ciudades de Italia. Yo creo que esto no es casualidad. Yo creo que se está utilizando la violencia para impedir los cambios políticos en algunos lugares y en otros lugares para que se produzca un cambio político, para poder echar a un gobierno. Y esto está sucediendo precisamente en España y en Francia, que pueden tener cambios políticos muy pronto, Y en Italia, donde también se afrontan unas elecciones y parece que la izquierda también está a favor de que se protagonice la violencia para poder echar a Giorgia Meloni. Yo creo que nada es casualidad y en España no es casualidad que esto ocurra porque el propio gobierno permite que ocurra, porque están permitiendo que esos actos de intimidación se produzcan muy cerca de los actos políticos, en nuestro caso, para intentar atemorizarnos, acallarnos, que no se escuche nuestro discurso y también para que sale mucho de estas cosas y no de la corrupción que ha protagonizado este gobierno.",
+   "marks": [
+    [
+     0,
+     134.6
+    ],
+    [
+     48,
+     136.4
+    ],
+    [
+     58,
+     137.2
+    ],
+    [
+     119,
+     140.2
+    ],
+    [
+     194,
+     144.8
+    ],
+    [
+     253,
+     148.7
+    ],
+    [
+     281,
+     150.7
+    ],
+    [
+     342,
+     153.0
+    ],
+    [
+     345,
+     153.1
+    ],
+    [
+     377,
+     154.5
+    ],
+    [
+     408,
+     156.3
+    ],
+    [
+     480,
+     160.3
+    ],
+    [
+     552,
+     163.4
+    ],
+    [
+     567,
+     164.0
+    ],
+    [
+     618,
+     166.6
+    ],
+    [
+     693,
+     172.8
+    ],
+    [
+     768,
+     177.3
+    ],
+    [
+     830,
+     180.2
+    ],
+    [
+     846,
+     180.9
+    ],
+    [
+     892,
+     183.2
+    ],
+    [
+     968,
+     187.2
+    ],
+    [
+     1047,
+     191.8
+    ],
+    [
+     1133,
+     195.9
+    ],
+    [
+     1197,
+     198.2
+    ]
+   ]
+  },
+  {
+   "start": 201.88,
+   "end": 228.3,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "La gran pregunta que se está haciendo a los partidos políticos es a quién beneficia esto, quién lo está inspirando, seguro que Vox tiene alguna idea al respecto, pero quiero que escuchemos, señora Abascal, lo que hoy ha dicho la portavoz del gobierno cuando le han preguntado precisamente por los incidentes de Barcelona del fin de semana, ya sabe que allí hubo más de 100 detenidos, de ellos una muy buena parte personas menores de edad, en los incidentes de hoy hay ya 14 detenidos, en fin, esto decía la portavoz del gobierno.",
+   "marks": [
+    [
+     0,
+     201.9
+    ],
+    [
+     66,
+     205.3
+    ],
+    [
+     137,
+     208.9
+    ],
+    [
+     213,
+     212.6
+    ],
+    [
+     289,
+     215.4
+    ],
+    [
+     352,
+     218.7
+    ],
+    [
+     413,
+     222.0
+    ],
+    [
+     474,
+     226.0
+    ]
+   ]
+  },
+  {
+   "start": 228.3,
+   "end": 246.59,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "El gobierno condena sin paliativos y cuando buscamos responsables es importante ver quién se beneficia de estos episodios. Cuando se siembra el caos, el odio y la desinformación siempre hay un ganador que es la extrema derecha.",
+   "marks": [
+    [
+     0,
+     228.3
+    ],
+    [
+     84,
+     237.5
+    ],
+    [
+     123,
+     239.2
+    ],
+    [
+     153,
+     240.9
+    ],
+    [
+     219,
+     246.2
+    ]
+   ]
+  },
+  {
+   "start": 247.85,
+   "end": 254.87,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Ella se hacía la pregunta y la propia ministra portavoz, señora Abascal, la ha contestado. Esto beneficia a la ultraderecha. ¿Qué nos tiene que decir?",
+   "marks": [
+    [
+     0,
+     247.8
+    ],
+    [
+     73,
+     251.8
+    ],
+    [
+     91,
+     252.7
+    ],
+    [
+     125,
+     254.2
+    ],
+    [
+     144,
+     254.6
+    ]
+   ]
+  },
+  {
+   "start": 258.95,
+   "end": 316.07,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Esta señora que forma parte del Consejo de Ministros de Pedro Sánchez es mala gente porque es ese Consejo de Ministros, es ese gobierno el que ha abierto nuestras fronteras de par en par, el que ha permitido la invasión de Ceuta, el que promociona una invasión migratoria con regularizaciones masivas, el que está diciendo a los menores de todo el Magreb que van a ser atendidos en España y por lo tanto el responsable directo de lo que está ocurriendo en Barcelona porque una gran parte de esa violencia ha sido protagonizada por menores procedentes de los países del Magreb. Esa es la realidad. Ahora dicen que esto le beneficia a Vox. Mire, yo creo que esto es una canallada, francamente, esto lo que hace es perjudicar a los españoles, específicamente en este caso, perjudicar a los vecinos de Barcelona, y yo creo que todos saben a quién mirar y a quién responsabilizar, pero esa declaración de la ministra únicamente indica su mala fe, y yo creo que demuestra también el nerviosismo de este gobierno, que está absolutamente desesperado, buscando cualquier tipo de trampa para influir en el desarrollo de las elecciones,",
+   "marks": [
+    [
+     0,
+     258.9
+    ],
+    [
+     70,
+     262.3
+    ],
+    [
+     136,
+     265.4
+    ],
+    [
+     195,
+     268.2
+    ],
+    [
+     272,
+     271.9
+    ],
+    [
+     345,
+     275.8
+    ],
+    [
+     398,
+     278.6
+    ],
+    [
+     473,
+     281.5
+    ],
+    [
+     551,
+     285.5
+    ],
+    [
+     577,
+     286.6
+    ],
+    [
+     597,
+     287.9
+    ],
+    [
+     613,
+     288.7
+    ],
+    [
+     638,
+     289.9
+    ],
+    [
+     668,
+     292.0
+    ],
+    [
+     756,
+     296.4
+    ],
+    [
+     819,
+     299.8
+    ],
+    [
+     885,
+     302.8
+    ],
+    [
+     952,
+     307.7
+    ],
+    [
+     1043,
+     312.1
+    ],
+    [
+     1114,
+     315.7
+    ]
+   ]
+  },
+  {
+   "start": 317.73,
+   "end": 326.81,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cree usted que sería conveniente limitar de alguna manera la posibilidad de realizar convocatorias que se sabe de antemano que van a ser violentas como estas?",
+   "marks": [
+    [
+     0,
+     317.7
+    ],
+    [
+     77,
+     323.1
+    ],
+    [
+     148,
+     326.4
+    ]
+   ]
+  },
+  {
+   "start": 330.58,
+   "end": 400.34,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, evidentemente hay que impedir ese tipo de convocatorias, pero es que en España lo que está ocurriendo es que son directamente permitidas por la delegación del gobierno, al menos las que se producen contra los actos de Vox. Se han permitido la celebración de manifestaciones violentas en las que se nos han lanzado objetos a 15 metros del atril en el que nosotros estábamos hablando el otro día en La Coruña, a 50 metros en la misma plaza, la delegación del gobierno autorizó una manifestación que terminó de manera muy violenta, con el destrozo de comercios, con policías heridos, y yo creo que esas milicias de Pedro Sánchez, porque hay que llamarlas así, teniendo en cuenta que son ellos los que permiten el ejercicio de esa violencia, pues provocan consecuencias verdaderamente graves. Gracias a todos por su participación.",
+   "marks": [
+    [
+     0,
+     330.6
+    ],
+    [
+     76,
+     333.6
+    ],
+    [
+     148,
+     336.8
+    ],
+    [
+     216,
+     339.7
+    ],
+    [
+     230,
+     340.4
+    ],
+    [
+     294,
+     345.0
+    ],
+    [
+     351,
+     347.9
+    ],
+    [
+     415,
+     350.6
+    ],
+    [
+     482,
+     354.2
+    ],
+    [
+     555,
+     359.6
+    ],
+    [
+     625,
+     363.0
+    ],
+    [
+     697,
+     365.3
+    ],
+    [
+     788,
+     370.3
+    ],
+    [
+     796,
+     370.4
+    ]
+   ]
+  },
+  {
+   "start": 422.56,
+   "end": 463.06,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Ángeles Nuestros espectadores ya saben, porque así lo hemos ido reflejando en los diferentes informativos a lo largo del día y en nuestros programas de actualidad, que Vox renuncia a presentarse en seis provincias al Senado. El Partido Popular hará lo mismo en otras tres provincias, en Guipúzcoa, Girona y en Tarragona. ¿Cómo ha sido la gestación de este acuerdo? Porque teníamos noticias en las últimas semanas de que de alguna forma ustedes y el Partido Popular querían dar una réplica a ese acuerdo para el Senado entre el Partido Socialista y el Frente Amplio. ¿Cómo ha sido esa negociación?",
+   "marks": [
+    [
+     0,
+     422.6
+    ],
+    [
+     78,
+     434.0
+    ],
+    [
+     149,
+     437.1
+    ],
+    [
+     225,
+     441.5
+    ],
+    [
+     298,
+     444.9
+    ],
+    [
+     321,
+     446.5
+    ],
+    [
+     365,
+     449.2
+    ],
+    [
+     436,
+     452.3
+    ],
+    [
+     503,
+     456.2
+    ],
+    [
+     566,
+     460.4
+    ],
+    [
+     572,
+     460.6
+    ]
+   ]
+  },
+  {
+   "start": 493.14,
+   "end": 550.44,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "en el Senado y por lo tanto considerábamos que teníamos la responsabilidad patriótica de hacer algo. ¿Por qué hemos hecho eso? Pues porque por encima de nuestros programas políticos y de nuestras diferencias con el Partido Popular, que son muchas, pues consideramos que tenemos que hacerlo todo por España. Y digo esto porque la diferencia con el Partido Popular, con el que hemos tenido este gesto, y el Partido Popular también con nosotros, otro gesto, son muy grandes. Nosotros tenemos verdaderas diferencias en lo esencial que tiene que ver con nuestra campaña, En la prioridad nacional, en la remigración, en la desregulación, en las bajadas fiscales, porque consideramos que el Partido Popular ha formado parte precisamente de las políticas que nos han llevado a ese sitio. Y yo me presento a la presidencia del gobierno con ese marco político y con esas propuestas tan definidas en las que nosotros confrontamos. Pero ante el intento de todos los cómplices de Sánchez de secuestrar el Senado y de impedir el cambio en España, creo que estábamos obligados a hacer un gesto político y esperamos que sea útil para el objetivo.",
+   "marks": [
+    [
+     0,
+     493.1
+    ],
+    [
+     75,
+     496.5
+    ],
+    [
+     101,
+     498.3
+    ],
+    [
+     127,
+     499.3
+    ],
+    [
+     143,
+     500.0
+    ],
+    [
+     223,
+     503.4
+    ],
+    [
+     299,
+     507.2
+    ],
+    [
+     307,
+     508.0
+    ],
+    [
+     368,
+     511.1
+    ],
+    [
+     433,
+     514.0
+    ],
+    [
+     472,
+     517.5
+    ],
+    [
+     518,
+     521.1
+    ],
+    [
+     592,
+     524.0
+    ],
+    [
+     677,
+     528.4
+    ],
+    [
+     751,
+     532.0
+    ],
+    [
+     780,
+     533.0
+    ],
+    [
+     802,
+     533.8
+    ],
+    [
+     876,
+     537.9
+    ],
+    [
+     920,
+     539.8
+    ],
+    [
+     950,
+     542.2
+    ],
+    [
+     1015,
+     545.1
+    ],
+    [
+     1088,
+     548.1
+    ]
+   ]
+  },
+  {
+   "start": 550.44,
+   "end": 587.68,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Un intercambio de gestos. Por lo tanto, podemos concluir entre el PP y Vox. Ya sabe que la situación en el Senado en esta campaña electoral y de cara a estas elecciones se está revelando como muy importante por ulteriores situaciones que se puedan dar, especialmente en la renovación de órganos institucionales. Y aquí salta, por supuesto, a todo el mundo le llama la atención la situación en el Tribunal Constitucional. ¿Ha estado presente en esas conversaciones, en esos gestos mutuos que usted dice entre Partido Popular y Vox, la situación en el Constitucional, dada la importancia que va a tener el control del Senado, el control de la Cámara Alta?",
+   "marks": [
+    [
+     0,
+     550.4
+    ],
+    [
+     26,
+     552.2
+    ],
+    [
+     69,
+     554.7
+    ],
+    [
+     76,
+     555.5
+    ],
+    [
+     122,
+     558.6
+    ],
+    [
+     192,
+     562.5
+    ],
+    [
+     273,
+     567.0
+    ],
+    [
+     312,
+     568.7
+    ],
+    [
+     350,
+     571.3
+    ],
+    [
+     421,
+     574.7
+    ],
+    [
+     425,
+     575.2
+    ],
+    [
+     502,
+     579.7
+    ],
+    [
+     574,
+     583.3
+    ],
+    [
+     638,
+     587.2
+    ]
+   ]
+  },
+  {
+   "start": 591.1,
+   "end": 673.92,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, sin ninguna duda, todo lo que tiene que ver con las competencias del Senado, en todos los órdenes, Las competencias legislativas de revisión de las decisiones del Congreso o las competencias de nombramiento de distintos órganos institucionales o constitucionales tienen importancia para nosotros. En unos casos hace falta simplemente una mayoría absoluta del Senado y en otros casos una mayoría reforzada de tres quintos. Sabemos que la izquierda lo que quiere es bien secuestrar el Senado, bien secuestrar el Tribunal Constitucional y que siga ocurriendo lo que ha ocurrido durante toda esta legislatura en la que el Tribunal Constitucional ha dado la razón a Pedro Sánchez en cosas absolutamente sorprendentes, incluso revisando los autos del Tribunal Supremo y actuando, en este caso, como un tribunal perfectamente político y partidista. Sánchez ha llevado esto al límite, por ejemplo, con la obligación al defensor del pueblo de actuar como defensor del gobierno, ¿Cómo será el gobierno recurriendo la decisión sobre la trampa de los nietos del Tribunal Supremo? ¿Y cómo será lo que pretende Sánchez? ¿Cómo serán sus maneras? Que ni siquiera en este caso el Tribunal Constitucional se ha atrevido a darle la razón. Ahora bien, si Pedro Sánchez de alguna manera revalida el poder en alguna cámara o consigue ganar estas elecciones, y yo quiero decir a los españoles que a pesar de las encuestas el cambio no está hecho, No cabe ninguna duda de que la utilización del Tribunal Constitucional será todavía mucho más descarada que lo que ha sido en esta legislatura.",
+   "marks": [
+    [
+     0,
+     591.1
+    ],
+    [
+     59,
+     594.4
+    ],
+    [
+     148,
+     599.1
+    ],
+    [
+     227,
+     603.8
+    ],
+    [
+     304,
+     607.8
+    ],
+    [
+     323,
+     608.5
+    ],
+    [
+     394,
+     612.9
+    ],
+    [
+     429,
+     614.9
+    ],
+    [
+     468,
+     616.3
+    ],
+    [
+     547,
+     620.5
+    ],
+    [
+     618,
+     624.2
+    ],
+    [
+     685,
+     627.1
+    ],
+    [
+     781,
+     633.3
+    ],
+    [
+     849,
+     637.5
+    ],
+    [
+     860,
+     638.2
+    ],
+    [
+     931,
+     642.4
+    ],
+    [
+     1011,
+     644.9
+    ],
+    [
+     1075,
+     649.2
+    ],
+    [
+     1078,
+     649.6
+    ],
+    [
+     1113,
+     651.4
+    ],
+    [
+     1138,
+     652.3
+    ],
+    [
+     1145,
+     652.8
+    ],
+    [
+     1217,
+     655.8
+    ],
+    [
+     1227,
+     656.3
+    ],
+    [
+     1285,
+     660.4
+    ],
+    [
+     1355,
+     663.8
+    ],
+    [
+     1416,
+     666.4
+    ],
+    [
+     1478,
+     670.1
+    ],
+    [
+     1554,
+     673.2
+    ]
+   ]
+  },
+  {
+   "start": 674.72,
+   "end": 694.2,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pedro Sánchez ha reaccionado a la noticia de este acuerdo diciendo que esta situación demuestra que el Partido Popular y Vox son iguales, son la misma candidatura. Y nosotros nos preguntamos si es el primero de otros acuerdos que pueda haber después de las elecciones, puntualmente alguno antes. ¿Podemos aventurar algo en esa línea, señora Abascal?",
+   "marks": [
+    [
+     0,
+     674.7
+    ],
+    [
+     71,
+     678.1
+    ],
+    [
+     142,
+     682.7
+    ],
+    [
+     164,
+     684.0
+    ],
+    [
+     211,
+     686.5
+    ],
+    [
+     296,
+     691.2
+    ]
+   ]
+  },
+  {
+   "start": 694.2,
+   "end": 742.59,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, siguiendo la lógica de Pedro Sánchez, diremos que Pedro Sánchez es Otegi, que forma parte de la misma candidatura, que Pedro Sánchez es el frente estrecho y de mira corta y mensaje guerra civilista, y que Pedro Sánchez es jamás y que Pedro Sánchez es todo aquello que le ha respaldado en esta legislatura. Respecto a nuestras diferencias de identidad con el Partido Popular, pues las he señalado. Nosotros defendemos cosas que el Partido Popular no defiende o que no cree en ellas, como un proceso de reemigración, de prioridad nacional, de radical bajada fiscal y desregulación de normativas ideológicas, que creemos que son cosas de sentido común, pero entendemos que hay españoles que no lo comparten con nosotros y deseamos que tengan una opción en el Partido Popular y que no se vean obligados a votar a una mafia criminal como la que ocupa el gobierno en estos momentos.",
+   "marks": [
+    [
+     0,
+     694.2
+    ],
+    [
+     74,
+     700.8
+    ],
+    [
+     143,
+     704.0
+    ],
+    [
+     208,
+     708.9
+    ],
+    [
+     271,
+     712.6
+    ],
+    [
+     313,
+     714.9
+    ],
+    [
+     348,
+     716.7
+    ],
+    [
+     404,
+     719.4
+    ],
+    [
+     430,
+     720.2
+    ],
+    [
+     489,
+     723.2
+    ],
+    [
+     570,
+     728.1
+    ],
+    [
+     650,
+     732.2
+    ],
+    [
+     724,
+     735.8
+    ],
+    [
+     785,
+     738.7
+    ],
+    [
+     843,
+     741.4
+    ]
+   ]
+  },
+  {
+   "start": 743.39,
+   "end": 770.09,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Precisamente le quería plantear ya un poco la entrevista en relación a los tres grandes ejes en los que Vox ha centrado su campaña. El concepto de remigración, el de prioridad nacional y el de desregulación. Y empezando por lo que ha ocurrido en Ceuta y por ese concepto de remigración. ¿Cómo define Vox esa remigración? Es decir, ¿quiénes serían devueltos a sus países por poner la situación que tenemos más a mano en relación a los que han entrado ilegalmente en Ceuta?",
+   "marks": [
+    [
+     0,
+     743.4
+    ],
+    [
+     71,
+     746.9
+    ],
+    [
+     132,
+     751.3
+    ],
+    [
+     208,
+     755.2
+    ],
+    [
+     262,
+     758.3
+    ],
+    [
+     287,
+     760.3
+    ],
+    [
+     321,
+     762.9
+    ],
+    [
+     347,
+     764.2
+    ],
+    [
+     411,
+     767.6
+    ]
+   ]
+  },
+  {
+   "start": 773.71,
+   "end": 907.55,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, utilizamos tres conceptos diferentes dentro de uno más grande que es el de remigración. Uno es el de repatriación de todos los que entran ilegalmente en España o de todos los que están ilegalmente en España. Otro es el de deportación de todos los que están cometiendo delitos y que creemos que deben ser expulsados, sean legales o sean ilegales y que deben cumplir las penas de prisión en su propio país. No les queremos en España y no les queremos ni siquiera en nuestras cárceles. Y otro es el concepto de remigración de todas aquellas personas que están viviendo en España de las ayudas sociales que hacen falta a los españoles. Entendemos que cuando una persona va a trabajar a otro país y deja de trabajar no puede dedicarse a vivir de las ayudas sociales en ese país y si le termina el permiso de trabajo tiene que volver a su país. No es posible que los españoles sean, y enlazo con otro concepto, que es el de la prioridad nacional, que los españoles sean los últimos en el acceso a las ayudas sociales, en el acceso a las ayudas de alquiler y de la vivienda, o en el acceso a las plazas de guardería públicas, porque se considera que tienen arraigo y que en cambio los inmigrantes, como no lo tienen, hay que favorecerles. Eso está generando una discriminación hacia los españoles que nosotros queremos combatir, y creo que se combate también invitando a la remigración de esas personas. Es verdad que hay personas que viven entre nosotros, que han llegado hace mucho tiempo, que están respetando nuestras normas, que están contribuyendo y que de repente tienen un mal momento, se quedan sin trabajo. Lógicamente esas personas han adquirido derechos que deben ser respetados. No estamos hablando de esos casos, estamos hablando de las personas que directamente han venido a España a vivir de la sopa boba. Yo no se lo reprocho a ellos porque el mensaje que les llega, que les llega a toda África, es que en España la sanidad pagada por los trabajadores españoles es para todo el mundo y eso tiene consecuencias también, creo que muy graves, sobre la atención sanitaria, las listas de espera y el retraso de las operaciones con consecuencia de muerte para personas. Es decir, todo eso tiene consecuencias que son verdaderamente negativas en todos los órdenes, en los órdenes de la seguridad en las calles, el acceso a la vivienda que está colapsada, el acceso a los hospitales, la masificación y la pérdida de calidad del sistema educativo, nuestra convivencia, nuestra identidad, y todo eso nosotros lo ponemos encima de la mesa y creemos además que tenemos el respaldo de la mayoría de los españoles, voten lo que voten.",
+   "marks": [
+    [
+     0,
+     773.7
+    ],
+    [
+     76,
+     778.3
+    ],
+    [
+     95,
+     779.6
+    ],
+    [
+     138,
+     781.6
+    ],
+    [
+     207,
+     784.4
+    ],
+    [
+     215,
+     784.8
+    ],
+    [
+     275,
+     788.2
+    ],
+    [
+     343,
+     792.0
+    ],
+    [
+     406,
+     796.1
+    ],
+    [
+     412,
+     796.8
+    ],
+    [
+     468,
+     799.0
+    ],
+    [
+     490,
+     799.7
+    ],
+    [
+     536,
+     802.7
+    ],
+    [
+     610,
+     805.8
+    ],
+    [
+     639,
+     807.6
+    ],
+    [
+     678,
+     809.0
+    ],
+    [
+     739,
+     811.8
+    ],
+    [
+     796,
+     814.7
+    ],
+    [
+     846,
+     817.2
+    ],
+    [
+     852,
+     817.5
+    ],
+    [
+     919,
+     821.0
+    ],
+    [
+     986,
+     824.5
+    ],
+    [
+     1045,
+     828.2
+    ],
+    [
+     1096,
+     830.5
+    ],
+    [
+     1171,
+     833.8
+    ],
+    [
+     1239,
+     837.5
+    ],
+    [
+     1243,
+     837.9
+    ],
+    [
+     1331,
+     841.8
+    ],
+    [
+     1404,
+     844.6
+    ],
+    [
+     1473,
+     848.0
+    ],
+    [
+     1556,
+     852.4
+    ],
+    [
+     1617,
+     855.6
+    ],
+    [
+     1629,
+     856.0
+    ],
+    [
+     1692,
+     860.2
+    ],
+    [
+     1712,
+     861.1
+    ],
+    [
+     1788,
+     864.4
+    ],
+    [
+     1822,
+     866.1
+    ],
+    [
+     1834,
+     867.0
+    ],
+    [
+     1898,
+     871.0
+    ],
+    [
+     1956,
+     873.3
+    ],
+    [
+     2036,
+     876.9
+    ],
+    [
+     2107,
+     879.9
+    ],
+    [
+     2181,
+     884.0
+    ],
+    [
+     2262,
+     889.5
+    ],
+    [
+     2324,
+     893.0
+    ],
+    [
+     2393,
+     896.9
+    ],
+    [
+     2477,
+     901.2
+    ],
+    [
+     2545,
+     904.0
+    ],
+    [
+     2607,
+     906.3
+    ]
+   ]
+  },
+  {
+   "start": 908.39,
+   "end": 929.57,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué decisiones adoptaría Vox, señora Abascal, en los primeros días de gobierno, en las primeras semanas de gobierno, en relación a la situación en Ceuta? Porque se está hablando ya de Ceuta como la gran ignorada, la gran olvidada, después de las semanas que han transcurrido, prácticamente ya tres meses desde la invasión. ¿Qué es lo primero que haría Vox en el gobierno para ayudar a los ceutíes?",
+   "marks": [
+    [
+     0,
+     908.4
+    ],
+    [
+     81,
+     913.2
+    ],
+    [
+     148,
+     916.5
+    ],
+    [
+     155,
+     916.8
+    ],
+    [
+     214,
+     919.5
+    ],
+    [
+     294,
+     923.6
+    ],
+    [
+     324,
+     925.6
+    ],
+    [
+     357,
+     927.6
+    ]
+   ]
+  },
+  {
+   "start": 932.92,
+   "end": 1014.46,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Pues lo primero es tomar las medidas legislativas e incluso excepcionales para hacer salir de España a todos los que no tienen que estar en España y que en estos momentos siguen deambulando por Ceuta. Entraron 100.000 personas en una ciudad de 80.000 habitantes y según los datos que nosotros manejamos y que nos indican allí nuestros compañeros y que comparten las fuerzas de seguridad allí, debe haber todavía del orden de 20.000 personas vagando por la ciudad. El impacto que eso tiene sobre la convivencia en Ceuta, sobre la seguridad, sobre los comercios, sobre la libertad de las mujeres para andar por las calles, es demoledor. Eso no se puede tolerar ni un minuto más. Yo creo que hay que identificar a todos los que están ilegales, llevarles directamente a la frontera y que las autoridades marroquíes abran la puerta y cumplan con lo que han dicho. Han dicho que quieren de vuelta a todos sus menores con sus familias y que quieren de vuelta a todos los que han entrado ilegalmente. Eso es lo que ha dicho Marruecos en un comunicado. Vamos a comprobar si es cierto o si por el contrario es cierto que había una resistencia de las autoridades españolas, en este caso presididas por Pedro Sánchez, para evitar esas devoluciones y para seguir manteniendo un secuestro institucionalizado de menores en suelo español. Nosotros queremos que esos chavales vayan con sus familias y los que no son chavales que vuelvan a su país. Si quieren entrar en España que llamen a la puerta y que pidan permiso. Les diremos que tampoco, porque en estos momentos en España no cabe nadie más.",
+   "marks": [
+    [
+     0,
+     932.9
+    ],
+    [
+     79,
+     938.2
+    ],
+    [
+     137,
+     940.5
+    ],
+    [
+     201,
+     943.8
+    ],
+    [
+     210,
+     944.2
+    ],
+    [
+     270,
+     949.0
+    ],
+    [
+     346,
+     952.4
+    ],
+    [
+     416,
+     955.9
+    ],
+    [
+     464,
+     958.4
+    ],
+    [
+     479,
+     959.3
+    ],
+    [
+     550,
+     962.8
+    ],
+    [
+     621,
+     966.4
+    ],
+    [
+     635,
+     968.2
+    ],
+    [
+     677,
+     970.2
+    ],
+    [
+     680,
+     970.3
+    ],
+    [
+     751,
+     972.5
+    ],
+    [
+     827,
+     977.0
+    ],
+    [
+     859,
+     978.9
+    ],
+    [
+     884,
+     979.7
+    ],
+    [
+     945,
+     983.2
+    ],
+    [
+     993,
+     984.6
+    ],
+    [
+     1007,
+     985.2
+    ],
+    [
+     1044,
+     987.1
+    ],
+    [
+     1075,
+     988.7
+    ],
+    [
+     1136,
+     992.6
+    ],
+    [
+     1218,
+     996.4
+    ],
+    [
+     1308,
+     1001.4
+    ],
+    [
+     1323,
+     1002.5
+    ],
+    [
+     1384,
+     1005.9
+    ],
+    [
+     1431,
+     1008.4
+    ],
+    [
+     1442,
+     1008.8
+    ],
+    [
+     1503,
+     1011.2
+    ],
+    [
+     1571,
+     1014.1
+    ]
+   ]
+  },
+  {
+   "start": 1014.98,
+   "end": 1040.14,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Eso en referencia al problema que tenemos ahora mismo. Y para evitar que vuelva a ocurrir, porque desde Vox, también desde el Partido Popular, está habiendo una crítica muy dura contra el gobierno por lo que ocurrió por dejar abierta la puerta, para que se me entienda de manera gráfica, dejar abierta la puerta por la que se colaron esas decenas de miles de personas. ¿Cuál es la solución para que Ceuta no esté desprotegida en un futuro? Porque Marruecos lo ha intentado y nadie nos dice que no vuelva a intentarlo de nuevo.",
+   "marks": [
+    [
+     0,
+     1015.0
+    ],
+    [
+     55,
+     1017.4
+    ],
+    [
+     69,
+     1018.1
+    ],
+    [
+     143,
+     1021.6
+    ],
+    [
+     208,
+     1024.4
+    ],
+    [
+     272,
+     1027.2
+    ],
+    [
+     339,
+     1030.7
+    ],
+    [
+     369,
+     1032.5
+    ],
+    [
+     405,
+     1034.3
+    ],
+    [
+     440,
+     1036.3
+    ],
+    [
+     475,
+     1038.1
+    ]
+   ]
+  },
+  {
+   "start": 1043.34,
+   "end": 1156.36,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, la solución creo que es muy sencilla. En primer lugar es querer a tu país, amar a tu propia patria y no odiar a tus compatriotas, como hace Pedro Sánchez. La solución es, en primer lugar, entender que un país que no defiende sus fronteras deja de ser un país, porque las fronteras protegen nuestra libertad, protegen nuestra prosperidad, nuestra seguridad, nuestra manera de vivir. Frente Amplio Aumentando el número de ellos para defender la frontera terrestre y, por supuesto, a la Armada para defender la frontera marítima. Y decirle a Marruecos, claramente, que si quiere tener una buena relación con España, una relación de buena vecindad, pues que le pedimos bastante poco, que nos respete, que no nos invada y que no nos presione con la inmigración ilegal. Mientras tanto, hay que entender que Marruecos no es un aliado. Mientras tanto, hay que plantearse la suspensión del tratado de amistad con Marruecos, El trato preferencial que tiene con la Unión Europea y cualquier tipo de ayuda a Marruecos. Creo que es absolutamente intolerable en estas circunstancias porque no podemos olvidar que mientras lo de Ceuta estaba ocurriendo, tres ministros marroquíes estaban reclamando Ceuta y Melilla y los buques de guerra de Marruecos estaban entrando en aguas españolas. ¿Cuál ha sido la respuesta de Pedro Sánchez ante todo esto? Ha sido una respuesta diplomática a Italia, porque cerró Schengen a Marruecos ninguna. Ninguna, ni un solo reproche. ¿Por qué? Porque Sánchez es el candidato marroquí en España y por lo tanto nos ha traicionado a los españoles.",
+   "marks": [
+    [
+     0,
+     1043.3
+    ],
+    [
+     45,
+     1045.1
+    ],
+    [
+     64,
+     1045.8
+    ],
+    [
+     117,
+     1048.8
+    ],
+    [
+     162,
+     1051.1
+    ],
+    [
+     188,
+     1052.3
+    ],
+    [
+     254,
+     1057.1
+    ],
+    [
+     345,
+     1060.9
+    ],
+    [
+     389,
+     1090.3
+    ],
+    [
+     427,
+     1095.4
+    ],
+    [
+     498,
+     1098.5
+    ],
+    [
+     534,
+     1100.3
+    ],
+    [
+     576,
+     1102.8
+    ],
+    [
+     652,
+     1106.1
+    ],
+    [
+     715,
+     1110.8
+    ],
+    [
+     771,
+     1113.8
+    ],
+    [
+     787,
+     1114.6
+    ],
+    [
+     835,
+     1116.9
+    ],
+    [
+     855,
+     1117.7
+    ],
+    [
+     931,
+     1122.2
+    ],
+    [
+     1001,
+     1126.1
+    ],
+    [
+     1014,
+     1126.8
+    ],
+    [
+     1086,
+     1130.0
+    ],
+    [
+     1172,
+     1134.1
+    ],
+    [
+     1243,
+     1138.3
+    ],
+    [
+     1280,
+     1140.3
+    ],
+    [
+     1316,
+     1141.8
+    ],
+    [
+     1340,
+     1143.5
+    ],
+    [
+     1391,
+     1146.2
+    ],
+    [
+     1427,
+     1150.6
+    ],
+    [
+     1457,
+     1151.9
+    ],
+    [
+     1467,
+     1152.8
+    ],
+    [
+     1532,
+     1155.2
+    ]
+   ]
+  },
+  {
+   "start": 1157.14,
+   "end": 1165.48,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Que no es imposible tener una buena relación con Marruecos si Vox llega al gobierno, ¿no? Entendemos que es un poco la filosofía de su respuesta siempre que haya respeto mutuo, ¿no?",
+   "marks": [
+    [
+     0,
+     1157.1
+    ],
+    [
+     66,
+     1160.2
+    ],
+    [
+     90,
+     1161.2
+    ],
+    [
+     132,
+     1162.9
+    ]
+   ]
+  },
+  {
+   "start": 1168.34,
+   "end": 1208.74,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, de hecho yo creo que es deseable tener una buena relación con Marruecos, pero no es posible en estos momentos en la medida en que reclaman nuestro territorio nacional, de Ceuta y Melilla, que ha formado parte de España mucho antes de que existiese el Reino de Marruecos. Marruecos renuncia a esas reclamaciones y renuncia a protagonizar una invasión como forma de guerra híbrida de nuestra frontera, en la que además había elementos de las fuerzas de seguridad de Marruecos, en el que había incluso agentes de inteligencia de Marruecos, o no podemos tener una buena relación. Por eso digo que estamos pidiendo muy poquito y desde luego no tenemos claro en estos momentos que Marruecos esté dispuesto a respetarlo.",
+   "marks": [
+    [
+     0,
+     1168.3
+    ],
+    [
+     65,
+     1171.5
+    ],
+    [
+     130,
+     1174.9
+    ],
+    [
+     202,
+     1178.3
+    ],
+    [
+     267,
+     1181.6
+    ],
+    [
+     278,
+     1182.5
+    ],
+    [
+     357,
+     1188.2
+    ],
+    [
+     424,
+     1192.9
+    ],
+    [
+     492,
+     1196.1
+    ],
+    [
+     567,
+     1200.4
+    ],
+    [
+     583,
+     1201.3
+    ],
+    [
+     637,
+     1204.4
+    ],
+    [
+     709,
+     1208.3
+    ]
+   ]
+  },
+  {
+   "start": 1209.74,
+   "end": 1261.68,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "La situación en Ceuta de la que lógicamente vamos a estar muy pendientes en estas próximas cinco semanas y sobre todo también la noche electoral para observar con lupa cuáles son los resultados que los ceutíes dejan en las urnas. Quién gana, quién pierde, quién se lleva una sorpresa, que a buen seguro puede haberlas. Pero no menos determinante va a ser la situación de la vivienda. Por eso le decía que ahora lo abordaríamos, señora Abascal. ¿Cómo conseguir que el problema de la vivienda se encauce en nuestro país? ¿Qué propone Vox para que se libere el suelo, para que se construya más vivienda pública, para que se den las remuneraciones que necesita el sector privado para poder ejecutar más viviendas, que al final es el verdadero problema de nuestro país, que faltan viviendas?",
+   "marks": [
+    [
+     0,
+     1209.7
+    ],
+    [
+     62,
+     1212.5
+    ],
+    [
+     135,
+     1216.3
+    ],
+    [
+     210,
+     1220.5
+    ],
+    [
+     230,
+     1222.1
+    ],
+    [
+     275,
+     1224.5
+    ],
+    [
+     319,
+     1227.0
+    ],
+    [
+     349,
+     1228.5
+    ],
+    [
+     384,
+     1230.0
+    ],
+    [
+     405,
+     1231.0
+    ],
+    [
+     444,
+     1243.0
+    ],
+    [
+     482,
+     1245.8
+    ],
+    [
+     519,
+     1247.4
+    ],
+    [
+     548,
+     1249.2
+    ],
+    [
+     618,
+     1252.5
+    ],
+    [
+     695,
+     1258.0
+    ],
+    [
+     765,
+     1260.7
+    ]
+   ]
+  },
+  {
+   "start": 1265.33,
+   "end": 1431.67,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Hemos hablado con mucha claridad sobre ello y tenemos un programa de vivienda muy detallado que enfrenta el problema principal, que es el de la oferta y la demanda. En España hay una gran demanda de vivienda, no como consecuencia de un crecimiento demográfico de la sociedad española, sino como consecuencia de una invasión migratoria. Han entrado 5 millones de personas en 5 años en España y, sin embargo, solo se han construido 400.000 viviendas. Eso tiene unas implicaciones sobre las familias que son demoledoras. Hay familias compartiendo habitaciones dentro de un mismo piso, hay cantidad de jóvenes que no pueden independizarse y que hasta edades de señores adultos tienen que seguir viviendo con sus padres porque los salarios son absolutamente incompatibles con la capacidad de acceder a la vivienda. Es un auténtico drama social que no se puede resolver de la noche a la mañana. Lo que se ha degradado durante tres o cuatro décadas, muy especialmente los últimos ocho años de Pedro Sánchez, no se puede arreglar de un plumazo. Pero ¿cuáles son las medidas para ir arreglándolo? En primer lugar, la liberalización del suelo y que se pueda construir, y España es un país muy grande y muy deshabitado, pero un país en el que se pueda construir en todos aquellos terrenos que no estén estrictamente protegidos. En segundo lugar, terminar con muchísimas de las regulaciones a la construcción, muchas de ellas de carácter ideológico. En tercer lugar, rebajar la imposición fiscal sobre la construcción y la compraventa de viviendas para poder abaratar el precio. Después, por supuesto, también que hay una apuesta de Estado por la construcción de vivienda pública para las personas y las familias más desfavorecidas. Pero eso tiene que ir acompañado de un proceso de reemigración de muchas personas que no deben estar en España. O porque son ilegales y también ocupan viviendas. porque están cometiendo delitos o convirtiendo graves o convirtiendo su vida en la sucesión de pequeños crímenes o porque están en España sin trabajar y viviendo de ayudas sociales que necesita nuestro propio pueblo. Esto es prioridad nacional y es de sentido común, no es ideológico. Es más, yo sé que los votantes socialistas mayoritariamente están también de acuerdo con eso y por eso les pedimos el respaldo también a ellos. Pero no hay una varita mágica que resuelva un problema tan grave. Por mucho que suban esos salarios, no tiene poder adquisitivo, todo cuesta más, la cesta de la compra, la gasolina y por supuesto la vivienda que es el principal de los problemas.",
+   "marks": [
+    [
+     0,
+     1265.3
+    ],
+    [
+     69,
+     1268.5
+    ],
+    [
+     141,
+     1274.1
+    ],
+    [
+     165,
+     1275.3
+    ],
+    [
+     199,
+     1276.8
+    ],
+    [
+     285,
+     1281.2
+    ],
+    [
+     336,
+     1284.9
+    ],
+    [
+     362,
+     1286.4
+    ],
+    [
+     419,
+     1289.0
+    ],
+    [
+     449,
+     1291.1
+    ],
+    [
+     501,
+     1294.2
+    ],
+    [
+     518,
+     1294.9
+    ],
+    [
+     586,
+     1300.1
+    ],
+    [
+     657,
+     1304.1
+    ],
+    [
+     735,
+     1308.2
+    ],
+    [
+     810,
+     1312.5
+    ],
+    [
+     813,
+     1312.7
+    ],
+    [
+     876,
+     1315.8
+    ],
+    [
+     889,
+     1316.3
+    ],
+    [
+     934,
+     1318.4
+    ],
+    [
+     1007,
+     1322.0
+    ],
+    [
+     1037,
+     1323.2
+    ],
+    [
+     1074,
+     1324.8
+    ],
+    [
+     1088,
+     1325.2
+    ],
+    [
+     1148,
+     1328.3
+    ],
+    [
+     1214,
+     1332.8
+    ],
+    [
+     1278,
+     1335.7
+    ],
+    [
+     1317,
+     1337.2
+    ],
+    [
+     1362,
+     1340.2
+    ],
+    [
+     1438,
+     1343.4
+    ],
+    [
+     1441,
+     1343.5
+    ],
+    [
+     1523,
+     1348.3
+    ],
+    [
+     1567,
+     1351.6
+    ],
+    [
+     1602,
+     1353.4
+    ],
+    [
+     1673,
+     1356.4
+    ],
+    [
+     1721,
+     1358.7
+    ],
+    [
+     1743,
+     1359.5
+    ],
+    [
+     1816,
+     1363.3
+    ],
+    [
+     1833,
+     1364.1
+    ],
+    [
+     1883,
+     1367.2
+    ],
+    [
+     1890,
+     1367.5
+    ],
+    [
+     1966,
+     1372.1
+    ],
+    [
+     2036,
+     1376.0
+    ],
+    [
+     2100,
+     1378.3
+    ],
+    [
+     2118,
+     1379.2
+    ],
+    [
+     2168,
+     1381.5
+    ],
+    [
+     2179,
+     1382.0
+    ],
+    [
+     2261,
+     1385.4
+    ],
+    [
+     2312,
+     1388.2
+    ],
+    [
+     2320,
+     1388.8
+    ],
+    [
+     2378,
+     1421.6
+    ],
+    [
+     2388,
+     1422.0
+    ],
+    [
+     2461,
+     1426.8
+    ],
+    [
+     2524,
+     1430.8
+    ]
+   ]
+  },
+  {
+   "start": 1432.33,
+   "end": 1448.41,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Usted ha anunciado, me imagino que lo irán detallando poco a poco en las próximas semanas, rebajas fiscales. ¿Por dónde comenzaría Vox las rebajas de impuestos? ¿Por los impuestos al consumo, impuestos al trabajo, la renta, los impuestos al patrimonio? ¿Qué es lo más urgente?",
+   "marks": [
+    [
+     0,
+     1432.3
+    ],
+    [
+     66,
+     1436.9
+    ],
+    [
+     109,
+     1439.1
+    ],
+    [
+     147,
+     1442.0
+    ],
+    [
+     161,
+     1442.5
+    ],
+    [
+     224,
+     1445.8
+    ],
+    [
+     253,
+     1447.3
+    ]
+   ]
+  },
+  {
+   "start": 1451.78,
+   "end": 1527.58,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, yo creo que es difícil decir cuál es el más urgente, pero si tuviera que elegir uno, diría que los impuestos a los trabajadores. Hoy un mileurista, lo hemos dicho muchas veces, es un dosmileurista atracado por el Estado. El gasto que supone la contratación de una persona que acaba cobrando poco más de mil euros es prácticamente del doble para el empleador. Ángeles Barceló, Federico Jiménez El grupo de españoles que más está sufriendo. Yo hablo con muchos de ellos y prácticamente todos los días cuando camino por la calle me dicen acuérdate de los autónomos. Los autónomos sufren al despertarse pensando que se tienen que defender de la administración, de sus impuestos, del exceso de normas, del papeleo y se acuestan por la noche cerrando la persiana llorando pensando que les van a robar una gigantesca parte del fruto de su esfuerzo o que van a tener que pagar unas cuotas después de no haber vendido o no haber ingresado",
+   "marks": [
+    [
+     0,
+     1451.8
+    ],
+    [
+     60,
+     1454.7
+    ],
+    [
+     122,
+     1457.9
+    ],
+    [
+     136,
+     1458.7
+    ],
+    [
+     204,
+     1463.0
+    ],
+    [
+     228,
+     1464.8
+    ],
+    [
+     271,
+     1466.9
+    ],
+    [
+     341,
+     1471.1
+    ],
+    [
+     366,
+     1494.4
+    ],
+    [
+     422,
+     1503.1
+    ],
+    [
+     446,
+     1504.8
+    ],
+    [
+     491,
+     1507.3
+    ],
+    [
+     555,
+     1509.6
+    ],
+    [
+     570,
+     1510.2
+    ],
+    [
+     633,
+     1512.6
+    ],
+    [
+     708,
+     1516.2
+    ],
+    [
+     782,
+     1519.7
+    ],
+    [
+     839,
+     1522.6
+    ],
+    [
+     899,
+     1526.1
+    ]
+   ]
+  },
+  {
+   "start": 1557.58,
+   "end": 1560.92,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cuál es el perspectivo que está utilizando mucho estos días que ha estado mi ley en nuestro país?",
+   "marks": [
+    [
+     0,
+     1557.6
+    ],
+    [
+     68,
+     1559.9
+    ]
+   ]
+  },
+  {
+   "start": 1564.14,
+   "end": 1672.86,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, la verdad es que no sé qué identifica a Pedro Sánchez, ni me importa demasiado. Pedro Sánchez lo único que quiere hablar es de conceptos que asusten, pero querrá decir que lo que nosotros queremos es terminar con el sector público, con la sanidad, con la educación, con las pensiones. No, todo eso corre riesgo con Pedro Sánchez, porque va a destruir la economía privada, que es la que sostiene el sector público, y al final todo se va a derrumbar como un castillo de naipes. Si hoy las pensiones, la sanidad pública o la educación pública están en peligro, es fundamentalmente por la continuidad de Pedro Sánchez a partir del 21 de noviembre. Esa es la gran amenaza, ese es el gran peligro. Nosotros lo que planteamos con la desregulación es un proceso de identificación de todas las normas que sean prescindibles porque son accesorias, porque no contribuyen a nuestra competitividad e incluso porque la dificultan. Hay normas de todo tipo, normas de género, normas climáticas, normas que vienen del Pacto Verde, de la Agenda 2030, Frente 30, normas que vienen de las directivas europeas, influidas por todos esos principios, normas que han sido llevadas a todas las instituciones de España. Estoy convencido de que cualquier persona que lleva en España trabajando 30 años y que ha trabajado por sí mismo, que ha creado empleo, una pyme, un autónomo, sabe de lo que estamos hablando. Y por supuesto los industriales tienen que hacer más papeleo y respetar más normas que nunca. Y son de carácter ideológico, no tienen que ver con nuestra competitividad. Nosotros planteamos la identificación de todas esas normas y su supresión. En las cuatro regiones en las que estamos gobernando llegamos al acuerdo con el Partido Popular de que nuestros vicepresidentes tuvieran el título de vicepresidentes de desregulación. Y hemos abierto un buzón de desregulación para que los sectores afectados nos indiquen cuál es esa norma que le está impidiendo prosperar, cuál es esa norma absurda e ideológica que le dificulta salir adelante y que le impide contratar a otra persona o tener un poquito más de beneficios o poder invertir en su negocio. Yo creo que esa es la clave y todos los que nos escuchan saben de qué estamos hablando.",
+   "marks": [
+    [
+     0,
+     1564.1
+    ],
+    [
+     62,
+     1566.3
+    ],
+    [
+     87,
+     1568.2
+    ],
+    [
+     131,
+     1569.7
+    ],
+    [
+     204,
+     1575.1
+    ],
+    [
+     273,
+     1578.2
+    ],
+    [
+     292,
+     1578.8
+    ],
+    [
+     344,
+     1580.9
+    ],
+    [
+     405,
+     1582.9
+    ],
+    [
+     463,
+     1585.8
+    ],
+    [
+     483,
+     1586.4
+    ],
+    [
+     529,
+     1588.7
+    ],
+    [
+     613,
+     1592.3
+    ],
+    [
+     651,
+     1594.0
+    ],
+    [
+     675,
+     1595.4
+    ],
+    [
+     699,
+     1596.9
+    ],
+    [
+     747,
+     1598.6
+    ],
+    [
+     822,
+     1603.4
+    ],
+    [
+     909,
+     1607.8
+    ],
+    [
+     924,
+     1608.6
+    ],
+    [
+     986,
+     1613.1
+    ],
+    [
+     1051,
+     1615.7
+    ],
+    [
+     1134,
+     1620.3
+    ],
+    [
+     1200,
+     1623.8
+    ],
+    [
+     1206,
+     1624.1
+    ],
+    [
+     1281,
+     1627.7
+    ],
+    [
+     1340,
+     1631.1
+    ],
+    [
+     1392,
+     1633.3
+    ],
+    [
+     1407,
+     1633.7
+    ],
+    [
+     1479,
+     1637.3
+    ],
+    [
+     1486,
+     1637.6
+    ],
+    [
+     1546,
+     1640.3
+    ],
+    [
+     1562,
+     1641.3
+    ],
+    [
+     1637,
+     1645.0
+    ],
+    [
+     1710,
+     1649.0
+    ],
+    [
+     1787,
+     1652.0
+    ],
+    [
+     1821,
+     1654.0
+    ],
+    [
+     1872,
+     1656.5
+    ],
+    [
+     1938,
+     1659.8
+    ],
+    [
+     2016,
+     1663.8
+    ],
+    [
+     2080,
+     1667.1
+    ],
+    [
+     2141,
+     1669.6
+    ],
+    [
+     2144,
+     1669.8
+    ],
+    [
+     2198,
+     1672.0
+    ]
+   ]
+  },
+  {
+   "start": 1673.64,
+   "end": 1709.02,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vamos a entrar ya, don Santiago Abascal, en la recta final de nuestro programa. Le voy a pedir un par de preguntas rápidas en relación a la marcha de la campaña electoral. En primer lugar, y quiero que nuestros espectadores vean esta noticia, estas imágenes que compartimos con usted, las imágenes del primero de los mítines que celebró Sánchez en Fuenlabrada, en Madrid, en el que apareció Begoña Gómez, que está a la espera de que comience el juicio oral en la Audiencia Provincial de Madrid. ¿Qué le parece ese llamamiento que hace Pedro Sánchez y el PSOE al amor? Le vimos abrazando a su mujer, besando a su mujer, diciéndola te quiero. ¿Haría usted lo mismo en un mitin político?",
+   "marks": [
+    [
+     0,
+     1673.6
+    ],
+    [
+     62,
+     1676.4
+    ],
+    [
+     80,
+     1677.0
+    ],
+    [
+     126,
+     1678.7
+    ],
+    [
+     172,
+     1680.8
+    ],
+    [
+     191,
+     1681.5
+    ],
+    [
+     278,
+     1686.0
+    ],
+    [
+     348,
+     1689.8
+    ],
+    [
+     416,
+     1693.3
+    ],
+    [
+     484,
+     1696.3
+    ],
+    [
+     495,
+     1696.7
+    ],
+    [
+     551,
+     1701.9
+    ],
+    [
+     568,
+     1703.4
+    ],
+    [
+     609,
+     1705.3
+    ],
+    [
+     641,
+     1707.0
+    ],
+    [
+     675,
+     1708.7
+    ]
+   ]
+  },
+  {
+   "start": 1712.13,
+   "end": 1777.43,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Pues mira, no. Y además lo he comentado con mi mujer. A mí me parece que la utilización de esas cosas es bastante burda. Pero sobre todo ver al PSOE hablando del amor y después tener un discurso guerra civilista, Haberse dedicado en esta legislatura a desenterrar muertos, a intentar rescatar los viejos odios entre españoles, está bastante alejado del amor. Pero sobre todo una campaña basada en gestos emocionales, en las carreritas del presidente del gobierno, en sus bailecitos, en sus camisetas, en las listas de música que escucha, en los libros que lee, en cómo le gusta andar en bicicleta. Me parece que tiene bastante de ofensa y de insulto a los españoles que lo están pasando muy mal, que no consiguen llegar a final de mes, que tienen dificultades para llenar el depósito de gasolina, que ven que tienen que aguantar las ruedas del coche más tiempo del que les gustaría, que no pueden llenar la nevera, que tienen que compartir piso con extraños. Y ven a este tipo, después de haber robado, traicionado y mentido sin ningún tipo de límite, haciendo una campaña de esta naturaleza, pues me parece un insulto a los españoles. Yo no voy a hacer nada parecido, pueden estar seguros.",
+   "marks": [
+    [
+     0,
+     1712.1
+    ],
+    [
+     15,
+     1713.0
+    ],
+    [
+     54,
+     1714.7
+    ],
+    [
+     56,
+     1714.8
+    ],
+    [
+     121,
+     1718.4
+    ],
+    [
+     183,
+     1721.4
+    ],
+    [
+     273,
+     1725.9
+    ],
+    [
+     353,
+     1731.1
+    ],
+    [
+     359,
+     1731.4
+    ],
+    [
+     424,
+     1735.1
+    ],
+    [
+     504,
+     1739.8
+    ],
+    [
+     564,
+     1743.6
+    ],
+    [
+     598,
+     1745.3
+    ],
+    [
+     630,
+     1748.0
+    ],
+    [
+     691,
+     1750.8
+    ],
+    [
+     760,
+     1754.3
+    ],
+    [
+     829,
+     1757.4
+    ],
+    [
+     890,
+     1760.3
+    ],
+    [
+     959,
+     1764.0
+    ],
+    [
+     961,
+     1764.4
+    ],
+    [
+     1029,
+     1770.7
+    ],
+    [
+     1101,
+     1773.9
+    ],
+    [
+     1136,
+     1775.0
+    ],
+    [
+     1159,
+     1776.2
+    ]
+   ]
+  },
+  {
+   "start": 1778.19,
+   "end": 1793.37,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Bueno, pues nos despedimos ya, Santiago Abascal, gracias por habernos acompañado y haber aceptado la invitación de Telemadrid en nuestras entrevistas electorales. Desde Talavera de la Reina, magnífica ciudad toledana, que seguro que tiene una noche estupenda que están ustedes disfrutando después del acto político.",
+   "marks": [
+    [
+     0,
+     1778.2
+    ],
+    [
+     83,
+     1782.2
+    ],
+    [
+     163,
+     1785.7
+    ],
+    [
+     178,
+     1786.5
+    ],
+    [
+     249,
+     1790.2
+    ]
+   ]
+  },
+  {
+   "start": 1793.37,
+   "end": 1802.63,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Gracias a ustedes por el interés y muy buenas noches.",
+   "marks": [
+    [
+     0,
+     1793.4
+    ]
+   ]
+  }
+ ]
+}

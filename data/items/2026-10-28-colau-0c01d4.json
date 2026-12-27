@@ -1,0 +1,2922 @@
+{
+ "id": "2026-10-28-colau-0c01d4",
+ "date": "2026-10-28",
+ "expected_person": "Ada Colau",
+ "kind": "other",
+ "outlet": "Frente Amplio YouTube",
+ "title": "«Vamos a parar la acumulación de vivienda» - Ada Colau",
+ "url": "https://www.youtube.com/watch?v=t386JLT3IvU",
+ "language": "es",
+ "duration_s": 1476.57,
+ "sha256": "aefb653be5eb6de21dcf3e0f089f2687d5196bdb0ba328084752073d4d531ef0",
+ "fetched_at": "2026-10-28T11:20:03+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T11:34:14+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "sim 0.94, next 0.34",
+   "talk_s": 1213.4
+  },
+  "SPEAKER_02": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.27",
+   "talk_s": 21.7
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.46 < 0.65",
+   "talk_s": 180.6
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.44 < 0.65",
+   "talk_s": 21.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 1.08,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Señora Colau, buenos días.",
+   "marks": [
+    [
+     0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "start": 1.26,
+   "end": 2.0,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Hola, muy buenos días.",
+   "marks": [
+    [
+     0,
+     1.3
+    ]
+   ]
+  },
+  {
+   "start": 2.08,
+   "end": 14.4,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Bienvenida hoy por hoy. Gracias. ¿Cómo valora usted que Netanyahu haya vuelto a ganar las elecciones? Está lejos de la mayoría absoluta, su coalición está lejos de la mayoría absoluta, pero sigue siendo la fuerza más votada en Israel.",
+   "marks": [
+    [
+     0,
+     2.1
+    ],
+    [
+     24,
+     2.8
+    ],
+    [
+     33,
+     3.4
+    ],
+    [
+     78,
+     6.8
+    ],
+    [
+     102,
+     7.6
+    ],
+    [
+     150,
+     10.4
+    ],
+    [
+     217,
+     13.5
+    ]
+   ]
+  },
+  {
+   "start": 15.12,
+   "end": 82.62,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Pues es terrorífico, es terrorífico, pero no me sorprende, desgraciadamente. Es decir, ya hace mucho tiempo que todo el sistema institucional de Israel está organizado alrededor de la vulneración de los derechos humanos. Es decir, es verdad que Netanyahu es la parte más radical, pero es que otros candidatos que se presentaban alternativos no es que fueran los defensores de los derechos humanos y mucho menos de los derechos de los palestinos. Entonces, desgraciadamente, hay todo un sistema montado alrededor del Estado de Israel que pasa por la ocupación ilegítima y legal en contra de las resoluciones de Naciones Unidas, por el apartheid, por la vulneración de derechos humanos y por el genocidio en Gaza. Esa es una desgracia, pero lo que me parece doblemente horrible es que Netanyahu sigue ahí y sigue habiendo esa violación de derechos humanos contra la población palestina porque tienen cómplices. Y tienen cómplices que no es solo el criminal de Trump, es también la Unión Europea. Y ahí Europa tiene una responsabilidad directa en que ese sistema que está perpetrando y sigue perpetrando a día de hoy un genocidio contra una población indefensa e inocente, ese sistema se aguanta en gran parte por la complicidad de Europa. Esa sí que es nuestra vergüenza y nuestra responsabilidad.",
+   "marks": [
+    [
+     0,
+     15.1
+    ],
+    [
+     77,
+     19.4
+    ],
+    [
+     87,
+     20.0
+    ],
+    [
+     157,
+     23.6
+    ],
+    [
+     221,
+     28.2
+    ],
+    [
+     234,
+     29.2
+    ],
+    [
+     298,
+     32.2
+    ],
+    [
+     376,
+     36.0
+    ],
+    [
+     446,
+     39.3
+    ],
+    [
+     533,
+     43.5
+    ],
+    [
+     594,
+     47.5
+    ],
+    [
+     676,
+     50.8
+    ],
+    [
+     712,
+     53.8
+    ],
+    [
+     739,
+     55.3
+    ],
+    [
+     805,
+     59.6
+    ],
+    [
+     891,
+     63.2
+    ],
+    [
+     909,
+     64.1
+    ],
+    [
+     958,
+     66.5
+    ],
+    [
+     994,
+     68.2
+    ],
+    [
+     1033,
+     69.9
+    ],
+    [
+     1103,
+     73.7
+    ],
+    [
+     1174,
+     78.1
+    ],
+    [
+     1237,
+     80.5
+    ],
+    [
+     1241,
+     80.9
+    ]
+   ]
+  },
+  {
+   "start": 82.64,
+   "end": 86.32,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué más puede hacer España para frenar lo que está haciendo Netanyahu en Gaza?",
+   "marks": [
+    [
+     0,
+     82.6
+    ],
+    [
+     71,
+     86.1
+    ]
+   ]
+  },
+  {
+   "start": 86.62,
+   "end": 144.84,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Puede hacer más porque es verdad que España ha ido moviendo su posición afortunadamente gracias a la presión social. Creo que hay una ciudadanía muy solidaria, muy comprometida con los derechos humanos que se ha movilizado ampliamente y ha hecho que el Partido Socialista fuera desplazando su posición. Recordemos que al principio el Partido Socialista era un amigo de Israel y ha movido su posición gracias a la presión social. Eso también creo que nos tiene que recordar que en una democracia al final la última palabra la tiene la ciudadanía y que si nos movilizamos podemos cambiar las cosas. Lo que pasa que ocurre es que con España no es suficiente, tiene que ser toda Europa y entonces ahí todavía hay unas complicidades de relaciones comerciales, de relaciones concretamente de tráfico de armas. Nuestros puertos todavía se están utilizando, de hecho creo que es este fin de semana que hay una movilización organizada por los colectivos de solidaridad con Palestina para denunciar que nuestros puertos sigue pasando armamento hacia Israel. Por lo tanto, todavía queda mucho por hacer, bloqueando, por ejemplo, cualquier cosa que directa o indirectamente ayude a Israel a seguir con ese genocidio.",
+   "marks": [
+    [
+     0,
+     86.6
+    ],
+    [
+     63,
+     89.6
+    ],
+    [
+     117,
+     93.1
+    ],
+    [
+     145,
+     94.0
+    ],
+    [
+     223,
+     97.3
+    ],
+    [
+     303,
+     100.8
+    ],
+    [
+     376,
+     105.9
+    ],
+    [
+     429,
+     108.6
+    ],
+    [
+     441,
+     109.1
+    ],
+    [
+     504,
+     111.9
+    ],
+    [
+     570,
+     115.1
+    ],
+    [
+     597,
+     116.6
+    ],
+    [
+     631,
+     117.9
+    ],
+    [
+     697,
+     120.5
+    ],
+    [
+     794,
+     125.9
+    ],
+    [
+     804,
+     126.5
+    ],
+    [
+     868,
+     129.2
+    ],
+    [
+     934,
+     132.1
+    ],
+    [
+     1024,
+     136.1
+    ],
+    [
+     1048,
+     137.3
+    ],
+    [
+     1105,
+     139.8
+    ],
+    [
+     1179,
+     143.9
+    ]
+   ]
+  },
+  {
+   "start": 144.94,
+   "end": 146.68,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cuánto celebró la victoria de Lula en Brasil?",
+   "marks": [
+    [
+     0,
+     144.9
+    ]
+   ]
+  },
+  {
+   "start": 147.48,
+   "end": 193.1,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Muchísimo, la verdad es que sí. Fue una alegría muy grande, creo que para toda la gente progresista del mundo entero, que se ha convertido en el símbolo de la lucha por la democracia y por la esperanza y por un futuro mejor. Y la verdad es que para las elecciones del 29 de noviembre creo que sí que son un mensaje directo, o sea, a Lula lo estaban intentando arrinconar con malas artes, los tecnoligarcas a través de Meta bloqueándole en las redes y con varias malas artes y la reacción de movilización que ha habido y que ha sido impresionante y a través de lo que ya se ha contado, esa experiencia a través del WhatsApp de millones de personas y la gente movilizándose, hablando con sus vecinos, hablando en el trabajo, Eso ha cambiado y ha ganado por 4 millones de votos de diferencia.",
+   "marks": [
+    [
+     0,
+     147.5
+    ],
+    [
+     32,
+     148.6
+    ],
+    [
+     65,
+     150.5
+    ],
+    [
+     128,
+     153.4
+    ],
+    [
+     189,
+     157.4
+    ],
+    [
+     225,
+     159.3
+    ],
+    [
+     244,
+     161.4
+    ],
+    [
+     304,
+     164.2
+    ],
+    [
+     375,
+     169.3
+    ],
+    [
+     449,
+     174.0
+    ],
+    [
+     511,
+     178.7
+    ],
+    [
+     567,
+     182.3
+    ],
+    [
+     635,
+     185.0
+    ],
+    [
+     711,
+     188.9
+    ],
+    [
+     769,
+     192.5
+    ]
+   ]
+  },
+  {
+   "start": 193.38,
+   "end": 194.68,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Ustedes tienen encuestas propias?",
+   "marks": [
+    [
+     0,
+     193.4
+    ]
+   ]
+  },
+  {
+   "start": 195.4,
+   "end": 239.8,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Pues de momento no, la verdad. Tenemos un presupuesto mucho más humilde que el resto de fuerzas políticas que se van a presentar. Además, nosotros no nos endeudamos con los bancos, solo tenemos aportaciones voluntarias de la ciudadanía. Por lo tanto, vamos a tener un presupuesto mucho más pequeño. No podremos hacer encuestas constantes como pueden hacer otros partidos. Pero también le diré, las encuestas son relativas, ya hemos visto muchas elecciones en los últimos tiempos donde las encuestas decían una cosa y se le han dado un vuelco. ¿Por qué? Porque se ha confiado en la gente y en la movilización de la gente que es siempre quien tiene la última palabra el día de las elecciones. Y eso es lo que no podemos olvidar, que intentarán deprimirnos, intentarán decirnos que no hay nada que hacer, que la victoria de la derecha ya es una realidad. Eso puede cambiar el 29 de noviembre si la gente no se queda en casa y va a votar.",
+   "marks": [
+    [
+     0,
+     195.4
+    ],
+    [
+     31,
+     197.1
+    ],
+    [
+     72,
+     199.3
+    ],
+    [
+     130,
+     201.8
+    ],
+    [
+     138,
+     202.0
+    ],
+    [
+     222,
+     206.6
+    ],
+    [
+     237,
+     207.4
+    ],
+    [
+     290,
+     209.1
+    ],
+    [
+     299,
+     209.6
+    ],
+    [
+     372,
+     214.0
+    ],
+    [
+     377,
+     214.4
+    ],
+    [
+     456,
+     217.7
+    ],
+    [
+     520,
+     221.0
+    ],
+    [
+     543,
+     221.7
+    ],
+    [
+     553,
+     222.2
+    ],
+    [
+     578,
+     223.3
+    ],
+    [
+     635,
+     225.6
+    ],
+    [
+     691,
+     228.8
+    ],
+    [
+     697,
+     229.2
+    ],
+    [
+     779,
+     232.3
+    ],
+    [
+     835,
+     234.8
+    ],
+    [
+     852,
+     236.1
+    ],
+    [
+     895,
+     238.3
+    ]
+   ]
+  },
+  {
+   "start": 239.8,
+   "end": 257.06,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Usted les ha mandado una carta a a Santiago Abascal proponiéndoles que lleguen a un compromiso conjunto de no utilizar en la campaña electoral la inteligencia artificial para hacer esos vídeos vejatorios, esos vídeos de suplantación de la identidad de los rivales. ¿Le han contestado?",
+   "marks": [
+    [
+     0,
+     239.8
+    ],
+    [
+     71,
+     245.8
+    ],
+    [
+     143,
+     248.5
+    ],
+    [
+     233,
+     253.3
+    ],
+    [
+     265,
+     256.1
+    ]
+   ]
+  },
+  {
+   "start": 257.6,
+   "end": 303.86,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Pues que yo sepa, ¿no? De momento no hemos recibido respuesta, pero me parece una cuestión de mínimos, no de máximos. Es decir, tendríamos que tener ya una regulación sobre estas cuestiones en toda Europa para que los tecnoligarcas no estén fuera de la ley, ¿no? Porque los ciudadanos normales tenemos que pagar impuestos, tenemos que cumplir la legalidad, pero estas plataformas no cumplen con nada y aquí no pasa nada. Pero mientras no llega esa regulación, hay una cuestión mínima de ejemplaridad, que es quién se presenta a las elecciones para representar a los ciudadanos. Y defender el bien común, lo mínimo es que predique con el ejemplo. Entonces, que hayan partidos que ya estén utilizando, como está haciendo la derecha en este país, la inteligencia artificial para vejar al adversario, eso me parece absolutamente inadmisible. Tanto si es legal como si es ilegal. Es inadmisible y está en sus manos dejar de hacerlo.",
+   "marks": [
+    [
+     0,
+     257.6
+    ],
+    [
+     23,
+     258.6
+    ],
+    [
+     68,
+     261.0
+    ],
+    [
+     118,
+     263.7
+    ],
+    [
+     139,
+     265.0
+    ],
+    [
+     210,
+     268.4
+    ],
+    [
+     263,
+     272.3
+    ],
+    [
+     274,
+     272.7
+    ],
+    [
+     362,
+     276.4
+    ],
+    [
+     421,
+     279.2
+    ],
+    [
+     426,
+     279.5
+    ],
+    [
+     505,
+     283.5
+    ],
+    [
+     578,
+     286.5
+    ],
+    [
+     637,
+     289.4
+    ],
+    [
+     646,
+     289.9
+    ],
+    [
+     719,
+     292.8
+    ],
+    [
+     797,
+     296.9
+    ],
+    [
+     838,
+     299.8
+    ],
+    [
+     867,
+     300.8
+    ],
+    [
+     875,
+     301.2
+    ]
+   ]
+  },
+  {
+   "start": 304.04,
+   "end": 312.96,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "A raíz de esa carta, a Sánchez, a Feijóo y a Abascal, el presidente del gobierno, Pedro Sánchez, ha dicho esto, de hecho se lo dice a usted en el podcast Keep it cutre.",
+   "marks": [
+    [
+     0,
+     304.0
+    ],
+    [
+     54,
+     306.8
+    ],
+    [
+     124,
+     310.9
+    ]
+   ]
+  },
+  {
+   "start": 312.96,
+   "end": 338.04,
+   "label": "SPEAKER_02",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo le diría a Ada que por supuesto nosotros no la estamos utilizando en campaña, somos víctimas de ella. Mi mujer de hecho hoy ha presentado una denuncia por suplantación de imagen porque al final lo que está haciendo el PP es utilizar las mismas técnicas que los acosadores contra los menores y un partido que aspira a gobernar, hombre lo que tiene que hacer es luchar contra este tipo",
+   "marks": [
+    [
+     0,
+     313.0
+    ],
+    [
+     58,
+     317.0
+    ],
+    [
+     105,
+     320.2
+    ],
+    [
+     127,
+     322.6
+    ],
+    [
+     200,
+     326.4
+    ],
+    [
+     264,
+     331.8
+    ],
+    [
+     337,
+     336.5
+    ]
+   ]
+  },
+  {
+   "start": 338.04,
+   "end": 345.62,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "de ideas, no dar estas ideas que utilizan los acosadores. Así que Sánchez confirma que Begoña Gómez ha denunciado al Partido Popular por ese vídeo.",
+   "marks": [
+    [
+     0,
+     338.0
+    ],
+    [
+     58,
+     341.8
+    ],
+    [
+     66,
+     342.2
+    ],
+    [
+     141,
+     345.4
+    ]
+   ]
+  },
+  {
+   "start": 345.82,
+   "end": 390.0,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Me parece muy bien que lo haya hecho. Creo que Begoña Gómez está siendo víctima de un acoso inadmisible, que además creo que tiene tintes machistas también muy claros. Ya lo he dicho hace mucho tiempo, expreso mi solidaridad con Begoña Gómez, que me parece que está sufriendo una auténtica campaña de acoso. Y ahora este es el último episodio, que es inadmisible. Por lo tanto, todo el apoyo a que pueda poner esa denuncia, pero insistir en la responsabilidad. Esto depende de una decisión de los candidatos a la presidencia de Vox y del PP. Entonces, celebro que el presidente del gobierno, Pedro Sánchez, haya aceptado la propuesta que le hice por carta, de comprometernos públicamente a no utilizar la IA de forma vejatoria, pero esperaría que los candidatos del PP y de Vox hagan lo mismo.",
+   "marks": [
+    [
+     0,
+     345.8
+    ],
+    [
+     38,
+     347.2
+    ],
+    [
+     60,
+     347.9
+    ],
+    [
+     131,
+     353.6
+    ],
+    [
+     168,
+     355.6
+    ],
+    [
+     202,
+     357.4
+    ],
+    [
+     276,
+     362.3
+    ],
+    [
+     308,
+     364.0
+    ],
+    [
+     344,
+     365.7
+    ],
+    [
+     364,
+     367.1
+    ],
+    [
+     404,
+     368.8
+    ],
+    [
+     461,
+     371.6
+    ],
+    [
+     481,
+     372.3
+    ],
+    [
+     542,
+     376.6
+    ],
+    [
+     624,
+     380.8
+    ],
+    [
+     702,
+     384.1
+    ],
+    [
+     769,
+     388.5
+    ]
+   ]
+  },
+  {
+   "start": 390.16,
+   "end": 399.16,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hablando de acoso machista, usted que fue víctima de un acoso muy bestia durante sus años como alcaldesa de Barcelona y los posteriores, ahora que ha vuelto a primera línea, ¿lo ha vuelto a notar?",
+   "marks": [
+    [
+     0,
+     390.2
+    ],
+    [
+     66,
+     392.4
+    ],
+    [
+     143,
+     396.2
+    ]
+   ]
+  },
+  {
+   "start": 399.4,
+   "end": 400.48,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Desde luego, claro.",
+   "marks": [
+    [
+     0,
+     399.4
+    ]
+   ]
+  },
+  {
+   "start": 400.48,
+   "end": 402.06,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué está recibiendo?",
+   "marks": [
+    [
+     0,
+     400.5
+    ]
+   ]
+  },
+  {
+   "start": 402.78,
+   "end": 445.1,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Bueno, pasan muchas cosas, aparte de que suben los insultos sin freno en las redes, ese tipo de cosas, pues también aparecen digitales, estos que no considero que sean medios de comunicación, son pseudo medios de comunicación, que son muy opocos en su financiación, por cierto, pero que su función es hacer titulares escandalosos para que luego se haga una foto, una captura de ese titular y se circule por WhatsApp. Y se meten con tu vida privada, se meten con tu familia. Eso ya está pasando. Pero bueno, no me voy a distraer. Tengo mucha experiencia, tengo mucha mili con el tema del acoso y de los haters y de las malas artes y por lo tanto no me van a distraer de nuestro objetivo que es llevar propuestas en positivo para el 29 de noviembre.",
+   "marks": [
+    [
+     0,
+     402.8
+    ],
+    [
+     70,
+     408.3
+    ],
+    [
+     142,
+     413.9
+    ],
+    [
+     213,
+     417.4
+    ],
+    [
+     287,
+     421.0
+    ],
+    [
+     357,
+     423.8
+    ],
+    [
+     417,
+     427.3
+    ],
+    [
+     419,
+     427.7
+    ],
+    [
+     474,
+     430.7
+    ],
+    [
+     478,
+     431.1
+    ],
+    [
+     495,
+     432.8
+    ],
+    [
+     529,
+     434.4
+    ],
+    [
+     541,
+     435.0
+    ],
+    [
+     602,
+     438.4
+    ],
+    [
+     651,
+     441.4
+    ],
+    [
+     723,
+     444.0
+    ]
+   ]
+  },
+  {
+   "start": 445.1,
+   "end": 461.72,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué tiene para proponer, por ejemplo, en materia de vivienda, el Frente Amplio, que no se haya hecho ya, que sea factible y que dé algo de esperanza a los millones de personas que no es que ya no puedan comprarse una casa, sino que dudan de si van a poder seguir pagando el alquiler? Algo nuevo que tiene que proponer el Frente Amplio.",
+   "marks": [
+    [
+     0,
+     445.1
+    ],
+    [
+     73,
+     448.1
+    ],
+    [
+     129,
+     451.9
+    ],
+    [
+     187,
+     456.3
+    ],
+    [
+     245,
+     458.5
+    ],
+    [
+     285,
+     459.9
+    ],
+    [
+     310,
+     460.9
+    ]
+   ]
+  },
+  {
+   "start": 461.94,
+   "end": 605.1,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Por supuesto, sí, sí. O sea, para nosotros esa es la máxima prioridad. Todos sabemos cómo empezó la convocatoria de estas elecciones. Empezó con Mari Carmen poniendo el cuerpo por una lucha colectiva que al final incluso le ha costado la vida. Entonces, le debemos a Mari Carmen llevar propuestas para que efectivamente se acabe con estas situaciones absolutamente intolerables que estamos viviendo en España con la especulación en la vivienda. Entonces, nosotros por supuesto llevamos en el programa medidas obvias, como es aumentar el parque público de vivienda, pero eso lleva mucho tiempo, porque construir vivienda pública lleva años, no es una cosa que puedas hacer de hoy para mañana. Y la vivienda no se resuelve solo con una medida, habrá que hacer muchas medidas. Asumimos como propias medidas que lleva el sindicato de inquilinas, como es dar estabilidad a los contratos de alquiler, haciendo que haya renovaciones automáticas, a menos que los propietarios lo necesiten para su uso propio o familiar, como pasa en Alemania y en otros países. Pero queremos dar un paso más en algo que se ha dicho mucho pero que nadie ha concretado, que es acabar con la especulación. O sea, que las viviendas sean para vivir y que no sean para especular. ¿Pero cómo? Exacto, pues ahí tenemos una propuesta que hemos trabajado con muchísima gente experta porque en el tema de vivienda llevamos muchos años algunas de nosotras peleando y es que creemos que una de las medidas, no la única, pero una de las más efectivas para bajar precios, o sea, no solo para congelarlos, sino para bajar precios, que es lo que necesitamos ahora mismo porque tenemos precios abusivos en el alquiler, es cambiando la fiscalidad. Entonces, ahí la propuesta es, y está muy trabajada, ahora os la resumo, pero tenemos una propuesta que es cambiar el tiempo impositivo y poner un 10% del valor de las viviendas a los multipropietarios y a los grandes propietarios. Es decir, respetar completamente a los pequeños propietarios, a los que tengan hasta tres viviendas, porque tú puedes tener una vivienda propia, más la del pueblo, más otra que te llegue adherencia compartida con tu hermano, no lo sé. O sea, puede entrar dentro de una normalidad que haya como tres viviendas en propiedad, pero a partir de una cuarta, si tú tienes viviendas y las pones en el mercado del alquiler, si las pones a un precio asequible, no va a pasar nada. Pero si tú subes ese precio por encima de lo que sería la media del índice de referencia estatal, ahí te cae un 10% de valor impositivo. Eso hace que no te salga a cuenta especular, porque un 10% del valor del inmueble, estamos hablando de un impuesto muy elevado, que hace que no salga a cuenta especular ese rentista.",
+   "marks": [
+    [
+     0,
+     461.9
+    ],
+    [
+     22,
+     463.0
+    ],
+    [
+     60,
+     464.4
+    ],
+    [
+     71,
+     464.8
+    ],
+    [
+     134,
+     467.5
+    ],
+    [
+     145,
+     468.0
+    ],
+    [
+     213,
+     472.1
+    ],
+    [
+     244,
+     473.3
+    ],
+    [
+     279,
+     475.1
+    ],
+    [
+     378,
+     479.6
+    ],
+    [
+     445,
+     482.9
+    ],
+    [
+     455,
+     483.4
+    ],
+    [
+     534,
+     487.8
+    ],
+    [
+     611,
+     491.1
+    ],
+    [
+     675,
+     493.6
+    ],
+    [
+     692,
+     495.0
+    ],
+    [
+     734,
+     497.0
+    ],
+    [
+     774,
+     498.7
+    ],
+    [
+     814,
+     500.4
+    ],
+    [
+     885,
+     503.6
+    ],
+    [
+     971,
+     509.1
+    ],
+    [
+     1036,
+     512.1
+    ],
+    [
+     1053,
+     513.2
+    ],
+    [
+     1095,
+     515.3
+    ],
+    [
+     1157,
+     517.8
+    ],
+    [
+     1178,
+     518.6
+    ],
+    [
+     1221,
+     520.3
+    ],
+    [
+     1249,
+     521.3
+    ],
+    [
+     1261,
+     521.6
+    ],
+    [
+     1290,
+     523.3
+    ],
+    [
+     1366,
+     526.9
+    ],
+    [
+     1437,
+     531.7
+    ],
+    [
+     1494,
+     533.9
+    ],
+    [
+     1565,
+     537.7
+    ],
+    [
+     1635,
+     540.3
+    ],
+    [
+     1704,
+     544.5
+    ],
+    [
+     1718,
+     545.1
+    ],
+    [
+     1782,
+     549.2
+    ],
+    [
+     1851,
+     553.2
+    ],
+    [
+     1910,
+     557.5
+    ],
+    [
+     1936,
+     558.5
+    ],
+    [
+     2000,
+     561.6
+    ],
+    [
+     2073,
+     564.1
+    ],
+    [
+     2145,
+     567.5
+    ],
+    [
+     2171,
+     568.5
+    ],
+    [
+     2201,
+     570.2
+    ],
+    [
+     2273,
+     575.0
+    ],
+    [
+     2329,
+     577.8
+    ],
+    [
+     2393,
+     583.5
+    ],
+    [
+     2407,
+     583.9
+    ],
+    [
+     2449,
+     587.3
+    ],
+    [
+     2512,
+     591.1
+    ],
+    [
+     2544,
+     594.5
+    ],
+    [
+     2563,
+     595.6
+    ],
+    [
+     2627,
+     600.0
+    ],
+    [
+     2694,
+     604.0
+    ]
+   ]
+  },
+  {
+   "start": 606.1,
+   "end": 607.72,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Una única vez funcionaría?",
+   "marks": [
+    [
+     0,
+     606.1
+    ]
+   ]
+  },
+  {
+   "start": 607.9,
+   "end": 665.34,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "No, claro, no, no. O sea, un impuesto que sería… ¿Al 10% cada año? Hombre, claro, que no salga a cuenta especular, o sea, que no se normalice especular. O sea, cuando decimos que hay que acabar con las especulaciones, que no salga a cuenta especular. Entonces, ¿cuál sería la alternativa? O sea, tú puedes, si tú eres un multipropietario, que en realidad estamos hablando sobre todo de quien acapara vivienda en este país, que estamos hablando de grandes propietarios, estamos hablando de que hay 13 fondos que acumulan 100.000 viviendas, vamos a por esas viviendas. Estamos hablando de que hay pocos centenares que tienen también más de 50 viviendas. Estamos hablando de esos multipropietarios que además está demostrado en las estadísticas que cuanto mayor son los propietarios, más suben los precios. Es decir, que los pequeños propietarios normalmente suelen poner alquileres más asequibles. Quienes realmente suben los precios son los grandes tenedores, los grandes especuladores. Bueno, pues vamos a acabar de raíz con eso. No es hacerlo sostenible con un impuesto sostenible. No, no. Acabar de raíz con eso...",
+   "marks": [
+    [
+     0,
+     607.9
+    ],
+    [
+     19,
+     608.6
+    ],
+    [
+     49,
+     610.6
+    ],
+    [
+     55,
+     611.7
+    ],
+    [
+     67,
+     612.6
+    ],
+    [
+     117,
+     614.4
+    ],
+    [
+     153,
+     615.9
+    ],
+    [
+     183,
+     616.8
+    ],
+    [
+     251,
+     621.3
+    ],
+    [
+     261,
+     621.5
+    ],
+    [
+     289,
+     622.5
+    ],
+    [
+     321,
+     624.4
+    ],
+    [
+     409,
+     627.1
+    ],
+    [
+     489,
+     630.7
+    ],
+    [
+     551,
+     635.3
+    ],
+    [
+     567,
+     635.9
+    ],
+    [
+     631,
+     640.5
+    ],
+    [
+     652,
+     642.2
+    ],
+    [
+     711,
+     645.7
+    ],
+    [
+     791,
+     649.6
+    ],
+    [
+     804,
+     649.9
+    ],
+    [
+     880,
+     654.4
+    ],
+    [
+     896,
+     655.3
+    ],
+    [
+     963,
+     660.0
+    ],
+    [
+     986,
+     660.2
+    ],
+    [
+     1030,
+     662.2
+    ],
+    [
+     1033,
+     662.8
+    ],
+    [
+     1083,
+     664.5
+    ],
+    [
+     1091,
+     664.9
+    ]
+   ]
+  },
+  {
+   "start": 665.34,
+   "end": 666.38,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "O sea, es un impuesto disuasorio.",
+   "marks": [
+    [
+     0,
+     665.3
+    ]
+   ]
+  },
+  {
+   "start": 666.66,
+   "end": 685.68,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Disuasorio. ¿Para qué? Para que pasen esas viviendas a un alquiler asequible. ¿Qué sería un alquiler asequible? Pues básicamente sería ahora mismo en ciudades como Madrid o Barcelona bajar algo más de un 30% esos precios. Que si tú tienes un alquiler ahora aquí de 1.000 euros, te baje a 600. Eso sería un alquiler asequible.",
+   "marks": [
+    [
+     0,
+     666.7
+    ],
+    [
+     12,
+     667.2
+    ],
+    [
+     23,
+     667.6
+    ],
+    [
+     78,
+     670.5
+    ],
+    [
+     112,
+     672.1
+    ],
+    [
+     159,
+     675.1
+    ],
+    [
+     213,
+     678.7
+    ],
+    [
+     222,
+     679.2
+    ],
+    [
+     271,
+     681.4
+    ],
+    [
+     293,
+     683.6
+    ]
+   ]
+  },
+  {
+   "start": 685.76,
+   "end": 698.7,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hay que construir más, señora Colau. Quiero decir, me da la sensación de que estamos debatiendo desde hace mucho tiempo quién se queda con las casas que ya hay. Cuando cada vez hay más familias, más núcleos familiares distintos, más pequeños y el número de casas no se amplía. Hay que construir más.",
+   "marks": [
+    [
+     0,
+     685.8
+    ],
+    [
+     37,
+     687.1
+    ],
+    [
+     70,
+     688.7
+    ],
+    [
+     139,
+     691.0
+    ],
+    [
+     161,
+     691.9
+    ],
+    [
+     199,
+     694.0
+    ],
+    [
+     269,
+     697.5
+    ],
+    [
+     277,
+     697.9
+    ]
+   ]
+  },
+  {
+   "start": 699.64,
+   "end": 745.96,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "No es cierto que no haya suficientes viviendas en España, es decir, somos de los países de la Unión Europea donde hay más viviendas por personas habitantes. Lo que tenemos son muchos usos anómalos de la vivienda, o sea, tenemos muchos usos anómalos como son la especulación, como es tener viviendas vacías, como es los alquileres de temporada y turísticos que ahora se van a intentar atajar con este decreto Mari Carmen que finalmente se va a convalidar ahora en la Diputación Permanente. Hay mucho uso anómala de viviendas, pero viviendas hay. No es que no haya viviendas. Además, también habrá que construir. Pero no es verdad que ahora mismo no haya viviendas disponibles. Viviendas hay. Lo que pasa es que están o con un mal uso, como puede ser el alquiler de temporada, o con precios prohibitivos que la gente no se puede permitir.",
+   "marks": [
+    [
+     0,
+     699.6
+    ],
+    [
+     68,
+     703.5
+    ],
+    [
+     132,
+     706.0
+    ],
+    [
+     157,
+     708.1
+    ],
+    [
+     203,
+     710.8
+    ],
+    [
+     280,
+     714.9
+    ],
+    [
+     356,
+     720.1
+    ],
+    [
+     420,
+     722.8
+    ],
+    [
+     489,
+     726.7
+    ],
+    [
+     493,
+     727.3
+    ],
+    [
+     545,
+     730.0
+    ],
+    [
+     558,
+     730.6
+    ],
+    [
+     574,
+     731.5
+    ],
+    [
+     611,
+     733.6
+    ],
+    [
+     633,
+     735.0
+    ],
+    [
+     676,
+     737.1
+    ],
+    [
+     691,
+     737.9
+    ],
+    [
+     706,
+     738.6
+    ],
+    [
+     761,
+     741.5
+    ],
+    [
+     827,
+     745.6
+    ]
+   ]
+  },
+  {
+   "start": 745.96,
+   "end": 762.48,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué les dice el Frente Amplio a esos tractoristas, a esos agricultores que están ahora mismo llegando al centro de Madrid con sus tractores que dicen es que no podemos más, nos sube el diésel, nos suben los fertilizantes, nos sube todo y nosotros estamos ya a pulmón, absolutamente asfixiados?",
+   "marks": [
+    [
+     0,
+     746.0
+    ],
+    [
+     72,
+     750.9
+    ],
+    [
+     141,
+     754.1
+    ],
+    [
+     198,
+     756.8
+    ],
+    [
+     269,
+     761.6
+    ]
+   ]
+  },
+  {
+   "start": 763.16,
+   "end": 819.42,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Todo el apoyo al sector agrario de este país, que es absolutamente esencial, o sea, que más en el momento global que estamos viviendo, de incertidumbre, de guerras, de guerras que ya hemos visto que luego afecta eso al precio de un día para el otro, te suben la gasolina, te sube el precio de los alimentos. En un momento de tanta incertidumbre, si algo hay que hacer es fortalecer las capacidades propias del país y, por tanto, apoyar a nuestros agricultores es una prioridad absoluta. Y pasa lo mismo que en el sector de la vivienda, que tenemos unas grandes distribuidoras que se llevan grandes beneficios y quien realmente está haciendo el trabajo diario, el difícil, el que cuida nuestro campo, el que se levanta por la mañana temprano y de sol a sol está enfrentándose a todas las dificultades para sacar adelante esas cosechas, este es el que menos recibe. Está pasando lo mismo, que algunos pocos acaparan grandes beneficios y ahí también habría que intervenir en el mismo sentido. Señora",
+   "marks": [
+    [
+     0,
+     763.2
+    ],
+    [
+     67,
+     766.4
+    ],
+    [
+     135,
+     771.5
+    ],
+    [
+     205,
+     774.7
+    ],
+    [
+     259,
+     777.3
+    ],
+    [
+     308,
+     779.6
+    ],
+    [
+     322,
+     780.5
+    ],
+    [
+     398,
+     785.0
+    ],
+    [
+     467,
+     790.0
+    ],
+    [
+     487,
+     791.4
+    ],
+    [
+     526,
+     793.7
+    ],
+    [
+     611,
+     799.0
+    ],
+    [
+     685,
+     802.0
+    ],
+    [
+     746,
+     805.1
+    ],
+    [
+     820,
+     808.8
+    ],
+    [
+     864,
+     812.4
+    ],
+    [
+     887,
+     814.0
+    ],
+    [
+     969,
+     818.1
+    ],
+    [
+     990,
+     818.8
+    ]
+   ]
+  },
+  {
+   "start": 819.42,
+   "end": 831.88,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Colau, ¿se puede hacer campaña electoral criticando algunas decisiones del PSOE, enmendando al PSOE por flojo, después de retirarse en algunas provincias para que la gente vote al PSOE y para concentrar el voto en el Partido Socialista?",
+   "marks": [
+    [
+     0,
+     819.4
+    ],
+    [
+     92,
+     823.9
+    ],
+    [
+     163,
+     828.0
+    ],
+    [
+     217,
+     831.2
+    ]
+   ]
+  },
+  {
+   "start": 832.06,
+   "end": 970.84,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Por supuesto que sí, porque nosotros ante todo creo que hemos dejado muy claro cuál era la razón de ser de presentar una propuesta que se llama Frente Amplio. Un Frente Amplio que, recordemos, une a 15 formaciones políticas distintas después de un gran esfuerzo de negociación. Y la propuesta de ese Frente Amplio responde a un momento de emergencia, a un momento que no es un momento cualquiera, a un momento donde hay el riesgo de que pueda gobernar la extrema derecha en este país, con lo que eso significa de retroceso en derechos y libertades. Entonces, frente a ese momento de emergencia, como el que estaba atravesando también Brasil cuando se enfrentaba al ultraderechista de Bolsonaro, o Trump en Estados Unidos, o Milley, o Netanyahu, En este contexto donde nos jugamos tanto, evidentemente que hay que ser responsables y las fuerzas progresistas tienen que buscar formas de colaboración más allá de nuestras diferencias, que las tenemos, porque con el Partido Socialista, por ejemplo, en materia de vivienda tenemos muchas diferencias y por eso tiene sentido que hayan dos proyectos políticos diferenciados, pero con unas líneas rojas muy claras, que es que por nosotros no será que haya un gobierno de extrema derecha en este país. Y entonces, ¿qué pasa? Que en el Senado la elección es mayoritaria y se premia mucho a la lista más votada. Entonces, teniendo en cuenta eso, era necesario que hubiera un acuerdo, un pacto, para que efectivamente en el Senado pueda haber una mayoría progresista. Y estamos orgullosos de haber formado parte de un pacto que además era una demanda, había un manifiesto firmado por muchísima gente, de gente independiente, que pedía ese pacto en el Senado. Y estamos orgullosos de haber hecho ese pacto en todo el Estado, porque en Cataluña el Partido Socialista en un primer momento no había querido, Pero finalmente, cuando ha visto que la derecha y la extrema derecha han reaccionado a nuestro pacto y también están uniéndose, ¿por qué? Porque quieren hacer directamente un golpe de estado judicial a través del Senado, y eso lo dicen abiertamente, ¿no? Quieren acabar de intervenir en nuestra justicia y acabar de politizarla en un sentido conservador a través del Senado, pues frente a ese riesgo democrático, que ya no es de izquierdas o derechas, La democracia, la independencia del poder judicial, o sea, ese nivel de emergencia estamos enfrentando, la responsabilidad de una formación progresista, para mí desde luego, es decir, nosotros haremos el máximo esfuerzo para que haya gobierno progresista, evidentemente manteniendo una agenda propia de medidas mucho más valientes que las del Partido Socialista en varios ámbitos, empezando por el de vivienda.",
+   "marks": [
+    [
+     0,
+     832.1
+    ],
+    [
+     69,
+     836.5
+    ],
+    [
+     131,
+     839.8
+    ],
+    [
+     159,
+     841.0
+    ],
+    [
+     199,
+     843.5
+    ],
+    [
+     278,
+     848.8
+    ],
+    [
+     280,
+     849.3
+    ],
+    [
+     351,
+     852.1
+    ],
+    [
+     410,
+     854.6
+    ],
+    [
+     474,
+     857.7
+    ],
+    [
+     537,
+     860.2
+    ],
+    [
+     549,
+     860.9
+    ],
+    [
+     614,
+     863.1
+    ],
+    [
+     703,
+     868.7
+    ],
+    [
+     772,
+     872.4
+    ],
+    [
+     857,
+     876.7
+    ],
+    [
+     936,
+     879.8
+    ],
+    [
+     1010,
+     882.7
+    ],
+    [
+     1084,
+     885.8
+    ],
+    [
+     1165,
+     891.6
+    ],
+    [
+     1230,
+     894.1
+    ],
+    [
+     1244,
+     894.6
+    ],
+    [
+     1267,
+     895.7
+    ],
+    [
+     1287,
+     896.7
+    ],
+    [
+     1352,
+     900.5
+    ],
+    [
+     1427,
+     904.0
+    ],
+    [
+     1507,
+     907.8
+    ],
+    [
+     1574,
+     910.5
+    ],
+    [
+     1649,
+     914.9
+    ],
+    [
+     1698,
+     918.0
+    ],
+    [
+     1722,
+     919.2
+    ],
+    [
+     1785,
+     921.7
+    ],
+    [
+     1867,
+     925.0
+    ],
+    [
+     1930,
+     927.8
+    ],
+    [
+     1981,
+     932.1
+    ],
+    [
+     2015,
+     933.3
+    ],
+    [
+     2073,
+     936.2
+    ],
+    [
+     2098,
+     937.2
+    ],
+    [
+     2156,
+     940.1
+    ],
+    [
+     2230,
+     945.4
+    ],
+    [
+     2295,
+     948.1
+    ],
+    [
+     2367,
+     953.4
+    ],
+    [
+     2462,
+     958.2
+    ],
+    [
+     2538,
+     961.5
+    ],
+    [
+     2630,
+     967.9
+    ]
+   ]
+  },
+  {
+   "start": 970.84,
+   "end": 978.96,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hablaba usted de dificultades en la negociación a la izquierda. Me parece de una manera muy curiosa de llamarlo, dificultades en la negociación.",
+   "marks": [
+    [
+     0,
+     970.8
+    ],
+    [
+     64,
+     973.8
+    ],
+    [
+     74,
+     974.2
+    ]
+   ]
+  },
+  {
+   "start": 979.02,
+   "end": 983.54,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Bueno, de resumirlo, porque creo que la gente se ha hartado bastante de escuchar hablar de estos temas internos.",
+   "marks": [
+    [
+     0,
+     979.0
+    ],
+    [
+     69,
+     981.6
+    ]
+   ]
+  },
+  {
+   "start": 983.58,
+   "end": 987.74,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Gabriel Rufián, anoche en la revuelta sobre estas negociaciones a la izquierda.",
+   "marks": [
+    [
+     0,
+     983.6
+    ]
+   ]
+  },
+  {
+   "start": 987.92,
+   "end": 1010.1,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "No, se intentó, nos pilló como nos pilló, porque el PSOE cuando convocó se intentó, pero sí que es cierto que esto no iba de que todos estuviéramos en el PSOE o muy cerquita del PSOE. Muchísima gente muy progresista y muy consciente de lo que va a pasar si no se frena, que no quiere votar al PSOE. Esto no iba de que todos terminábamos en el PSOE.",
+   "marks": [
+    [
+     0,
+     987.9
+    ],
+    [
+     64,
+     990.8
+    ],
+    [
+     122,
+     996.0
+    ],
+    [
+     184,
+     1001.2
+    ],
+    [
+     248,
+     1004.7
+    ],
+    [
+     299,
+     1008.2
+    ],
+    [
+     304,
+     1008.4
+    ]
+   ]
+  },
+  {
+   "start": 1011.04,
+   "end": 1016.08,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Es que no sé a quién se refiere, que todo terminaba en el PSOE. Entiendo que ellos se refieren a",
+   "marks": [
+    [
+     0,
+     1011.0
+    ],
+    [
+     55,
+     1014.2
+    ],
+    [
+     64,
+     1015.0
+    ]
+   ]
+  },
+  {
+   "start": 1016.08,
+   "end": 1018.14,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "su pacto con el PSOE para ir juntos en el Senado.",
+   "marks": [
+    [
+     0,
+     1016.1
+    ]
+   ]
+  },
+  {
+   "start": 1018.42,
+   "end": 1043.82,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Nosotros somos el Frente Amplio, nosotros no somos el PSOE, nosotros somos el Frente Amplio con 15 formaciones políticas que, como le decía, por ejemplo, en Vivienda, como le acabo de explicar, tenemos medidas muchísimo más valientes que las que plantea el Partido Socialista. Y creo que además es necesario, porque creo que en todo el país hay mucha gente de izquierdas que no quiere votar al PSOE, pero quiere que haya un gobierno progresista y quiere evitar que haya un gobierno de extrema derecha. Y por eso el Frente Amplio tiene todo el sentido que se presente en este país.",
+   "marks": [
+    [
+     0,
+     1018.4
+    ],
+    [
+     75,
+     1020.8
+    ],
+    [
+     145,
+     1023.8
+    ],
+    [
+     224,
+     1026.9
+    ],
+    [
+     277,
+     1031.3
+    ],
+    [
+     295,
+     1032.4
+    ],
+    [
+     357,
+     1035.0
+    ],
+    [
+     421,
+     1037.6
+    ],
+    [
+     493,
+     1040.1
+    ],
+    [
+     502,
+     1040.5
+    ],
+    [
+     555,
+     1042.8
+    ]
+   ]
+  },
+  {
+   "start": 1043.86,
+   "end": 1045.46,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿La ha decepcionado Rufián en estos meses?",
+   "marks": [
+    [
+     0,
+     1043.9
+    ]
+   ]
+  },
+  {
+   "start": 1045.9,
+   "end": 1129.1,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Pues yo creo que sobre todo Gabriel Rufián creo que ha decepcionado a mucha gente en todo el país, que cuando él había estado todo un año explicando la importancia de la unidad de la izquierda en este momento histórico para que no gobernara la extrema derecha, Creo que había mucha gente que esperaba que él, después, cuando llegara el momento de las elecciones, contribuyera a esa unidad de la izquierda. Entonces creo que ahí, bueno, no creo, creo que ha sido muy evidente que mucha gente se ha sentido decepcionada, pero bueno, es legítimo, es su opción. Es que no quiero entrar ahí, no quiero entrar en temas personales, no quiero entrar en declaraciones y contradeclaraciones, creo que la gente está muy cansada de eso. Yo creo que la gente nos está pidiendo unidad, creo que desde el Frente Amplio, con honestidad, con humildad, hemos hecho el máximo esfuerzo hasta el último minuto, se lo juro. Estaba presente hasta el último minuto, se han hecho todas las propuestas generosas para que hubiera la máxima unidad, pero luego si alguien no se quiere sentar en una mesa o no quiere participar no se le puede obligar, entonces se le respeta y nosotros con el Frente Amplio, con 15 formaciones políticas, seguimos adelante. Y la verdad es que la respuesta en la calle está siendo muy positiva, yo creo que la gente estaba muy cansada de escuchar estas cuestiones internas y a la que se ha definido el proyecto y hemos dicho vamos adelante con este Frente Amplio, con una agenda de políticas valientes, La reacción en la calle es muy positiva porque creo que la gente estaba esperando esto, que diríamos ya un paso adelante y nos situamos en lo importante que es ganar las próximas elecciones el 29 de noviembre.",
+   "marks": [
+    [
+     0,
+     1045.9
+    ],
+    [
+     68,
+     1050.8
+    ],
+    [
+     126,
+     1054.5
+    ],
+    [
+     193,
+     1057.7
+    ],
+    [
+     266,
+     1060.9
+    ],
+    [
+     336,
+     1063.4
+    ],
+    [
+     406,
+     1066.7
+    ],
+    [
+     415,
+     1066.9
+    ],
+    [
+     475,
+     1069.7
+    ],
+    [
+     547,
+     1073.5
+    ],
+    [
+     558,
+     1074.6
+    ],
+    [
+     607,
+     1076.3
+    ],
+    [
+     694,
+     1079.6
+    ],
+    [
+     725,
+     1081.5
+    ],
+    [
+     750,
+     1083.6
+    ],
+    [
+     825,
+     1087.1
+    ],
+    [
+     896,
+     1090.2
+    ],
+    [
+     902,
+     1090.8
+    ],
+    [
+     965,
+     1093.8
+    ],
+    [
+     1043,
+     1098.1
+    ],
+    [
+     1101,
+     1100.1
+    ],
+    [
+     1163,
+     1103.2
+    ],
+    [
+     1227,
+     1106.2
+    ],
+    [
+     1242,
+     1106.9
+    ],
+    [
+     1305,
+     1109.0
+    ],
+    [
+     1377,
+     1114.0
+    ],
+    [
+     1433,
+     1115.9
+    ],
+    [
+     1508,
+     1120.8
+    ],
+    [
+     1570,
+     1122.7
+    ],
+    [
+     1641,
+     1126.1
+    ],
+    [
+     1704,
+     1128.7
+    ]
+   ]
+  },
+  {
+   "start": 1129.2,
+   "end": 1135.1,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué ha pasado con Aina Vidal? Una de las diputadas a sumar mejor valoradas por la opinión pública y que no va en listas. Aina",
+   "marks": [
+    [
+     0,
+     1129.2
+    ],
+    [
+     31,
+     1130.3
+    ],
+    [
+     60,
+     1131.7
+    ],
+    [
+     122,
+     1134.7
+    ]
+   ]
+  },
+  {
+   "start": 1135.1,
+   "end": 1202.16,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Vidal es una excelente diputada que ha estado más de 10 años en el Congreso de los Diputados y que valoramos muchísimo su trabajo y Aina Vidal sigue siendo un activo del Scumons y sigue siendo un activo plenamente de la formación política. Lo que pasa es que hay que hacer renovación también cuando se hacen listas, que siempre es difícil, porque dejar gente fuera siempre es difícil. Me consta, yo no he participado directamente porque esto lo llevan los órganos de dirección de los partidos, pero bueno, había que hacer también renovación. Ha salido más gente, no solo hay Navidad, Gerardo Pizarrello, que es un activo también fundamental de El Scumón, sí que ha hecho, creo, de las mejores intervenciones contra la extrema derecha en esta legislatura, y también tenía una alta responsabilidad porque era secretario de la mesa del Congreso, pues tampoco repite. En su caso se va a trasladar a la política municipal barcelonesa como candidato a la alcaldía. Tampoco repite Candela López, que es la coordinadora máxima responsable de los comuns, tampoco va a repetir. O sea que no es un caso solo de Aina Vidal, son varios cuadros muy buenos que salen de esa lista para que entre otra gente, como Lucía Martín, por ejemplo, que es especialista en políticas de vivienda, que creo que es una prioridad ahora mismo.",
+   "marks": [
+    [
+     0,
+     1135.1
+    ],
+    [
+     61,
+     1138.4
+    ],
+    [
+     130,
+     1142.4
+    ],
+    [
+     193,
+     1146.1
+    ],
+    [
+     240,
+     1151.9
+    ],
+    [
+     259,
+     1153.2
+    ],
+    [
+     331,
+     1155.9
+    ],
+    [
+     385,
+     1158.4
+    ],
+    [
+     402,
+     1159.7
+    ],
+    [
+     480,
+     1162.7
+    ],
+    [
+     542,
+     1166.2
+    ],
+    [
+     556,
+     1166.9
+    ],
+    [
+     629,
+     1169.7
+    ],
+    [
+     693,
+     1172.6
+    ],
+    [
+     775,
+     1177.1
+    ],
+    [
+     856,
+     1181.2
+    ],
+    [
+     864,
+     1181.9
+    ],
+    [
+     917,
+     1183.9
+    ],
+    [
+     959,
+     1186.4
+    ],
+    [
+     996,
+     1188.1
+    ],
+    [
+     1068,
+     1191.7
+    ],
+    [
+     1070,
+     1191.8
+    ],
+    [
+     1123,
+     1193.5
+    ],
+    [
+     1185,
+     1197.2
+    ],
+    [
+     1260,
+     1200.3
+    ]
+   ]
+  },
+  {
+   "start": 1202.48,
+   "end": 1203.34,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Que también fue diputada.",
+   "marks": [
+    [
+     0,
+     1202.5
+    ]
+   ]
+  },
+  {
+   "start": 1203.48,
+   "end": 1228.14,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Que también fue diputada durante cuatro años. Bueno, pero fue solo cuatro años y es experta en políticas de vivienda, cosa que me parece bastante relevante en este momento. o Andrés García Berrio, por ejemplo, creo que también es alguien muy importante porque es un experto, un jurista experto en materia de derechos humanos e inmigración. Creo que también va a ser un tema importante en esta legislatura. Y te digo, o sea, Aina Vidal tiene el máximo reconocimiento y va a seguir siendo un activo de común, sin ninguna duda.",
+   "marks": [
+    [
+     0,
+     1203.5
+    ],
+    [
+     46,
+     1205.4
+    ],
+    [
+     74,
+     1207.1
+    ],
+    [
+     137,
+     1210.2
+    ],
+    [
+     173,
+     1211.9
+    ],
+    [
+     215,
+     1213.7
+    ],
+    [
+     286,
+     1217.3
+    ],
+    [
+     340,
+     1219.7
+    ],
+    [
+     360,
+     1220.5
+    ],
+    [
+     406,
+     1222.5
+    ],
+    [
+     419,
+     1223.4
+    ],
+    [
+     487,
+     1226.8
+    ]
+   ]
+  },
+  {
+   "start": 1228.26,
+   "end": 1237.98,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué lectura hace usted, señora Colau, de los episodios de violencia que estamos viendo? Específicamente el de Barcelona, yo creo realmente que el de Bilbao tiene sus especificidades propias, pero el de Barcelona, ¿qué lectura hace usted?",
+   "marks": [
+    [
+     0,
+     1228.3
+    ],
+    [
+     73,
+     1230.6
+    ],
+    [
+     89,
+     1231.0
+    ],
+    [
+     150,
+     1233.3
+    ],
+    [
+     232,
+     1237.8
+    ]
+   ]
+  },
+  {
+   "start": 1238.92,
+   "end": 1249.96,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Fíjese, aquí hago una pequeña discrepancia. Yo no creo que sea el de Barcelona, porque ya están saliendo un montón de convocatorias fantasma para no sé cuántas ciudades en los próximos días. Desde los mismos convocantes, quiero decir. Estamos de acuerdo.",
+   "marks": [
+    [
+     0,
+     1238.9
+    ],
+    [
+     44,
+     1241.2
+    ],
+    [
+     66,
+     1242.1
+    ],
+    [
+     146,
+     1245.0
+    ],
+    [
+     191,
+     1247.0
+    ],
+    [
+     221,
+     1249.2
+    ],
+    [
+     235,
+     1249.6
+    ]
+   ]
+  },
+  {
+   "start": 1250.18,
+   "end": 1250.92,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué lectura hace usted?",
+   "marks": [
+    [
+     0,
+     1250.2
+    ]
+   ]
+  },
+  {
+   "start": 1251.2,
+   "end": 1352.04,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "La lectura principal es que tenemos que saber quién convoca esto y aún no lo sabemos. Y que todos condenamos la violencia. ¿Y quién cree que es? No puedo especular gratuitamente porque creo que hay que ser prudentes y si no tienes información contrastada no tienes que hacer afirmaciones categóricas. Pero lo que sabemos hasta ahora, por lo que sabemos cómo se ha gestado y qué patrón sigue, vemos que no tiene ningún tipo de connotación vinculada a ningún partido político. Por lo tanto, no son convocatorias asociadas a partidos políticos, que son directamente para que la gente convocada vaya a hacer pillaje, algo que todos condenamos y que toda mi solidaridad con los comercios afectados, pero claramente en un periodo muy curioso que es el periodo electoral. Entonces, pudiera parecer, y no lo puedo afirmar categóricamente, pero vistas las experiencias que han habido en otros países, en contexto electoral, pudiera parecer que quizás hayan intereses de terceros, quizás de actores internacionales, no lo sé, pero quizás de alterar la conversación en la campaña electoral. Porque estábamos todos hablando de lo que le importaba a la ciudadanía, ¿no? Venimos de manifestaciones masivas de gente en la calle, todas pacíficas, quiero insistir en esto, cientos de miles de personas han salido en España de forma pacífica por el derecho a la vivienda, por la educación pública y encima han sufrido los profesores una represión absolutamente injustificable policial, por la sanidad pública, por las pensiones del otro día, los tractores por la agricultura, o sea, tenemos los temas de la agenda que le preocupan a la gente con cientos de miles de personas saliendo a la calle de forma pacífica Y curiosamente se acercan las elecciones y aparecen convocatorias fantasmas que hacen que de repente se hable de violencia y de inseguridad. ¿A quién le interesa esto?",
+   "marks": [
+    [
+     0,
+     1251.2
+    ],
+    [
+     67,
+     1254.5
+    ],
+    [
+     86,
+     1255.4
+    ],
+    [
+     123,
+     1257.2
+    ],
+    [
+     132,
+     1257.3
+    ],
+    [
+     145,
+     1259.1
+    ],
+    [
+     202,
+     1263.3
+    ],
+    [
+     275,
+     1267.0
+    ],
+    [
+     301,
+     1268.2
+    ],
+    [
+     353,
+     1271.0
+    ],
+    [
+     411,
+     1275.7
+    ],
+    [
+     475,
+     1279.1
+    ],
+    [
+     489,
+     1280.1
+    ],
+    [
+     572,
+     1284.1
+    ],
+    [
+     641,
+     1288.2
+    ],
+    [
+     716,
+     1293.7
+    ],
+    [
+     765,
+     1295.4
+    ],
+    [
+     794,
+     1297.7
+    ],
+    [
+     875,
+     1300.9
+    ],
+    [
+     958,
+     1306.5
+    ],
+    [
+     1031,
+     1311.2
+    ],
+    [
+     1080,
+     1313.7
+    ],
+    [
+     1115,
+     1315.2
+    ],
+    [
+     1157,
+     1316.9
+    ],
+    [
+     1192,
+     1318.4
+    ],
+    [
+     1264,
+     1322.5
+    ],
+    [
+     1328,
+     1325.3
+    ],
+    [
+     1392,
+     1328.5
+    ],
+    [
+     1492,
+     1333.9
+    ],
+    [
+     1560,
+     1337.5
+    ],
+    [
+     1618,
+     1339.5
+    ],
+    [
+     1680,
+     1342.4
+    ],
+    [
+     1771,
+     1347.2
+    ],
+    [
+     1836,
+     1350.8
+    ]
+   ]
+  },
+  {
+   "start": 1352.2,
+   "end": 1362.0,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Feijóo ha culpado al gobierno, dice, saben que están perdiendo y cuanto más pierden más tensión crean. Eso es lo que está ocurriendo. Lo que no pueden ganar lo quieren romper. La calle, las urnas y la convivencia.",
+   "marks": [
+    [
+     0,
+     1352.2
+    ],
+    [
+     72,
+     1355.8
+    ],
+    [
+     103,
+     1357.3
+    ],
+    [
+     134,
+     1358.4
+    ],
+    [
+     137,
+     1358.4
+    ],
+    [
+     176,
+     1360.3
+    ],
+    [
+     198,
+     1361.4
+    ]
+   ]
+  },
+  {
+   "start": 1362.44,
+   "end": 1417.2,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Bueno, el señor Feijóo ya se parece tanto a la extrema derecha que dentro de poco, no sé si en el Partido Popular le van a sugerir que se cambie de partido. Pero realmente sorprende cómo ha comprado la agenda de la extrema derecha al 100% y ahora tenemos una extrema derecha con dos siglas en España. A mí me parece muy irresponsable que el señor Feijóo diga eso porque no tiene ninguna prueba. Es falso que el gobierno, por lo que sabemos, por toda la información que hay, es absolutamente falso y no tiene ni un solo indicio, ni una sola prueba para afirmar que el gobierno ha provocado esos disturbios. Entonces, alguien que es el principal representante de la oposición en este país y que aspira a ser presidente de este país, que haga campaña utilizando la inteligencia artificial para vejar a una mujer, la mujer del presidente, o que se dedique a hacer acusaciones sin ni una sola prueba de forma categórica, a mí, de verdad, creo que no inspira mucha confianza a la ciudadanía esto.",
+   "marks": [
+    [
+     0,
+     1362.4
+    ],
+    [
+     63,
+     1366.5
+    ],
+    [
+     117,
+     1369.1
+    ],
+    [
+     157,
+     1370.9
+    ],
+    [
+     187,
+     1372.7
+    ],
+    [
+     241,
+     1376.7
+    ],
+    [
+     301,
+     1380.3
+    ],
+    [
+     306,
+     1380.8
+    ],
+    [
+     373,
+     1383.4
+    ],
+    [
+     395,
+     1384.2
+    ],
+    [
+     441,
+     1387.0
+    ],
+    [
+     508,
+     1389.8
+    ],
+    [
+     567,
+     1392.7
+    ],
+    [
+     606,
+     1394.5
+    ],
+    [
+     658,
+     1397.3
+    ],
+    [
+     717,
+     1400.9
+    ],
+    [
+     797,
+     1405.7
+    ],
+    [
+     854,
+     1410.3
+    ],
+    [
+     922,
+     1414.3
+    ]
+   ]
+  },
+  {
+   "start": 1417.36,
+   "end": 1423.6,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Terminamos, señora Colau. ¿El Frente Amplio apoyaría que el gobierno indultara al exfiscal general del Estado antes de las elecciones?",
+   "marks": [
+    [
+     0,
+     1417.4
+    ],
+    [
+     26,
+     1418.5
+    ],
+    [
+     82,
+     1421.7
+    ]
+   ]
+  },
+  {
+   "start": 1425.18,
+   "end": 1470.4,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Pues la verdad, no tengo pensada esta respuesta. Las políticas de indultos creo que se han usado a veces bien y a veces mal. Entiendo la política de indultos como que a veces sirven para corregir excesos. Y por lo tanto entiendo que existan los indultos. También sé que los indultos se han utilizado muchas veces muy mal. Recuerdo como activista lo mucho que me enfadaba ver cómo no se indultaba a huelguistas, por ejemplo, que podían irse a la cárcel por haber participado en una huelga y en cambio se indultaba fácilmente a banqueros y a corruptos. Entonces ha habido un buen uso y un mal uso de los indultos. No sé la verdad si usar los indultos justo antes de unas elecciones puede ser una buena idea. Dejo la pregunta. Ada",
+   "marks": [
+    [
+     0,
+     1425.2
+    ],
+    [
+     49,
+     1430.1
+    ],
+    [
+     75,
+     1432.7
+    ],
+    [
+     125,
+     1435.4
+    ],
+    [
+     196,
+     1439.9
+    ],
+    [
+     205,
+     1441.6
+    ],
+    [
+     255,
+     1443.6
+    ],
+    [
+     266,
+     1443.9
+    ],
+    [
+     322,
+     1446.2
+    ],
+    [
+     336,
+     1446.7
+    ],
+    [
+     398,
+     1450.4
+    ],
+    [
+     474,
+     1455.4
+    ],
+    [
+     538,
+     1458.5
+    ],
+    [
+     551,
+     1459.2
+    ],
+    [
+     595,
+     1460.8
+    ],
+    [
+     612,
+     1463.2
+    ],
+    [
+     655,
+     1465.5
+    ],
+    [
+     706,
+     1469.0
+    ],
+    [
+     724,
+     1469.8
+    ]
+   ]
+  },
+  {
+   "start": 1470.4,
+   "end": 1474.34,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Colau, candidata del Frente Amplio a la presidencia del Gobierno. Muchas gracias por venir a Hoy por Hoy.",
+   "marks": [
+    [
+     0,
+     1470.4
+    ],
+    [
+     66,
+     1473.0
+    ],
+    [
+     81,
+     1473.6
+    ]
+   ]
+  },
+  {
+   "start": 1474.42,
+   "end": 1474.78,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Gracias.",
+   "marks": [
+    [
+     0,
+     1474.4
+    ]
+   ]
+  }
+ ]
+}

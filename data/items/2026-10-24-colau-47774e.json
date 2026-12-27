@@ -14,29 +14,29 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T22:36:31+00:00",
+  "processed_at": "2026-10-26T14:38:23+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_02": {
-   "person": null,
-   "name": "Hablante sin identificar 1",
-   "decision": "too_short",
-   "reason": "only 18s of speech",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "short (18s) but clear: sim 0.81, next 0.33",
    "talk_s": 17.7
   },
   "SPEAKER_00": {
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "decision": "too_short",
    "reason": "only 10s of speech",
    "talk_s": 10.1
   },
   "SPEAKER_01": {
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "decision": "unknown",
-   "reason": "best sim 0.24 < 0.65",
+   "reason": "best sim 0.19 < 0.65",
    "talk_s": 41.3
   }
  },
@@ -46,7 +46,7 @@
    "end": 9.94,
    "label": "SPEAKER_00",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Ada Colau ha dado el mítin en la manifestación a favor de las pensiones públicas de Madrid y las pensiones han servido como banderín de enganche para la candidata del Frente Amplio, informa Clara Collado.",
    "marks": [
     [
@@ -68,7 +68,7 @@
    "end": 34.34,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "text": "Ada Colau ha defendido una edad máxima de 65 años para la jubilación y que ninguna pensión baje del salario mínimo para poder hacer frente al alto coste de la vida. La candidata a la presidencia ha tachado de inaceptable que 4,6 millones de jubilados cobren por debajo del salario mínimo interprofesional y además ha culpado tanto al Partido Popular como a Vox de querer acabar con este sistema de pensiones públicas al afirmar que es insostenible.",
    "marks": [
     [
@@ -109,8 +109,8 @@
    "start": 34.58,
    "end": 52.08,
    "label": "SPEAKER_02",
-   "person": null,
-   "name": "Hablante sin identificar 1",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
    "text": "La derecha y la extrema derecha ha empezado esta campaña diciendo que quiere acabar con el sistema de pensiones, que el sistema de pensiones está en peligro. Nosotros decimos que el único peligro que hay en este país es que gane la derecha y la extrema derecha. Por eso el Frente Amplio está aquí, nos estamos presentando para ir a por todas.",
    "marks": [
     [
@@ -152,7 +152,7 @@
    "end": 68.76,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "text": "La manifestación que ha empezado en Atocha convocada por la Coordinadora Estatal de la Defensa del Sistema Público de Pensiones, la COESPE, ha reunido a personas de toda España y ha reivindicado una subida de las pensiones y del salario mínimo, así como una vivienda digna y una protección de lo público ante la privatización.",
    "marks": [
     [

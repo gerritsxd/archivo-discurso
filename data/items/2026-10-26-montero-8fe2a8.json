@@ -1,0 +1,298 @@
+{
+ "id": "2026-10-26-montero-8fe2a8",
+ "date": "2026-10-26",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "RTVE Play - La Revuelta",
+ "title": "La Revuelta | Broncano entrevistará a Gabriel Rufián e Irene Montero",
+ "url": "https://www.rtve.es/play/videos/la-revuelta/broncano-entrevistara-gabriel-rufian-irene-montero/17284402/",
+ "language": "es",
+ "duration_s": 111.55,
+ "sha256": "3c47da43df9f5b9fdc94db3e880d7be4a85a2afc678d52f141653cec747bf1d6",
+ "fetched_at": "2026-10-28T07:25:23+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T09:23:48+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 11s of speech",
+   "talk_s": 11.4
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.24 < 0.65",
+   "talk_s": 41.1
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Si has mirado algo... Igual has mirado algo, ¿no?",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     22,
+     1.0
+    ]
+   ]
+  },
+  {
+   "start": 2.32,
+   "end": 2.92,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Pero de qué?",
+   "marks": [
+    [
+     0,
+     2.3
+    ]
+   ]
+  },
+  {
+   "start": 3.92,
+   "end": 6.8,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿De cómo fue el último día? No sé si lo vas a comentar tú esto.",
+   "marks": [
+    [
+     0,
+     3.9
+    ],
+    [
+     28,
+     5.4
+    ],
+    [
+     46,
+     6.1
+    ]
+   ]
+  },
+  {
+   "start": 6.86,
+   "end": 8.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿De... del programa del jueves?",
+   "marks": [
+    [
+     0,
+     6.9
+    ],
+    [
+     7,
+     7.0
+    ]
+   ]
+  },
+  {
+   "start": 9.08,
+   "end": 9.36,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí.",
+   "marks": [
+    [
+     0,
+     9.1
+    ]
+   ]
+  },
+  {
+   "start": 10.86,
+   "end": 22.94,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¡Audiencia! Es que no miré, no miré las audiencias, no las... No las he mirado. No las he... mirado.",
+   "marks": [
+    [
+     0,
+     10.9
+    ],
+    [
+     12,
+     12.1
+    ],
+    [
+     62,
+     14.1
+    ],
+    [
+     65,
+     14.2
+    ],
+    [
+     80,
+     21.0
+    ],
+    [
+     93,
+     22.7
+    ]
+   ]
+  },
+  {
+   "start": 23.12,
+   "end": 25.9,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero si necesitaste desayunar para celebrarlo.",
+   "marks": [
+    [
+     0,
+     23.1
+    ]
+   ]
+  },
+  {
+   "start": 27.98,
+   "end": 32.1,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Ah, sí, sí, me las han pasado aquí, hasta aquí. ¿Este dato es real, Ricardo?",
+   "marks": [
+    [
+     0,
+     28.0
+    ],
+    [
+     48,
+     31.1
+    ],
+    [
+     59,
+     31.5
+    ]
+   ]
+  },
+  {
+   "start": 32.52,
+   "end": 34.22,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Yo supongo que sí, si está escrito a boli.",
+   "marks": [
+    [
+     0,
+     32.5
+    ]
+   ]
+  },
+  {
+   "start": 34.22,
+   "end": 94.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "En este caso tengo que agradecer al presidente del gobierno tantas cosas. Tengo que agradecer la visita del jueves porque fue el programa más visto de la historia, 34% de audiencia. Muchas gracias a todos por haberme... Lo que decía es que los candidatos fueron invitados, algunos ya dijimos que habían aceptado la invitación. ¿Contestado? Ojo que insistimos que los que no han contestado...",
+   "marks": [
+    [
+     0,
+     34.2
+    ],
+    [
+     74,
+     51.6
+    ],
+    [
+     142,
+     54.8
+    ],
+    [
+     182,
+     56.7
+    ],
+    [
+     205,
+     57.2
+    ],
+    [
+     220,
+     85.2
+    ],
+    [
+     281,
+     88.9
+    ],
+    [
+     327,
+     91.6
+    ],
+    [
+     340,
+     92.0
+    ],
+    [
+     363,
+     93.4
+    ]
+   ]
+  },
+  {
+   "start": 95.34,
+   "end": 96.06,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Aún se puede, claro.",
+   "marks": [
+    [
+     0,
+     95.3
+    ]
+   ]
+  },
+  {
+   "start": 96.26,
+   "end": 107.42,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Siguen invitados y creo, he oído, que quizás se lo estén replanteando. No lo sé, pero por lo pronto el miércoles, que lo dijimos el primer día, estarán en el programa Gabriel Rufián e Irene Montero, aquí en La Revuelta.",
+   "marks": [
+    [
+     0,
+     96.3
+    ],
+    [
+     71,
+     101.4
+    ],
+    [
+     129,
+     104.0
+    ],
+    [
+     199,
+     106.7
+    ]
+   ]
+  }
+ ]
+}

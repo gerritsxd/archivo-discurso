@@ -1,0 +1,128 @@
+{
+ "id": "2026-10-14-montero-45c5f5",
+ "date": "2026-10-14",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "Europa Press (vídeo)",
+ "title": "Irene Montero afirma que cumplirá el mandato de las primarias",
+ "url": "https://video4.europapress.net/ep/H264/20261014/20261014205356.mp4",
+ "language": "es",
+ "duration_s": 42.51,
+ "sha256": "d4d4348ef0c02714e4785774009d1508c6d6968a6db018592b7f666b36e141de",
+ "fetched_at": "2026-10-26T08:03:55+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:38:06+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.80, next 0.23",
+   "talk_s": 38.0
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 4s of speech",
+   "talk_s": 4.4
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 29.76,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo voy a hacer lo que decida la mayoría, por eso hemos convocado unas primarias, se está votando hoy, se vota también mañana en primarias.info, puede votar todo el mundo y precisamente esas primarias son para respetar el resultado de lo que diga la mayoría y eso es lo que yo haré y lo que hará Podemos también. Estamos trabajando intensamente para llegar a acuerdos en todos los territorios. Hemos conseguido uno que era muy improbable, que era hacer ese equipo con Gabriel Rufián y vamos a seguir trabajando intensamente para conseguir todos los acuerdos.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     55,
+     2.7
+    ],
+    [
+     128,
+     6.8
+    ],
+    [
+     204,
+     11.4
+    ],
+    [
+     263,
+     14.8
+    ],
+    [
+     312,
+     17.4
+    ],
+    [
+     320,
+     17.8
+    ],
+    [
+     393,
+     21.6
+    ],
+    [
+     410,
+     22.6
+    ],
+    [
+     475,
+     26.2
+    ]
+   ]
+  },
+  {
+   "start": 29.78,
+   "end": 34.48,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero ahora me insistan, si la Americania dice sí, ¿está dispuesta a encabezar esa lista de Frente Amplio?",
+   "marks": [
+    [
+     0,
+     29.8
+    ],
+    [
+     68,
+     33.1
+    ]
+   ]
+  },
+  {
+   "start": 34.54,
+   "end": 42.04,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo haré lo que diga la mayoría y para eso me he presentado a unas primarias y creo de verdad que es la forma más democrática de hacerlo, someterse a lo que decida la mayoría.",
+   "marks": [
+    [
+     0,
+     34.5
+    ],
+    [
+     48,
+     36.8
+    ],
+    [
+     109,
+     39.4
+    ]
+   ]
+  }
+ ]
+}

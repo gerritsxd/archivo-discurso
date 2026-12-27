@@ -1,0 +1,209 @@
+{
+ "id": "2026-10-17-feijoo-ae3042",
+ "date": "2026-10-17",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "Europa Press (vídeo)",
+ "title": "Feijóo llama \"coalición de desesperados\" al pacto PSOE-Frente Amplio para el Senado",
+ "url": "https://video4.europapress.net/ep/H264/20261017/20261017175629.mp4",
+ "language": "es",
+ "duration_s": 135.09,
+ "sha256": "e27ca8e62ad60d301da50f9de14a7c34fdec9b96dc3dd3661c05a0365d938b4a",
+ "fetched_at": "2026-10-26T08:03:59+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:38:10+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.92, next 0.36",
+   "talk_s": 132.0
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 134.84,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "El señor Amíguez no se ha ido ni el Partido Socialista le ha echado. Lo que ha ocurrido es que ha explotado, le ha explotado al Partido Socialista en las manos la máxima hipocresía. Evidentemente la gente ya empieza a darse cuenta de que el Partido Socialista y hipocresía son sinónimos. La falsa moralina de que el problema de la vivienda no la ha generado el que ha gestionado España durante ocho años y que el problema de la vivienda es de todos los demás salvo del verdadero responsable ya no cuela. Por tanto, le deseo muchos éxitos a la nueva portavoz del Partido Socialista. El señor Sánchez siempre hace buenos fichajes. Primero ha sido el señor Ábalos, después el señor Zerdán, el señor Salazar, la señora Monse y ahora la señora Torro. En fin, le deseo el mejor de las suertes. También hemos visto esta noche, a las 12 de la noche aproximadamente, lo que ha hecho el señor Sánchez. Yo me muestro solidario con el señor Sánchez porque tener que llevar a la señora Colau para intentar salvar los muebles, la coalición Sánchez-Colau, es una declaración de intenciones y de la situación en la que está el Partido Socialista. La coalición de desesperados que ha construido el Partido Socialista diluyendo sus siglas con 20 formaciones políticas acreditan que esto de que el PSOE va a ganar las elecciones y que está en disposición de ganar las elecciones es otra hipocresía más. Vamos a seguir trabajando, pero lo cierto es que ni aún así, ni con la coalición de desesperados, Ha podido en el Congreso trasladar una cierta desesperación en una única coalición y ahora no, parece que en el Congreso eso no es posible. Y por tanto tenemos en este momento la alternativa política en España que la conforma el señor Sánchez, la señora Colau y la señora Irene Montero. Realmente creo que los votantes del Partido Socialista habrán tomado nota de la situación de desesperación del señor Sánchez y de esta situación sin antecedentes en el socialismo español.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     58,
+     2.6
+    ],
+    [
+     69,
+     3.2
+    ],
+    [
+     115,
+     6.2
+    ],
+    [
+     182,
+     10.0
+    ],
+    [
+     199,
+     10.9
+    ],
+    [
+     262,
+     14.9
+    ],
+    [
+     288,
+     16.8
+    ],
+    [
+     331,
+     19.5
+    ],
+    [
+     399,
+     22.9
+    ],
+    [
+     453,
+     25.8
+    ],
+    [
+     504,
+     28.6
+    ],
+    [
+     524,
+     31.4
+    ],
+    [
+     582,
+     36.2
+    ],
+    [
+     599,
+     37.4
+    ],
+    [
+     629,
+     39.3
+    ],
+    [
+     673,
+     41.8
+    ],
+    [
+     739,
+     48.0
+    ],
+    [
+     746,
+     48.5
+    ],
+    [
+     788,
+     51.1
+    ],
+    [
+     802,
+     52.3
+    ],
+    [
+     865,
+     58.1
+    ],
+    [
+     892,
+     59.5
+    ],
+    [
+     929,
+     61.8
+    ],
+    [
+     1000,
+     66.1
+    ],
+    [
+     1077,
+     72.4
+    ],
+    [
+     1131,
+     74.5
+    ],
+    [
+     1144,
+     75.8
+    ],
+    [
+     1225,
+     82.1
+    ],
+    [
+     1289,
+     87.2
+    ],
+    [
+     1360,
+     90.2
+    ],
+    [
+     1384,
+     92.7
+    ],
+    [
+     1429,
+     96.1
+    ],
+    [
+     1492,
+     100.0
+    ],
+    [
+     1567,
+     107.6
+    ],
+    [
+     1622,
+     110.2
+    ],
+    [
+     1624,
+     110.6
+    ],
+    [
+     1696,
+     114.8
+    ],
+    [
+     1760,
+     117.9
+    ],
+    [
+     1769,
+     118.5
+    ],
+    [
+     1843,
+     124.8
+    ],
+    [
+     1914,
+     131.4
+    ]
+   ]
+  }
+ ]
+}

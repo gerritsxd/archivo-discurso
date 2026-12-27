@@ -1,0 +1,359 @@
+{
+ "id": "2026-11-08-sanchez-bb7914",
+ "date": "2026-11-08",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "RTVE Play - Telediario fin de semana",
+ "title": "Sánchez pide un voto \"masivo\" para no \"involucionar\" el 29N y Feijóo le acusa de intentar distraer de tragedias como la de Urda",
+ "url": "https://www.rtve.es/play/videos/telediario-fin-de-semana/sanchez-pide-voto-masivo-para-no-involucionar-29n-feijoo-acusa-intentar-distraer-tragedias-como-urda/17305414/",
+ "language": "es",
+ "duration_s": 90.01,
+ "sha256": "5dad15606f902d79deba45c2830ecc532f7c49d31ed69381aec61bdd892808dd",
+ "fetched_at": "2026-11-10T08:45:27+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:22:08+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 14s of speech",
+   "talk_s": 14.4
+  },
+  "SPEAKER_02": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.69, next 0.34",
+   "talk_s": 32.8
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.52 < 0.65",
+   "talk_s": 38.8
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 6.12,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Sánchez vuelve a ponerse la camiseta en campaña y pide no retroceder al pasado el 29 de noviembre.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     69,
+     4.5
+    ]
+   ]
+  },
+  {
+   "start": 6.28,
+   "end": 9.62,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Si avanzamos o involucionamos como sociedad.",
+   "marks": [
+    [
+     0,
+     6.3
+    ]
+   ]
+  },
+  {
+   "start": 9.92,
+   "end": 17.38,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Un retroceso que representa la internacional ultraderechista, dice Sánchez, en la que engloba a PP y Vox y frente a la que pide una mayoría amplia.",
+   "marks": [
+    [
+     0,
+     9.9
+    ],
+    [
+     86,
+     14.4
+    ],
+    [
+     132,
+     16.6
+    ]
+   ]
+  },
+  {
+   "start": 17.5,
+   "end": 20.5,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y yo apelo a ese voto, al voto masivo.",
+   "marks": [
+    [
+     0,
+     17.5
+    ]
+   ]
+  },
+  {
+   "start": 20.7,
+   "end": 25.7,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Para conseguir un gobierno progresista más fuerte pone de ejemplo lo ocurrido en Brasil o Estados Unidos.",
+   "marks": [
+    [
+     0,
+     20.7
+    ],
+    [
+     78,
+     24.4
+    ]
+   ]
+  },
+  {
+   "start": 26.12,
+   "end": 29.22,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vamos a por el Congreso y vamos también a por el Senado.",
+   "marks": [
+    [
+     0,
+     26.1
+    ]
+   ]
+  },
+  {
+   "start": 29.22,
+   "end": 30.64,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Y reprocha a su oponente",
+   "marks": [
+    [
+     0,
+     29.2
+    ]
+   ]
+  },
+  {
+   "start": 30.64,
+   "end": 34.18,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Feijóo no es más triste porque no quiere Que",
+   "marks": [
+    [
+     0,
+     30.6
+    ]
+   ]
+  },
+  {
+   "start": 34.18,
+   "end": 36.08,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "no aclare esos pactos con Vox Pero",
+   "marks": [
+    [
+     0,
+     34.2
+    ]
+   ]
+  },
+  {
+   "start": 36.08,
+   "end": 39.28,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "si estás pidiendo el voto para Vox Pero",
+   "marks": [
+    [
+     0,
+     36.1
+    ]
+   ]
+  },
+  {
+   "start": 39.28,
+   "end": 41.98,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "el PP pide a Sánchez poner la vista en lo que pasa en España",
+   "marks": [
+    [
+     0,
+     39.3
+    ],
+    [
+     51,
+     41.5
+    ]
+   ]
+  },
+  {
+   "start": 41.98,
+   "end": 55.34,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "¿Pueden dejar de tomar a la gente por idiota? Menos mirar a Brasil y más mirar cómo llenamos la nevera con los alimentos básicos Menos mirar a Trump y más mirar los trenes",
+   "marks": [
+    [
+     0,
+     42.0
+    ],
+    [
+     46,
+     45.9
+    ],
+    [
+     60,
+     46.9
+    ],
+    [
+     129,
+     51.7
+    ]
+   ]
+  },
+  {
+   "start": 55.34,
+   "end": 58.94,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Feijóo asegura que Sánchez intenta distraer de tragedias como la de Urda",
+   "marks": [
+    [
+     0,
+     55.3
+    ]
+   ]
+  },
+  {
+   "start": 58.94,
+   "end": 61.96,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Quieren que olvidéis, nosotros queremos",
+   "marks": [
+    [
+     0,
+     58.9
+    ]
+   ]
+  },
+  {
+   "start": 61.96,
+   "end": 66.94,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "que no vuelva a pasar Y se compromete a hacer una auditoría del sistema ferroviario",
+   "marks": [
+    [
+     0,
+     62.0
+    ],
+    [
+     60,
+     65.7
+    ]
+   ]
+  },
+  {
+   "start": 66.94,
+   "end": 73.04,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Revisar cada traviesa, cada kilómetro de catenaria El líder del PP asegura que el",
+   "marks": [
+    [
+     0,
+     66.9
+    ],
+    [
+     75,
+     72.8
+    ]
+   ]
+  },
+  {
+   "start": 73.04,
+   "end": 74.44,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "29 de noviembre Se",
+   "marks": [
+    [
+     0,
+     73.0
+    ]
+   ]
+  },
+  {
+   "start": 74.44,
+   "end": 85.72,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "acabó el espectáculo, se acabó la función, empieza la gestión, empieza el respeto a los españoles, empieza una nueva etapa para España Y",
+   "marks": [
+    [
+     0,
+     74.4
+    ],
+    [
+     74,
+     81.5
+    ]
+   ]
+  },
+  {
+   "start": 85.72,
+   "end": 89.96,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "pide a los suyos trabajar para conseguir un resultado contundente de la República Dominicana de la República Dominicana",
+   "marks": [
+    [
+     0,
+     85.7
+    ],
+    [
+     72,
+     89.1
+    ]
+   ]
+  }
+ ]
+}

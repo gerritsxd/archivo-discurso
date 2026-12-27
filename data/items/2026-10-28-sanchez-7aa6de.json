@@ -1,0 +1,104 @@
+{
+ "id": "2026-10-28-sanchez-7aa6de",
+ "date": "2026-10-28",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "RTVE Play - La hora de La 1",
+ "title": "Sánchez confirma que Begoña Gómez ha presentado una denuncia contra el vídeo creado por el PP con IA por \"suplantación de imagen\"",
+ "url": "https://www.rtve.es/play/videos/la-hora-de-la-1/sanchez-confirma-begona-gomez-presentado-denuncia-contra-video-creado-pp-ia-suplantacion-imagen/17286609/",
+ "language": "es",
+ "duration_s": 44.86,
+ "sha256": "f7f30321fa08bbfb115b91cd485f56b690002595bbd17a08d9a7d0bab6298c3e",
+ "fetched_at": "2026-10-28T13:21:15+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T13:24:18+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.86, next 0.24",
+   "talk_s": 41.7
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 0s of speech",
+   "talk_s": 0
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 44.64,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Mi mujer, de hecho, hoy ha presentado una denuncia por suplantación de imagen, porque al final lo que está haciendo el PP es utilizar las mismas técnicas que los acosadores contra los menores. Y un partido que aspira a gobernar, hombre, lo que tiene que hacer es luchar contra este tipo de ideas, no dar estas ideas que utilizan los acosadores. Cuando decayó el Real Decreto Ley de Vivienda por el desahucio de Mari Carmen, tenía una cita muy importante que siempre hago los domingos con mi familia, con mis padres. Y bueno, lo vi muy claro después de comer con ellos, porque tanto ellos como mi mujer me dijeron hay que convocar elecciones, si tú no puedes sacar este tipo de medidas, el Parlamento tiene que renovarse.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     71,
+     4.6
+    ],
+    [
+     134,
+     9.0
+    ],
+    [
+     193,
+     13.8
+    ],
+    [
+     206,
+     14.7
+    ],
+    [
+     270,
+     17.1
+    ],
+    [
+     333,
+     21.1
+    ],
+    [
+     345,
+     23.2
+    ],
+    [
+     408,
+     27.8
+    ],
+    [
+     475,
+     31.1
+    ],
+    [
+     516,
+     33.1
+    ],
+    [
+     535,
+     33.7
+    ],
+    [
+     602,
+     36.9
+    ],
+    [
+     669,
+     40.5
+    ]
+   ]
+  }
+ ]
+}

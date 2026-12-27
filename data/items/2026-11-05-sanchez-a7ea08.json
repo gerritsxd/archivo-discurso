@@ -1,0 +1,167 @@
+{
+ "id": "2026-11-05-sanchez-a7ea08",
+ "date": "2026-11-05",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "RTVE Play - Telediario 2",
+ "title": "Sánchez niega vínculos con los detenidos por la UCO en el caso Koldo: \"Ninguna de esas personas tiene nada que ver conmigo\"",
+ "url": "https://www.rtve.es/play/videos/telediario-2/sanchez-niega-vinculos-detenidos-uco-caso-koldo-ninguna-personas-tiene-nada-ver-conmigo/17302301/",
+ "language": "es",
+ "duration_s": 57.37,
+ "sha256": "46f30f5ae96561205e04985d451bfc3ca677ff503dcff96828b44a806b156e45",
+ "fetched_at": "2026-11-10T08:32:59+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T15:08:13+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 6.7
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.40 < 0.65",
+   "talk_s": 34.2
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 13s of speech",
+   "talk_s": 12.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.11,
+   "end": 18.05,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Sánchez se desmarca de esta nueva página del caso Coldo. Ninguna de esas personas tiene nada que ver conmigo. No es nada nuevo, que es un caso que ya lleva siendo investigado por parte de la justicia unos cuantos años. Y reitera su total colaboración con la justicia. Aún así, en el PSOE no entienden un nuevo registro año y medio después.",
+   "marks": [
+    [
+     0,
+     0.1
+    ],
+    [
+     57,
+     3.3
+    ],
+    [
+     68,
+     3.7
+    ],
+    [
+     110,
+     5.2
+    ],
+    [
+     132,
+     6.2
+    ],
+    [
+     191,
+     10.1
+    ],
+    [
+     219,
+     12.1
+    ],
+    [
+     268,
+     14.6
+    ]
+   ]
+  },
+  {
+   "start": 18.89,
+   "end": 30.97,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Qué casualidad que siempre que el Partido Socialista saca cabeza o hace un gesto como la dimisión de Oscar Puente, Aparezca alguien que quiere hundir otra vez al Partido Socialista con esto Para",
+   "marks": [
+    [
+     0,
+     18.9
+    ],
+    [
+     72,
+     23.8
+    ],
+    [
+     143,
+     28.5
+    ]
+   ]
+  },
+  {
+   "start": 30.97,
+   "end": 38.63,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "el PP todo en Sánchez es corrupción, ya solo queda él, dicen Los populares aseguran que estamos ante la recta final del sanchismo Hoy",
+   "marks": [
+    [
+     0,
+     31.0
+    ],
+    [
+     61,
+     34.5
+    ]
+   ]
+  },
+  {
+   "start": 38.63,
+   "end": 46.35,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "ha caído el chofer de las primarias de Pedro Sánchez El único de aquella banda que quedaba sin causa judicial En",
+   "marks": [
+    [
+     0,
+     38.6
+    ],
+    [
+     62,
+     43.3
+    ]
+   ]
+  },
+  {
+   "start": 46.35,
+   "end": 56.77,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Vox ironizan con las últimas detenciones La mafia que gobierna está pringado hasta el chofer Y no se cree que Sánchez no tuviera relación con los investigados en la trama.",
+   "marks": [
+    [
+     0,
+     46.4
+    ],
+    [
+     77,
+     51.7
+    ],
+    [
+     138,
+     55.0
+    ]
+   ]
+  }
+ ]
+}

@@ -14,15 +14,15 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T20:59:18+00:00",
+  "processed_at": "2026-10-26T14:38:06+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_03": {
-   "person": null,
-   "name": "Hablante sin identificar 1",
-   "decision": "too_short",
-   "reason": "only 13s of speech",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "short (13s) but clear: sim 0.83, next 0.33",
    "talk_s": 12.7
   },
   "SPEAKER_01": {
@@ -34,49 +34,49 @@
   },
   "SPEAKER_02": {
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "decision": "unknown",
    "reason": "best sim 0.20 < 0.65",
    "talk_s": 95.5
   },
   "SPEAKER_08": {
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "decision": "too_short",
    "reason": "only 11s of speech",
    "talk_s": 11.2
   },
   "SPEAKER_07": {
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "decision": "unknown",
    "reason": "best sim 0.30 < 0.65",
    "talk_s": 38.9
   },
   "SPEAKER_00": {
    "person": null,
-   "name": "Hablante sin identificar 5",
+   "name": "Hablante sin identificar 4",
    "decision": "too_short",
    "reason": "only 20s of speech",
    "talk_s": 19.9
   },
   "SPEAKER_05": {
    "person": null,
-   "name": "Hablante sin identificar 6",
+   "name": "Hablante sin identificar 5",
    "decision": "too_short",
    "reason": "only 5s of speech",
    "talk_s": 4.7
   },
   "SPEAKER_04": {
    "person": null,
-   "name": "Hablante sin identificar 7",
+   "name": "Hablante sin identificar 6",
    "decision": "unknown",
-   "reason": "best sim 0.18 < 0.65",
+   "reason": "best sim 0.12 < 0.65",
    "talk_s": 22.1
   },
   "SPEAKER_06": {
    "person": null,
-   "name": "Hablante sin identificar 8",
+   "name": "Hablante sin identificar 7",
    "decision": "too_short",
    "reason": "only 6s of speech",
    "talk_s": 6.0
@@ -88,7 +88,7 @@
    "end": 33.06,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Tenim un temps limitat, per tant, anem ja a conversar amb Ada Colau, candidata de Front Ampli. Bon dia, moltes gràcies. Hola, molt bon dia. Senyora Colau, els queden 48 hores per arribar a un acord amb tots els partits d'esquerres. Se'n sortiran?",
    "marks": [
     [
@@ -235,8 +235,8 @@
    "start": 123.8,
    "end": 138.58,
    "label": "SPEAKER_03",
-   "person": null,
-   "name": "Hablante sin identificar 1",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
    "text": "Podemos se va a integrar en Frente Amplio? No. No? No. Nosotras tenemos un acuerdo con Esquerra Republicana de Cataluña y vamos a trabajar, a hacer equipo con Gabriel y eso está abierto a que se incorpore quien quiera.",
    "marks": [
     [
@@ -278,7 +278,7 @@
    "end": 142.68,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Es planteja integrar-se a vostès a Podem?",
    "marks": [
     [
@@ -414,7 +414,7 @@
    "end": 225.92,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Quines formacions es sumen al projecte, senyora Colau?",
    "marks": [
     [
@@ -454,7 +454,7 @@
    "end": 257.46,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Deia vostè, però, que Irene Montero en altres ocasions, més enllà del que va dir ahir, s'havia pronunciat diametralment diferent, però vostè també va dir que encapçalaria el Frente Amplio i s'aconseguia sumar a Podem a la coalició. I de moment, Irene Montero ha triat Rufián. Si no aconsegueix l'acord amb Podem, vostè plegarà?",
    "marks": [
     [
@@ -670,7 +670,7 @@
    "end": 384.72,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Però vostè posi's al cap d'un votant d'esquerres amb aquest galimaties que tenim, amb aquestes baralles públiques de les últimes hores, no creu que és un pèl de sensisador per aquest votant, just en un moment en què vostès estan apel·lant a mobilitzar aquest vot per contrarrestar l'arribada de la dreta i de l'ultradreta?",
    "marks": [
     [
@@ -778,7 +778,7 @@
    "end": 445.28,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Demanarien al PSOE, per exemple, un referèndum d'independència?",
    "marks": [
     [
@@ -826,7 +826,7 @@
    "end": 467.0,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Ningú ha situat que és republicà, n'entens?",
    "marks": [
     [
@@ -854,7 +854,7 @@
    "end": 470.08,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "No, no, no em consta.",
    "marks": [
     [
@@ -890,7 +890,7 @@
    "end": 491.96,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Senyora Colau, a les 9.39 obro la conversa als tertulians que avui ens acompanyen en Ramon Rovira, Ferran Casa, Xavier Melero, la Janet Sanz i en Tia Enriba per si li volen fer alguna pregunta.",
    "marks": [
     [
@@ -912,7 +912,7 @@
    "end": 512.8,
    "label": "SPEAKER_00",
    "person": null,
-   "name": "Hablante sin identificar 5",
+   "name": "Hablante sin identificar 4",
    "text": "Sí, senyora Colau, bon dia. Respecte del tema del que vostè ha dit, Si hi ha acord amb els temes fonamentals i amb la posició conjunta del front d'esquerres per entendre'ns que seria l'habitatge, lluitar contra l'especulació, els drets bàsics, em sembla que vostè ha esmentat aquests, per tant hauríem de convindre que el desacord és fonamentalment una qüestió de noms.",
    "marks": [
     [
@@ -1048,7 +1048,7 @@
    "end": 574.32,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Alguna altra pregunta ràpida, incorporo també la Natàlia Rodríguez, que la tenim a Tarragona. Ferran.",
    "marks": [
     [
@@ -1070,7 +1070,7 @@
    "end": 614.42,
    "label": "SPEAKER_07",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "Sí, aquí, bon dia senyora Colau, aquí el punt més important a nivell de confluència entre partits i el desafiament, i que vostè va assenyalar, era sumar Podem. Podem posava com a condició, demanava unes primàries obertes entre tots els candidats, Sobretot pensant en la llista de Madrid, perquè és Madrid, ja ho hem vist, no vol a Podem en lloc d'estacats. Podem pensa que té a Irene Montero, que és un valor i que té un índex de popularitat i de reconeixement que és alt. Per què no vol vostè, si és el cas, per què no es volen aquestes primàries obertes?",
    "marks": [
     [
@@ -1294,7 +1294,7 @@
    "end": 691.0,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Una última pregunta que la senyora Colau ens ha deixat. Va, tiam.",
    "marks": [
     [
@@ -1312,7 +1312,7 @@
    "end": 702.64,
    "label": "SPEAKER_08",
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "text": "Sí, no, molt ràpid. Han calculat la diferència d'escons que hi hauria entre si van tots junts, inclòs Esquerra Republicana, etcètera, o si van per separat?",
    "marks": [
     [
@@ -1424,7 +1424,7 @@
    "end": 797.7,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Ada Colau, candidata de Front Ampli, li agraeixo molt que hagi atès la nostra trucada n'anirem parlant perquè estem pendents d'aquestes 48 hores a veure com acaba tot plegat. Gràcies i bon dia. Gràcies, bon dia.",
    "marks": [
     [
@@ -1458,7 +1458,7 @@
    "end": 800.22,
    "label": "SPEAKER_05",
    "person": null,
-   "name": "Hablante sin identificar 6",
+   "name": "Hablante sin identificar 5",
    "text": "Fins demà!",
    "marks": [
     [

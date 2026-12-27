@@ -1,0 +1,828 @@
+{
+ "id": "2026-10-29-feijoo-e124e9",
+ "date": "2026-10-29",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "RTVE Play - Informativo 24h",
+ "title": "Feijóo exige responsabilidades: \"Lo que hizo Puente es echarle la culpa a un operador de Atocha\"",
+ "url": "https://www.rtve.es/play/videos/informativo-24h/feijoo-exige-responsabilidades-hizo-puente-echarle-culpa-operador-atocha/17288468/",
+ "language": "es",
+ "duration_s": 617.73,
+ "sha256": "ff9dd5d722615eee109cb0b8c230290e51c58d8c57dd36bdc7afdf32db7e1cbe",
+ "fetched_at": "2026-10-29T17:20:44+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-29T17:23:00+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.86, next 0.32",
+   "talk_s": 502.9
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.57 < 0.65",
+   "talk_s": 41.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 2.94,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Escuchamos al presidente del Partido Popular que se encuentra en Urda.",
+   "marks": [
+    [
+     0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "start": 3.06,
+   "end": 335.83,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Por el éxito de su ayuda. Yo quiero comenzar por el principio. Y el principio es mostrar nuestro respeto a los muertos, mostrar nuestras condolencias a sus familiares y desear que los heridos que todavía están en las UCI o en los bloques quirúrgicos o ya en hospitalización Gracias a todos por su atención, pues puedan salir adelante y que no siga incrementándose el número de fallecidos, al menos de los que están en este momento en los hospitales. Es evidente que en este momento necesitamos la cabeza fría, respeto, pero también memoria. Lo que ha pasado ha truncado la vida de muchas personas, pero también ha truncado la vida de los hijos, de los maridos o de las mujeres, de los padres. Ayer hemos visto a partir del accidente a la mejor España. Hemos visto un pueblo como coge sus coches y se va al campo donde atraviesa la línea del ferrocarril de AVE. Hemos visto al boticario, al farmacéutico de este pueblo con una actitud ejemplar. Y hemos visto como los servicios, los servicios de emergencia en primer lugar, los servicios sanitarios en segundo lugar Y las Fuerzas y Cuerpos de Seguridad del Estado actuaron con una enorme profesionalidad. Esa es la cara de la mejor España, porque la mejor España existe. Y yo me siento muy orgulloso de ser español en un momento como este. Quiero decirles también que después de lo urgente viene lo importante. Más de 100 muertos en dos accidentes de tren de alta velocidad en ocho meses y en el mismo corredor ferroviario conlleva un cuestionamiento de nuestro actual sistema ferroviario. Hemos de aceptarlo. Los españoles necesitan respuestas y los españoles se están preguntando qué es lo que pasa en la alta velocidad de nuestro país. Yo quiero decirles que vamos a respetar a los muertos, vamos a enterrarles, vamos a acompañar a sus familias, pero es evidente que tenemos que tomar decisiones. Las responsabilidades políticas no se pueden asumir una vez finalizada una investigación. En mi opinión, las responsabilidades políticas no son opcionales, son imprescindibles desde el punto de vista ético y moral. Y quiero también trasladar que siempre lo he tenido claro, pero si cabe en los últimos meses más que nunca, la política no consiste en descalificar, la política no consiste en hablar, la política consiste en hacer. Y para ejercer un cargo político, y mucho más si tiene un componente técnico, se necesitan tres cosas. El primero, experiencia. El segundo, gestión. Y lo tercero, rigor. Y por tanto, los nombramientos tienen que hacerse a personas que tengan trazabilidad y experiencia en los cargos que van a desempeñar, que tengan muy claro que la gestión de las cosas públicas se llega aprendido y el rigor en la gestión es una exigencia inexcusable. Y por tanto siempre pediré experiencia, experiencia y experiencia, gestión, gestión y gestión y rigor, rigor y rigor. Y dicho esto, llevamos desde el accidente de Adamuz, contactando con los responsables que fueron de seguridad en Redfe, con responsables de Adif, del Ministerio de Fomento, Llevamos desde ayer otra vez reunidos con ellos. Yo mañana me reuniré por la mañana para establecer una serie de conclusiones que me gustaría trasladarles. Pero lo que está claro es que la gestión y el rigor no se improvisan. O sabes o no sabes. O te rodeas de gente que sabe o ocurren cosas como esta. Y en este momento quiero decirles a España que es verdad que habrá mucha gente pesimista sobre la gestión rigurosa, sobre la experiencia contrastada y sobre el rigor como tarjeta de presentación. Pero yo les digo que existe, que la experiencia, el rigor y la gestión volverán. Volverán sin duda porque es imprescindible para nuestro país. Vamos a respetar a los muertos, lamentablemente aún queda algún cadáver por identificar y por tanto van a ser días duros, pero vamos a tener memoria y vamos a devolverle la confianza al sistema ferroviario español porque la tuvo durante mucho tiempo y no tiene sentido que en los últimos años la haya perdido. Y la haya perdido además con resultado de muerte en tan solo 8 meses, más de 100 personas, en el mismo corredor ferroviario, vuelvo a insistir, en el mismo corredor ferroviario.",
+   "marks": [
+    [
+     0,
+     3.1
+    ],
+    [
+     26,
+     4.6
+    ],
+    [
+     63,
+     7.4
+    ],
+    [
+     137,
+     14.5
+    ],
+    [
+     210,
+     21.3
+    ],
+    [
+     274,
+     25.3
+    ],
+    [
+     340,
+     29.5
+    ],
+    [
+     409,
+     35.2
+    ],
+    [
+     450,
+     38.3
+    ],
+    [
+     474,
+     40.9
+    ],
+    [
+     541,
+     52.3
+    ],
+    [
+     551,
+     53.9
+    ],
+    [
+     623,
+     58.7
+    ],
+    [
+     678,
+     67.1
+    ],
+    [
+     693,
+     73.5
+    ],
+    [
+     738,
+     76.5
+    ],
+    [
+     752,
+     77.8
+    ],
+    [
+     800,
+     81.9
+    ],
+    [
+     861,
+     86.4
+    ],
+    [
+     867,
+     87.0
+    ],
+    [
+     944,
+     92.6
+    ],
+    [
+     1016,
+     96.2
+    ],
+    [
+     1089,
+     100.3
+    ],
+    [
+     1154,
+     103.4
+    ],
+    [
+     1164,
+     104.0
+    ],
+    [
+     1220,
+     108.3
+    ],
+    [
+     1225,
+     109.0
+    ],
+    [
+     1289,
+     113.4
+    ],
+    [
+     1360,
+     120.1
+    ],
+    [
+     1364,
+     123.9
+    ],
+    [
+     1426,
+     129.3
+    ],
+    [
+     1503,
+     137.4
+    ],
+    [
+     1539,
+     140.1
+    ],
+    [
+     1559,
+     141.3
+    ],
+    [
+     1596,
+     144.4
+    ],
+    [
+     1656,
+     148.7
+    ],
+    [
+     1688,
+     150.9
+    ],
+    [
+     1728,
+     157.1
+    ],
+    [
+     1798,
+     163.0
+    ],
+    [
+     1849,
+     167.9
+    ],
+    [
+     1884,
+     169.5
+    ],
+    [
+     1939,
+     172.6
+    ],
+    [
+     1958,
+     174.0
+    ],
+    [
+     2049,
+     178.9
+    ],
+    [
+     2064,
+     181.2
+    ],
+    [
+     2116,
+     184.3
+    ],
+    [
+     2175,
+     189.2
+    ],
+    [
+     2251,
+     197.1
+    ],
+    [
+     2279,
+     199.6
+    ],
+    [
+     2321,
+     203.7
+    ],
+    [
+     2382,
+     206.3
+    ],
+    [
+     2394,
+     207.2
+    ],
+    [
+     2407,
+     207.8
+    ],
+    [
+     2428,
+     209.2
+    ],
+    [
+     2449,
+     212.1
+    ],
+    [
+     2466,
+     213.9
+    ],
+    [
+     2551,
+     219.7
+    ],
+    [
+     2612,
+     222.9
+    ],
+    [
+     2675,
+     228.0
+    ],
+    [
+     2716,
+     231.0
+    ],
+    [
+     2756,
+     234.2
+    ],
+    [
+     2834,
+     241.6
+    ],
+    [
+     2907,
+     248.3
+    ],
+    [
+     2984,
+     253.1
+    ],
+    [
+     3056,
+     257.4
+    ],
+    [
+     3059,
+     257.6
+    ],
+    [
+     3133,
+     262.2
+    ],
+    [
+     3163,
+     263.9
+    ],
+    [
+     3196,
+     266.6
+    ],
+    [
+     3233,
+     271.1
+    ],
+    [
+     3253,
+     272.6
+    ],
+    [
+     3310,
+     277.4
+    ],
+    [
+     3371,
+     281.8
+    ],
+    [
+     3459,
+     288.8
+    ],
+    [
+     3506,
+     292.6
+    ],
+    [
+     3523,
+     293.5
+    ],
+    [
+     3587,
+     298.4
+    ],
+    [
+     3596,
+     299.1
+    ],
+    [
+     3649,
+     301.6
+    ],
+    [
+     3668,
+     304.5
+    ],
+    [
+     3749,
+     310.9
+    ],
+    [
+     3806,
+     317.9
+    ],
+    [
+     3886,
+     321.1
+    ],
+    [
+     3945,
+     324.3
+    ],
+    [
+     3959,
+     325.0
+    ],
+    [
+     4011,
+     328.4
+    ],
+    [
+     4071,
+     332.8
+    ]
+   ]
+  },
+  {
+   "start": 336.59,
+   "end": 358.57,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Quién le satisface las explicaciones que dio ayer el Gobierno, hablando de ese fallo humano, también con esos audios que nos han citado y que nos han conocido? Y si cuando usted habla de que llegará el momento de las responsabilidades, si dentro de esas responsabilidades estaría la dimensión, si usted cree que es digno de su cargo el Ministro de Transportes.",
+   "marks": [
+    [
+     0,
+     336.6
+    ],
+    [
+     76,
+     342.7
+    ],
+    [
+     139,
+     347.2
+    ],
+    [
+     161,
+     348.4
+    ],
+    [
+     200,
+     350.3
+    ],
+    [
+     284,
+     355.1
+    ],
+    [
+     346,
+     358.1
+    ]
+   ]
+  },
+  {
+   "start": 358.57,
+   "end": 456.73,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Ayer el gobierno lo que vino es echarle la culpa a alguien. Lo que hizo el ministro de Fomento o el ministro de Transportes es echarle la culpa a un operador de Atocha. Eso es todo. Creo que lo que ha pasado ayer no podemos concluir simplemente con esa frivolidad, en mi opinión, impropia de un ministro y de un gobierno ante la catástrofe en ocho meses segunda del corredor ferroviario que une Madrid con Andalucía. Yo he dicho que las responsabilidades políticas no se pueden esperar a una investigación, ya sea administrativa o judicial. Las responsabilidades políticas no son opcionables, son exigibles, ética y moralmente. Ahora bien, eso le corresponde al gobierno actual y los antecedentes del gobierno actual acreditan que todavía no sabemos qué ha pasado en Adamuz, todavía no sabemos lo que ha pasado con el apagón como para esperar mucho del gobierno. Pero, le vuelvo a insistir, en mi opinión, la responsabilidad política en este momento, conociendo el talante del gobierno, es perfectamente previsible. Lo que sí le digo es que, si da igual, si la gente ya ha exigido responsabilidades políticas, se le dé o no se le dé a la gente, la gente ya las da por descontadas.",
+   "marks": [
+    [
+     0,
+     358.6
+    ],
+    [
+     60,
+     365.4
+    ],
+    [
+     124,
+     370.9
+    ],
+    [
+     169,
+     373.6
+    ],
+    [
+     182,
+     375.6
+    ],
+    [
+     249,
+     383.9
+    ],
+    [
+     312,
+     390.0
+    ],
+    [
+     391,
+     396.6
+    ],
+    [
+     417,
+     398.7
+    ],
+    [
+     468,
+     401.4
+    ],
+    [
+     541,
+     406.4
+    ],
+    [
+     545,
+     406.7
+    ],
+    [
+     628,
+     413.8
+    ],
+    [
+     640,
+     414.8
+    ],
+    [
+     717,
+     421.9
+    ],
+    [
+     786,
+     427.2
+    ],
+    [
+     849,
+     431.4
+    ],
+    [
+     863,
+     432.6
+    ],
+    [
+     925,
+     436.9
+    ],
+    [
+     1016,
+     444.2
+    ],
+    [
+     1061,
+     447.9
+    ],
+    [
+     1127,
+     453.7
+    ]
+   ]
+  },
+  {
+   "start": 456.75,
+   "end": 458.27,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero deben ser entonces en forma de dimisión.",
+   "marks": [
+    [
+     0,
+     456.8
+    ]
+   ]
+  },
+  {
+   "start": 458.71,
+   "end": 498.13,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Yo no voy a entrar en esto, yo sé lo que haría. Yo sé lo que haría si fuese presidente de gobierno. Primero, en el nombramiento. Segundo, durante la ejecución y el mandato de ese ministro. Y tercero, con los accidentes y los incidentes de aves reiterados que hemos vivido en nuestro país. Pero insisto, yo no tengo nada que ver con el presidente del gobierno, ni comparto su forma de nombramientos, ni comparto sus principios de no exigir trazabilidad, experiencia, gestión y rigor. A pesar de los dos",
+   "marks": [
+    [
+     0,
+     458.7
+    ],
+    [
+     48,
+     462.6
+    ],
+    [
+     100,
+     466.3
+    ],
+    [
+     112,
+     467.6
+    ],
+    [
+     129,
+     469.6
+    ],
+    [
+     189,
+     476.4
+    ],
+    [
+     259,
+     481.2
+    ],
+    [
+     289,
+     482.3
+    ],
+    [
+     324,
+     484.9
+    ],
+    [
+     399,
+     489.0
+    ],
+    [
+     483,
+     497.2
+    ]
+   ]
+  },
+  {
+   "start": 498.13,
+   "end": 499.01,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "accidentes que el",
+   "marks": [
+    [
+     0,
+     498.1
+    ]
+   ]
+  },
+  {
+   "start": 499.01,
+   "end": 562.59,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "sistema ferroviario español en estos momentos es seguro, a pesar de estos dos accidentes... Yo no vengo aquí a decir más cosas de las que he dicho, créame, yo lo que le puedo asegurar es que así no podemos seguir, así no se puede seguir. Con esta forma de gestionar no se puede continuar y no será porque no esté avichado, no será porque no haya habido incidentes, no será porque no ha habido dificultades, trenes rodantes, máquinas que se han incendiado no hace mucho tiempo, no será por falta de dinero. Porque este gobierno es el gobierno que más dinero ha tenido con mucha diferencia a la democracia. Además, fondos de generation adicionales, pero le reitero, vamos a enterrar a los muertos, vamos a rendir homenaje a las víctimas y pues el gobierno que haga lo que considera oportuno. La gente en España ya ha tomado una decisión en relación con la gestión ferroviaria del gobierno de España.",
+   "marks": [
+    [
+     0,
+     499.0
+    ],
+    [
+     74,
+     503.4
+    ],
+    [
+     92,
+     504.3
+    ],
+    [
+     134,
+     507.0
+    ],
+    [
+     191,
+     509.8
+    ],
+    [
+     238,
+     513.3
+    ],
+    [
+     253,
+     515.3
+    ],
+    [
+     313,
+     519.7
+    ],
+    [
+     383,
+     523.5
+    ],
+    [
+     463,
+     529.8
+    ],
+    [
+     506,
+     534.3
+    ],
+    [
+     530,
+     535.5
+    ],
+    [
+     593,
+     539.1
+    ],
+    [
+     605,
+     539.8
+    ],
+    [
+     681,
+     545.9
+    ],
+    [
+     742,
+     552.5
+    ],
+    [
+     790,
+     555.3
+    ],
+    [
+     809,
+     556.6
+    ],
+    [
+     878,
+     561.9
+    ]
+   ]
+  },
+  {
+   "start": 562.59,
+   "end": 568.55,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Ha hablado con Sánchez, ha podido hablar con Sánchez, gracias, gracias, gracias por favor.",
+   "marks": [
+    [
+     0,
+     562.6
+    ],
+    [
+     80,
+     568.1
+    ]
+   ]
+  },
+  {
+   "start": 570.39,
+   "end": 587.95,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Insisto, de verdad que venga el presidente a decir que no puede asumir, pero oiga, ¿usted cree que eso es suficiente? ¿Usted cree que eso es una contestación para tranquilizar a los españoles? ¿Usted es consecuente con ese diagnóstico? ¿Ha sido consecuente durante estos años?",
+   "marks": [
+    [
+     0,
+     570.4
+    ],
+    [
+     64,
+     573.7
+    ],
+    [
+     118,
+     578.5
+    ],
+    [
+     134,
+     579.3
+    ],
+    [
+     193,
+     583.4
+    ],
+    [
+     215,
+     584.6
+    ],
+    [
+     236,
+     586.0
+    ]
+   ]
+  },
+  {
+   "start": 593.93,
+   "end": 596.13,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Gracias, gracias, gracias, nadie",
+   "marks": [
+    [
+     0,
+     593.9
+    ]
+   ]
+  },
+  {
+   "start": 596.13,
+   "end": 613.79,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "me ha llamado del gobierno, he sido atendido muy cordialmente por el presidente Page, y yo se lo agradezco mucho, y en la reunión también estaba el delegado del gobierno y la directora de protección civil, pero el que me ha informado ha sido el presidente Emiliano García Paz Vale,",
+   "marks": [
+    [
+     0,
+     596.1
+    ],
+    [
+     69,
+     600.8
+    ],
+    [
+     130,
+     604.1
+    ],
+    [
+     206,
+     607.8
+    ],
+    [
+     272,
+     613.4
+    ]
+   ]
+  },
+  {
+   "start": 613.87,
+   "end": 617.49,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "gracias, gracias, ya estamos atendidos",
+   "marks": [
+    [
+     0,
+     613.9
+    ]
+   ]
+  }
+ ]
+}

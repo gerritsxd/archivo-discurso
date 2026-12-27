@@ -1,0 +1,352 @@
+{
+ "id": "2026-11-08-colau-81f898",
+ "date": "2026-11-08",
+ "expected_person": "Ada Colau",
+ "kind": "other",
+ "outlet": "RTVE Play - Telediario fin de semana",
+ "title": "Colau reivindica a Frente Amplio como el voto útil",
+ "url": "https://www.rtve.es/play/videos/telediario-fin-de-semana/colau-reivindica-frente-amplio-como-voto-util/17305384/",
+ "language": "es",
+ "duration_s": 90.43,
+ "sha256": "67a1d086ef11cfe63bdc417ca067dad1653c8018149bd77579fdf9f361fefd18",
+ "fetched_at": "2026-11-10T08:46:10+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:24:22+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 16s of speech",
+   "talk_s": 15.7
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 8s of speech",
+   "talk_s": 8.5
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.3
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.41 < 0.65",
+   "talk_s": 36.4
+  },
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "too_short",
+   "reason": "only 12s of speech",
+   "talk_s": 11.9
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 7.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 4.26,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Vox invita a la desconfianza y a la movilización de cara al 29N Sánchez",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     60,
+     3.0
+    ]
+   ]
+  },
+  {
+   "start": 4.26,
+   "end": 11.52,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "va a intentar cualquier cosa, cualquier trampa, cualquier violencia con tal de alterar el resultado de las elecciones",
+   "marks": [
+    [
+     0,
+     4.3
+    ],
+    [
+     79,
+     10.0
+    ]
+   ]
+  },
+  {
+   "start": 11.52,
+   "end": 14.66,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Vinculan la corrupción con los accidentes ferroviarios Cuando",
+   "marks": [
+    [
+     0,
+     11.5
+    ]
+   ]
+  },
+  {
+   "start": 14.66,
+   "end": 19.92,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "el Partido Socialista gestiona los recursos públicos trae muerte A Abascal",
+   "marks": [
+    [
+     0,
+     14.7
+    ]
+   ]
+  },
+  {
+   "start": 19.92,
+   "end": 22.52,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "y a Feijóo desde el Frente Amplio les mandan este mensaje",
+   "marks": [
+    [
+     0,
+     19.9
+    ]
+   ]
+  },
+  {
+   "start": 22.52,
+   "end": 28.84,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Quedaros con el chándal porque os vais a quedar en el banquillo Usted no será presidente del gobierno de España porque no lo merece El",
+   "marks": [
+    [
+     0,
+     22.5
+    ],
+    [
+     64,
+     25.3
+    ],
+    [
+     132,
+     28.6
+    ]
+   ]
+  },
+  {
+   "start": 28.84,
+   "end": 32.82,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "voto útil, aseguran, es el suyo, porque dicen son la izquierda que se moja y se arremanga.",
+   "marks": [
+    [
+     0,
+     28.8
+    ],
+    [
+     67,
+     31.8
+    ]
+   ]
+  },
+  {
+   "start": 33.02,
+   "end": 44.82,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "La capacidad que tenemos de gobierno no va a ser dárselo a partidos soberanistas o regionalistas o de cualquiera otra naturaleza que nunca van a formar parte de los gobiernos.",
+   "marks": [
+    [
+     0,
+     33.0
+    ],
+    [
+     59,
+     36.3
+    ],
+    [
+     143,
+     41.9
+    ]
+   ]
+  },
+  {
+   "start": 44.9,
+   "end": 49.48,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Esa otra izquierda, Podemos, afirma que la alternativa a la involución no puede ser quedarse como estamos.",
+   "marks": [
+    [
+     0,
+     44.9
+    ],
+    [
+     74,
+     48.1
+    ]
+   ]
+  },
+  {
+   "start": 49.48,
+   "end": 59.28,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Con esa propuesta que nos hacen el Partido Socialista y el Frente Amplio de que todo siga como está, en una situación en la que el coste de la vida, el coste de la vivienda, hace invivible la vida para la mayoría social.",
+   "marks": [
+    [
+     0,
+     49.5
+    ],
+    [
+     66,
+     52.4
+    ],
+    [
+     124,
+     55.2
+    ],
+    [
+     179,
+     57.4
+    ]
+   ]
+  },
+  {
+   "start": 59.54,
+   "end": 64.74,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Desde los territorios el PNV avisa con Vox ni heredar, pero tampoco entregarán apoyos por adelantado.",
+   "marks": [
+    [
+     0,
+     59.5
+    ],
+    [
+     68,
+     62.9
+    ]
+   ]
+  },
+  {
+   "start": 64.86,
+   "end": 67.44,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Ni alfombras rojas, ni azules.",
+   "marks": [
+    [
+     0,
+     64.9
+    ]
+   ]
+  },
+  {
+   "start": 67.68,
+   "end": 78.28,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Rufián no quiere gobernar España. Pero yo voy que es gobernar España. ¿Así de que no soy de cap bandul? Al final la vida es prender a partido. Pero a Esquerra dice Junts es lo mismo que votar PSOE.",
+   "marks": [
+    [
+     0,
+     67.7
+    ],
+    [
+     34,
+     69.4
+    ],
+    [
+     70,
+     71.1
+    ],
+    [
+     104,
+     73.7
+    ],
+    [
+     121,
+     74.7
+    ],
+    [
+     143,
+     75.7
+    ],
+    [
+     182,
+     77.4
+    ]
+   ]
+  },
+  {
+   "start": 78.28,
+   "end": 85.4,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Lo que nos conviene es tener suficiente fuerza para seguir influyendo en todo lo que se decide en Madrid.",
+   "marks": [
+    [
+     0,
+     78.3
+    ],
+    [
+     73,
+     83.5
+    ]
+   ]
+  },
+  {
+   "start": 85.64,
+   "end": 87.98,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Su lengua y su dinero afirman no son negociables.",
+   "marks": [
+    [
+     0,
+     85.6
+    ]
+   ]
+  }
+ ]
+}

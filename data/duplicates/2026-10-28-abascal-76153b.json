@@ -1,0 +1,376 @@
+{
+ "id": "2026-10-28-abascal-76153b",
+ "date": "2026-10-28",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "Diario ABC YouTube",
+ "title": "🔴DIRECTO | Intervención de Santiago Abascal",
+ "url": "https://www.youtube.com/watch?v=Do1SNwfISCs",
+ "language": "es",
+ "duration_s": 615.0,
+ "sha256": "cd651f7f0f71bc1c1e9b6f9e2f553bf1a6b6711e2b31310c51880006dd85bb23",
+ "fetched_at": "2026-10-28T13:20:22+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T13:34:39+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.84, next 0.39",
+   "talk_s": 227.0
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 13s of speech",
+   "talk_s": 13.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 328.07,
+   "label": "SPEAKER_00",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Muy fuerte a los heridos y a todas esas personas que aún no saben cuál es la situación de sus familiares. Un abrazo también a todos los españoles que estos días tienen que tomar el tren. Bueno, quería en primer lugar enviar ese pésame, pero también manifestar mi absoluta rabia ante un gobierno que es una organización criminal, ante un gobierno que lo ha destruido absolutamente todo, Ante un gobierno que ha destruido las infraestructuras en España para gastarse el dinero de los impuestos de los españoles en señoritas de compañía, en fanatismos ideológicos, en una invasión mantenida con los impuestos de la gente y para llevarse mordidas y joyas. Gracias. Padecemos hoy otra tragedia de la que ya conoceremos sus causas, pero lo que ya puedo decirles es que no vamos a creer ninguna de las explicaciones de este Gobierno, que aún no ha dado explicaciones ni de Adamud, ni de La Pagón, ni de muchas de las otras tragedias que está padeciendo nuestro pueblo. Pero tenemos claro quién es el responsable, por sus corrupciones y por su fanatismo ideológico. Y hoy volvemos a decir que la corrupción mata y que el fanatismo ideológico mata. Repito mi denuncia de que este gobierno es una organización criminal que ha estado saqueando a los españoles, traicionándoles y poniendo en riesgo tanto a España, en Ceuta, como a los españoles permanentemente. Y por eso pienso que Sánchez ni siquiera debería haberse presentado a estas elecciones y que no debería esperar al 1 de diciembre para ponerse a disposición judicial. Sé que hoy muchos querrán introducir un nuevo elemento de debate pidiendo la suspensión de la campaña electoral como consecuencia del accidente ferroviario. Y querrán usar el dolor y el luto, como ya hicieron en Adamuz, para intentar acallar las denuncias y las protestas ante una degradación de las infraestructuras que ya no podemos soportar más. Yo quiero decir que lo que algunos deberían suspender no es la campaña electoral, sino sus bailes y sus chistes sobre la Renfe, como hizo recientemente en televisión el ministro Óscar Puente. Presidente, nosotros lo que vamos a hacer es continuar nuestro trabajo, porque no estamos de fiesta, estamos trabajando y estamos denunciando la degradación de las infraestructuras en España. Lo estamos haciendo todos los días, no solo hoy. Estamos denunciando la degradación de las instituciones y la degradación de los servicios públicos, también de la atención sanitaria. Otros siguen con sus bailes, siguen con sus chistes macabros y de mal gusto, y mientras tanto los españoles pagan el pato. Les pido disculpas por la megafonía y porque todas las personas que han venido a escuchar esta rueda de prensa no hayan podido escuchar lo que queríamos decir y me pongo a disposición de los medios de comunicación para contestar a cualquier pregunta. Bueno, como decía, estamos ya muy acostumbrados a que algunos después de una tragedia quieran suspender las campañas electorales y quieran convertir a los políticos en plañideras en los funerales. Los políticos tenemos una responsabilidad, una responsabilidad para denunciar la situación que están padeciendo los españoles en muchas cuestiones, especialmente lo que ha ocurrido hoy y también la responsabilidad de dar soluciones y de dar alternativas. Nosotros no vamos a dejar de hacerlo, no vamos a permitir que utilicen el luto que compartimos, que utilicen los sentimientos de rabia, de dolor y de indignación que comparten todos los españoles para callar ni por un segundo las denuncias de lo que está pasando en España. Llevamos mucho tiempo denunciando la degradación de las infraestructuras y el homenaje que nosotros vamos a hacer a los españoles que han muerto en el día de hoy y a los heridos es continuar con esa denuncia, continuar con nuestro trabajo. No estamos de fiesta, estamos trabajando, no estamos con bailecitos ni estamos con los chistes macabros de Óscar Puente en televisión sobre la Renfe. No sé ni de qué me está hablando y además me importa muy poco en el día de hoy. No conozco nada de lo que me habla y los jueces resolverán lo que crean que tienen que resolver. Venga, muchísimas gracias a todos. Que tengan un buen día.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     57,
+     3.5
+    ],
+    [
+     106,
+     6.1
+    ],
+    [
+     124,
+     7.3
+    ],
+    [
+     187,
+     17.8
+    ],
+    [
+     263,
+     28.6
+    ],
+    [
+     337,
+     35.0
+    ],
+    [
+     410,
+     39.1
+    ],
+    [
+     492,
+     44.0
+    ],
+    [
+     569,
+     49.7
+    ],
+    [
+     643,
+     54.8
+    ],
+    [
+     652,
+     55.3
+    ],
+    [
+     661,
+     56.7
+    ],
+    [
+     714,
+     60.4
+    ],
+    [
+     772,
+     64.7
+    ],
+    [
+     838,
+     69.0
+    ],
+    [
+     896,
+     73.0
+    ],
+    [
+     962,
+     76.5
+    ],
+    [
+     975,
+     77.8
+    ],
+    [
+     1046,
+     82.2
+    ],
+    [
+     1058,
+     82.9
+    ],
+    [
+     1110,
+     86.3
+    ],
+    [
+     1140,
+     89.3
+    ],
+    [
+     1183,
+     91.8
+    ],
+    [
+     1268,
+     97.0
+    ],
+    [
+     1334,
+     101.3
+    ],
+    [
+     1351,
+     102.8
+    ],
+    [
+     1419,
+     106.1
+    ],
+    [
+     1481,
+     110.3
+    ],
+    [
+     1518,
+     112.5
+    ],
+    [
+     1558,
+     115.6
+    ],
+    [
+     1635,
+     121.8
+    ],
+    [
+     1675,
+     123.9
+    ],
+    [
+     1710,
+     127.2
+    ],
+    [
+     1780,
+     131.5
+    ],
+    [
+     1862,
+     136.0
+    ],
+    [
+     1867,
+     136.9
+    ],
+    [
+     1927,
+     140.4
+    ],
+    [
+     1995,
+     146.7
+    ],
+    [
+     2059,
+     150.7
+    ],
+    [
+     2083,
+     152.1
+    ],
+    [
+     2152,
+     155.1
+    ],
+    [
+     2243,
+     160.3
+    ],
+    [
+     2251,
+     160.9
+    ],
+    [
+     2300,
+     162.9
+    ],
+    [
+     2320,
+     163.9
+    ],
+    [
+     2400,
+     167.7
+    ],
+    [
+     2434,
+     169.8
+    ],
+    [
+     2474,
+     172.6
+    ],
+    [
+     2542,
+     176.9
+    ],
+    [
+     2557,
+     178.3
+    ],
+    [
+     2608,
+     181.4
+    ],
+    [
+     2671,
+     184.9
+    ],
+    [
+     2741,
+     188.2
+    ],
+    [
+     2808,
+     216.2
+    ],
+    [
+     2820,
+     217.3
+    ],
+    [
+     2894,
+     224.0
+    ],
+    [
+     2976,
+     228.5
+    ],
+    [
+     3005,
+     230.2
+    ],
+    [
+     3073,
+     233.6
+    ],
+    [
+     3167,
+     238.7
+    ],
+    [
+     3237,
+     242.4
+    ],
+    [
+     3260,
+     243.7
+    ],
+    [
+     3301,
+     246.0
+    ],
+    [
+     3373,
+     250.4
+    ],
+    [
+     3446,
+     253.9
+    ],
+    [
+     3510,
+     257.6
+    ],
+    [
+     3534,
+     258.3
+    ],
+    [
+     3590,
+     261.2
+    ],
+    [
+     3664,
+     264.9
+    ],
+    [
+     3712,
+     267.3
+    ],
+    [
+     3774,
+     270.6
+    ],
+    [
+     3788,
+     271.5
+    ],
+    [
+     3869,
+     275.6
+    ],
+    [
+     3924,
+     284.0
+    ],
+    [
+     3933,
+     304.1
+    ],
+    [
+     3989,
+     306.2
+    ],
+    [
+     4004,
+     315.3
+    ],
+    [
+     4039,
+     316.9
+    ],
+    [
+     4101,
+     325.9
+    ],
+    [
+     4108,
+     326.2
+    ],
+    [
+     4136,
+     327.4
+    ]
+   ]
+  }
+ ]
+}

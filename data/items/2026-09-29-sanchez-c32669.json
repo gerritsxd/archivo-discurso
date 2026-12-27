@@ -1,0 +1,411 @@
+{
+ "id": "2026-09-29-sanchez-c32669",
+ "date": "2026-09-29",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "La Moncloa YouTube",
+ "title": "Pedro Sánchez recibe el 'Premio de la Democracia de la Ciudad de Atenas'",
+ "url": "https://www.youtube.com/watch?v=AeXyK5edLZA",
+ "language": "es",
+ "duration_s": 710.02,
+ "sha256": "74bb42d0755fe1725093815fbae896fadade21b1b981783e03978401632dda52",
+ "fetched_at": "2026-10-26T16:06:15+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T17:42:54+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 4s of speech",
+   "talk_s": 4.5
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.33 < 0.65",
+   "talk_s": 292.3
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 2s of speech",
+   "talk_s": 1.7
+  }
+ },
+ "turns": [
+  {
+   "start": 256.72,
+   "end": 605.82,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Buenas tardes, señor presidente, señor alcalde, funcionarios y demás asistentes. Bienvenidos a la ceremonia de presentación del Premio a la Democracia de la Ciudad de Atenas al presidente del Gobierno de España, el señor Pedro Sánchez. A continuación, tengo el honor de dar la palabra al alcalde de la Ciudad de Atenas, el señor Darío Docas. Adelante, por favor, tiene usted la palabra. Señor primer ministro, querido Pedro, gracias por recibirnos aquí en la Moncloa. Es un verdadero honor ofrecerles este premio a la democracia de la ciudad de Atenas. Este se llama el premio a la fundación de la democracia creado por un graduado de nuestra escuela de bellas artes. Sánchez es una estructura hecha en el mismo mármol con el que se construyeron los edificios históricos de Atenas para premiar los valores de la democracia. Querido Pedro, Atenas honra tu carácter político. Has representado la paz y la dignidad humana. Has defendido la legislación nacional bajo presión. La legislación internacional no puede ser algo a la carta, debe aplicarse a todos. De cara a Irán has elegido la democracia en lugar de la acción militar. Has reconocido, o España ha reconocido el Estado de Palestina, has apoyado al pueblo de Gaza y hoy, ante otra forma de poder, el poder tecnológico, España no ha dudado en enfrentarse a los grandes poderes y en garantizar que el futuro de la inteligencia artificial no puede dejarse en manos de unos poderes. La democracia también debe ser fuerte donde viven los ciudadanos, en nuestras ciudades, en nuestras regiones. Por eso nosotros, los alcaldes progresistas, tomamos esta medida y damos un paso adelante en favor de los demócratas de Europa de la Unión Europea, con actos de este tipo en toda Europa para firmar la declaración de Atenas hace apenas unas semanas. Estamos haciendo un llamado para que haya un nuevo presupuesto democrático que permita reducir las desigualdades y construir la resiliencia. Para ello estamos reuniendo firmas de diferentes ciudades por parte de funcionarios electos en toda Europa Y nos encantaría si pudieras apoyar esta iniciativa, porque estoy convencido de que con esto daríamos a los ciudadanos un motivo para pensar que el cambio es posible. Muchas gracias. Muchas gracias, señor alcalde. Señor presidente, tiene usted la palabra. Muchas gracias, alcalde de Atenas, querido Harris, y gracias por estar aquí hoy y por entregarme este... Gracias, presidente. Premio a la democracia de la ciudad de Atenas. Acepto esta distinción con profunda gratitud, plenamente consciente de lo que representa. Proviene de Atenas, la ciudad que simboliza uno de los legados más valiosos de nuestra civilización, la convicción de que los ciudadanos deben ser libres para participar en la configuración de su futuro colectivo. La democracia es uno de los mayores logros de la humanidad. No es simplemente un sistema político. Es un compromiso compartido con la libertad, la igualdad, el pluralismo, la justicia social y la dignidad de cada individuo. Es nuestra convicción y esta convicción de que nuestras diferencias deben resolverse mediante el diálogo y no la confrontación o la imposición, por lo que debemos defender y fortalecer la democracia cada día. Vivimos en una época de profundas incertidumbres, desinformación, polarización y aquellos que cuestionan los principios democráticos están poniendo a prueba la confianza de los ciudadanos en nuestras instituciones. Ante estos desafíos tenemos una clara responsabilidad, proteger la democracia, renovar sus mecanismos de participación y ofrecer soluciones a las preocupaciones de la población. España y Grecia conocen bien el valor de la libertad y la democracia porque ambas naciones han tenido que recuperarlas y reconstruirlas. Esta experiencia compartida nos recuerda que ningún progreso es irreversible y que los derechos y libertades requieren un compromiso constante. Así que muchas gracias alcalde Dukas y gracias a la ciudad de Atenas por este inmenso honor. Gracias. Gracias. Gracias, señor presidente. Con esto concluye la ceremonia. Muchas gracias.",
+   "marks": [
+    [
+     0,
+     256.7
+    ],
+    [
+     81,
+     265.4
+    ],
+    [
+     95,
+     266.2
+    ],
+    [
+     164,
+     272.6
+    ],
+    [
+     236,
+     276.6
+    ],
+    [
+     299,
+     280.7
+    ],
+    [
+     342,
+     283.9
+    ],
+    [
+     369,
+     285.3
+    ],
+    [
+     387,
+     292.3
+    ],
+    [
+     453,
+     297.4
+    ],
+    [
+     468,
+     298.9
+    ],
+    [
+     518,
+     303.3
+    ],
+    [
+     553,
+     305.7
+    ],
+    [
+     579,
+     308.2
+    ],
+    [
+     651,
+     314.6
+    ],
+    [
+     668,
+     317.1
+    ],
+    [
+     719,
+     323.0
+    ],
+    [
+     794,
+     332.7
+    ],
+    [
+     824,
+     334.2
+    ],
+    [
+     874,
+     338.6
+    ],
+    [
+     920,
+     342.1
+    ],
+    [
+     949,
+     344.4
+    ],
+    [
+     972,
+     346.4
+    ],
+    [
+     1024,
+     349.9
+    ],
+    [
+     1055,
+     351.7
+    ],
+    [
+     1085,
+     354.5
+    ],
+    [
+     1127,
+     357.3
+    ],
+    [
+     1155,
+     359.6
+    ],
+    [
+     1222,
+     363.8
+    ],
+    [
+     1288,
+     369.5
+    ],
+    [
+     1355,
+     376.6
+    ],
+    [
+     1426,
+     381.3
+    ],
+    [
+     1435,
+     392.1
+    ],
+    [
+     1504,
+     397.2
+    ],
+    [
+     1545,
+     399.5
+    ],
+    [
+     1598,
+     403.7
+    ],
+    [
+     1662,
+     408.7
+    ],
+    [
+     1719,
+     411.9
+    ],
+    [
+     1794,
+     417.4
+    ],
+    [
+     1873,
+     424.8
+    ],
+    [
+     1935,
+     430.1
+    ],
+    [
+     1963,
+     431.8
+    ],
+    [
+     2042,
+     437.5
+    ],
+    [
+     2122,
+     443.9
+    ],
+    [
+     2187,
+     448.6
+    ],
+    [
+     2209,
+     450.2
+    ],
+    [
+     2225,
+     451.3
+    ],
+    [
+     2256,
+     475.9
+    ],
+    [
+     2274,
+     477.0
+    ],
+    [
+     2298,
+     478.0
+    ],
+    [
+     2351,
+     484.8
+    ],
+    [
+     2403,
+     490.1
+    ],
+    [
+     2424,
+     490.2
+    ],
+    [
+     2431,
+     490.8
+    ],
+    [
+     2471,
+     493.6
+    ],
+    [
+     2498,
+     495.3
+    ],
+    [
+     2561,
+     499.9
+    ],
+    [
+     2584,
+     501.7
+    ],
+    [
+     2662,
+     506.9
+    ],
+    [
+     2734,
+     511.3
+    ],
+    [
+     2775,
+     513.4
+    ],
+    [
+     2803,
+     515.9
+    ],
+    [
+     2835,
+     518.1
+    ],
+    [
+     2874,
+     520.5
+    ],
+    [
+     2877,
+     521.0
+    ],
+    [
+     2959,
+     526.3
+    ],
+    [
+     2999,
+     530.9
+    ],
+    [
+     3028,
+     533.4
+    ],
+    [
+     3109,
+     537.9
+    ],
+    [
+     3184,
+     544.5
+    ],
+    [
+     3208,
+     546.1
+    ],
+    [
+     3274,
+     551.9
+    ],
+    [
+     3365,
+     557.5
+    ],
+    [
+     3423,
+     561.1
+    ],
+    [
+     3451,
+     562.8
+    ],
+    [
+     3544,
+     569.5
+    ],
+    [
+     3601,
+     572.5
+    ],
+    [
+     3625,
+     574.9
+    ],
+    [
+     3692,
+     578.9
+    ],
+    [
+     3738,
+     582.6
+    ],
+    [
+     3783,
+     585.9
+    ],
+    [
+     3860,
+     590.8
+    ],
+    [
+     3882,
+     592.3
+    ],
+    [
+     3934,
+     596.3
+    ],
+    [
+     3975,
+     598.9
+    ],
+    [
+     3984,
+     600.6
+    ],
+    [
+     3993,
+     601.1
+    ],
+    [
+     4020,
+     603.2
+    ],
+    [
+     4052,
+     605.3
+    ]
+   ]
+  }
+ ]
+}

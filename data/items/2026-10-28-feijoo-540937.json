@@ -1,0 +1,309 @@
+{
+ "id": "2026-10-28-feijoo-540937",
+ "date": "2026-10-28",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "EL PAÍS YouTube",
+ "title": "EN DIRECTO | Feijóo comparece tras el accidente ferroviario | EL PAÍS",
+ "url": "https://www.youtube.com/watch?v=lUN7msWlDvY",
+ "language": "es",
+ "duration_s": 210.0,
+ "sha256": "0e0b64acf88e85d892f0f7eaaa2a7b1f5827ee85e939b714b101a583f07e3769",
+ "fetched_at": "2026-10-28T17:21:32+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T17:30:49+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.91, next 0.42",
+   "talk_s": 172.3
+  }
+ },
+ "turns": [
+  {
+   "start": 0.27,
+   "end": 207.04,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Sé lo que significa encontrarse pérdidas irreparables, vidas truncadas, heridas graves. Todo nuestro agradecimiento para ellos. Y también pienso en los trabajadores de RENCE, de ADIZ y de las operadoras ferroviarias. Ante dramas como este, España reacciona como siempre lo ha hecho, como una nación unida en lo bueno y en lo malo, como una comunidad de afectos que ningún muro puede separar. Agradezco la colaboración de todas las administraciones y de todos los ciudadanos. Aprovecho este altavoz para pedir que quien pueda acuda a donar sangre siguiendo el llamamiento de los hospitales. En tercer lugar, el dolor no nos obliga a callar. La serenidad no es silencio, pero este es el momento del respeto a los muertos, a los heridos y a sus familiares. Eso no significa ignorar que los españoles se hacen preguntas con exigencia y que merecen respuestas. Y ante esto, la posición del Partido Popular es muy clara. El dolor que están sufriendo demasiadas familias de los fallecidos y heridos exige, en primer lugar, insisto, respeto. Por supuesto, hemos anulado los actos de campaña. En segundo lugar, es imprescindible una investigación gubernamental inmediata y otra judicial en los tiempos que procedan, con todos los medios y sin interferencias. Y en tercer lugar, una nación herida debe obtener la confianza de que este país puede volver a funcionar. Yo no voy a entrar ahora a discutir sobre las responsabilidades políticas. No es el día. Pero sí voy a detenerme en darle a los españoles una seguridad. España tiene derecho a saber qué está pasando con sus infraestructuras. En qué estado se encuentran las vías y los sistemas de seguridad. ¿Y qué advertencias se recibieron desde Adamuz? ¿Y qué medidas se adoptaron? Los españoles tienen derecho a una revisión completa e independiente de toda la red ferroviaria. Ya es inaplazable. Y los españoles tienen derecho a que se rinda cuentas de cada euro. Lo que se anunció y lo que de verdad se ejecutó. Lo que se recibió y en qué se gastó. Garantizo que todo esto lo tendrá. Ahora, en lo que es lo que quieren los españoles, y tiene razón, los ciudadanos cumplen con sus obligaciones y esperan que las instituciones respondan con eficacia, que los servicios esenciales funcionen y que las infraestructuras estén a la altura de sus necesidades. Esa es una exigencia legítima y es una responsabilidad que las administraciones deben de asumir. Con este compromiso y con el recuerdo presente de las víctimas, les comunico que a las 8 estaremos ante todos los ayuntamientos de nuestro país apoyando el minuto de silencio convocado por la Federación Española de Municipios y Provincias, con dolor, con solidaridad y con exigencia. Y yo, el primero.",
+   "marks": [
+    [
+     0,
+     0.3
+    ],
+    [
+     88,
+     7.3
+    ],
+    [
+     93,
+     7.6
+    ],
+    [
+     128,
+     10.2
+    ],
+    [
+     175,
+     12.7
+    ],
+    [
+     217,
+     17.4
+    ],
+    [
+     247,
+     20.3
+    ],
+    [
+     311,
+     23.8
+    ],
+    [
+     372,
+     27.3
+    ],
+    [
+     392,
+     28.8
+    ],
+    [
+     453,
+     33.5
+    ],
+    [
+     475,
+     35.2
+    ],
+    [
+     531,
+     38.9
+    ],
+    [
+     590,
+     43.9
+    ],
+    [
+     607,
+     45.3
+    ],
+    [
+     640,
+     48.1
+    ],
+    [
+     669,
+     51.4
+    ],
+    [
+     726,
+     56.6
+    ],
+    [
+     754,
+     59.2
+    ],
+    [
+     797,
+     61.8
+    ],
+    [
+     856,
+     65.4
+    ],
+    [
+     869,
+     66.6
+    ],
+    [
+     915,
+     70.0
+    ],
+    [
+     934,
+     72.0
+    ],
+    [
+     1016,
+     77.5
+    ],
+    [
+     1034,
+     79.0
+    ],
+    [
+     1084,
+     83.7
+    ],
+    [
+     1095,
+     84.3
+    ],
+    [
+     1185,
+     91.2
+    ],
+    [
+     1250,
+     95.4
+    ],
+    [
+     1255,
+     97.0
+    ],
+    [
+     1325,
+     102.0
+    ],
+    [
+     1356,
+     104.3
+    ],
+    [
+     1383,
+     106.6
+    ],
+    [
+     1431,
+     109.7
+    ],
+    [
+     1445,
+     111.5
+    ],
+    [
+     1457,
+     112.5
+    ],
+    [
+     1509,
+     115.6
+    ],
+    [
+     1530,
+     117.0
+    ],
+    [
+     1581,
+     120.5
+    ],
+    [
+     1598,
+     121.8
+    ],
+    [
+     1647,
+     125.4
+    ],
+    [
+     1670,
+     127.2
+    ],
+    [
+     1695,
+     128.7
+    ],
+    [
+     1724,
+     131.2
+    ],
+    [
+     1753,
+     133.1
+    ],
+    [
+     1821,
+     137.5
+    ],
+    [
+     1824,
+     138.1
+    ],
+    [
+     1840,
+     139.3
+    ],
+    [
+     1894,
+     142.5
+    ],
+    [
+     1908,
+     143.6
+    ],
+    [
+     1945,
+     146.0
+    ],
+    [
+     1957,
+     147.2
+    ],
+    [
+     1994,
+     150.6
+    ],
+    [
+     2004,
+     151.2
+    ],
+    [
+     2029,
+     153.3
+    ],
+    [
+     2056,
+     158.5
+    ],
+    [
+     2138,
+     165.1
+    ],
+    [
+     2223,
+     170.2
+    ],
+    [
+     2298,
+     175.5
+    ],
+    [
+     2378,
+     180.8
+    ],
+    [
+     2395,
+     183.2
+    ],
+    [
+     2445,
+     187.7
+    ],
+    [
+     2509,
+     192.9
+    ],
+    [
+     2587,
+     198.6
+    ],
+    [
+     2668,
+     204.4
+    ],
+    [
+     2679,
+     205.1
+    ]
+   ]
+  }
+ ]
+}

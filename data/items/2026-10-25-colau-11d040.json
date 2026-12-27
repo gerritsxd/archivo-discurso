@@ -14,20 +14,20 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T22:38:41+00:00",
+  "processed_at": "2026-10-26T14:38:26+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_01": {
-   "person": null,
-   "name": "Hablante sin identificar 1",
-   "decision": "too_short",
-   "reason": "only 20s of speech",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "short (20s) but clear: sim 0.89, next 0.31",
    "talk_s": 19.5
   },
   "SPEAKER_00": {
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "decision": "too_short",
    "reason": "only 9s of speech",
    "talk_s": 9.1
@@ -39,7 +39,7 @@
    "end": 9.08,
    "label": "SPEAKER_00",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Pues hoy la candidata de Frente Amplio le ha lanzado un aviso a Pedro Sánchez. Dice Ada Colau que no habrá un gobierno progresista solo con un buen resultado del PSOE.",
    "marks": [
     [
@@ -64,8 +64,8 @@
    "start": 11.02,
    "end": 30.4,
    "label": "SPEAKER_01",
-   "person": null,
-   "name": "Hablante sin identificar 1",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
    "text": "Sabemos que no habrá un gobierno progresista solo con un buen resultado del PSOE. Es necesario que haya un buen resultado del Frente Amplio para que pueda haber un gobierno progresista. Hemos hecho el máximo esfuerzo para que haya una candidatura de unidad popular de la izquierda transformadora Y ahora hay que ofrecer esa alternativa a todo el país porque hay mucha gente que no quiere votar al Partido Socialista.",
    "marks": [
     [

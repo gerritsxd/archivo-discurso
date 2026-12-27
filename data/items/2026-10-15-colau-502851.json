@@ -1,0 +1,153 @@
+{
+ "id": "2026-10-15-colau-502851",
+ "date": "2026-10-15",
+ "expected_person": "Ada Colau",
+ "kind": "other",
+ "outlet": "Europa Press (vídeo)",
+ "title": "Colau: \"Estamos en tiempo de descuento para construir la unidad antifascista\" (Zaragoza, CHA-Frente Amplio)",
+ "url": "https://video4.europapress.net/ep/H264/20261015/20261015212554.mp4",
+ "language": "es",
+ "duration_s": 85.17,
+ "sha256": "94c424bc7c009259f5ee7c17b1f9c893de967b113cca700ce4a3187608120ba5",
+ "fetched_at": "2026-10-26T08:03:08+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:38:07+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "sim 0.83, next 0.30",
+   "talk_s": 85.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 85.0,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Estamos en tiempo de descuento para construir la unidad antifascista, así por resumir. Esperamos que lo consigamos por el bien de todos. Y porque efectivamente el tema de Gaza y Palestina nos atravesa, nos atravesa a toda esta generación. Yo creo que de las frases más relevantes que se han dicho y que no las repetiremos más en nuestro tiempo histórico, es que la humanidad está en juego a Gaza. Es que no nos podemos cansar de repetir esta frase, porque es cierto, o sea, la humanidad literal está en juego en Gaza igual que la humanidad va a estar en juego en Auschwitz. Si permitimos Auschwitz, quiere decir que la humanidad está perdida. Si banalizamos y permitimos el genocidio de Gaza y la apartheid y la persecución colonial de Palestina, pues la humanidad está perdida. Y por tanto, toda la humanidad no se puede rendir, ni resignar, ni normalizar, ni banalizar y el genocidio a Gaza y la persecución del pueblo de Palestina. Pero yo tampoco me canso de repetir que igual que el genocidio nos atravesa y nos marca como generación y como tiempo histórico y nos da un mandato moral de no normalizarlo y no banalizarlo como le tocó también a la generación que vivió a Auschwitz, igual que hay esto, también tenemos que saber defender todas las fuerzas que defienden la vida y la humanidad comenzando por la propia Palestina, que somos la mayoría social.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     78,
+     3.0
+    ],
+    [
+     87,
+     4.9
+    ],
+    [
+     137,
+     7.3
+    ],
+    [
+     146,
+     8.0
+    ],
+    [
+     217,
+     12.6
+    ],
+    [
+     239,
+     15.1
+    ],
+    [
+     284,
+     18.3
+    ],
+    [
+     344,
+     22.7
+    ],
+    [
+     397,
+     25.6
+    ],
+    [
+     404,
+     26.2
+    ],
+    [
+     469,
+     29.5
+    ],
+    [
+     530,
+     32.5
+    ],
+    [
+     574,
+     35.0
+    ],
+    [
+     606,
+     36.6
+    ],
+    [
+     643,
+     38.8
+    ],
+    [
+     684,
+     41.4
+    ],
+    [
+     752,
+     49.3
+    ],
+    [
+     779,
+     50.7
+    ],
+    [
+     816,
+     52.4
+    ],
+    [
+     888,
+     56.8
+    ],
+    [
+     935,
+     58.8
+    ],
+    [
+     954,
+     60.9
+    ],
+    [
+     1017,
+     63.9
+    ],
+    [
+     1083,
+     67.5
+    ],
+    [
+     1148,
+     72.0
+    ],
+    [
+     1221,
+     76.7
+    ],
+    [
+     1285,
+     81.0
+    ]
+   ]
+  }
+ ]
+}

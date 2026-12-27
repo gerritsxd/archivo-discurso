@@ -1,0 +1,2720 @@
+{
+ "id": "2026-10-28-montero-c21292",
+ "date": "2026-10-28",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "RTVE Play - Cafè d'idees",
+ "title": "Cafè d'idees - Montero i Rufián, extrema dreta i aldarulls, amb Borràs, Domènech i Carrizosa",
+ "url": "https://www.rtve.es/play/videos/cafe-didees/lorena-amo-conversa-laura-borras-xavier-domenech-carlos-carrizosa/17286626/",
+ "language": "es",
+ "duration_s": 1756.31,
+ "sha256": "e2d953c4c8241ad5ff27394ceba3ea2621c3262776081bd5e16bb4fccf2f21fc",
+ "fetched_at": "2026-10-28T13:22:48+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T13:29:53+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.87, next 0.44",
+   "talk_s": 34.2
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 7.4
+  },
+  "SPEAKER_08": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 19s of speech",
+   "talk_s": 18.9
+  },
+  "SPEAKER_07": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 16s of speech",
+   "talk_s": 15.8
+  },
+  "SPEAKER_06": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.49 < 0.65",
+   "talk_s": 507.1
+  },
+  "SPEAKER_09": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "unknown",
+   "reason": "best sim 0.42 < 0.65",
+   "talk_s": 199.2
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "decision": "unknown",
+   "reason": "best sim 0.37 < 0.65",
+   "talk_s": 661.8
+  },
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 7",
+   "decision": "too_short",
+   "reason": "only 12s of speech",
+   "talk_s": 11.6
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "decision": "unknown",
+   "reason": "best sim 0.29 < 0.65",
+   "talk_s": 241.3
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 9",
+   "decision": "too_short",
+   "reason": "only 11s of speech",
+   "talk_s": 10.6
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 10.34,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "El gobierno de la Generalitat articulará todos los mecanismos que tiene a base, primero para actuar con todo el peso de la ley sobre los que hayan participado de estos saldarullos.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     74,
+     4.1
+    ],
+    [
+     133,
+     7.8
+    ]
+   ]
+  },
+  {
+   "start": 10.48,
+   "end": 18.76,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Seremos implacables con los violentos, con los que queman, con los que saquean y con los que impiden la libertad de los demás.",
+   "marks": [
+    [
+     0,
+     10.5
+    ],
+    [
+     71,
+     16.0
+    ]
+   ]
+  },
+  {
+   "start": 18.92,
+   "end": 31.56,
+   "label": "SPEAKER_07",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es la misma violencia protagonizada por los mismos, son las milicias de Pedro Sánchez. En definitiva, lo que ha logrado Pedro Sánchez es juntar a todos los extremistas de España para traer la violencia y la intimidación a esta campaña, únicamente contra Vox.",
+   "marks": [
+    [
+     0,
+     18.9
+    ],
+    [
+     72,
+     22.1
+    ],
+    [
+     87,
+     22.7
+    ],
+    [
+     144,
+     25.5
+    ],
+    [
+     207,
+     28.8
+    ]
+   ]
+  },
+  {
+   "start": 31.66,
+   "end": 46.82,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 7",
+   "text": "Ahora toca responsabilidad de los responsables políticos. Creo que estoy siendo muy clara. Unos somos responsables, otros con algunas declaraciones no lo son. Nunca, lo que no podemos hacer nunca es fomentar el odio.",
+   "marks": [
+    [
+     0,
+     31.7
+    ],
+    [
+     58,
+     36.6
+    ],
+    [
+     84,
+     37.7
+    ],
+    [
+     91,
+     38.8
+    ],
+    [
+     159,
+     43.2
+    ],
+    [
+     166,
+     43.7
+    ]
+   ]
+  },
+  {
+   "start": 46.82,
+   "end": 65.8,
+   "label": "SPEAKER_08",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Meter a todo el mundo en el mismo saco para criminalizar la protesta, aunque esto no sirva para criminalizar las movilizaciones masivas que son totalmente pacíficas, y dos, me preguntaría cuál es el malestar de fondo que hace que tantos chavales estén tan enfadados como para echarse a las calles.",
+   "marks": [
+    [
+     0,
+     46.8
+    ],
+    [
+     60,
+     50.2
+    ],
+    [
+     144,
+     55.8
+    ],
+    [
+     217,
+     60.7
+    ],
+    [
+     286,
+     65.4
+    ]
+   ]
+  },
+  {
+   "start": 68.67,
+   "end": 80.19,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Comencemos la nuestra tertulia cuando son las 8 y 38 del matí con la expresidenta del Parlamento y expresidenta de Junts, Laura Borràs. Hola, ¿qué tal? Muy buen día. ¿Cómo estás? Muy bien. Una semana intensa para ti, emocionalmente hablando, creo.",
+   "marks": [
+    [
+     0,
+     68.7
+    ],
+    [
+     62,
+     72.1
+    ],
+    [
+     136,
+     75.3
+    ],
+    [
+     142,
+     75.5
+    ],
+    [
+     152,
+     75.6
+    ],
+    [
+     166,
+     76.4
+    ],
+    [
+     179,
+     77.1
+    ],
+    [
+     189,
+     77.6
+    ],
+    [
+     208,
+     78.5
+    ]
+   ]
+  },
+  {
+   "start": 80.51,
+   "end": 110.87,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Muy intensa, porque al final de la semana pasada se produjo el retorno de ciudadanos que tenían sus derechos limitados y también se produjo la amnistía para los CDRs y, por tanto, fue un poco de arriba y abajo para nuestro país, que yo le digo siempre a Lluís Llach que no es tan pequeño como él dice, porque realmente cuando lo atravesas es precioso, Es muy bonito poder acompañarlo con gente que deja de sufrir, pero realmente el viaje fue...",
+   "marks": [
+    [
+     0,
+     80.5
+    ],
+    [
+     63,
+     84.8
+    ],
+    [
+     140,
+     91.9
+    ],
+    [
+     195,
+     96.2
+    ],
+    [
+     254,
+     98.9
+    ],
+    [
+     319,
+     101.7
+    ],
+    [
+     394,
+     107.5
+    ]
+   ]
+  },
+  {
+   "start": 110.87,
+   "end": 119.81,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Ahora hablaremos con Laura, pero el ex líder de los comunes decía que no es un país pequeño, Xavier Domènech, es bastante grande.",
+   "marks": [
+    [
+     0,
+     110.9
+    ],
+    [
+     66,
+     115.3
+    ]
+   ]
+  },
+  {
+   "start": 120.21,
+   "end": 131.89,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yo estoy bastante de acuerdo con Laura, es un país bastante grande y cuando no solo lo visitas, sino cuando estás en campaña electoral, que yo por suerte no estoy ahora...",
+   "marks": [
+    [
+     0,
+     120.2
+    ],
+    [
+     67,
+     124.0
+    ],
+    [
+     136,
+     129.8
+    ]
+   ]
+  },
+  {
+   "start": 132.43,
+   "end": 160.15,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Dices campaña electoral, que todavía no lo somos. ¿Tú te apuntas que pre-campaña ya no existe? Carlos Carrizosa, exdiputado de Ciudadanos, ¿qué tal?",
+   "marks": [
+    [
+     0,
+     132.4
+    ],
+    [
+     50,
+     135.2
+    ],
+    [
+     69,
+     136.6
+    ],
+    [
+     95,
+     157.8
+    ]
+   ]
+  },
+  {
+   "start": 160.29,
+   "end": 161.05,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "¿Qué tal? Muy bien.",
+   "marks": [
+    [
+     0,
+     160.3
+    ],
+    [
+     10,
+     160.6
+    ]
+   ]
+  },
+  {
+   "start": 162.27,
+   "end": 168.55,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Estosagabas, no sé si por eso de los blogs y la campaña tan dividida o es el refredat común que estén patint tots.",
+   "marks": [
+    [
+     0,
+     162.3
+    ],
+    [
+     56,
+     165.2
+    ]
+   ]
+  },
+  {
+   "start": 168.87,
+   "end": 192.99,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "Una mica el refredat i una mica sentir que aquestes coses pel retorn de la gent que s'escapat de la justícia. I si Catalunya és un país més gran del que molts semblen, amb molta més gent que pensa diferent del que molts pensen y una buena parte de Cataluña que ve en pena lo que han hecho estas personas que ahora vuelven a la amnistía.",
+   "marks": [
+    [
+     0,
+     168.9
+    ],
+    [
+     62,
+     173.4
+    ],
+    [
+     110,
+     176.3
+    ],
+    [
+     115,
+     176.5
+    ],
+    [
+     178,
+     180.9
+    ],
+    [
+     239,
+     186.3
+    ],
+    [
+     295,
+     190.7
+    ]
+   ]
+  },
+  {
+   "start": 194.77,
+   "end": 201.37,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Hablaremos después de la amnistía, agafaremos calor con otros temas. No sé quién de los tres vio ayer la revuelta.",
+   "marks": [
+    [
+     0,
+     194.8
+    ],
+    [
+     69,
+     198.5
+    ],
+    [
+     75,
+     198.9
+    ]
+   ]
+  },
+  {
+   "start": 201.47,
+   "end": 202.13,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yo la vi.",
+   "marks": [
+    [
+     0,
+     201.5
+    ]
+   ]
+  },
+  {
+   "start": 203.29,
+   "end": 208.37,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "¿Tú? La habías de ver, ¿no? Vas a presentar el acta de Irene y del...",
+   "marks": [
+    [
+     0,
+     203.3
+    ],
+    [
+     5,
+     203.8
+    ],
+    [
+     28,
+     205.4
+    ],
+    [
+     55,
+     206.9
+    ]
+   ]
+  },
+  {
+   "start": 208.37,
+   "end": 212.47,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, pero no lo vi por eso, es porque me ha gustado el broncano",
+   "marks": [
+    [
+     0,
+     208.4
+    ],
+    [
+     51,
+     212.1
+    ]
+   ]
+  },
+  {
+   "start": 237.51,
+   "end": 238.91,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Yolanda Díaz.",
+   "marks": [
+    [
+     0,
+     237.5
+    ]
+   ]
+  },
+  {
+   "start": 242.49,
+   "end": 252.53,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "En un otro punto, pero la política, por mi, es una cosa seriosa. Laura, te vas a perder cosas seriosas, porque allá vamos a ver...",
+   "marks": [
+    [
+     0,
+     242.5
+    ],
+    [
+     56,
+     246.8
+    ],
+    [
+     65,
+     248.4
+    ],
+    [
+     124,
+     252.1
+    ]
+   ]
+  },
+  {
+   "start": 252.53,
+   "end": 253.33,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es bastante...",
+   "marks": [
+    [
+     0,
+     252.5
+    ]
+   ]
+  },
+  {
+   "start": 254.47,
+   "end": 256.55,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Tiene el aspecto de show, por lo que...",
+   "marks": [
+    [
+     0,
+     254.5
+    ]
+   ]
+  },
+  {
+   "start": 256.55,
+   "end": 260.87,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, pero mira qué va a conseguir el David Broncano. El Broncano hace preguntas...",
+   "marks": [
+    [
+     0,
+     256.6
+    ],
+    [
+     52,
+     259.2
+    ],
+    [
+     64,
+     259.9
+    ]
+   ]
+  },
+  {
+   "start": 260.87,
+   "end": 273.29,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Te diré, los dos que no lo han visto, Carlos y Laura, qué va a conseguir David Broncano en la entrevista a la Irene Montero. ¿Por qué no se había llegado al acuerdo con el Frente Amplio?",
+   "marks": [
+    [
+     0,
+     260.9
+    ],
+    [
+     54,
+     264.8
+    ],
+    [
+     116,
+     267.9
+    ],
+    [
+     125,
+     268.4
+    ],
+    [
+     179,
+     273.0
+    ]
+   ]
+  },
+  {
+   "start": 301.59,
+   "end": 304.43,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Yo creo que",
+   "marks": [
+    [
+     0,
+     301.6
+    ]
+   ]
+  },
+  {
+   "start": 304.43,
+   "end": 311.75,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "si quieres medidas de izquierdas tienes que tener una izquierda, y que si en España todo es PSOE o una izquierda muy parecida al PSOE, al final los problemas no se solucionan.",
+   "marks": [
+    [
+     0,
+     304.4
+    ],
+    [
+     71,
+     307.0
+    ],
+    [
+     129,
+     309.8
+    ]
+   ]
+  },
+  {
+   "start": 311.97,
+   "end": 314.35,
+   "label": "SPEAKER_07",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Yo quiero que le vaya bien al PSOE, pero yo no trabajo para el PSOE.",
+   "marks": [
+    [
+     0,
+     312.0
+    ],
+    [
+     55,
+     313.8
+    ]
+   ]
+  },
+  {
+   "start": 316.46,
+   "end": 322.48,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "¿El pacto del Senat es el que va a hacer tirar enrera a esta coalición para ir juntos?",
+   "marks": [
+    [
+     0,
+     316.5
+    ],
+    [
+     54,
+     320.1
+    ]
+   ]
+  },
+  {
+   "start": 322.64,
+   "end": 324.5,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No, el pacto del Senat es el posterior.",
+   "marks": [
+    [
+     0,
+     322.6
+    ]
+   ]
+  },
+  {
+   "start": 324.92,
+   "end": 326.76,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "No, es que ya estaban negociando, ella ya",
+   "marks": [
+    [
+     0,
+     324.9
+    ]
+   ]
+  },
+  {
+   "start": 326.76,
+   "end": 328.02,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "sabía que el ADA estaba",
+   "marks": [
+    [
+     0,
+     326.8
+    ]
+   ]
+  },
+  {
+   "start": 328.02,
+   "end": 331.2,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "negociando con el PSOE y eso es lo que dijo, no, yo aquí no.",
+   "marks": [
+    [
+     0,
+     328.0
+    ]
+   ]
+  },
+  {
+   "start": 331.72,
+   "end": 406.4,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yo tengo la sensación que eso no va a ser fundamental, es verdad que en estos últimos años, en el caso de Podemos, no han estado en la coalición de gobierno y no han estado, es decir, han negociado cosa a cosa y en cambio los partidos que estaban a Sumar no solo estaban en la coalición de investidura sino que estaban en el mismo gobierno. Es una pregunta que el bronca no hace y se entiende que la hace, pero es que ya hace dos semanas y creo que a la gente le importa ya bastante. La gente de izquierdas lo que quería es que haya una especie de fronte izquierda a todo el Estado, un fronte izquierda a Cataluña, o una gran parte de la gente de izquierdas quería eso. Y cuando eso llega al último momento, pues probablemente hay muchas cosas que no se han solucionado antes.",
+   "marks": [
+    [
+     0,
+     331.7
+    ],
+    [
+     58,
+     335.8
+    ],
+    [
+     118,
+     340.9
+    ],
+    [
+     177,
+     343.6
+    ],
+    [
+     239,
+     348.0
+    ],
+    [
+     307,
+     351.0
+    ],
+    [
+     341,
+     354.1
+    ],
+    [
+     371,
+     357.1
+    ],
+    [
+     421,
+     360.3
+    ],
+    [
+     474,
+     362.0
+    ],
+    [
+     484,
+     363.2
+    ],
+    [
+     537,
+     365.5
+    ],
+    [
+     605,
+     367.9
+    ],
+    [
+     670,
+     400.9
+    ],
+    [
+     744,
+     405.4
+    ]
+   ]
+  },
+  {
+   "start": 406.62,
+   "end": 467.94,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "Una reflexión sobre este fragmento. Fíjate que se han juntado dos partidos que piensan diferente respecto a la actitud que se había de tener en un gobierno del Partido Socialista. Porque el Rufián siempre va a abogar por esta unión y la Montero aquí dice No, no, el Partido Socialista debe haber otra izquierda y tal. y el Rufián matiza y aboga más por lo que fue la idea original, que era hacer una izquierda amplia y unida, y la Montero se desmarca. Y después, muy brevemente, los programas de humor son buenos para portar a los políticos, porque el humor se basa en la inteligencia y en la sorpresa y en el absurdo. Esto es lo que provoca la risa, digamos, es la inteligencia, el absurdo y la sorpresa. Y una entrevista basada en esto hace que los políticos hablen y, muchas veces, que pongan la pota. Porque, digas, digas.",
+   "marks": [
+    [
+     0,
+     406.6
+    ],
+    [
+     36,
+     409.8
+    ],
+    [
+     75,
+     412.4
+    ],
+    [
+     141,
+     417.9
+    ],
+    [
+     180,
+     420.3
+    ],
+    [
+     210,
+     422.0
+    ],
+    [
+     266,
+     426.6
+    ],
+    [
+     318,
+     428.5
+    ],
+    [
+     337,
+     430.7
+    ],
+    [
+     390,
+     437.4
+    ],
+    [
+     452,
+     441.3
+    ],
+    [
+     454,
+     441.3
+    ],
+    [
+     527,
+     447.4
+    ],
+    [
+     590,
+     451.3
+    ],
+    [
+     619,
+     453.2
+    ],
+    [
+     645,
+     454.8
+    ],
+    [
+     706,
+     458.9
+    ],
+    [
+     712,
+     459.9
+    ],
+    [
+     785,
+     464.3
+    ],
+    [
+     805,
+     466.9
+    ]
+   ]
+  },
+  {
+   "start": 468.04,
+   "end": 505.06,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "No, yo iba a decir que a veces es más un todo por la audiencia y todo por el voto, ¿no? Diríamos, y por eso los vemos solo en estos programas en campaña electoral, diríamos, pero forma parte de este gran circo en relación también a la política. Yo, sobre lo que ahora se comentaba, si el pacto del Senado, o si el pacto que habían hecho, y de la campaña electoral, ves que la campaña electoral no comenzase antes de la campaña electoral. Ves que la campaña electoral no comenzase antes de que se convoquesen las mismas elecciones, y eso dejase desasistida o con poco tiempo y capacidad para poder hacer...",
+   "marks": [
+    [
+     0,
+     468.0
+    ],
+    [
+     46,
+     470.0
+    ],
+    [
+     88,
+     472.4
+    ],
+    [
+     104,
+     473.5
+    ],
+    [
+     179,
+     478.0
+    ],
+    [
+     245,
+     482.4
+    ],
+    [
+     306,
+     485.7
+    ],
+    [
+     365,
+     488.8
+    ],
+    [
+     438,
+     492.9
+    ],
+    [
+     508,
+     497.8
+    ],
+    [
+     576,
+     503.4
+    ]
+   ]
+  },
+  {
+   "start": 505.06,
+   "end": 525.62,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, lo que pasa es que aquí yo no estoy... Y mira que, eso lo han dicho, hay portaveus de las izquierdas que han dicho, Es que el PSOE nos ha convocado, de hecho Gabriel Rufián lo ha dicho, el PSOE ha convocado esto cuando no estábamos ni preparados. Vale, pero tú has de estar preparado. Al final no puedes atribuir, y me sé que creo decirlo, pero no puedes atribuir a la otra las tuyas propias insuficiencias.",
+   "marks": [
+    [
+     0,
+     505.1
+    ],
+    [
+     43,
+     506.9
+    ],
+    [
+     50,
+     507.6
+    ],
+    [
+     113,
+     510.3
+    ],
+    [
+     177,
+     512.9
+    ],
+    [
+     239,
+     516.1
+    ],
+    [
+     251,
+     517.4
+    ],
+    [
+     289,
+     519.4
+    ],
+    [
+     308,
+     520.5
+    ],
+    [
+     370,
+     523.8
+    ]
+   ]
+  },
+  {
+   "start": 525.62,
+   "end": 616.72,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Pero si puedo acabar el reunión, la cuestión era que hemos estado viendo a lo largo de esta pre-campaña electoral cómo ha habido estos esfuerzos para intentar hacer un front justamente basándose en el hecho de que se debe protegerse de la extrema derecha. Yo no necesito que nadie hable del peligro que representa la extrema derecha, pero que los acuerdos se aconsejen o no se aconsejen en un lugar o en otro, en función de unas personas o de otras, rebaja esta intención de tirar la por a la hora de generar un voto. Pero aquí han visto dos posiciones en que no, porque no estamos de acuerdo con el PSOE. Pero todos hablan de invistir en el PSOE o de ya dar el gobierno al PSOE. Es decir, que en realidad muchos alicientes para diferenciarse o no. Hasta Pins y todos juntos, eh? Hasta Pins y todos juntos. Lo que yo creo es que es diferente decir, investir en el PSOE o no, o como se ha dicho, y lo ha dicho con mucha claridad, investir en Pedro Sánchez. Es decir, que cuando se habla de izquierdas y de derechas, y yo he reivindicado en este programa que yo no me posiciono en unas extremas izquierdas ni unas extremas derechas, La cuestión territorial yo no la tengo periférica, sino que la tengo autocentrada. Y realmente, cuando tú investes en alguien, es esperando que se produce un acuerdo que sea cumplido. Es evidente que esto en Pedro Sánchez no ha pasado. Por lo tanto, sería muy poco hábil poder insistir en hacer un acuerdo con alguien que sabemos que no se",
+   "marks": [
+    [
+     0,
+     525.6
+    ],
+    [
+     66,
+     530.9
+    ],
+    [
+     129,
+     535.7
+    ],
+    [
+     207,
+     539.5
+    ],
+    [
+     256,
+     543.1
+    ],
+    [
+     271,
+     544.0
+    ],
+    [
+     343,
+     547.6
+    ],
+    [
+     401,
+     550.8
+    ],
+    [
+     462,
+     555.1
+    ],
+    [
+     518,
+     560.5
+    ],
+    [
+     582,
+     563.9
+    ],
+    [
+     606,
+     564.6
+    ],
+    [
+     642,
+     566.5
+    ],
+    [
+     680,
+     568.9
+    ],
+    [
+     694,
+     569.3
+    ],
+    [
+     749,
+     572.2
+    ],
+    [
+     768,
+     572.6
+    ],
+    [
+     780,
+     573.2
+    ],
+    [
+     807,
+     574.0
+    ],
+    [
+     825,
+     575.3
+    ],
+    [
+     882,
+     578.7
+    ],
+    [
+     941,
+     582.4
+    ],
+    [
+     956,
+     583.4
+    ],
+    [
+     1005,
+     586.0
+    ],
+    [
+     1066,
+     590.6
+    ],
+    [
+     1155,
+     597.1
+    ],
+    [
+     1214,
+     600.8
+    ],
+    [
+     1227,
+     601.8
+    ],
+    [
+     1297,
+     606.7
+    ],
+    [
+     1315,
+     608.0
+    ],
+    [
+     1359,
+     610.5
+    ],
+    [
+     1367,
+     611.0
+    ],
+    [
+     1426,
+     614.9
+    ]
+   ]
+  },
+  {
+   "start": 616.72,
+   "end": 616.96,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "cumple.",
+   "marks": [
+    [
+     0,
+     616.7
+    ]
+   ]
+  },
+  {
+   "start": 617.22,
+   "end": 618.9,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Porque quien no sabe de lo que estamos",
+   "marks": [
+    [
+     0,
+     617.2
+    ]
+   ]
+  },
+  {
+   "start": 618.9,
+   "end": 637.52,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "hablando, que podría ser, Miriam Nogueras, Hoy es noticia porque ayer dijo que podría volver a negociar una investidura con el PSOE después de las elecciones del 29-N, pero poniendo dos condiciones. Una es que Sánchez marches y la otra es el concerto económico por Cataluña. Así lo dijo.",
+   "marks": [
+    [
+     0,
+     618.9
+    ],
+    [
+     75,
+     624.1
+    ],
+    [
+     143,
+     629.4
+    ],
+    [
+     199,
+     633.2
+    ],
+    [
+     210,
+     633.7
+    ],
+    [
+     275,
+     637.2
+    ],
+    [
+     279,
+     637.3
+    ]
+   ]
+  },
+  {
+   "start": 639.28,
+   "end": 649.56,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 9",
+   "text": "El señor Sánchez va a tener la oportunidad y es evidente que la ha dejado perder y en algún momento el PSOE deberá decidir si es más importante Pedro Sánchez que el partido y que llegar a consensos y que poder avanzar.",
+   "marks": [
+    [
+     0,
+     639.3
+    ],
+    [
+     61,
+     642.5
+    ],
+    [
+     123,
+     645.1
+    ],
+    [
+     186,
+     647.5
+    ]
+   ]
+  },
+  {
+   "start": 650.34,
+   "end": 653.66,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Pero entiendo que para Junts el problema es Sánchez y no el partido.",
+   "marks": [
+    [
+     0,
+     650.3
+    ],
+    [
+     60,
+     653.4
+    ]
+   ]
+  },
+  {
+   "start": 654.26,
+   "end": 731.04,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "¿Podemos diferenciar una cosa de la otra? Yo no sé, la Míriam ha hecho estas declaraciones y por eso tanca la puerta a invertir en Pedro Sánchez. Me parece que esto es claro. Y sería muy difícil que esto no fuera así. Yo ya no he invertido dos veces en Pedro Sánchez en su momento cuando estaba al frente de Junts. El problema para Cataluña no es sólo quién se siente en la Moncloa, sino qué hace la Moncloa en Cataluña. Es decir, este es el problema desde la perspectiva nacional catalana. Y por tanto, en este sentido, yo creo que hay una diferencia muy grande, en estos momentos lo hemos estado viendo, en el hecho de decir que una persona que para el poder busca cualquier excusa para conseguirlo, y el PSOE.",
+   "marks": [
+    [
+     0,
+     654.3
+    ],
+    [
+     42,
+     656.8
+    ],
+    [
+     62,
+     658.3
+    ],
+    [
+     128,
+     662.1
+    ],
+    [
+     146,
+     662.9
+    ],
+    [
+     175,
+     664.4
+    ],
+    [
+     187,
+     665.6
+    ],
+    [
+     218,
+     667.7
+    ],
+    [
+     244,
+     670.1
+    ],
+    [
+     308,
+     675.0
+    ],
+    [
+     315,
+     675.6
+    ],
+    [
+     371,
+     680.3
+    ],
+    [
+     421,
+     684.0
+    ],
+    [
+     436,
+     684.4
+    ],
+    [
+     491,
+     687.5
+    ],
+    [
+     507,
+     688.3
+    ],
+    [
+     573,
+     693.8
+    ],
+    [
+     635,
+     696.7
+    ],
+    [
+     707,
+     702.6
+    ]
+   ]
+  },
+  {
+   "start": 737.52,
+   "end": 743.18,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "¿Qué te parece el planteamiento de Juntos de separar Sánchez del PSOE?",
+   "marks": [
+    [
+     0,
+     737.5
+    ]
+   ]
+  },
+  {
+   "start": 743.32,
+   "end": 799.84,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "Me parece una idea de campaña, una especie de salida política buscando el voto, pero a mí lo que me interesa más y me importa es ¿Qué papel jugaría Junts en una legislatura con las declaraciones que ha hecho Puigdemont de que quizás ahora la independencia no es el momento, pero lo que tenemos que aprovechar son las divisiones y las crisis en España? Y si tú tienes un partido que tiene la clave del gobierno y quiere aprovechar la división y la crisis en España para asolir la independencia, tienes un grupo en el Congreso que está trabajando en contra de los intereses generales. y la propia Míriam siempre lo dice, a nosotros nos da igual el gobierno de España y la propia Laura, o sea, nos da igual, lo que queremos es la independencia, por lo tanto, esto... Ah, pues Sánchez sí, Sánchez no, PSOE sí, PSOE no, no olvidemos lo que quieren.",
+   "marks": [
+    [
+     0,
+     743.3
+    ],
+    [
+     71,
+     750.0
+    ],
+    [
+     118,
+     753.2
+    ],
+    [
+     195,
+     758.6
+    ],
+    [
+     262,
+     763.1
+    ],
+    [
+     330,
+     767.3
+    ],
+    [
+     352,
+     769.0
+    ],
+    [
+     388,
+     770.7
+    ],
+    [
+     454,
+     774.8
+    ],
+    [
+     525,
+     779.9
+    ],
+    [
+     583,
+     783.0
+    ],
+    [
+     595,
+     785.1
+    ],
+    [
+     658,
+     789.2
+    ],
+    [
+     712,
+     792.6
+    ],
+    [
+     764,
+     795.2
+    ],
+    [
+     785,
+     796.4
+    ]
+   ]
+  },
+  {
+   "start": 800.22,
+   "end": 855.92,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yo creo que es una propuesta que no es nueva, porque de hecho, ahora no recuerdo, pero ya hace tiempo que en el propio Congreso la Miriam Noguera se va a solemnizar la idea de la vía Starner, y creo que es una propuesta que es para situarse en campaña, y puedo decir lo siguiente, es decir, hasta ahora, juntos, hacíamos un discurso que a mí me sonaba extraño, y lo digo sinceramente, es decir, ellos venían a decir, escucha, nosotros no somos de los extremos, de hecho, Laura Borràs lo ha glosado ahora, hace un momento, nosotros no somos de los extremos, somos de los extremos, y el Centro de Cataluña, que aquí competirían. Son de Cataluña. No, pero después del Centro, y entonces se reconverte, se hace sinónimo de Cataluña. Se hacen una serie de correlaciones un poco extrañas, y además se acaba diciendo que Camboya lo va a solucionar en su momento, cuando decía República o Monarquía, no, Cataluña. Al fin de seis meses se quedó siendo ministro del gobierno de Fons 13, después de haber dicho que él solo era por Cataluña. La gente que dice que representa Cataluña es una cosa...",
+   "marks": [
+    [
+     0,
+     800.2
+    ],
+    [
+     56,
+     804.4
+    ],
+    [
+     119,
+     807.2
+    ],
+    [
+     179,
+     810.3
+    ],
+    [
+     241,
+     814.4
+    ],
+    [
+     312,
+     817.8
+    ],
+    [
+     371,
+     821.1
+    ],
+    [
+     447,
+     823.7
+    ],
+    [
+     513,
+     828.0
+    ],
+    [
+     582,
+     829.8
+    ],
+    [
+     627,
+     831.5
+    ],
+    [
+     644,
+     832.3
+    ],
+    [
+     653,
+     832.8
+    ],
+    [
+     729,
+     837.5
+    ],
+    [
+     795,
+     841.8
+    ],
+    [
+     863,
+     844.8
+    ],
+    [
+     906,
+     847.7
+    ],
+    [
+     930,
+     848.5
+    ],
+    [
+     1000,
+     851.2
+    ],
+    [
+     1030,
+     853.2
+    ],
+    [
+     1063,
+     854.5
+    ]
+   ]
+  },
+  {
+   "start": 856.76,
+   "end": 858.88,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Macià decía Catalans, Cataluña.",
+   "marks": [
+    [
+     0,
+     856.8
+    ]
+   ]
+  },
+  {
+   "start": 862.92,
+   "end": 871.52,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yolanda Díaz, Ángeles",
+   "marks": [
+    [
+     0,
+     862.9
+    ]
+   ]
+  },
+  {
+   "start": 918.88,
+   "end": 1036.86,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "y los que siempre son problemas. Intentar esperar que Pedro Sánchez se aparte ya es ciencia ficción. Que el PSOE pudiese atender una cuestión como el financiamiento de Cataluña también acaba de formar parte de una tradición. Ya es decir que no lo investirán. Yo lo que estoy diciendo es que entre decir que la extrema derecha es un peligro, pero es un peligro, pero cuando ha convencido no ha sido tan peligroso, porque cuando hemos podido utilizar sus votos no nos ha preocupado Manuel Valls y la presidencia del ministro Hurtasun, entre Cixena y su trabajo como ministro, o en relación a los papeles de Salamanca, o en relación a campañas electorales, donde se decía ni Dui ni 155, que estos días el albano Dante Fachin se ha encargado de recordar estas cuestiones. Muchas veces la equidistancia significa... que significa... Yo estoy alineada con Cataluña, porque el centro, la preocupación y toda la feina que se haya de hacer, el independentismo català a Madrid, para mí ha de ser de independentismo català a",
+   "marks": [
+    [
+     0,
+     918.9
+    ],
+    [
+     33,
+     922.6
+    ],
+    [
+     71,
+     924.2
+    ],
+    [
+     101,
+     926.3
+    ],
+    [
+     142,
+     928.7
+    ],
+    [
+     214,
+     932.3
+    ],
+    [
+     225,
+     932.9
+    ],
+    [
+     259,
+     934.7
+    ],
+    [
+     275,
+     935.5
+    ],
+    [
+     341,
+     940.5
+    ],
+    [
+     402,
+     943.1
+    ],
+    [
+     480,
+     975.9
+    ],
+    [
+     551,
+     982.2
+    ],
+    [
+     618,
+     987.6
+    ],
+    [
+     684,
+     991.4
+    ],
+    [
+     750,
+     994.4
+    ],
+    [
+     768,
+     995.4
+    ],
+    [
+     811,
+     1025.4
+    ],
+    [
+     828,
+     1026.9
+    ],
+    [
+     846,
+     1027.6
+    ],
+    [
+     914,
+     1032.5
+    ],
+    [
+     979,
+     1035.0
+    ]
+   ]
+  },
+  {
+   "start": 1036.86,
+   "end": 1037.1,
+   "label": "SPEAKER_08",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Madrid.",
+   "marks": [
+    [
+     0,
+     1036.9
+    ]
+   ]
+  },
+  {
+   "start": 1037.24,
+   "end": 1083.2,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Y por tanto, ha de hacer esta feina. Tothom ha de poder hacer la campanya, porque los incumplimientos en Cataluña han estado siempre, y siempre, una constante, una constante absoluta, con gobiernos del PP o con gobiernos del PSOE, esto ha sido así, no hablamos de responsabilidad presupuestaria para ver cómo se ha producido el nivel de cumplimiento presupuestario, esto no ha pasado, por lo tanto, creo que lo que se ha de tener presente es esto, porque todos pueden prometer cosas que después, cuando les interesa por sus votos, lo hacen de una manera o de otra, entonces yo diría, menos llizones por parte de nadie, preocupación del que pueda venir o que es un fenómeno global, Todo y después coherencia en lo que se hace. Y tener presente que por Cataluña, que gobierne quien",
+   "marks": [
+    [
+     0,
+     1037.2
+    ],
+    [
+     37,
+     1041.3
+    ],
+    [
+     56,
+     1042.1
+    ],
+    [
+     136,
+     1048.4
+    ],
+    [
+     211,
+     1053.0
+    ],
+    [
+     295,
+     1057.9
+    ],
+    [
+     371,
+     1061.4
+    ],
+    [
+     421,
+     1063.3
+    ],
+    [
+     496,
+     1067.7
+    ],
+    [
+     556,
+     1070.9
+    ],
+    [
+     632,
+     1075.1
+    ],
+    [
+     688,
+     1078.5
+    ],
+    [
+     726,
+     1080.2
+    ],
+    [
+     751,
+     1081.3
+    ]
+   ]
+  },
+  {
+   "start": 1083.2,
+   "end": 1086.88,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "gobierne, que gobierne quien gobierne,",
+   "marks": [
+    [
+     0,
+     1083.2
+    ]
+   ]
+  },
+  {
+   "start": 1086.94,
+   "end": 1092.48,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "por Cataluña, hasta eso se les dice, es un fin. No, no, estoy hablando de Cataluña,",
+   "marks": [
+    [
+     0,
+     1086.9
+    ],
+    [
+     48,
+     1090.2
+    ],
+    [
+     56,
+     1090.9
+    ]
+   ]
+  },
+  {
+   "start": 1092.78,
+   "end": 1099.88,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "estoy hablando de los incumplimientos, estoy hablando de los incumplimientos. No, nosotros no, nosotros no, cuando",
+   "marks": [
+    [
+     0,
+     1092.8
+    ],
+    [
+     78,
+     1098.2
+    ],
+    [
+     91,
+     1099.7
+    ]
+   ]
+  },
+  {
+   "start": 1099.88,
+   "end": 1104.32,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "yo hablo del incumplimiento presupuestario en Cataluña y el déficit de infraestructuras",
+   "marks": [
+    [
+     0,
+     1099.9
+    ]
+   ]
+  },
+  {
+   "start": 1104.32,
+   "end": 1105.22,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "es en Cataluña.",
+   "marks": [
+    [
+     0,
+     1104.3
+    ]
+   ]
+  },
+  {
+   "start": 1106.04,
+   "end": 1107.16,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Deixem que el Xavi replique...",
+   "marks": [
+    [
+     0,
+     1106.0
+    ]
+   ]
+  },
+  {
+   "start": 1107.92,
+   "end": 1229.4,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "La primera es... Junts, a parte de autoatolgarse el papel de representar a Catalunya, como si la resta no fossem catalans, que és una cosa que sincerament és ridícula, però els incompliments afecten a tots els catalans. Ho feu constantment, vosaltres sou catalans. La resta som tant catalans, ête esos tant catalans como nosaltres. y el Conselo de Justicia. Para comenzar, la persona que abrió la puerta en el país de la alianza catalana, no permitiendo que haya una coalición contra la pujada de la extrema derecha, debíais ser vosotros. Y para acabar, los incumplimientos, claro, yo estaba en contra de los votos del Valls, pero además los incumplimientos, claro, los gobiernos de España... Y afectan a todos los catalanes. Dejadme acabar. La amnistía se tuvo que votar en un Congreso de Diputados, y eso había gente, yo mismo, que lo había defendido, incluso antes de que lo planteaseis vosotros, yo me acuerdo que el 17 ya ha defendido la amnistía, y en esta aprobación de la amnistía hubo partidos que lo aprobaron porque tenían la convicción de hacerlo, ¿Qué fareu allá? Es que no lo entiendo. Entiendo mucho mejor otras posiciones que yo. Escucha, yo no tengo nada que ver con ello, no solo no tengo nada que ver con ello, no serveis para nada, que es lo que has dicho tú, no serveis absolutamente para nada, lo acabas de decir. Si no serveis absolutamente para nada...",
+   "marks": [
+    [
+     0,
+     1107.9
+    ],
+    [
+     17,
+     1112.2
+    ],
+    [
+     73,
+     1115.8
+    ],
+    [
+     134,
+     1120.1
+    ],
+    [
+     210,
+     1125.5
+    ],
+    [
+     220,
+     1126.1
+    ],
+    [
+     265,
+     1130.3
+    ],
+    [
+     293,
+     1132.7
+    ],
+    [
+     332,
+     1134.5
+    ],
+    [
+     358,
+     1134.9
+    ],
+    [
+     363,
+     1135.4
+    ],
+    [
+     421,
+     1142.0
+    ],
+    [
+     497,
+     1147.7
+    ],
+    [
+     539,
+     1150.1
+    ],
+    [
+     582,
+     1152.7
+    ],
+    [
+     642,
+     1157.0
+    ],
+    [
+     693,
+     1159.3
+    ],
+    [
+     726,
+     1160.4
+    ],
+    [
+     742,
+     1169.6
+    ],
+    [
+     790,
+     1171.9
+    ],
+    [
+     862,
+     1176.2
+    ],
+    [
+     924,
+     1178.7
+    ],
+    [
+     989,
+     1182.9
+    ],
+    [
+     1065,
+     1217.8
+    ],
+    [
+     1077,
+     1218.3
+    ],
+    [
+     1100,
+     1219.5
+    ],
+    [
+     1138,
+     1221.1
+    ],
+    [
+     1146,
+     1221.4
+    ],
+    [
+     1193,
+     1223.6
+    ],
+    [
+     1252,
+     1225.7
+    ],
+    [
+     1316,
+     1227.4
+    ],
+    [
+     1336,
+     1228.0
+    ]
+   ]
+  },
+  {
+   "start": 1230.02,
+   "end": 1272.56,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "No, yo lo que he dicho es que es una constante que los incumplimientos de la Estat espanyola en Cataluña gobierne, que gobierne, se han producido. Incumplimientos a todos los niveles. Hoy estaban anunciando que el traspas de Rodolía van a 15 años de retraso. Es decir, esto es así, con déficit de infraestructuras, con cumplimiento presupuestario, y esto no afecta a unos u otros, afecta a todos los catalanes. Por lo tanto, no estoy diciendo que haya ningún partido que se atribuya la representación de Cataluña, y no hay que ridiculizar ni al Puigmal ni al Puigacal, ni a nadie. Lo que se trata es de trabajar para conseguir lo mejor para Cataluña.",
+   "marks": [
+    [
+     0,
+     1230.0
+    ],
+    [
+     51,
+     1233.8
+    ],
+    [
+     132,
+     1238.5
+    ],
+    [
+     147,
+     1239.4
+    ],
+    [
+     184,
+     1240.8
+    ],
+    [
+     214,
+     1242.6
+    ],
+    [
+     259,
+     1245.6
+    ],
+    [
+     274,
+     1246.8
+    ],
+    [
+     358,
+     1250.7
+    ],
+    [
+     411,
+     1254.0
+    ],
+    [
+     418,
+     1254.2
+    ],
+    [
+     486,
+     1259.0
+    ],
+    [
+     556,
+     1263.1
+    ],
+    [
+     581,
+     1265.5
+    ],
+    [
+     612,
+     1269.3
+    ]
+   ]
+  },
+  {
+   "start": 1275.94,
+   "end": 1293.7,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "de la",
+   "marks": [
+    [
+     0,
+     1275.9
+    ]
+   ]
+  },
+  {
+   "start": 1276.7,
+   "end": 1332.54,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Unión Europea y la Unión Europea de la Unión Europea. Si tú estás en un gobierno, ¿se exige por ti o se exige por el país? Por ejemplo, cuando se ha hablado de cuestiones relacionadas con la regulación de migrantes, por ejemplo, ¿qué pasa? Los estados regulan a los migrantes. Cataluña no es todavía un estado y no lo ha hecho. Pero cuando se exige el trasplante de estas competencias, se hace por un gobierno en el cual tú no lo eres. Por tanto, me parece que esto es una demostración bastante evidente de que lo que se trabaja es para conseguir lo mejor para Cataluña.",
+   "marks": [
+    [
+     0,
+     1276.7
+    ],
+    [
+     54,
+     1302.6
+    ],
+    [
+     60,
+     1302.6
+    ],
+    [
+     114,
+     1306.1
+    ],
+    [
+     123,
+     1306.8
+    ],
+    [
+     188,
+     1310.0
+    ],
+    [
+     240,
+     1315.0
+    ],
+    [
+     262,
+     1316.1
+    ],
+    [
+     277,
+     1316.8
+    ],
+    [
+     321,
+     1318.7
+    ],
+    [
+     328,
+     1319.0
+    ],
+    [
+     394,
+     1321.7
+    ],
+    [
+     436,
+     1324.4
+    ],
+    [
+     447,
+     1325.0
+    ],
+    [
+     514,
+     1327.9
+    ]
+   ]
+  },
+  {
+   "start": 1332.56,
+   "end": 1332.72,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "y Cataluña.",
+   "marks": [
+    [
+     0,
+     1332.6
+    ]
+   ]
+  },
+  {
+   "start": 1332.86,
+   "end": 1362.44,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Creo que se trabaja para conseguir el mejor para Cataluña, y con la amnistía exactamente lo mismo. Porque en un momento determinado se tuvo que detener un determinado texto porque no incluía a pocas personas que estaban afectadas por las mismas circunstancias. Por tanto, creo que nadie se ha autoatribuido la representación de Cataluña, sí que cuando hablamos del incumplimiento del Estado español en Cataluña, eso es una constante. Y por tanto, todos los políticos catalanes efectivamente deberían estar preocupados y el",
+   "marks": [
+    [
+     0,
+     1332.9
+    ],
+    [
+     65,
+     1335.8
+    ],
+    [
+     99,
+     1337.9
+    ],
+    [
+     140,
+     1339.4
+    ],
+    [
+     212,
+     1345.1
+    ],
+    [
+     261,
+     1347.3
+    ],
+    [
+     290,
+     1349.5
+    ],
+    [
+     380,
+     1354.9
+    ],
+    [
+     434,
+     1357.9
+    ],
+    [
+     447,
+     1358.3
+    ]
+   ]
+  },
+  {
+   "start": 1362.44,
+   "end": 1402.9,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Departamento de Seguridad Pública. ¿Cómo valoráis la acción del gobierno? Hoy la consellera Parlón comparece, lo hace en una comisión de interior, había de ser por las alertas, pero le han cambiado el orden del día y lo hará por esta cuestión.",
+   "marks": [
+    [
+     0,
+     1362.4
+    ],
+    [
+     35,
+     1392.0
+    ],
+    [
+     74,
+     1393.6
+    ],
+    [
+     81,
+     1393.8
+    ],
+    [
+     156,
+     1398.8
+    ],
+    [
+     215,
+     1401.6
+    ]
+   ]
+  },
+  {
+   "start": 1405.66,
+   "end": 1406.1,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "Carrizosa.",
+   "marks": [
+    [
+     0,
+     1405.7
+    ]
+   ]
+  },
+  {
+   "start": 1406.44,
+   "end": 1409.02,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Mira, a mí",
+   "marks": [
+    [
+     0,
+     1406.4
+    ]
+   ]
+  },
+  {
+   "start": 1408.06,
+   "end": 1476.46,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "me ha interesado este debate entre Feijóo y Illa si las penas se han de subir o no. Y yo en esto estoy con Illa. No se han de subir, se han de aplicar. y la Cámara de Diputados. y otros, como las masas y tal. Esto siempre puede comportar penas de más de dos años de prisión, de dos a cinco, y son ilícitos diferentes. Incluso puede subir. O sea, las penas, pasar tres años con un niño que hace esto, pasar tres años en prisión, ya es suficiente. Tres, cuatro años. Esto es suficiente, yo creo. Lo que pasa es que muchos son menores.",
+   "marks": [
+    [
+     0,
+     1408.1
+    ],
+    [
+     62,
+     1415.2
+    ],
+    [
+     84,
+     1416.7
+    ],
+    [
+     107,
+     1418.2
+    ],
+    [
+     113,
+     1418.7
+    ],
+    [
+     152,
+     1422.2
+    ],
+    [
+     157,
+     1423.8
+    ],
+    [
+     178,
+     1450.7
+    ],
+    [
+     209,
+     1452.4
+    ],
+    [
+     222,
+     1453.6
+    ],
+    [
+     282,
+     1459.3
+    ],
+    [
+     318,
+     1462.5
+    ],
+    [
+     339,
+     1463.8
+    ],
+    [
+     350,
+     1464.5
+    ],
+    [
+     411,
+     1468.7
+    ],
+    [
+     446,
+     1470.7
+    ],
+    [
+     465,
+     1471.9
+    ],
+    [
+     485,
+     1474.2
+    ],
+    [
+     494,
+     1474.8
+    ]
+   ]
+  },
+  {
+   "start": 1476.6,
+   "end": 1479.96,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Lo que hemos visto con todo esto que ha pasado en los calles, se ha trasladado a la política,",
+   "marks": [
+    [
+     0,
+     1476.6
+    ],
+    [
+     54,
+     1478.3
+    ]
+   ]
+  },
+  {
+   "start": 1479.96,
+   "end": 1479.96,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "¿Qué piensa la política?",
+   "marks": [
+    [
+     0,
+     1480.0
+    ]
+   ]
+  },
+  {
+   "start": 1480.24,
+   "end": 1493.3,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "L'extrema dreta culpa els migrants, el PP culpa Sánchez, Sánchez culpa l'extrema dreta, avui Feijóo ve a la zona zero dels aldarulls amb l'albiol i per demanar que les penes siguin més greus...",
+   "marks": [
+    [
+     0,
+     1480.2
+    ],
+    [
+     71,
+     1484.9
+    ],
+    [
+     133,
+     1489.3
+    ]
+   ]
+  },
+  {
+   "start": 1493.3,
+   "end": 1507.94,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 8",
+   "text": "Això és conseqüència de la polarització. Tot es polititza i això que els Mossos diuen violència lúdica, a lo millor tenim un problema social, sí, però també és un problema de polítiques criminals.",
+   "marks": [
+    [
+     0,
+     1493.3
+    ],
+    [
+     41,
+     1496.3
+    ],
+    [
+     69,
+     1499.0
+    ],
+    [
+     142,
+     1504.9
+    ]
+   ]
+  },
+  {
+   "start": 1518.68,
+   "end": 1557.2,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Vosotros qué pensáis? ¿Qué hipótesis tenéis? Ángeles",
+   "marks": [
+    [
+     0,
+     1518.7
+    ],
+    [
+     23,
+     1520.6
+    ],
+    [
+     46,
+     1557.1
+    ]
+   ]
+  },
+  {
+   "start": 1597.94,
+   "end": 1599.72,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "¿Has de cumplir una pena de tantos o has de cumplir una pena de tantos?",
+   "marks": [
+    [
+     0,
+     1597.9
+    ],
+    [
+     56,
+     1599.1
+    ]
+   ]
+  },
+  {
+   "start": 1601.62,
+   "end": 1606.48,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Abans ho comentàvem, prou pena tens si resulta que passa que hi ha un fill",
+   "marks": [
+    [
+     0,
+     1601.6
+    ],
+    [
+     64,
+     1606.1
+    ]
+   ]
+  },
+  {
+   "start": 1606.48,
+   "end": 1606.52,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "teu que ha fet això.",
+   "marks": [
+    [
+     0,
+     1606.5
+    ]
+   ]
+  },
+  {
+   "start": 1606.48,
+   "end": 1680.1,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Però hi ha una responsabilitat per part dels pares? Sí, jo vull tirar una mica enrere perquè no m'he pogut manifestar sobre això. Jo crec que en aquest cas, que estem parlant d'aquest fenomen nou, més severitat sobre el paper no vol dir més seguretat al carrer. Això per començar. Aquestes mesures que de cop i volta diuen No, haremos más. Esto de entrada no quiere decir más seguridad en el carril, para empezar. Por lo tanto, yo creo que esto forma parte de este ambiente como electoral. Segunda parte, la parte de prevención, porque ahora se explicaba cómo en otros lugares también había habido, si no más, cunados de concentración que finalmente no llegaron a explotar en los aldarullos que vimos a Barcelona. La parte preventiva para frenar estos aldarullos, esto sí que parece que ha fracasado, y otros. Y el sistema de prevención no se produjo. Si hay una comparecencia de la consellera, supongo que es una parte importante de saber cómo otros coches policiales van a saber desactivar y aquí, en este caso, esta parte de prevención no se produjo. Ahora bien, la violencia lúdica, que es el concepto que se ha utilizado, la violencia como tal no es una reivindicación y el desorden no es un proyecto político. Es un fenómeno que debería ser estudiado.",
+   "marks": [
+    [
+     0,
+     1606.5
+    ],
+    [
+     52,
+     1608.9
+    ],
+    [
+     64,
+     1609.4
+    ],
+    [
+     130,
+     1613.0
+    ],
+    [
+     192,
+     1615.1
+    ],
+    [
+     254,
+     1618.8
+    ],
+    [
+     262,
+     1619.4
+    ],
+    [
+     281,
+     1621.2
+    ],
+    [
+     323,
+     1622.8
+    ],
+    [
+     340,
+     1623.8
+    ],
+    [
+     389,
+     1626.1
+    ],
+    [
+     414,
+     1627.5
+    ],
+    [
+     451,
+     1628.6
+    ],
+    [
+     490,
+     1631.2
+    ],
+    [
+     529,
+     1634.0
+    ],
+    [
+     602,
+     1637.6
+    ],
+    [
+     676,
+     1643.2
+    ],
+    [
+     714,
+     1645.4
+    ],
+    [
+     752,
+     1647.1
+    ],
+    [
+     810,
+     1652.4
+    ],
+    [
+     815,
+     1652.5
+    ],
+    [
+     852,
+     1653.1
+    ],
+    [
+     883,
+     1654.7
+    ],
+    [
+     958,
+     1660.7
+    ],
+    [
+     1025,
+     1664.1
+    ],
+    [
+     1054,
+     1665.7
+    ],
+    [
+     1094,
+     1669.9
+    ],
+    [
+     1155,
+     1673.9
+    ],
+    [
+     1216,
+     1676.5
+    ],
+    [
+     1222,
+     1677.3
+    ]
+   ]
+  },
+  {
+   "start": 1682.2,
+   "end": 1699.34,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No hubiera pasado antes y quizás no pasa después. Por eso digo que aquí me parece muy relevante, es muy evidente que esto ha pasado y ha permitido a una serie de actores políticos cambiar la conversa de la campaña. De la violencia a la violencia, y además lo han relacionado con todo.",
+   "marks": [
+    [
+     0,
+     1682.2
+    ],
+    [
+     50,
+     1685.0
+    ],
+    [
+     63,
+     1685.4
+    ],
+    [
+     125,
+     1690.4
+    ],
+    [
+     191,
+     1694.2
+    ],
+    [
+     215,
+     1695.4
+    ],
+    [
+     256,
+     1698.2
+    ]
+   ]
+  },
+  {
+   "start": 1735.06,
+   "end": 1746.16,
+   "label": "SPEAKER_09",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Nosotros hemos de dar paso a dos tertulianos nuevos, como son el Marius Carol y la Neus Tomás, y con ellos lo que haremos es ir directo hasta Israel. Ahora en unos minutos os lo expliquemos.",
+   "marks": [
+    [
+     0,
+     1735.1
+    ],
+    [
+     65,
+     1738.1
+    ],
+    [
+     122,
+     1741.3
+    ],
+    [
+     150,
+     1744.4
+    ]
+   ]
+  }
+ ]
+}

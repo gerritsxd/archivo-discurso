@@ -1,0 +1,243 @@
+{
+ "id": "2026-11-07-sanchez-8b27b3",
+ "date": "2026-11-07",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "3Cat - Telenotícies",
+ "title": "Pedro Sánchez reclama, des de Tarragona, una àmplia majoria progressista al costat de Salvador Illa i de Jordi Hereu",
+ "url": "https://www.3cat.cat/3cat/pedro-sanchez-reclama-des-de-tarragona-una-amplia-majoria-progressista-al-costat-de-salvador-illa-i-de-jordi-hereu/video/6435174/",
+ "language": "ca",
+ "duration_s": 79.94,
+ "sha256": "4da12844235b97818763ba8a2dd2e8b0061bfb9393e3a2cce647517fbac66164",
+ "fetched_at": "2026-11-10T08:44:04+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:28:50+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.81, next 0.24",
+   "talk_s": 20.0
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.38 < 0.65",
+   "talk_s": 44.0
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 6s of speech",
+   "talk_s": 5.8
+  }
+ },
+ "turns": [
+  {
+   "start": 0.59,
+   "end": 6.03,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Des de Tarragona, Pedro Sánchez ha llegit una cita de Pau Casals per reivindicar La",
+   "marks": [
+    [
+     0,
+     0.6
+    ],
+    [
+     65,
+     4.5
+    ]
+   ]
+  },
+  {
+   "start": 6.03,
+   "end": 7.67,
+   "label": "SPEAKER_02",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "paz y no la guerra.",
+   "marks": [
+    [
+     0,
+     6.0
+    ]
+   ]
+  },
+  {
+   "start": 7.97,
+   "end": 14.91,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Ha destacat un altre català quan ha defensat l'aposta pels serveis públics, en contraposició al president de l'Argentina.",
+   "marks": [
+    [
+     0,
+     8.0
+    ],
+    [
+     67,
+     11.5
+    ]
+   ]
+  },
+  {
+   "start": 15.29,
+   "end": 26.35,
+   "label": "SPEAKER_02",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No vamos a permitir que mi ley defina el socialismo, porque el socialismo lo definió, por ejemplo, un gran catalán como Ernest Lluch cuando levantó la sanidad pública en nuestro país.",
+   "marks": [
+    [
+     0,
+     15.3
+    ],
+    [
+     63,
+     19.8
+    ],
+    [
+     140,
+     24.3
+    ]
+   ]
+  },
+  {
+   "start": 26.63,
+   "end": 30.47,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "I després de la derrota de Trump, ha citat aquest nord-americà.",
+   "marks": [
+    [
+     0,
+     26.6
+    ]
+   ]
+  },
+  {
+   "start": 30.59,
+   "end": 36.55,
+   "label": "SPEAKER_02",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo no sé qué ha votado el Papa León XIV, pero sí he escuchado lo que defiende.",
+   "marks": [
+    [
+     0,
+     30.6
+    ],
+    [
+     49,
+     33.9
+    ]
+   ]
+  },
+  {
+   "start": 36.81,
+   "end": 44.05,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "D'aquesta manera, Pedro Sánchez ha marcat una clara distància amb la dreta i l'extrema dreta i ha reclamat una àmplia majoria progressista.",
+   "marks": [
+    [
+     0,
+     36.8
+    ],
+    [
+     69,
+     40.1
+    ]
+   ]
+  },
+  {
+   "start": 44.47,
+   "end": 49.8,
+   "label": "SPEAKER_02",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Si votamos en masa, mandamos a casa Feijóo i Abascal.",
+   "marks": [
+    [
+     0,
+     44.5
+    ]
+   ]
+  },
+  {
+   "start": 50.5,
+   "end": 56.42,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Salvador Illa també ha recordat els riscos que creu que hi hauria en PP i Vox per a Catalunya i al català.",
+   "marks": [
+    [
+     0,
+     50.5
+    ],
+    [
+     66,
+     53.7
+    ]
+   ]
+  },
+  {
+   "start": 56.58,
+   "end": 61.02,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "I alguns diuen, no, jo estic al mig, junts per Catalunya, estic al mig. Al mig de què?",
+   "marks": [
+    [
+     0,
+     56.6
+    ],
+    [
+     64,
+     59.8
+    ],
+    [
+     72,
+     60.4
+    ]
+   ]
+  },
+  {
+   "start": 64.86,
+   "end": 76.98,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Segons els socialistes, Tarragona és l'exemple de la rendició del PP, perquè, com ha recordat Salvador Illa, aquí el PP no votarà al Senat una llista pròpia, sinó la llista de Vox.",
+   "marks": [
+    [
+     0,
+     64.9
+    ],
+    [
+     70,
+     69.3
+    ],
+    [
+     133,
+     73.5
+    ]
+   ]
+  }
+ ]
+}

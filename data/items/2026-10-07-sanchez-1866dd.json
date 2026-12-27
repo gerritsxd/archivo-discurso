@@ -1,0 +1,4330 @@
+{
+ "id": "2026-10-07-sanchez-1866dd",
+ "date": "2026-10-07",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "elDiario.es YouTube",
+ "title": "Pedro Sánchez: \"Es hora de que el Parlamento se parezca a la calle y no a quienes viven en aticazos\" (entrevista elDiario.es en Ferraz)",
+ "url": "https://www.youtube.com/watch?v=QmWRiaR2IuM",
+ "language": "es",
+ "duration_s": 2900.79,
+ "sha256": "e73c857e443ac8f9fd05942d90043027c8c7813a81dbf91358ea9a99875f1f54",
+ "fetched_at": "2026-10-26T07:55:34+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:38:00+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.94, next 0.18",
+   "talk_s": 2410.3
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.37 < 0.65",
+   "talk_s": 223.4
+  }
+ },
+ "turns": [
+  {
+   "start": 9.94,
+   "end": 11.26,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Buenos días, presidente del Gobierno.",
+   "marks": [
+    [
+     0,
+     9.9
+    ]
+   ]
+  },
+  {
+   "start": 11.58,
+   "end": 12.14,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Buenos días.",
+   "marks": [
+    [
+     0,
+     11.6
+    ]
+   ]
+  },
+  {
+   "start": 12.68,
+   "end": 26.82,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Usted justifica el adelanto electoral por el bloqueo parlamentario, pero el Parlamento ha sido incapaz también de aprobar unos presupuestos, su gobierno, en toda la legislatura. ¿Por qué ese bloqueo era compatible con seguir gobernando y el rechazo a los decretos obliga a convocar elecciones?",
+   "marks": [
+    [
+     0,
+     12.7
+    ],
+    [
+     87,
+     16.5
+    ],
+    [
+     162,
+     20.1
+    ],
+    [
+     178,
+     20.9
+    ],
+    [
+     238,
+     23.6
+    ]
+   ]
+  },
+  {
+   "start": 27.32,
+   "end": 119.06,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, es cierto que no hemos aprobado los presupuestos, pero también es cierto que con los presupuestos con los que actuamos hemos logrado un crecimiento récord. En el sector, crecemos más del triple de la zona euro y estamos concentrando la creación del 85% del total de empleo dentro de la zona euro. Y además hemos reducido a mínimos históricos, aunque sigue siendo uno de los principales problemas la desigualdad en nuestro país. Por tanto, desde el punto de vista presupuestario, creo que hemos cumplido con los objetivos que nos teníamos marcados. Y en segundo lugar, hemos aprobado 78 iniciativas legislativas, entre las cuales están dos reformas de la Constitución, y una precisamente vinculada con aquellas personas que tienen distintas capacidades. Por tanto, creo que ha sido una legislatura fructífera, pero es cierto también que a lo largo de estos años, a diferencia de lo que ocurrió en la anterior legislatura, donde aprobamos con una mayoría progresista la primera ley de la democracia sobre la vivienda, en esta ha habido un bloqueo por parte de una mayoría conservadora que ha entendido que los desahucios son poco menos que desalojos que se tienen que producir. Y claro, eso ha generado una contestación social, como ha ocurrido en otras muchas ocasiones, una contestación social distinta, contraria a la realidad del Parlamento. Y por tanto, si el Parlamento da la espalda a la ciudadanía, la ciudadanía tiene todo derecho a reclamar un Parlamento que dé respuesta a lo que está demandando la ciudadanía, que es una intervención contundente, en este caso, La presión",
+   "marks": [
+    [
+     0,
+     27.3
+    ],
+    [
+     73,
+     29.6
+    ],
+    [
+     143,
+     33.3
+    ],
+    [
+     163,
+     34.2
+    ],
+    [
+     212,
+     36.7
+    ],
+    [
+     273,
+     41.0
+    ],
+    [
+     304,
+     43.2
+    ],
+    [
+     338,
+     45.1
+    ],
+    [
+     421,
+     48.6
+    ],
+    [
+     435,
+     49.7
+    ],
+    [
+     495,
+     53.0
+    ],
+    [
+     555,
+     55.8
+    ],
+    [
+     568,
+     56.3
+    ],
+    [
+     655,
+     61.9
+    ],
+    [
+     737,
+     66.2
+    ],
+    [
+     760,
+     67.9
+    ],
+    [
+     821,
+     71.5
+    ],
+    [
+     882,
+     75.2
+    ],
+    [
+     952,
+     78.4
+    ],
+    [
+     1026,
+     82.9
+    ],
+    [
+     1094,
+     87.6
+    ],
+    [
+     1162,
+     93.4
+    ],
+    [
+     1183,
+     94.7
+    ],
+    [
+     1238,
+     97.5
+    ],
+    [
+     1323,
+     103.2
+    ],
+    [
+     1351,
+     104.3
+    ],
+    [
+     1387,
+     106.9
+    ],
+    [
+     1459,
+     110.3
+    ],
+    [
+     1531,
+     114.0
+    ]
+   ]
+  },
+  {
+   "start": 119.06,
+   "end": 125.04,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "de la calle ha hecho cambiar al PSOE su posición sobre la vivienda. ¿Se han atrevido a tomar medidas más osadas por las manifestaciones?",
+   "marks": [
+    [
+     0,
+     119.1
+    ],
+    [
+     58,
+     121.3
+    ],
+    [
+     68,
+     121.8
+    ]
+   ]
+  },
+  {
+   "start": 125.38,
+   "end": 271.74,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que hay dos ámbitos en los que la política de vivienda se concentra. Y nosotros hemos tenido siempre un mensaje muy claro, muy nítido, de que necesitamos hacer del artículo 47 de nuestra Constitución lo que es un derecho, una realidad. Y hoy desgraciadamente no lo es, no solamente para los jóvenes, sino para muchísima gente de todas las generaciones. La política de vivienda tiene dos patas. Una pata es la de la construcción. Durante estos años hemos construido o están en proceso de construcción más de 130.000 viviendas protegidas. En total estamos hablando de que hemos rehabilitado en estos años más de 540.000 viviendas. y en total, en su conjunto, uniendo también la vivienda libre, durante estos años se ha alcanzado la construcción o están en proceso de construcción más de 900.000 viviendas, es decir, algo que no ocurría desde la crisis financiera. Por tanto, desde el punto de vista de lo que es la construcción de vivienda protegida, podemos decir que podríamos ir más rápido pero que el camino ya está trazado y está en marcha. ¿Dónde está la dificultad? La dificultad, primero, en gobiernos autonómicos del PP con Vox y en ayuntamientos también, que se niegan por razones ideológicas y por tanto neoliberales a aplicar la intervención en el mercado de la vivienda que habilita la ley estatal que aprobamos durante la pasada legislatura, y dos, un parlamento, como he dicho antes, que se niega a regular y a intervenir en el mercado de la vivienda en aquellos aspectos donde efectivamente es disfuncional. Y esta es la realidad que nos hemos encontrado durante estos tres años largos de legislatura y por eso he convocado las elecciones, porque necesitamos una mayoría parlamentaria mucho más amplia desde el punto de vista progresista para hacer esa intervención en el mercado de la vivienda. En definitiva, creo que la crisis de la vivienda que ha surgido con la no convalidación de esos reales decretos leyes demuestra muy a las claras varias cosas. La primera, que la política sirve, en un sentido u en otro, y por tanto es muy importante el participar en los procesos electorales. Y en segundo lugar, que la disyuntiva a la que nos enfrentamos es o derechos o recortes, o gente o los intereses de los fondos buitre y los intereses de aquellos que efectivamente miran las cosas desde arriba, desde los áticos.",
+   "marks": [
+    [
+     0,
+     125.4
+    ],
+    [
+     54,
+     129.1
+    ],
+    [
+     77,
+     130.6
+    ],
+    [
+     131,
+     133.4
+    ],
+    [
+     208,
+     139.0
+    ],
+    [
+     244,
+     142.0
+    ],
+    [
+     273,
+     143.7
+    ],
+    [
+     343,
+     146.9
+    ],
+    [
+     361,
+     147.8
+    ],
+    [
+     402,
+     149.9
+    ],
+    [
+     414,
+     150.7
+    ],
+    [
+     437,
+     152.2
+    ],
+    [
+     484,
+     156.3
+    ],
+    [
+     545,
+     161.6
+    ],
+    [
+     562,
+     162.8
+    ],
+    [
+     626,
+     167.3
+    ],
+    [
+     637,
+     168.6
+    ],
+    [
+     700,
+     172.4
+    ],
+    [
+     770,
+     176.2
+    ],
+    [
+     834,
+     180.6
+    ],
+    [
+     870,
+     182.4
+    ],
+    [
+     905,
+     184.3
+    ],
+    [
+     975,
+     187.0
+    ],
+    [
+     1036,
+     190.2
+    ],
+    [
+     1052,
+     191.3
+    ],
+    [
+     1079,
+     192.5
+    ],
+    [
+     1116,
+     195.2
+    ],
+    [
+     1185,
+     199.9
+    ],
+    [
+     1263,
+     205.9
+    ],
+    [
+     1331,
+     208.4
+    ],
+    [
+     1405,
+     212.6
+    ],
+    [
+     1460,
+     215.7
+    ],
+    [
+     1530,
+     219.3
+    ],
+    [
+     1540,
+     220.3
+    ],
+    [
+     1611,
+     223.6
+    ],
+    [
+     1693,
+     228.0
+    ],
+    [
+     1771,
+     232.2
+    ],
+    [
+     1818,
+     235.8
+    ],
+    [
+     1842,
+     237.4
+    ],
+    [
+     1906,
+     241.3
+    ],
+    [
+     1977,
+     245.2
+    ],
+    [
+     2037,
+     249.1
+    ],
+    [
+     2110,
+     253.9
+    ],
+    [
+     2173,
+     257.9
+    ],
+    [
+     2230,
+     265.0
+    ],
+    [
+     2306,
+     269.8
+    ]
+   ]
+  },
+  {
+   "start": 272.46,
+   "end": 280.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Es usted partidario del alquiler indefinido y de que los propietarios indemnicen a los inquilinos al acabar el contrato? ¿O ha publicado ese decreto en el voto porque se lo exigía Sumar?",
+   "marks": [
+    [
+     0,
+     272.5
+    ],
+    [
+     82,
+     276.3
+    ],
+    [
+     122,
+     278.1
+    ],
+    [
+     150,
+     279.4
+    ]
+   ]
+  },
+  {
+   "start": 281.1,
+   "end": 383.24,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No, yo creo que es un debate necesario que tenemos que dar y que es pertinente porque existe en otras partes de Europa. Es verdad que es un debate avanzado para el estado actual del debate en España. Pero el gobierno de España y el Partido Socialista lo apoya también. ¿Lo va a llevar el PSOE? Sí, vamos a llevar unas medidas de vivienda potentes y en ese asunto, por supuesto, el Partido Socialista estará. Pero mire, más allá de todo esto, el gobierno ha demostrado durante todo este tiempo, durante la pandemia, durante la crisis de Ucrania, no solamente que hemos congelado los precios del alquiler al 2%, sino que también prohibimos los desahucios y los extendimos en ese escudo social hasta incluso más allá de los efectos de la pandemia, cuando afortunadamente superamos la pandemia. Y la crisis de Ucrania y la crisis energética. ¿Por qué no se ha podido producir en esta legislatura? Bueno, pues porque ha habido una mayoría parlamentaria del Partido Popular con Vox y con Junts que sistemáticamente han votado en contra. De hecho, quiero recordar que el gobierno de España ha planteado este debate en las Cortes Generales no una, ni dos, ni tres, ni cuatro veces, en multitud de ocasiones. Hemos intentado regular el alquiler de temporada, hemos intentado regular y proteger a las personas vulnerables víctimas de los desahucios como fue el caso de Mari Carmen. Y desgraciadamente ni los gobiernos autonómicos del PP y de Vox y los ayuntamientos, que por cierto han presumido de que su mejor política de viviendas no hacer nada, Nada, no hacer nada, pues se han negado en el Parlamento también a plantear este tipo de medidas. Por tanto, creo que es hora de que el Parlamento se parezca más a la calle y no se parezca a quienes viven en los aticazos.",
+   "marks": [
+    [
+     0,
+     281.1
+    ],
+    [
+     59,
+     283.5
+    ],
+    [
+     120,
+     286.6
+    ],
+    [
+     123,
+     287.0
+    ],
+    [
+     189,
+     290.0
+    ],
+    [
+     200,
+     291.4
+    ],
+    [
+     254,
+     294.2
+    ],
+    [
+     269,
+     295.2
+    ],
+    [
+     294,
+     296.5
+    ],
+    [
+     313,
+     298.2
+    ],
+    [
+     381,
+     302.5
+    ],
+    [
+     408,
+     303.9
+    ],
+    [
+     454,
+     306.8
+    ],
+    [
+     533,
+     309.8
+    ],
+    [
+     606,
+     314.3
+    ],
+    [
+     677,
+     318.5
+    ],
+    [
+     745,
+     321.7
+    ],
+    [
+     791,
+     323.5
+    ],
+    [
+     819,
+     326.3
+    ],
+    [
+     838,
+     327.3
+    ],
+    [
+     893,
+     330.7
+    ],
+    [
+     972,
+     333.8
+    ],
+    [
+     1031,
+     337.6
+    ],
+    [
+     1041,
+     338.3
+    ],
+    [
+     1111,
+     342.1
+    ],
+    [
+     1174,
+     344.7
+    ],
+    [
+     1200,
+     346.3
+    ],
+    [
+     1256,
+     350.4
+    ],
+    [
+     1339,
+     356.0
+    ],
+    [
+     1372,
+     357.8
+    ],
+    [
+     1408,
+     360.2
+    ],
+    [
+     1472,
+     363.8
+    ],
+    [
+     1539,
+     367.2
+    ],
+    [
+     1604,
+     371.4
+    ],
+    [
+     1637,
+     374.4
+    ],
+    [
+     1665,
+     376.2
+    ],
+    [
+     1717,
+     380.4
+    ]
+   ]
+  },
+  {
+   "start": 384.0,
+   "end": 391.62,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Las medidas a favor de los inquilinos van en contra de los caseros? ¿Le preocupa que haya caseros que voten al PSOE que se puedan enfadar con estos decretos?",
+   "marks": [
+    [
+     0,
+     384.0
+    ],
+    [
+     60,
+     387.2
+    ],
+    [
+     69,
+     387.6
+    ],
+    [
+     124,
+     389.9
+    ]
+   ]
+  },
+  {
+   "start": 391.62,
+   "end": 480.38,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Esa es una falacia de la derecha y la ultraderecha, porque el pequeño propietario tiene en casa, por ejemplo, sus hijos y sus hijas, a potenciales inquilinos, que no pueden emanciparse precisamente por el precio del alquiler. Creo que el Real Decreto Ley, que es un esfuerzo de horas de negociación, de acuerdo con multitud de grupos parlamentarios que tienen legítimamente distintas opciones y visiones sobre cómo intervenir el mercado de la vivienda, Guarda el equilibrio entre la defensa del pequeño propietario y los inquilinos y sobre todo marca la diferencia entre cuáles son los intereses que defendemos nosotros de los pequeños propietarios y los inquilinos frente a los fondos buitre y frente a los intereses de los especuladores. Y yo creo que ahí es donde está realmente la disyuntiva, porque evidentemente en casa todo el mundo que es pequeño propietario sabe que tiene en sus jóvenes y no tan jóvenes, porque tenemos también muchas personas de 50 años que no pueden acceder a una vivienda, tienen a esos potenciales inquilinos. De ahí la importancia no solamente de convalidar los reales decretos leyes, que espero puedan hacerse en la diputación permanente, sino también de haber habilitado esos 10.000 millones de euros a través del ICO para que haya préstamos de 50.000 euros sin intereses para la compra de la vivienda, de la primera vivienda, a aquellas personas, con independencia de cuál sea la edad, que quieran y estén dispuestos a comprar una vivienda.",
+   "marks": [
+    [
+     0,
+     391.6
+    ],
+    [
+     62,
+     395.4
+    ],
+    [
+     133,
+     398.3
+    ],
+    [
+     216,
+     402.6
+    ],
+    [
+     226,
+     403.6
+    ],
+    [
+     278,
+     407.4
+    ],
+    [
+     360,
+     412.0
+    ],
+    [
+     443,
+     416.5
+    ],
+    [
+     521,
+     422.0
+    ],
+    [
+     596,
+     426.8
+    ],
+    [
+     675,
+     431.8
+    ],
+    [
+     740,
+     435.5
+    ],
+    [
+     742,
+     436.3
+    ],
+    [
+     818,
+     440.6
+    ],
+    [
+     882,
+     444.4
+    ],
+    [
+     954,
+     449.5
+    ],
+    [
+     1012,
+     453.9
+    ],
+    [
+     1041,
+     455.1
+    ],
+    [
+     1094,
+     458.2
+    ],
+    [
+     1177,
+     462.5
+    ],
+    [
+     1244,
+     465.9
+    ],
+    [
+     1306,
+     470.7
+    ],
+    [
+     1372,
+     474.2
+    ],
+    [
+     1441,
+     478.0
+    ]
+   ]
+  },
+  {
+   "start": 480.98,
+   "end": 491.16,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Llevar a la diputación permanente unos decretos que fueron rechazados por la mayoría del Parlamento, ¿es un fraude democrático como le critica la derecha o es una forma legítima?",
+   "marks": [
+    [
+     0,
+     481.0
+    ],
+    [
+     77,
+     485.5
+    ],
+    [
+     154,
+     489.2
+    ]
+   ]
+  },
+  {
+   "start": 491.34,
+   "end": 554.74,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Es legítimo, el gobierno va a seguir gobernando hasta el último día de las elecciones. Por supuesto, mi compromiso es no solamente que no se va a producir ningún desahucio en lo que queda de la legislatura, sino que mi aspiración es, con esa mayoría parlamentaria más amplia, progresista en la próxima, que no haya desahucios. y el que se respete los derechos también de personas como Mari Carmen, jubilados, que han pagado religiosamente su alquiler durante 70 años, que han vivido en su barrio toda la vida y que necesitan, por supuesto, de la protección de los poderes públicos. A mí, en todo caso, todo este debate me resulta hazaña, la hazaña de una derecha y una otra derecha que no se conforman solamente con rechazar este Real Decreto Ley Y la protección a las personas vulnerables, cuando les dan los números, sino también cuando no les dan. Por tanto, claro que es legítimo y espero y deseo. Y ojalá esos grupos parlamentarios que votaron en contra durante el Pleno, en esta ocasión, recapaciten y cambien de opinión.",
+   "marks": [
+    [
+     0,
+     491.3
+    ],
+    [
+     68,
+     496.5
+    ],
+    [
+     87,
+     497.3
+    ],
+    [
+     138,
+     501.1
+    ],
+    [
+     194,
+     503.1
+    ],
+    [
+     276,
+     507.0
+    ],
+    [
+     327,
+     510.6
+    ],
+    [
+     339,
+     511.8
+    ],
+    [
+     417,
+     517.0
+    ],
+    [
+     489,
+     521.4
+    ],
+    [
+     557,
+     525.2
+    ],
+    [
+     582,
+     527.2
+    ],
+    [
+     619,
+     529.1
+    ],
+    [
+     682,
+     532.9
+    ],
+    [
+     749,
+     537.7
+    ],
+    [
+     824,
+     541.6
+    ],
+    [
+     851,
+     544.1
+    ],
+    [
+     886,
+     546.7
+    ],
+    [
+     902,
+     548.2
+    ],
+    [
+     959,
+     551.2
+    ]
+   ]
+  },
+  {
+   "start": 555.3,
+   "end": 561.34,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Apoya usted la huelga general por la vivienda? Dice su número dos en el partido, María José Montero, que es una huelga contra la oposición.",
+   "marks": [
+    [
+     0,
+     555.3
+    ],
+    [
+     48,
+     557.2
+    ],
+    [
+     67,
+     557.9
+    ],
+    [
+     130,
+     560.9
+    ]
+   ]
+  },
+  {
+   "start": 561.34,
+   "end": 662.1,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, es evidente que toda esta movilización de la gente en contra de los fondos buitre a favor de una persona vulnerable que es desalojada precisamente por un fondo buitre porque quería especular con esa vivienda en la que había vivido 70 años Mari Carmen y hay otros muchos casos, resulta evidente que es fruto, producto de una contestación ante un Parlamento que dice no a una demanda legítima de solidaridad, de empatía, de humanidad. Yo lo dije, esta no es una cuestión ideológica, es una cuestión de humanidad, en el aspecto que tiene que ver con las políticas de desahucio. Por tanto, respondiendo a su pregunta, lo que sí digo es que el derecho a la huelga general es un derecho que está reconocido en nuestra Constitución. Me parece particularmente llamativo que aquellas fuerzas políticas, como el PP y como Vox, que hasta incluso se han manifestado por leyes que no existían aún, que eran un folio en blanco, como es la ley de amnistía, y que incluso no solamente esas concentraciones, sino posteriores concentraciones han devenido en actos vandálicos y violentos que mi partido, no solamente la sede central, sino las casas del pueblo del Partido Socialista han sufrido durante estos más de tres años de legislatura y que por cierto no han contado con el reproche y el rechazo de la oposición, ni del PP, ni por supuesto de Vox, por supuesto que no se lo voy a exigir porque sería pedir peras al olmo, ahora estén criticando el ejercicio de un derecho constitucional.",
+   "marks": [
+    [
+     0,
+     561.3
+    ],
+    [
+     68,
+     571.2
+    ],
+    [
+     130,
+     574.3
+    ],
+    [
+     215,
+     579.1
+    ],
+    [
+     270,
+     583.2
+    ],
+    [
+     349,
+     589.9
+    ],
+    [
+     417,
+     595.1
+    ],
+    [
+     440,
+     596.3
+    ],
+    [
+     488,
+     598.5
+    ],
+    [
+     550,
+     601.5
+    ],
+    [
+     582,
+     603.7
+    ],
+    [
+     624,
+     606.6
+    ],
+    [
+     677,
+     610.5
+    ],
+    [
+     733,
+     613.6
+    ],
+    [
+     769,
+     616.1
+    ],
+    [
+     834,
+     620.3
+    ],
+    [
+     901,
+     627.2
+    ],
+    [
+     955,
+     630.0
+    ],
+    [
+     1053,
+     636.4
+    ],
+    [
+     1127,
+     639.7
+    ],
+    [
+     1201,
+     642.5
+    ],
+    [
+     1261,
+     645.4
+    ],
+    [
+     1318,
+     649.5
+    ],
+    [
+     1372,
+     652.7
+    ],
+    [
+     1441,
+     659.9
+    ]
+   ]
+  },
+  {
+   "start": 662.1,
+   "end": 670.38,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué le parece ese ataque a las acampadas diciendo que son violentas, que son incluso terroristas en algunos casos? ¿Qué opina de esas críticas de la derecha?",
+   "marks": [
+    [
+     0,
+     662.1
+    ],
+    [
+     70,
+     665.4
+    ],
+    [
+     116,
+     668.8
+    ],
+    [
+     144,
+     669.9
+    ]
+   ]
+  },
+  {
+   "start": 670.38,
+   "end": 721.92,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, me parece que en efecto están en esa vieja máxima de Fraga y Gribarne, de la calle es mía. La calle es de todos y mientras sea pacífico, como se están manifestando y concentrando estos jóvenes y no tan jóvenes en muchas plazas de todo nuestro país, pues tienen todo el derecho a hacerlo. Es más, hay un elemento muy positivo, y es que se están movilizando precisamente por causas sociales. Y eso creo que dice mucho, no solamente de la juventud de nuestro país, sino también del país que somos. Un país que lo que quiere es seguir avanzando en términos sociales. No deja de ser curioso que a cada avance social haya habido un insulto por parte de la derecha. Yo creo que España lo que necesita es eso, son más avances sociales y menos insultos de la derecha.",
+   "marks": [
+    [
+     0,
+     670.4
+    ],
+    [
+     60,
+     675.7
+    ],
+    [
+     98,
+     680.8
+    ],
+    [
+     113,
+     682.3
+    ],
+    [
+     192,
+     687.0
+    ],
+    [
+     256,
+     692.4
+    ],
+    [
+     295,
+     694.8
+    ],
+    [
+     319,
+     696.8
+    ],
+    [
+     397,
+     701.5
+    ],
+    [
+     455,
+     704.2
+    ],
+    [
+     502,
+     706.7
+    ],
+    [
+     517,
+     707.9
+    ],
+    [
+     570,
+     711.5
+    ],
+    [
+     585,
+     712.3
+    ],
+    [
+     651,
+     716.2
+    ],
+    [
+     666,
+     717.1
+    ],
+    [
+     709,
+     719.0
+    ]
+   ]
+  },
+  {
+   "start": 722.64,
+   "end": 740.7,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Usted ha recordado las veces en que su partido ha intentado vetar los contratos de alquiler temporales, pero esto es una posibilidad que permitió la ley de vivienda en su momento y que fue en su momento ya cuestionada. ¿Fue un error haber dejado esa puerta abierta? Según una investigación del diario Punto, es casi la mitad de las ofertas que hay hoy en los portales inmobiliarios son ofertas de alquiler temporales.",
+   "marks": [
+    [
+     0,
+     722.6
+    ],
+    [
+     66,
+     727.0
+    ],
+    [
+     146,
+     729.9
+    ],
+    [
+     195,
+     731.5
+    ],
+    [
+     219,
+     732.6
+    ],
+    [
+     266,
+     734.6
+    ],
+    [
+     272,
+     735.0
+    ],
+    [
+     340,
+     737.3
+    ]
+   ]
+  },
+  {
+   "start": 740.94,
+   "end": 803.26,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Es que tenemos que regularlo, es que hay que intervenir. Por eso digo que no nos basta con repetir una mayoría parecida a la que tenemos en estas Cortes, Necesitamos una mayoría más amplia si queremos llegar más lejos y también antes para resolver el problema de la vivienda. Y yo abogo por esa mayoría progresista. Una mayoría progresista que nos dé un Parlamento que se parezca más al clamor de la calle que a lo que digan aquellos que defienden los intereses de los fondos buitre. Y creo además, honestamente, que por mucho poder y dinero que tengan esos fondos y las terminales políticas en el Parlamento de esos fondos, que son el Partido Popular y Vox, no hay nada en democracia más fuerte que el voto de la gente. Y creo honestamente que si las urnas se llenan, habrá ganado la calle. Pero si las urnas se vacían y no están llenas, pues ganará aquel que mueve los hilos, aquellos que mueven los hilos.",
+   "marks": [
+    [
+     0,
+     740.9
+    ],
+    [
+     57,
+     743.8
+    ],
+    [
+     65,
+     744.4
+    ],
+    [
+     125,
+     748.6
+    ],
+    [
+     201,
+     752.4
+    ],
+    [
+     266,
+     756.6
+    ],
+    [
+     276,
+     757.4
+    ],
+    [
+     316,
+     760.5
+    ],
+    [
+     344,
+     762.3
+    ],
+    [
+     400,
+     767.0
+    ],
+    [
+     465,
+     772.9
+    ],
+    [
+     484,
+     773.9
+    ],
+    [
+     535,
+     777.7
+    ],
+    [
+     609,
+     782.5
+    ],
+    [
+     666,
+     785.4
+    ],
+    [
+     721,
+     788.9
+    ],
+    [
+     723,
+     789.3
+    ],
+    [
+     792,
+     795.1
+    ],
+    [
+     851,
+     800.2
+    ]
+   ]
+  },
+  {
+   "start": 803.96,
+   "end": 812.4,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "En el último programa electoral del PSOE de 2023 se comprometían a construir 183.000 viviendas públicas para alquiler en esta legislatura. ¿Cuántas se han construido?",
+   "marks": [
+    [
+     0,
+     804.0
+    ],
+    [
+     67,
+     807.6
+    ],
+    [
+     139,
+     811.6
+    ],
+    [
+     151,
+     812.0
+    ]
+   ]
+  },
+  {
+   "start": 812.4,
+   "end": 974.7,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Ahora mismo estamos, creo que le he dicho antes las cifras, estamos en construcción o en proceso de construcción en torno a 124.000 viviendas, en total de rehabilitación durante todo este tiempo hemos rehabilitado más de 500.000 viviendas y en conjunto vivienda protegida más vivienda de libre mercado estamos hablando que estamos por encima de las 900.000 viviendas en construcción o ya construidas, que es el máximo desde la crisis financiera. Pero insisto, si queremos llegar antes y más lejos, necesitamos una mayoría progresista que nos permita regular aquello que no quieren aplicar los gobiernos del Partido Popular y Vox en los ayuntamientos y en las comunidades autónomas porque están haciendo un sabotaje ideológico a una ley buena, que es la ley de vivienda, que les habilita con instrumentos para poder intervenir a escala municipal y a escala autonómica en un mercado de la vivienda que es disfuncional. Fíjese, todo lo que está sucediendo en el debate sobre el mercado de la vivienda es muy parecido a lo que nos ha sucedido desde la crisis financiera. Primero, ha habido movilizaciones en contra de la reforma laboral que hizo el Partido Popular, en contra de la reforma de las pensiones que hizo el Partido Popular después de la crisis financiera, en contra de la congelación del salario mínimo interprofesional. Hubo movilizaciones. Tardamos más de 10 años en llevar al Parlamento y aprobar la reconstrucción del Pacto de Toledo, la reforma laboral, que lo que hacía era reequilibrar las relaciones de poder entre la patronal y los sindicatos, situando la negociación colectiva en el centro de las relaciones laborales. Tardamos muchos años también en aprobar el impuesto a las grandes energéticas, el impuesto a la banca, el impuesto a las grandes fortunas. Lo hicimos gracias a mayorías progresistas. Y es evidente que hay élites a las que no les gusta que les pongan un impuesto. Hay sectores a los que no les gusta que les pongan un impuesto. Hay otros sectores, en este caso los fondos buitre, que no les gusta, no les interesa, ¿Qué pasa? Que les definan en una ley como hacemos en este Real Decreto Ley lo que es un fondo buitre y qué es lo que no puede hacer ese fondo buitre. Por tanto, lo que quiero decir con esto es que si se fija, al final hay siempre una movilización social, hay una solución que plantea esa movilización social y las fuerzas progresistas Y siempre hay un obstáculo, un bloqueo de mayorías conservadoras. Eso es lo que se rompió en 2018, en 2019, en 2023 y tiene que volver a romperse en 2026. Necesitamos una mayoría progresista, si queremos, insisto, llegar más lejos y antes en la intervención y en la solución al mercado de la vivienda.",
+   "marks": [
+    [
+     0,
+     812.4
+    ],
+    [
+     68,
+     816.2
+    ],
+    [
+     132,
+     820.8
+    ],
+    [
+     218,
+     825.8
+    ],
+    [
+     288,
+     831.2
+    ],
+    [
+     357,
+     835.6
+    ],
+    [
+     427,
+     840.8
+    ],
+    [
+     446,
+     842.4
+    ],
+    [
+     510,
+     846.0
+    ],
+    [
+     589,
+     851.7
+    ],
+    [
+     655,
+     854.7
+    ],
+    [
+     736,
+     859.8
+    ],
+    [
+     804,
+     863.0
+    ],
+    [
+     873,
+     867.4
+    ],
+    [
+     917,
+     869.1
+    ],
+    [
+     942,
+     872.1
+    ],
+    [
+     1005,
+     875.8
+    ],
+    [
+     1067,
+     878.9
+    ],
+    [
+     1076,
+     879.3
+    ],
+    [
+     1145,
+     884.1
+    ],
+    [
+     1212,
+     887.1
+    ],
+    [
+     1280,
+     890.9
+    ],
+    [
+     1329,
+     893.3
+    ],
+    [
+     1350,
+     895.2
+    ],
+    [
+     1374,
+     896.9
+    ],
+    [
+     1447,
+     901.9
+    ],
+    [
+     1519,
+     906.7
+    ],
+    [
+     1598,
+     910.7
+    ],
+    [
+     1637,
+     913.2
+    ],
+    [
+     1677,
+     915.1
+    ],
+    [
+     1743,
+     918.7
+    ],
+    [
+     1776,
+     921.0
+    ],
+    [
+     1820,
+     924.3
+    ],
+    [
+     1822,
+     924.7
+    ],
+    [
+     1876,
+     927.5
+    ],
+    [
+     1900,
+     928.8
+    ],
+    [
+     1936,
+     930.6
+    ],
+    [
+     1964,
+     932.0
+    ],
+    [
+     2001,
+     933.7
+    ],
+    [
+     2062,
+     935.8
+    ],
+    [
+     2066,
+     935.9
+    ],
+    [
+     2127,
+     939.1
+    ],
+    [
+     2172,
+     943.0
+    ],
+    [
+     2202,
+     945.3
+    ],
+    [
+     2237,
+     946.8
+    ],
+    [
+     2299,
+     950.1
+    ],
+    [
+     2374,
+     955.2
+    ],
+    [
+     2453,
+     959.7
+    ],
+    [
+     2457,
+     960.1
+    ],
+    [
+     2505,
+     963.7
+    ],
+    [
+     2542,
+     966.5
+    ],
+    [
+     2582,
+     968.9
+    ],
+    [
+     2650,
+     973.3
+    ]
+   ]
+  },
+  {
+   "start": 974.88,
+   "end": 976.7,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vayamos a lo que pasó la semana pasada.",
+   "marks": [
+    [
+     0,
+     974.9
+    ]
+   ]
+  },
+  {
+   "start": 977.08,
+   "end": 979.7,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Primero acuerdan con Junts un decreto, después ese decreto",
+   "marks": [
+    [
+     0,
+     977.1
+    ]
+   ]
+  },
+  {
+   "start": 979.7,
+   "end": 980.4,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "cae.",
+   "marks": [
+    [
+     0,
+     979.7
+    ]
+   ]
+  },
+  {
+   "start": 980.48,
+   "end": 1044.88,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "¿Se sienten traicionados por Junts? No quiero entrar tampoco a... porque en el balance general ha habido cosas positivas que ha aportado esa fuerza política y el resto, por ejemplo, a aprobar algo tan importante como es el decreto de Irán que crea un escudo social ante el shock energético que implica esta guerra ilegal, injusta, injustificada que hemos denunciado desde el principio. Por tanto, hay elementos positivos que ha habido de colaboración con Junts y con el resto de fuerzas políticas, pero lo que no he entendido es que hayamos negociado, hayamos llegado a un acuerdo sobre beneficios fiscales que son muy positivos para los propietarios, los pequeños propietarios, incluso que ellos habían manifestado la necesidad de que se definieran a los fondos buitre y que posteriormente hayan votado en contra. Al menos, si hubieran permitido tramitar con su abstención el proyecto de ley, hubiéramos podido negociar. Pero en esta cuestión es evidente que Junts está más cerca del PP y de Vox que del resto de fuerzas políticas del arco parlamentario. ¿Por qué cree que",
+   "marks": [
+    [
+     0,
+     980.5
+    ],
+    [
+     36,
+     983.6
+    ],
+    [
+     66,
+     986.0
+    ],
+    [
+     76,
+     986.8
+    ],
+    [
+     148,
+     991.0
+    ],
+    [
+     217,
+     994.9
+    ],
+    [
+     273,
+     999.1
+    ],
+    [
+     366,
+     1003.7
+    ],
+    [
+     386,
+     1004.4
+    ],
+    [
+     438,
+     1008.1
+    ],
+    [
+     506,
+     1012.1
+    ],
+    [
+     573,
+     1015.8
+    ],
+    [
+     656,
+     1020.3
+    ],
+    [
+     739,
+     1024.9
+    ],
+    [
+     815,
+     1028.3
+    ],
+    [
+     889,
+     1033.7
+    ],
+    [
+     922,
+     1036.2
+    ],
+    [
+     966,
+     1038.9
+    ],
+    [
+     1014,
+     1042.4
+    ],
+    [
+     1056,
+     1044.3
+    ]
+   ]
+  },
+  {
+   "start": 1044.88,
+   "end": 1046.24,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "cambiaron de idea?",
+   "marks": [
+    [
+     0,
+     1044.9
+    ]
+   ]
+  },
+  {
+   "start": 1046.42,
+   "end": 1065.26,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No lo sé, eso tendrán que preguntárselo a ellos. Lo que tengo muy claro es que la cuestión de los desahucios, la intervención del mercado de la vivienda ha sido siempre un elemento de discrepancia importante entre la mayoría progresista, el gobierno de coalición progresista y esta fuerza política.",
+   "marks": [
+    [
+     0,
+     1046.4
+    ],
+    [
+     49,
+     1048.4
+    ],
+    [
+     62,
+     1049.3
+    ],
+    [
+     130,
+     1054.7
+    ],
+    [
+     208,
+     1059.2
+    ],
+    [
+     289,
+     1064.8
+    ]
+   ]
+  },
+  {
+   "start": 1065.62,
+   "end": 1069.26,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cuándo fue la última vez que habló por teléfono con Carlos Puigdemont? ¿De qué hablaron?",
+   "marks": [
+    [
+     0,
+     1065.6
+    ],
+    [
+     72,
+     1068.6
+    ]
+   ]
+  },
+  {
+   "start": 1069.54,
+   "end": 1072.78,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Nunca he hablado con él desde que... ¿Nunca ha hablado por teléfono?",
+   "marks": [
+    [
+     0,
+     1069.5
+    ],
+    [
+     37,
+     1071.6
+    ]
+   ]
+  },
+  {
+   "start": 1072.78,
+   "end": 1087.66,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "No he hablado con él. La principal asociación de jueces conservadora sostuvo que la ley de amnistía supondría el fin del Estado de Derecho. Después de los pronunciamientos del Constitucional y del Tejúe avalando esta ley, ¿cree que aquella advertencia era un análisis jurídico o una posición política?",
+   "marks": [
+    [
+     0,
+     1072.8
+    ],
+    [
+     22,
+     1073.4
+    ],
+    [
+     77,
+     1076.6
+    ],
+    [
+     140,
+     1079.8
+    ],
+    [
+     222,
+     1083.9
+    ]
+   ]
+  },
+  {
+   "start": 1088.08,
+   "end": 1206.52,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo siempre dije que en un Estado democrático como el nuestro, tiene todo el derecho del mundo, todos los colectivos, a manifestarse, a fijar posición. Pero también dije que nuestro Estado de Derecho tiene espacios, instituciones a los cuales recurrir. Ha habido comunidades autónomas y partidos políticos que han recurrido a la inconstitucionalidad de esta norma al Tribunal Constitucional. Lo han llevado al Tribunal de Justicia Europeo y el Tribunal de Justicia Europeo y el Tribunal Constitucional han dicho que la ley de amnistía es una ley constitucional, es una ley acorde con la normativa europea y el Tribunal de Justicia Europeo ha dicho algo más importante y es que las leyes de amnistía en todas las democracias porque se han aplicado en todas las democracias del continente europeo de una u otra forma para crisis políticas que han sufrido de convivencia y de cohesión, el Tejúe dijo textualmente que las leyes de amnistía son el instrumento precisamente para lograr esa reconciliación. Por tanto, creo que ha habido mucho debate, ha habido muchas manifestaciones, pero ha habido algo que a mí, pues, ¿qué quiere que le diga? Me llena de orgullo porque al final hemos defendido la constitucionalidad y la pertinencia de la norma respecto a la legislación europea y tanto el TJUE como el Tribunal Constitucional han avalado la posición jurídico-técnica del Gobierno de España. Las consecuencias y las implicaciones políticas de la ley de amnistía, también con las medidas de gracia como el indulto, los indultos están ahí. Hoy hay una sociedad en Cataluña más cohesionada, una sociedad que la discrepancia la vive desde el respeto y desde la convivencia, y por cierto, una Cataluña que gracias a la acción del presidente Illa, hoy es una de las principales locomotoras económicas y generadoras de empleo de todos los territorios de España.",
+   "marks": [
+    [
+     0,
+     1088.1
+    ],
+    [
+     68,
+     1093.5
+    ],
+    [
+     141,
+     1099.2
+    ],
+    [
+     151,
+     1099.4
+    ],
+    [
+     229,
+     1105.2
+    ],
+    [
+     252,
+     1108.2
+    ],
+    [
+     309,
+     1113.1
+    ],
+    [
+     391,
+     1117.3
+    ],
+    [
+     394,
+     1117.8
+    ],
+    [
+     464,
+     1121.4
+    ],
+    [
+     534,
+     1126.1
+    ],
+    [
+     604,
+     1130.7
+    ],
+    [
+     669,
+     1134.3
+    ],
+    [
+     733,
+     1137.8
+    ],
+    [
+     803,
+     1141.0
+    ],
+    [
+     872,
+     1144.6
+    ],
+    [
+     942,
+     1149.7
+    ],
+    [
+     999,
+     1153.7
+    ],
+    [
+     1029,
+     1156.0
+    ],
+    [
+     1103,
+     1161.1
+    ],
+    [
+     1138,
+     1163.9
+    ],
+    [
+     1165,
+     1165.6
+    ],
+    [
+     1241,
+     1169.7
+    ],
+    [
+     1308,
+     1173.2
+    ],
+    [
+     1388,
+     1177.9
+    ],
+    [
+     1392,
+     1178.6
+    ],
+    [
+     1471,
+     1182.5
+    ],
+    [
+     1534,
+     1186.5
+    ],
+    [
+     1538,
+     1187.0
+    ],
+    [
+     1617,
+     1194.2
+    ],
+    [
+     1680,
+     1198.0
+    ],
+    [
+     1745,
+     1201.4
+    ],
+    [
+     1824,
+     1205.6
+    ]
+   ]
+  },
+  {
+   "start": 1206.52,
+   "end": 1222.54,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "La ley de amnistía fue la primera, de las primeras que se acordó en este gobierno y ha sido también la última en aplicarse por la exótica interpretación sobre la malversación que hacía el Tribunal Supremo y que ahora ha corregido el Constitucional. ¿Cree que fue un simple debate jurídico o cree que el Supremo trató de torpedear a este gobierno?",
+   "marks": [
+    [
+     0,
+     1206.5
+    ],
+    [
+     58,
+     1209.3
+    ],
+    [
+     123,
+     1212.2
+    ],
+    [
+     205,
+     1215.7
+    ],
+    [
+     249,
+     1217.5
+    ],
+    [
+     273,
+     1218.5
+    ],
+    [
+     337,
+     1222.3
+    ]
+   ]
+  },
+  {
+   "start": 1222.54,
+   "end": 1310.26,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo en eso no entro. Respecto al Poder Judicial, creo, insisto, que es buena noticia lo que sucedió con el pronunciamiento del Tejúe, es buena noticia lo que ha sucedido ayer con el pronunciamiento del Tribunal Constitucional, y por tanto creo, como decía ese analista, Enric Juliana, ya todos estamos dentro. Y eso hace mejor nuestra democracia. Porque fíjese, una de las cosas que yo he dicho sobre la ley de amnistía, como también sobre las medidas de gracia de los indultos, es que no lo hacíamos por un partido, por una persona, por X o por Y, lo hacíamos por la gente de Cataluña. Y es la gente de Cataluña la que, de manera mayoritaria, ha respaldado estas medidas, porque querían pasar página y no quedarse en 2017, sino mirar a 2027 y hacia adelante. Y yo creo que eso es lo que entre todos hemos hecho. Al fin y al cabo, en las elecciones de 2023, como usted sabe, una amplísima mayoría de partidos catalanes y una amplísima mayoría de partidos que se presentaron en toda España defendían la ley de amnistía como una herramienta para esa reconciliación. Y creo que cuando una democracia se muestra generosa, una democracia pone en valor la integración, no la exclusión, pues es cuando demuestra su poder y se fortalece. Y creo que hoy nuestro país es un país mejor gracias también a esta ley.",
+   "marks": [
+    [
+     0,
+     1222.5
+    ],
+    [
+     20,
+     1225.0
+    ],
+    [
+     67,
+     1229.5
+    ],
+    [
+     136,
+     1234.0
+    ],
+    [
+     210,
+     1238.0
+    ],
+    [
+     287,
+     1244.0
+    ],
+    [
+     309,
+     1244.8
+    ],
+    [
+     346,
+     1247.7
+    ],
+    [
+     365,
+     1249.0
+    ],
+    [
+     420,
+     1251.1
+    ],
+    [
+     485,
+     1254.4
+    ],
+    [
+     541,
+     1258.8
+    ],
+    [
+     586,
+     1261.2
+    ],
+    [
+     594,
+     1262.1
+    ],
+    [
+     672,
+     1267.2
+    ],
+    [
+     736,
+     1271.5
+    ],
+    [
+     759,
+     1273.8
+    ],
+    [
+     787,
+     1275.5
+    ],
+    [
+     812,
+     1276.4
+    ],
+    [
+     848,
+     1278.3
+    ],
+    [
+     920,
+     1283.2
+    ],
+    [
+     998,
+     1287.0
+    ],
+    [
+     1063,
+     1290.1
+    ],
+    [
+     1070,
+     1290.9
+    ],
+    [
+     1146,
+     1296.2
+    ],
+    [
+     1215,
+     1303.6
+    ],
+    [
+     1229,
+     1305.1
+    ],
+    [
+     1274,
+     1308.3
+    ]
+   ]
+  },
+  {
+   "start": 1310.36,
+   "end": 1313.2,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero en 2023 usted no defendía la amnistía antes de las elecciones.",
+   "marks": [
+    [
+     0,
+     1310.4
+    ]
+   ]
+  },
+  {
+   "start": 1313.42,
+   "end": 1463.86,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Claro, pero yo dije dos cosas al respecto. Perfecto, reconocí efectivamente que no la había defendido durante la campaña. Tenía dudas, como las tuve también con los indultos. Pero también es cierto, como dije entonces, que había que hacer de la necesidad virtud. En dos cuestiones. La primera, teníamos definitivamente que resolver el drama que vivimos en 2017. Y en segundo lugar, para eso servía la amnistía. Y en segundo lugar, la amnistía también abría las puertas a una legislatura de un gobierno de coalición progresista. ¿Y qué quiere que le diga? Este gobierno de coalición progresista ha consolidado derechos y libertades durante estos últimos tres años, como hizo durante los cinco años previos y lo quiere seguir haciendo durante los próximos cuatro años. Al final, creo que, insisto, la disyuntiva, como siempre, es esa. En estas horas que llevamos de precampaña, por calificarlo de alguna manera, ya hemos visto cuáles son los intereses que defiende la derecha y la ultraderecha. Ya están poniendo en duda la solvencia y abriendo la puerta a la privatización de las pensiones en nuestro país. Vinculándolas con la productividad, diciendo que es insolvente las pensiones. Ya escuchamos al jefe de la oposición, al señor Feijóo, hablar de que las bajas laborales es como un cáncer. y, por tanto, lo que tenemos que hacer es premiar a las empresas que persigan esas bajas laborales que interesadamente hablan y llaman absentismo laboral. Y hemos escuchado a la señora Ayuso poner en duda el derecho a que un trabajador, un autónomo, un pequeño mediano empresario que a lo mejor el domingo 29 de noviembre no puede votar presencialmente porque está currando, no puede hacerlo por correo. Así que, si se fija, todo lleva a lo mismo, a los recortes, recortes en el derecho al voto, recortes en derechos, por tanto, es que yo lo veo claro, estas elecciones van de o derechos o recortes. Y en esa disyuntiva, yo estoy convencido, de avance social o de involución, que habrá una mayoría de españoles y españolas que se movilizarán, precisamente, no para reeditar un gobierno de coalición progresista, sino para darle un mayor respaldo parlamentario. ¿Ha habido corrupción en el PSOE?",
+   "marks": [
+    [
+     0,
+     1313.4
+    ],
+    [
+     43,
+     1317.1
+    ],
+    [
+     80,
+     1318.8
+    ],
+    [
+     122,
+     1323.2
+    ],
+    [
+     149,
+     1325.7
+    ],
+    [
+     175,
+     1326.8
+    ],
+    [
+     223,
+     1329.5
+    ],
+    [
+     263,
+     1331.3
+    ],
+    [
+     282,
+     1332.5
+    ],
+    [
+     294,
+     1333.1
+    ],
+    [
+     362,
+     1341.3
+    ],
+    [
+     367,
+     1341.9
+    ],
+    [
+     411,
+     1343.8
+    ],
+    [
+     434,
+     1344.9
+    ],
+    [
+     505,
+     1349.3
+    ],
+    [
+     528,
+     1350.3
+    ],
+    [
+     555,
+     1351.7
+    ],
+    [
+     582,
+     1353.0
+    ],
+    [
+     669,
+     1357.4
+    ],
+    [
+     741,
+     1361.4
+    ],
+    [
+     767,
+     1362.6
+    ],
+    [
+     816,
+     1368.4
+    ],
+    [
+     833,
+     1369.5
+    ],
+    [
+     892,
+     1374.3
+    ],
+    [
+     963,
+     1379.7
+    ],
+    [
+     993,
+     1380.7
+    ],
+    [
+     1032,
+     1384.0
+    ],
+    [
+     1100,
+     1387.6
+    ],
+    [
+     1106,
+     1388.1
+    ],
+    [
+     1184,
+     1393.8
+    ],
+    [
+     1187,
+     1394.2
+    ],
+    [
+     1254,
+     1398.6
+    ],
+    [
+     1293,
+     1403.4
+    ],
+    [
+     1314,
+     1404.6
+    ],
+    [
+     1382,
+     1408.8
+    ],
+    [
+     1448,
+     1413.7
+    ],
+    [
+     1468,
+     1415.5
+    ],
+    [
+     1530,
+     1420.8
+    ],
+    [
+     1599,
+     1424.5
+    ],
+    [
+     1677,
+     1429.6
+    ],
+    [
+     1697,
+     1431.1
+    ],
+    [
+     1734,
+     1434.9
+    ],
+    [
+     1801,
+     1439.2
+    ],
+    [
+     1867,
+     1443.9
+    ],
+    [
+     1893,
+     1445.7
+    ],
+    [
+     1935,
+     1449.4
+    ],
+    [
+     2004,
+     1453.1
+    ],
+    [
+     2082,
+     1457.1
+    ],
+    [
+     2154,
+     1462.2
+    ],
+    [
+     2176,
+     1463.3
+    ]
+   ]
+  },
+  {
+   "start": 1464.0,
+   "end": 1466.3,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿La UFER contra el PSOE? ¿O ambas cosas a la vez?",
+   "marks": [
+    [
+     0,
+     1464.0
+    ],
+    [
+     25,
+     1465.4
+    ]
+   ]
+  },
+  {
+   "start": 1466.3,
+   "end": 1547.3,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que ha habido una corrupción real, y es así, el caso de José Luis Ábalos lo demuestra, y yo creo que ha habido ficción, y ha habido un interés claro por parte de asociaciones de ultraderecha claramente vinculadas también con partidos políticos, como el Partido Popular con Vox, que han traspasado todas las líneas rojas y han entrado lleno en tratar de imputar, de perseguir judicialmente, en mi caso a David y a Begoña, y en el caso del Partido Socialista, a toda la organización. Si lo vimos ayer, ya sabemos cuál es la campaña del Partido Popular. El tratar de, con los insultos, con la descalificación, con la judicialización de la política, el tratar de desmovilizar a la gente para que vaya a votar. Y nosotros no vamos a entrar en ese registro. Si ellos quieren insultar, si ellos quieren sembrar miedo, se lo dejamos todo a ellos. El miedo y los insultos. Nosotros vamos a defender la buena política frente a los insultos y vamos a defender los derechos de la gente frente a campañas de ciencia ficción que organiza la derecha y la ultraderecha precisamente para que la gente no vaya a votar.",
+   "marks": [
+    [
+     0,
+     1466.3
+    ],
+    [
+     56,
+     1472.8
+    ],
+    [
+     112,
+     1478.4
+    ],
+    [
+     183,
+     1484.2
+    ],
+    [
+     277,
+     1490.5
+    ],
+    [
+     342,
+     1494.5
+    ],
+    [
+     411,
+     1504.0
+    ],
+    [
+     468,
+     1507.9
+    ],
+    [
+     490,
+     1509.4
+    ],
+    [
+     530,
+     1512.2
+    ],
+    [
+     559,
+     1515.5
+    ],
+    [
+     598,
+     1519.4
+    ],
+    [
+     682,
+     1523.5
+    ],
+    [
+     714,
+     1524.8
+    ],
+    [
+     736,
+     1525.9
+    ],
+    [
+     760,
+     1527.0
+    ],
+    [
+     812,
+     1530.1
+    ],
+    [
+     847,
+     1532.3
+    ],
+    [
+     872,
+     1533.5
+    ],
+    [
+     940,
+     1537.5
+    ],
+    [
+     1003,
+     1542.0
+    ],
+    [
+     1083,
+     1546.3
+    ]
+   ]
+  },
+  {
+   "start": 1547.66,
+   "end": 1550.32,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cuándo volverá la normalidad a Ceuta? ¿Qué pasa?",
+   "marks": [
+    [
+     0,
+     1547.7
+    ],
+    [
+     39,
+     1549.6
+    ]
+   ]
+  },
+  {
+   "start": 1550.32,
+   "end": 1592.42,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que estamos en un momento donde, fíjese que da la sensación de que ha sido hace mucho tiempo, pero fue el 30 y 31 de julio, estamos a principios de octubre y ya estamos reubicando a muchos de estos migrantes que llegaron de manera irregular y también voluntariamente hay muchos migrantes que están abandonando Ceuta. En la última semana han sido nada más y nada menos que 900 los migrantes que han retornado a Marruecos. Por tanto, Ceuta volverá a la normalidad y lo hará gracias al apoyo del gobierno y pese a los intentos de la oposición de tratar de cronificar esta crisis que desgraciadamente vivimos hace poco tiempo, el 30 y el 31 de julio.",
+   "marks": [
+    [
+     0,
+     1550.3
+    ],
+    [
+     58,
+     1555.4
+    ],
+    [
+     117,
+     1557.4
+    ],
+    [
+     177,
+     1561.4
+    ],
+    [
+     251,
+     1566.9
+    ],
+    [
+     325,
+     1570.4
+    ],
+    [
+     338,
+     1571.1
+    ],
+    [
+     398,
+     1574.5
+    ],
+    [
+     429,
+     1575.7
+    ],
+    [
+     470,
+     1579.3
+    ],
+    [
+     523,
+     1583.8
+    ],
+    [
+     605,
+     1589.4
+    ]
+   ]
+  },
+  {
+   "start": 1592.54,
+   "end": 1598.94,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿En qué estado está la investigación que anunció su gobierno sobre las agresiones de militares a migrantes en Ceuta?",
+   "marks": [
+    [
+     0,
+     1592.5
+    ],
+    [
+     71,
+     1596.0
+    ]
+   ]
+  },
+  {
+   "start": 1598.94,
+   "end": 1618.68,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Se está investigando por parte de las Fuerzas Armadas. Yo quiero también poner en valor el trabajo de las Fuerzas Armadas también en Ceuta para garantizar la convivencia y también, lógicamente, la seguridad. Y, en segundo lugar, si se ha producido ese hecho o esos hechos, pues, lógicamente, no pueden quedar impunes.",
+   "marks": [
+    [
+     0,
+     1598.9
+    ],
+    [
+     55,
+     1602.0
+    ],
+    [
+     73,
+     1603.0
+    ],
+    [
+     139,
+     1605.9
+    ],
+    [
+     208,
+     1610.7
+    ],
+    [
+     222,
+     1611.4
+    ],
+    [
+     292,
+     1617.1
+    ]
+   ]
+  },
+  {
+   "start": 1619.48,
+   "end": 1628.18,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Siendo usted secretario general, el PSOE llevó al Constitucional las devoluciones en caliente que aprobó el PP para Ceuta y Melilla. Ahora su gobierno se plantea endurecerlas.",
+   "marks": [
+    [
+     0,
+     1619.5
+    ],
+    [
+     85,
+     1623.3
+    ],
+    [
+     133,
+     1626.5
+    ],
+    [
+     151,
+     1627.1
+    ]
+   ]
+  },
+  {
+   "start": 1628.62,
+   "end": 1712.64,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No, no, no estamos endureciendo. No, no, no, al contrario. Nosotros estamos colaborando con las ONGs precisamente en todo lo que tiene que ver con el triaje, la afiliación y las solicitudes de protección internacional. Lo he dicho siempre. Me refiero al proyecto de decreto que tenía en marcha. Somos un gobierno en el que se demuestra que no es incompatible la fortaleza de un Estado de Derecho, que no solamente aspira a proteger sus fronteras, sino también a que se cumpla la ley con la protección y la dignidad a seres humanos como son los migrantes. Y desde ese punto de vista, quiero que sepa que están todas las garantías para que todas estas personas que llegaron de manera irregular se han tramitado sus expedientes como manda la ley, como manda nuestra norma y sobre todo como manda un gran país con una mirada democrática de respeto profundo a los derechos humanos como es España.",
+   "marks": [
+    [
+     0,
+     1628.6
+    ],
+    [
+     33,
+     1630.5
+    ],
+    [
+     59,
+     1632.1
+    ],
+    [
+     76,
+     1632.7
+    ],
+    [
+     143,
+     1636.4
+    ],
+    [
+     219,
+     1641.3
+    ],
+    [
+     222,
+     1641.6
+    ],
+    [
+     240,
+     1642.1
+    ],
+    [
+     287,
+     1643.9
+    ],
+    [
+     295,
+     1672.1
+    ],
+    [
+     346,
+     1675.9
+    ],
+    [
+     421,
+     1680.3
+    ],
+    [
+     483,
+     1683.8
+    ],
+    [
+     544,
+     1688.1
+    ],
+    [
+     555,
+     1689.1
+    ],
+    [
+     609,
+     1692.9
+    ],
+    [
+     682,
+     1697.3
+    ],
+    [
+     755,
+     1703.9
+    ],
+    [
+     814,
+     1708.1
+    ]
+   ]
+  },
+  {
+   "start": 1713.04,
+   "end": 1716.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Por qué no se han trasladado a los menores a la península como piden las ONGs?",
+   "marks": [
+    [
+     0,
+     1713.0
+    ],
+    [
+     59,
+     1715.8
+    ]
+   ]
+  },
+  {
+   "start": 1719.32,
+   "end": 1809.34,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Como sabe usted, nosotros cambiamos la ley de extranjería en su artículo 35 Y lo hicimos además inspirándonos en el pacto de migración y asilo a nivel europeo, que pactamos precisamente con el Partido Popular a nivel europeo porque votaron a favor de él en el Parlamento Europeo. Aquí cuando eso se traslada es cuando ya cambian de posición. ¿Qué es lo que hicimos? Plantear a esos países del centro de Europa, que los países que estamos en primera línea, Y Ceuta y Melilla son frontera terrestre no solamente de España en África sino también de Europa, tenían que ser solidarios, que nosotros estamos dispuestos como estamos siempre a colaborar con los países de origen y de tránsito, a luchar contra la migración irregular, a abrir vías de migración regular porque las necesitamos, pero lo que necesitamos también es la solidaridad de esos países. Bueno, pues si eso lo importamos a España, las comunidades autónomas que no están en primera línea, como es por ejemplo el caso de Ceuta, Melilla o las Islas Canarias o las Islas Baleares, necesitan de la solidaridad de las otras comunidades autónomas. Afortunadamente estamos viendo como gobiernos autonómicos como el de Salvadorilla en Cataluña o también el de Euskadi o el de Navarra han dicho estamos dispuestos a ser solidarios. Me gustaría, si el PP quiere arreglar y contribuir a resolver el problema de Ceuta, respecto a los menores, que fuera el más solidario y que se comprometera con Ceuta y precisamente con su presidente.",
+   "marks": [
+    [
+     0,
+     1719.3
+    ],
+    [
+     73,
+     1723.1
+    ],
+    [
+     137,
+     1728.1
+    ],
+    [
+     211,
+     1733.1
+    ],
+    [
+     280,
+     1736.0
+    ],
+    [
+     342,
+     1741.1
+    ],
+    [
+     347,
+     1741.6
+    ],
+    [
+     366,
+     1743.0
+    ],
+    [
+     411,
+     1746.2
+    ],
+    [
+     474,
+     1749.0
+    ],
+    [
+     546,
+     1752.1
+    ],
+    [
+     634,
+     1757.7
+    ],
+    [
+     695,
+     1760.7
+    ],
+    [
+     771,
+     1764.4
+    ],
+    [
+     850,
+     1770.0
+    ],
+    [
+     923,
+     1774.6
+    ],
+    [
+     981,
+     1777.6
+    ],
+    [
+     1052,
+     1782.0
+    ],
+    [
+     1103,
+     1785.5
+    ],
+    [
+     1149,
+     1787.5
+    ],
+    [
+     1221,
+     1791.8
+    ],
+    [
+     1284,
+     1795.5
+    ],
+    [
+     1287,
+     1796.2
+    ],
+    [
+     1358,
+     1801.1
+    ],
+    [
+     1421,
+     1805.8
+    ]
+   ]
+  },
+  {
+   "start": 1809.72,
+   "end": 1813.22,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Ha sido solidario Vivas con su gobierno a la hora de afrontar esta crisis?",
+   "marks": [
+    [
+     0,
+     1809.7
+    ],
+    [
+     63,
+     1812.8
+    ]
+   ]
+  },
+  {
+   "start": 1813.6,
+   "end": 1832.5,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Mire, en 2021 y en 2026 vivimos crisis semejantes. La actitud de Vivas en 2021 es completamente diferente a la de 2026. Y yo creo que es porque, en fin, ahora mismo está más pendiente de lo que diga Génova que resolver el problema en las calles de Ceuta.",
+   "marks": [
+    [
+     0,
+     1813.6
+    ],
+    [
+     51,
+     1817.8
+    ],
+    [
+     65,
+     1818.7
+    ],
+    [
+     120,
+     1821.6
+    ],
+    [
+     125,
+     1822.8
+    ],
+    [
+     187,
+     1828.1
+    ],
+    [
+     248,
+     1832.2
+    ]
+   ]
+  },
+  {
+   "start": 1832.98,
+   "end": 1843.92,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Marruecos es un aliado de España, a pesar de haber utilizado en el pasado la presión migratoria contra España o de las evidencias que hay sobre el posible uso de Pegasus contra usted y contra su gobierno?",
+   "marks": [
+    [
+     0,
+     1833.0
+    ],
+    [
+     65,
+     1836.5
+    ],
+    [
+     135,
+     1840.0
+    ],
+    [
+     196,
+     1843.7
+    ]
+   ]
+  },
+  {
+   "start": 1843.92,
+   "end": 2038.76,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "¿Qué es la política de Marruecos? Hay elementos en los que evidentemente en esa relación bilateral podemos discrepar, pero siempre desde el ánimo constructivo y no desde la confrontación. Y nosotros, y lo saben bien marruecos, la españolidad de Ceuta y de Melilla siempre ha sido un elemento que se ha asumido como que era absolutamente incuestionable por parte del gobierno de España. Y creo que desde ese punto de vista lo que tenemos que hacer es exigir, como hemos exigido, medidas, investigaciones a Marruecos, al igual que lo está haciendo el gobierno de España, para comprender exactamente qué ocurrió el 30 y el 31 de julio, pero eso no significa que tengamos que romper las relaciones como quiere el Partido Popular. ¿Con la información que tienen hoy siguen sin saber qué pasó exactamente? No hay elementos, yo creo que hay una dimensión en toda esta cuestión que trasciende además lo que es la especulación que se ha vivido en muchos de los debates de la opinión publicada, en los medios de comunicación, de los tertulianos, y es toda la dimensión de las redes sociales y de la tecnología como una herramienta para movilizar. El hecho cierto e incontestable en el que yo creo que hasta incluso aquellos lectores o no lectores del diario que no coincidan con mi posición, el hecho incontestable es que la frontera de Ceuta y de Melilla son fronteras donde lo que existe es una desigualdad en términos de oportunidades y de renta per cápita evidente. de las más importantes del mundo. Y por tanto, esa tensión migratoria siempre va a existir. La escala que vivimos el 30 y el 31 de julio efectivamente fue inédita, pero esa tensión siempre va a existir y lo que tenemos que hacer son tres cosas. Uno, reforzar nuestras fronteras como está haciendo el gobierno de España, ya lo hicimos, desde hace ocho años lo venimos haciendo. Dos, dar respuesta humanitaria a esta crisis en Ceuta. y tres, reforzar esa relación bilateral sin perjuicio de que efectivamente podamos tener elementos de discrepancia con un país aliado como es Marruecos. Lo que no creo que sea inteligente, hasta incluso desde el punto de vista práctico, porque tienen que retornar a Marruecos muchos de estos migrantes, es, como dice el Partido Popular en Europa, que Europa rompa su relación estratégica con Marruecos, o como dice Vox, que rompamos cualquier vínculo bilateral con Marruecos. Eso me suena un poco también a lo que ha hecho Feijóo con Francia. Yo creo que un tratado de guerra, pues entiendo que se vote en contra, pero un tratado de amistad con el principal socio económico que tiene España, que es Francia.",
+   "marks": [
+    [
+     0,
+     1843.9
+    ],
+    [
+     34,
+     1874.0
+    ],
+    [
+     73,
+     1876.4
+    ],
+    [
+     159,
+     1881.9
+    ],
+    [
+     188,
+     1883.6
+    ],
+    [
+     227,
+     1886.0
+    ],
+    [
+     292,
+     1890.7
+    ],
+    [
+     366,
+     1896.6
+    ],
+    [
+     386,
+     1897.3
+    ],
+    [
+     425,
+     1901.7
+    ],
+    [
+     505,
+     1908.4
+    ],
+    [
+     574,
+     1911.0
+    ],
+    [
+     638,
+     1915.2
+    ],
+    [
+     709,
+     1918.9
+    ],
+    [
+     726,
+     1919.7
+    ],
+    [
+     782,
+     1922.7
+    ],
+    [
+     800,
+     1923.3
+    ],
+    [
+     851,
+     1927.8
+    ],
+    [
+     922,
+     1935.5
+    ],
+    [
+     985,
+     1939.4
+    ],
+    [
+     1049,
+     1942.5
+    ],
+    [
+     1121,
+     1946.5
+    ],
+    [
+     1137,
+     1947.5
+    ],
+    [
+     1187,
+     1950.8
+    ],
+    [
+     1255,
+     1955.3
+    ],
+    [
+     1327,
+     1960.4
+    ],
+    [
+     1387,
+     1964.2
+    ],
+    [
+     1460,
+     1968.9
+    ],
+    [
+     1463,
+     1969.1
+    ],
+    [
+     1494,
+     1972.1
+    ],
+    [
+     1538,
+     1975.5
+    ],
+    [
+     1552,
+     1976.2
+    ],
+    [
+     1588,
+     1977.9
+    ],
+    [
+     1662,
+     1981.8
+    ],
+    [
+     1705,
+     1983.9
+    ],
+    [
+     1728,
+     1986.2
+    ],
+    [
+     1801,
+     1989.3
+    ],
+    [
+     1837,
+     1991.0
+    ],
+    [
+     1875,
+     1993.0
+    ],
+    [
+     1892,
+     1993.9
+    ],
+    [
+     1949,
+     2000.5
+    ],
+    [
+     2031,
+     2005.6
+    ],
+    [
+     2045,
+     2006.3
+    ],
+    [
+     2101,
+     2010.0
+    ],
+    [
+     2175,
+     2012.9
+    ],
+    [
+     2243,
+     2016.4
+    ],
+    [
+     2316,
+     2020.6
+    ],
+    [
+     2368,
+     2024.5
+    ],
+    [
+     2397,
+     2026.3
+    ],
+    [
+     2435,
+     2030.1
+    ],
+    [
+     2450,
+     2031.2
+    ],
+    [
+     2514,
+     2034.0
+    ],
+    [
+     2588,
+     2037.9
+    ]
+   ]
+  },
+  {
+   "start": 2038.9,
+   "end": 2042.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Esto no es el ejemplo perfecto de hasta qué punto ha sido imposible llegar a acuerdos en esa legislatura?",
+   "marks": [
+    [
+     0,
+     2038.9
+    ],
+    [
+     59,
+     2041.1
+    ]
+   ]
+  },
+  {
+   "start": 2043.48,
+   "end": 2062.14,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, pero es el ejemplo también de la interpretación que hace el Partido Popular y Vox de sus Relaciones Diplomáticas y de la Política Exterior. Porque, claro, yo he escuchado al señor Aznar decir que lo de Ceuta es consecuencia de la defensa y la postura clara, contundente que ha tenido el gobierno de España frente al genocidio en",
+   "marks": [
+    [
+     0,
+     2043.5
+    ],
+    [
+     67,
+     2046.4
+    ],
+    [
+     137,
+     2049.4
+    ],
+    [
+     147,
+     2050.1
+    ],
+    [
+     206,
+     2053.3
+    ],
+    [
+     277,
+     2058.4
+    ]
+   ]
+  },
+  {
+   "start": 2062.14,
+   "end": 2063.74,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Gaza del primer ministro Betanyahu.",
+   "marks": [
+    [
+     0,
+     2062.1
+    ]
+   ]
+  },
+  {
+   "start": 2066.78,
+   "end": 2082.82,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "¿Qué es lo que está pretendiendo decir el señor Aznar? ¿Que para que no suframos crisis tenemos que tragar con violaciones flagrantes de los derechos humanos y el sufrimiento de seres humanos como estamos viendo en Oriente Medio?",
+   "marks": [
+    [
+     0,
+     2066.8
+    ],
+    [
+     55,
+     2071.4
+    ],
+    [
+     65,
+     2072.2
+    ],
+    [
+     141,
+     2079.1
+    ],
+    [
+     215,
+     2082.2
+    ]
+   ]
+  },
+  {
+   "start": 2083.54,
+   "end": 2085.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Yo insisto, creo que",
+   "marks": [
+    [
+     0,
+     2083.5
+    ]
+   ]
+  },
+  {
+   "start": 2085.78,
+   "end": 2163.32,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "la política exterior del gobierno de España es una política claramente alineada con el multilateralismo, con la legalidad internacional y con los derechos humanos en Ucrania, en Oriente Medio y también con los migrantes que llegaron a nuestras costas o a la ciudad autónoma de Ceuta en este caso y no esta confrontación que es lo que menos le interesa a España y lo que menos le interesa a Europa porque, fíjese, durante los primeros días de este debate hay que recordar que el jefe de la oposición El jefe del partido de la ultraderecha ha dicho que estarían dispuestos a utilizar, de una u otra manera han venido a decir, la fuerza ante la llegada masiva de personas civiles, de mucha gente joven, de niños, incluso de menores, desarmados a la frontera de Ceuta. Es que hoy no estaríamos hablando, que ya es bastante lamentable la situación y dramática, de 141 muertos, estaríamos hablando de muchos más y por tanto de una crisis internacional y de una imagen y una crisis reputacional internacional por parte de España de una extraordinaria gravedad. Yo creo que esto es algo también que conviene tener en mente.",
+   "marks": [
+    [
+     0,
+     2085.8
+    ],
+    [
+     80,
+     2091.6
+    ],
+    [
+     163,
+     2095.2
+    ],
+    [
+     233,
+     2099.7
+    ],
+    [
+     291,
+     2105.3
+    ],
+    [
+     352,
+     2111.3
+    ],
+    [
+     413,
+     2115.6
+    ],
+    [
+     478,
+     2122.2
+    ],
+    [
+     541,
+     2126.3
+    ],
+    [
+     608,
+     2129.6
+    ],
+    [
+     678,
+     2136.2
+    ],
+    [
+     746,
+     2140.9
+    ],
+    [
+     765,
+     2142.2
+    ],
+    [
+     810,
+     2145.2
+    ],
+    [
+     895,
+     2151.0
+    ],
+    [
+     955,
+     2155.1
+    ],
+    [
+     1029,
+     2159.3
+    ],
+    [
+     1054,
+     2160.4
+    ],
+    [
+     1106,
+     2162.9
+    ]
+   ]
+  },
+  {
+   "start": 2163.32,
+   "end": 2174.28,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Su gobierno ha jugado un importante papel, lo recordaba ahora, en la política internacional, muy crítico con la guerra de Irán, con el genocidio en Gaza. ¿Le preocupa que haya injerencias extranjeras en nuestra campaña electoral?",
+   "marks": [
+    [
+     0,
+     2163.3
+    ],
+    [
+     69,
+     2166.5
+    ],
+    [
+     145,
+     2169.7
+    ],
+    [
+     154,
+     2170.4
+    ]
+   ]
+  },
+  {
+   "start": 2174.28,
+   "end": 2259.42,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Sí, y no solamente de naciones, sino también de actores no estatales. Fíjese, el otro día me pareció de particular interés que el chef José Andrés en Twitter se posicionara en contra de las medidas del Real Decreto Ley, por intervencionistas. Venía a decir algo así como que lo que se necesita es construir más vivienda protegida, o construir más vivienda. Bueno, permítame el sarcasmo, no habíamos caído en ello. Pero bueno, en Twitter, Twitter aguanta todo. Y yo respeto al chef José Andrés, pero no solamente hay que construir vivienda y aumentar la oferta, tenemos que hacer mucho más. Esa es la filosofía de la ley del suelo que nos llevó a la burbuja inmobiliaria, que luego nos llevó a la crisis financiera y al rescate de la banca, que hizo Mariano Rajoy. ¿Qué es lo interesante de ese comentario? Lo interesante de ese comentario fue también lo que dijo Jeff Bezos, el CEO de Amazon. Dijo, estoy completamente de acuerdo. Y yo me pregunto, ¿por qué estos tecnoligarcas se posicionan en contra de debates que yo creo que a ellos les vienen un poco lejos? Pero no porque les vienen un poco lejos no solamente por lejanía geográfica, sino hasta incluso porque esta gente no es que vivan a ticazos.",
+   "marks": [
+    [
+     0,
+     2174.3
+    ],
+    [
+     70,
+     2181.7
+    ],
+    [
+     135,
+     2186.5
+    ],
+    [
+     202,
+     2190.4
+    ],
+    [
+     243,
+     2194.1
+    ],
+    [
+     275,
+     2195.7
+    ],
+    [
+     347,
+     2199.7
+    ],
+    [
+     357,
+     2200.2
+    ],
+    [
+     414,
+     2205.1
+    ],
+    [
+     426,
+     2206.0
+    ],
+    [
+     460,
+     2209.0
+    ],
+    [
+     494,
+     2211.1
+    ],
+    [
+     569,
+     2215.4
+    ],
+    [
+     590,
+     2216.9
+    ],
+    [
+     624,
+     2219.1
+    ],
+    [
+     691,
+     2222.1
+    ],
+    [
+     749,
+     2226.0
+    ],
+    [
+     764,
+     2227.8
+    ],
+    [
+     806,
+     2230.7
+    ],
+    [
+     824,
+     2231.7
+    ],
+    [
+     885,
+     2236.7
+    ],
+    [
+     893,
+     2238.1
+    ],
+    [
+     931,
+     2240.8
+    ],
+    [
+     958,
+     2243.0
+    ],
+    [
+     1029,
+     2249.1
+    ],
+    [
+     1063,
+     2251.8
+    ],
+    [
+     1089,
+     2254.0
+    ],
+    [
+     1166,
+     2258.2
+    ]
+   ]
+  },
+  {
+   "start": 2259.42,
+   "end": 2260.22,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Problemas de vivienda no tienen.",
+   "marks": [
+    [
+     0,
+     2259.4
+    ]
+   ]
+  },
+  {
+   "start": 2260.22,
+   "end": 2357.86,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Esta gente quiere vivir en Marte. Con eso lo digo todo. Yo creo que el gobierno de España ha demostrado que es capaz de hacer las cosas de distinta forma. Que se pueden reconocer derechos y crear empleo, que se puede subir el salario mínimo y crear empleo, que se puede revalorizar las pensiones y llenar la hucha de las pensiones, Porque entendemos que las pensiones no son una ayuda, es un salario que se ha pagado a lo largo de la vida laboral. Entendemos que la sanidad pública, que la educación pública no son ayudas, se pagan con los impuestos de los ciudadanos. Y esa España social es propiedad de la gente, de la gente de a pie, la que se está manifestando en la Puerta del Sol y la que se está manifestando por toda España en defensa de esa España social. Social. Y esa es a la que nosotros nos debemos, no a la de los centros de datos. Claro, yo ya entiendo que a lo mejor a Jeff Bezos no le guste la regulación que nosotros hemos planteado sobre los centros de datos, donde lo que se tiene que hacer es consumir energía renovable para que no se aumente el precio de la electricidad a los hogares, a la industria y a las empresas de nuestro país, que se gestione ¿Cómo",
+   "marks": [
+    [
+     0,
+     2260.2
+    ],
+    [
+     34,
+     2263.7
+    ],
+    [
+     56,
+     2267.2
+    ],
+    [
+     59,
+     2267.7
+    ],
+    [
+     120,
+     2273.8
+    ],
+    [
+     155,
+     2276.2
+    ],
+    [
+     190,
+     2278.1
+    ],
+    [
+     257,
+     2280.8
+    ],
+    [
+     321,
+     2284.3
+    ],
+    [
+     392,
+     2288.1
+    ],
+    [
+     448,
+     2292.2
+    ],
+    [
+     523,
+     2296.3
+    ],
+    [
+     569,
+     2299.1
+    ],
+    [
+     589,
+     2300.2
+    ],
+    [
+     640,
+     2304.4
+    ],
+    [
+     695,
+     2306.1
+    ],
+    [
+     765,
+     2310.5
+    ],
+    [
+     773,
+     2311.3
+    ],
+    [
+     818,
+     2314.4
+    ],
+    [
+     846,
+     2315.9
+    ],
+    [
+     874,
+     2317.3
+    ],
+    [
+     935,
+     2322.2
+    ],
+    [
+     1001,
+     2325.7
+    ],
+    [
+     1067,
+     2328.7
+    ],
+    [
+     1127,
+     2331.0
+    ]
+   ]
+  },
+  {
+   "start": 2357.86,
+   "end": 2364.1,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "valora que Alberto Núñez Feijóo, expresidente de Correos, Aún no haya respondido a las personas en su partido que dudan del voto por correo.",
+   "marks": [
+    [
+     0,
+     2357.9
+    ],
+    [
+     81,
+     2361.8
+    ]
+   ]
+  },
+  {
+   "start": 2364.96,
+   "end": 2373.96,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, yo creo que, a ver, el bulo del voto por correo y se les ve en la cara. Es miedo a perder las elecciones.",
+   "marks": [
+    [
+     0,
+     2365.0
+    ],
+    [
+     55,
+     2370.4
+    ],
+    [
+     79,
+     2372.4
+    ],
+    [
+     101,
+     2373.6
+    ]
+   ]
+  },
+  {
+   "start": 2374.82,
+   "end": 2381.2,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Es un intento de justificar el resultado si pierden? ¿Y poner en cuestión la legitimidad del próximo gobierno?",
+   "marks": [
+    [
+     0,
+     2374.8
+    ],
+    [
+     54,
+     2379.1
+    ],
+    [
+     66,
+     2379.9
+    ]
+   ]
+  },
+  {
+   "start": 2381.2,
+   "end": 2517.42,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Eso sin duda alguna. Pero hay un elemento incluso adicional. La gente que ejerce su derecho al voto por correo suele ser gente currante. Suele ser gente que curra ese domingo porque está trabajando en una cafetería, porque está en un restaurante, porque tiene que abrir su pequeño negocio, ¿Por qué tiene que hacer una mudanza? No sé. Quiero decir, pretenden recortar derechos. No solamente en sanidad, en educación, en pensiones, como ya empiezan a decir, o en derechos laborales, con el famoso absentismo laboral, que dicen ellos, que en realidad es incapacidad temporal, o bajas laborales, que por cierto tienen mucho que ver con las listas de espera de la sanidad en sus comunidades autónomas, las que ellos gobiernan. Por tanto, no solamente hay miedo a perder, ese es el bulo del derecho por correo, sino también un intento claro de recortar el derecho al voto de millones de trabajadores y de autónomos y pequeños empresarios que no tienen otra forma de ejercerlo porque están currando esas horas. Es más, es lo mismo que ha pasado con la ley de memoria democrática. Antes usted me hablaba de la justicia y demás. Lo que le pido encarecidamente al Tribunal Supremo es que resuelva antes de estas elecciones el derecho al voto de esas 400.000 personas que lo han ejercido en 2023, que es cuando, desde el tiempo que lleva en vigor esta ley, que han votado en 2023, en 2024, en 2025, porque ha habido procesos electorales generales y autonómicos, y no lo van a poder hacer en estas elecciones generales. Eso sí es alterar el censo. Yo creo que esa gente son españoles y la condición de ser español, de ser ciudadano de nuestro país en una democracia es también el ejercicio al voto. Por tanto, pido que se resuelva cuanto antes esta cuestión porque estamos hablando precisamente de un derecho fundamental, si no el fundamental en una democracia, que es el ejercicio y el derecho al voto que tienen españoles que viven fuera de nuestro país. ¿El",
+   "marks": [
+    [
+     0,
+     2381.2
+    ],
+    [
+     21,
+     2382.6
+    ],
+    [
+     61,
+     2385.5
+    ],
+    [
+     70,
+     2386.3
+    ],
+    [
+     137,
+     2392.1
+    ],
+    [
+     205,
+     2397.4
+    ],
+    [
+     281,
+     2401.1
+    ],
+    [
+     328,
+     2405.3
+    ],
+    [
+     335,
+     2406.1
+    ],
+    [
+     349,
+     2407.0
+    ],
+    [
+     378,
+     2411.2
+    ],
+    [
+     436,
+     2414.7
+    ],
+    [
+     507,
+     2421.3
+    ],
+    [
+     582,
+     2425.3
+    ],
+    [
+     647,
+     2428.6
+    ],
+    [
+     723,
+     2432.9
+    ],
+    [
+     782,
+     2437.5
+    ],
+    [
+     851,
+     2441.8
+    ],
+    [
+     921,
+     2446.7
+    ],
+    [
+     998,
+     2450.6
+    ],
+    [
+     1005,
+     2451.4
+    ],
+    [
+     1050,
+     2454.0
+    ],
+    [
+     1074,
+     2456.5
+    ],
+    [
+     1121,
+     2459.1
+    ],
+    [
+     1194,
+     2465.1
+    ],
+    [
+     1258,
+     2471.2
+    ],
+    [
+     1318,
+     2475.5
+    ],
+    [
+     1374,
+     2479.4
+    ],
+    [
+     1454,
+     2484.7
+    ],
+    [
+     1509,
+     2487.2
+    ],
+    [
+     1516,
+     2488.0
+    ],
+    [
+     1537,
+     2490.1
+    ],
+    [
+     1575,
+     2495.2
+    ],
+    [
+     1640,
+     2498.9
+    ],
+    [
+     1688,
+     2501.7
+    ],
+    [
+     1708,
+     2503.6
+    ],
+    [
+     1790,
+     2508.5
+    ],
+    [
+     1861,
+     2512.3
+    ],
+    [
+     1929,
+     2515.5
+    ],
+    [
+     1946,
+     2516.9
+    ]
+   ]
+  },
+  {
+   "start": 2517.42,
+   "end": 2521.48,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Consejo de Ministros va a aprobar el indulto para el Fiscal General del Estado antes de las elecciones?",
+   "marks": [
+    [
+     0,
+     2517.4
+    ],
+    [
+     68,
+     2520.1
+    ]
+   ]
+  },
+  {
+   "start": 2521.82,
+   "end": 2541.94,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Estamos estudiando ahora mismo todas las leyes, todas las medidas que nos han quedado pendientes para ver la actividad de poder aprobarlas, bien en diputación permanente o bien por parte del Gobierno de España en su condición de poder ejecutivo. ¿No lo descarta? No lo descarta.",
+   "marks": [
+    [
+     0,
+     2521.8
+    ],
+    [
+     74,
+     2528.0
+    ],
+    [
+     148,
+     2533.8
+    ],
+    [
+     216,
+     2538.3
+    ],
+    [
+     246,
+     2539.7
+    ],
+    [
+     263,
+     2540.8
+    ]
+   ]
+  },
+  {
+   "start": 2542.46,
+   "end": 2543.26,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cuántas veces en",
+   "marks": [
+    [
+     0,
+     2542.5
+    ]
+   ]
+  },
+  {
+   "start": 2543.26,
+   "end": 2545.06,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "estos ocho años ha pensado en tirar la toalla,",
+   "marks": [
+    [
+     0,
+     2543.3
+    ]
+   ]
+  },
+  {
+   "start": 2545.12,
+   "end": 2548.9,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "además de la conocida en la que usted se dio cinco días de reflexión?",
+   "marks": [
+    [
+     0,
+     2545.1
+    ],
+    [
+     56,
+     2548.3
+    ]
+   ]
+  },
+  {
+   "start": 2551.36,
+   "end": 2660.92,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Mire, yo soy muy consciente de que nos insultan y nos atacan, no porque yo me llame Pedro Sánchez, ni porque esta sea la sede del Partido Socialista, Ni porque Yolanda Díaz sea la referencia de Sumar, nos atacan y nos insultan porque subimos el salario mínimo, porque hemos regularizado las pensiones, porque plantamos cara a los fondos buitre, porque le decimos no al 5% de la OTAN en gasto en defensa para defender el estado del bienestar, porque decimos no a la guerra en Ucrania y no a la guerra de Irán y no al genocidio en Gaza. Por eso nos insultan y nos atacan, porque es evidente que hay colectivos, poderes, gente que mueve hilos, que lo que quiere es que este gobierno de coalición progresista no continúe. La reflexión que yo me hago es la siguiente. Si con un gobierno en minoría, que hemos tenido que llegar a acuerdos con Junts, antes usted lo decía, que es un partido conservador, Señor, hemos logrado crecer como nunca, crear empleo como nunca, reducir la desigualdad como nunca, posicionar España en temas europeos e internacionales como nunca lo hemos hecho durante estos últimos 45 años de democracia. ¿Qué no seremos capaces de hacer si ese gobierno de coalición progresista tiene una mayoría parlamentaria progresista en las Cortes Generales? Eso es lo que abogo y es lo que voy a pedir en esta pre-campaña y en la campaña electoral. No solamente ganar para gobernar, sino ganar para que podamos gobernar con más ambición progresista de la que hemos tenido desde el punto de vista parlamentario, no político, en este Congreso de los Diputados. ¿Quién va a ser su número dos en las elecciones?",
+   "marks": [
+    [
+     0,
+     2551.4
+    ],
+    [
+     62,
+     2558.3
+    ],
+    [
+     121,
+     2563.0
+    ],
+    [
+     194,
+     2568.2
+    ],
+    [
+     268,
+     2576.5
+    ],
+    [
+     352,
+     2580.4
+    ],
+    [
+     395,
+     2582.7
+    ],
+    [
+     465,
+     2587.1
+    ],
+    [
+     513,
+     2590.9
+    ],
+    [
+     535,
+     2591.9
+    ],
+    [
+     577,
+     2595.2
+    ],
+    [
+     648,
+     2600.1
+    ],
+    [
+     718,
+     2604.5
+    ],
+    [
+     721,
+     2605.1
+    ],
+    [
+     763,
+     2607.1
+    ],
+    [
+     782,
+     2608.7
+    ],
+    [
+     850,
+     2613.0
+    ],
+    [
+     925,
+     2618.5
+    ],
+    [
+     1008,
+     2624.2
+    ],
+    [
+     1085,
+     2628.1
+    ],
+    [
+     1122,
+     2630.4
+    ],
+    [
+     1155,
+     2632.3
+    ],
+    [
+     1243,
+     2637.3
+    ],
+    [
+     1265,
+     2638.5
+    ],
+    [
+     1297,
+     2641.3
+    ],
+    [
+     1356,
+     2643.8
+    ],
+    [
+     1431,
+     2650.8
+    ],
+    [
+     1497,
+     2655.0
+    ],
+    [
+     1566,
+     2659.6
+    ],
+    [
+     1576,
+     2660.0
+    ]
+   ]
+  },
+  {
+   "start": 2662.04,
+   "end": 2673.16,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "En las anteriores fue Nadia Calviño. Yo no le puedo dar todas las respuestas, pero ya lo irá conociendo usted. Y va a repetir en la lista la ministra de Defensa. ¿Cómo es su relación con ella? Se ha publicado que es tensa.",
+   "marks": [
+    [
+     0,
+     2662.0
+    ],
+    [
+     37,
+     2663.7
+    ],
+    [
+     62,
+     2665.1
+    ],
+    [
+     111,
+     2668.9
+    ],
+    [
+     126,
+     2669.5
+    ],
+    [
+     162,
+     2670.8
+    ],
+    [
+     187,
+     2671.7
+    ],
+    [
+     193,
+     2672.0
+    ]
+   ]
+  },
+  {
+   "start": 2673.16,
+   "end": 2819.2,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo tengo una magnífica... Margarita Robles lleva acompañándome en esta trayectoria que usted ha comentado desde, creo recordar, los años me bailan, desde 2014-2015. Ella es una extraordinaria ministra de Defensa con la que tengo no solamente una alta consideración política, sino también una amistad personal. El planteamiento con todos los ministros es que evidentemente son la referencia gubernamental del Partido Socialista en lo que respecta lógicamente a mi organización y evidentemente tendrán las puertas abiertas para ser candidatos al Congreso de los Diputados y Diputadas si así ellos lo estiman. Si no logra revalidar el gobierno, ¿seguirá usted al frente del PSOE en la oposición? Pero bueno, es que yo no contemplo otra opción que seguir gobernando. Es más, creo, insisto, que, no sé, yo veo el ambiente, veo la ilusión y la ambición que se ha generado en la izquierda, y veo a una derecha y a una ultraderecha, bueno, la ultraderecha tiene su camino, ¿no?, pero una derecha muy desconcertada, muy desorientada, donde al final lo que sale a la luz es lo que han intentado tapar durante todo este tiempo, y es su proyecto de recortes y de involución que plantean para este país. Yo creo que al final la derecha se resume en tres R's, que son recortes, resentimiento, de ahí los insultos y el mal perder que tienen y finalmente la reacción, porque su proyecto es un proyecto de involución para nuestro país y ya lo estamos viendo, Ya están poniendo en cuestión las pensiones y su sostenibilidad y viabilidad. Yo le quiero decir a los ciudadanos que empezamos mi mandato en 2018 con 5.000 millones de euros en la hucha de las pensiones y hoy hay 20.000 millones de euros en la hucha de las pensiones. Es una reforma pactada con la Comisión Europea, con los sindicatos también, y a la cual, por cierto, la AIREF, que no creo que sea sospechosa de ser roja peligrosa, Ha dicho que 2025 y 2026, gracias a las medidas de refuerzo, está garantizada su sostenibilidad presente y futura. Por lo tanto, insisto, creo que hay razones de sobra, no solamente para revalidar el gobierno de coalición progresista, sino también para hacerlo con una mayoría parlamentaria más amplia de la que tenemos.",
+   "marks": [
+    [
+     0,
+     2673.2
+    ],
+    [
+     26,
+     2675.8
+    ],
+    [
+     87,
+     2680.1
+    ],
+    [
+     158,
+     2686.3
+    ],
+    [
+     165,
+     2687.7
+    ],
+    [
+     229,
+     2691.3
+    ],
+    [
+     310,
+     2696.5
+    ],
+    [
+     313,
+     2697.2
+    ],
+    [
+     404,
+     2704.5
+    ],
+    [
+     478,
+     2708.4
+    ],
+    [
+     560,
+     2713.5
+    ],
+    [
+     607,
+     2716.0
+    ],
+    [
+     629,
+     2717.2
+    ],
+    [
+     693,
+     2719.5
+    ],
+    [
+     698,
+     2719.8
+    ],
+    [
+     763,
+     2723.5
+    ],
+    [
+     766,
+     2723.7
+    ],
+    [
+     825,
+     2728.5
+    ],
+    [
+     885,
+     2731.5
+    ],
+    [
+     954,
+     2735.4
+    ],
+    [
+     1034,
+     2740.1
+    ],
+    [
+     1085,
+     2742.9
+    ],
+    [
+     1148,
+     2746.6
+    ],
+    [
+     1191,
+     2751.9
+    ],
+    [
+     1212,
+     2753.1
+    ],
+    [
+     1282,
+     2759.6
+    ],
+    [
+     1342,
+     2764.6
+    ],
+    [
+     1418,
+     2768.8
+    ],
+    [
+     1486,
+     2772.8
+    ],
+    [
+     1520,
+     2774.7
+    ],
+    [
+     1556,
+     2776.5
+    ],
+    [
+     1617,
+     2784.0
+    ],
+    [
+     1672,
+     2785.9
+    ],
+    [
+     1711,
+     2787.8
+    ],
+    [
+     1734,
+     2789.2
+    ],
+    [
+     1800,
+     2794.5
+    ],
+    [
+     1860,
+     2798.3
+    ],
+    [
+     1924,
+     2802.7
+    ],
+    [
+     1991,
+     2806.5
+    ],
+    [
+     2005,
+     2807.1
+    ],
+    [
+     2076,
+     2813.2
+    ],
+    [
+     2167,
+     2818.2
+    ]
+   ]
+  },
+  {
+   "start": 2819.68,
+   "end": 2824.44,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Si ganan las elecciones, ¿su partido no llevará a la Tercera República, como profetiza José María Aznar?",
+   "marks": [
+    [
+     0,
+     2819.7
+    ],
+    [
+     72,
+     2822.9
+    ]
+   ]
+  },
+  {
+   "start": 2824.44,
+   "end": 2886.54,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, bueno, es que, a ver, yo creo que es lo que hemos vivido durante todo este tiempo. España se hunde, crecemos como nunca, creamos el 85% del empleo en la zona euro y tenemos una temporalidad del 12%. España se rompe. Bueno, pues hemos garantizado la cohesión de España y la convivencia en Cataluña. Y ahora, yo lo que le digo a Aznar es que esté tranquilo, que no se excite, que lo que queremos es que se cumpla un artículo, el artículo 47, que es el derecho al acceso a la vivienda por parte de los ciudadanos y ciudadanas. Y que si quiere que se cumpla la constitución de la A a la Z, del primero al último de los artículos, pues que le pida a sus gobiernos autonómicos, del PP con Vox, que apliquen la ley estatal de vivienda y que por tanto se comprometan a la intervención de un mercado que necesita claramente de la intervención de lo público.",
+   "marks": [
+    [
+     0,
+     2824.4
+    ],
+    [
+     51,
+     2829.7
+    ],
+    [
+     90,
+     2833.4
+    ],
+    [
+     128,
+     2836.6
+    ],
+    [
+     180,
+     2841.3
+    ],
+    [
+     206,
+     2844.3
+    ],
+    [
+     223,
+     2846.0
+    ],
+    [
+     256,
+     2847.7
+    ],
+    [
+     305,
+     2851.4
+    ],
+    [
+     320,
+     2853.0
+    ],
+    [
+     373,
+     2856.2
+    ],
+    [
+     434,
+     2862.3
+    ],
+    [
+     493,
+     2867.2
+    ],
+    [
+     531,
+     2868.8
+    ],
+    [
+     554,
+     2870.6
+    ],
+    [
+     608,
+     2873.2
+    ],
+    [
+     679,
+     2877.6
+    ],
+    [
+     737,
+     2881.6
+    ],
+    [
+     802,
+     2884.5
+    ]
+   ]
+  },
+  {
+   "start": 2887.74,
+   "end": 2889.12,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muchísimas gracias, presidente del gobierno.",
+   "marks": [
+    [
+     0,
+     2887.7
+    ]
+   ]
+  },
+  {
+   "start": 2889.58,
+   "end": 2890.24,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Un placer.",
+   "marks": [
+    [
+     0,
+     2889.6
+    ]
+   ]
+  }
+ ]
+}

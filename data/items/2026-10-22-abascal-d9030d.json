@@ -1,0 +1,893 @@
+{
+ "id": "2026-10-22-abascal-d9030d",
+ "date": "2026-10-22",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "🟢 GRAN ACTO PÚBLICO con Santiago Abascal en Valladolid",
+ "url": "https://www.youtube.com/watch?v=yH2tnyl0f5o",
+ "language": "es",
+ "duration_s": 1970.07,
+ "sha256": "cd720fe352e33f95533945f925989a367b39280d9a3b08643f71646eb575f48a",
+ "fetched_at": "2026-10-28T19:20:27+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T19:28:48+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_04": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.91, next 0.50",
+   "talk_s": 516.1
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 10s of speech",
+   "talk_s": 10.5
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.1
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 14s of speech",
+   "talk_s": 13.9
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.17 < 0.65",
+   "talk_s": 33.6
+  }
+ },
+ "turns": [
+  {
+   "start": 401.17,
+   "end": 408.91,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Usted es el jefe de Ábalos, usted es el jefe de Coldo, usted es el jefe de Zerdán y usted es el socio o el jefe de Zapatero, pero eso ya nos lo dirán los tribunales.",
+   "marks": [
+    [
+     0,
+     401.2
+    ],
+    [
+     55,
+     403.9
+    ],
+    [
+     104,
+     406.4
+    ]
+   ]
+  },
+  {
+   "start": 409.19,
+   "end": 919.11,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Todos vosotros, Santiago Abascal.",
+   "marks": [
+    [
+     0,
+     409.2
+    ]
+   ]
+  },
+  {
+   "start": 974.26,
+   "end": 1253.35,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Buenas tardes. Antes de comenzar este acto, yo quería pedir a todos que os mantengáis en pie y que en memoria de las víctimas del accidente ferroviario, escuchemos juntos, la muerte no es el final. Estamos aquí pero este acto y este encuentro entre nosotros no va a ser como nos habría gustado y tampoco se va a desarrollar como lo hacen habitualmente los actos de Vox y los encuentros con nuestros militantes y simpatizantes. Yo os voy a proponer que en unos minutos, los que podáis, después de una breve intervención, nos acompañéis hasta la plaza del Ayuntamiento de Valladolid, donde ha convocado una concentración la Federación Española de Municipios y Provincias en memoria y en homenaje a los españoles, a los compatriotas que han muerto en el día de hoy. Pero antes unas palabras, si quería deciros, porque aunque algunos quieren aprovechar el luto para amordazarnos y para mantenernos callados, nosotros creemos que tenemos el deber de estar aquí. En primer lugar, para manifestar públicamente el pésame a los familiares de las víctimas que han fallecido. También a aquellos que en estos momentos tienen desaparecidos a algunos de sus familiares y, por supuesto, a los heridos. Algunos de ellos muy graves a los que deseamos una pronta recuperación. Pero también para manifestar nuestro compromiso de defender a los españoles de una organización criminal. Por eso estamos aquí y por eso no estamos dispuestos a suspender una campaña electoral. Nosotros estamos de duelo como el resto de los españoles y nosotros manifestamos nuestro pésame como la inmensa mayoría de la buena gente de España. Pero también tenemos el deber de manifestar nuestra rabia y nuestro hartazgo ante una banda criminal que lo ha destruido todo. Ante una banda criminal que ha destruido las instituciones, que ha destruido las infraestructuras de España, que ha destruido los servicios sociales, que ha destruido la atención hospitalaria. Ante una banda criminal que",
+   "marks": [
+    [
+     0,
+     974.3
+    ],
+    [
+     15,
+     976.2
+    ],
+    [
+     68,
+     981.6
+    ],
+    [
+     126,
+     985.3
+    ],
+    [
+     198,
+     989.3
+    ],
+    [
+     206,
+     1130.0
+    ],
+    [
+     266,
+     1135.2
+    ],
+    [
+     329,
+     1138.1
+    ],
+    [
+     399,
+     1142.6
+    ],
+    [
+     427,
+     1145.1
+    ],
+    [
+     469,
+     1147.7
+    ],
+    [
+     544,
+     1153.1
+    ],
+    [
+     633,
+     1157.3
+    ],
+    [
+     700,
+     1162.1
+    ],
+    [
+     763,
+     1164.9
+    ],
+    [
+     849,
+     1172.5
+    ],
+    [
+     933,
+     1177.7
+    ],
+    [
+     957,
+     1178.7
+    ],
+    [
+     1006,
+     1183.2
+    ],
+    [
+     1065,
+     1187.5
+    ],
+    [
+     1075,
+     1188.1
+    ],
+    [
+     1155,
+     1192.2
+    ],
+    [
+     1187,
+     1193.9
+    ],
+    [
+     1217,
+     1196.2
+    ],
+    [
+     1259,
+     1200.2
+    ],
+    [
+     1307,
+     1204.0
+    ],
+    [
+     1365,
+     1207.3
+    ],
+    [
+     1381,
+     1208.0
+    ],
+    [
+     1453,
+     1223.5
+    ],
+    [
+     1521,
+     1226.5
+    ],
+    [
+     1594,
+     1230.8
+    ],
+    [
+     1602,
+     1231.0
+    ],
+    [
+     1670,
+     1235.7
+    ],
+    [
+     1729,
+     1240.0
+    ],
+    [
+     1738,
+     1240.7
+    ],
+    [
+     1827,
+     1245.7
+    ],
+    [
+     1899,
+     1249.2
+    ],
+    [
+     1922,
+     1250.1
+    ]
+   ]
+  },
+  {
+   "start": 1253.35,
+   "end": 1255.95,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "ha decidido que el dinero de los españoles",
+   "marks": [
+    [
+     0,
+     1253.3
+    ]
+   ]
+  },
+  {
+   "start": 1255.95,
+   "end": 1580.86,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "se podía gastar en señoritas de compañía en vez de arreglar las vías del tren, como ocurrió en Adamuz, en fanatismos ideológicos de todo tipo que zancadillean a los trabajadores, a los autónomos, a las pymes, a los agricultores, a los ganaderos, a los profesores Y también en la promoción de una invasión migratoria que ha hecho colapsar una gran parte de las instituciones de España Y que está detrás de la crisis de la vivienda, de la crisis de las listas de espera en los hospitales y de la falta de seguridad en nuestras calles ¿Dónde van los impuestos de los españoles? Pues desgraciadamente a veces a mordidas y a hacerse con la propiedad de joyas que son patrimonio del Estado Pero también 1.500 millones de esos impuestos de los españoles van a pagar en Marruecos, en Uzbekistán y en el Cairo las estructuras ferroviarias y el metro de sus lugares. Es un auténtico insulto a los españoles. Y alguno nos diría, hombre, esto mejor decirlo otro día. No, esto mejor decirlo siempre y muy especialmente hoy, porque estamos hasta el gorro de que se dé a los demás lo que hace falta a nuestro pueblo. Estamos completamente hartos de que los intereses de la nación, los intereses generales y los intereses de los ciudadanos españoles sean lo último para este gobierno que nos ha condenado a la destrucción, a la muerte, al enfrentamiento entre nosotros y muy poco tiempo después de una tragedia que parecía irrepetible nos encontramos otra tragedia de la que acabaremos conociendo las causas exactas. No conocemos las de Adamuz y el gobierno se ha dado mucha prisa ya para buscar un chivo expiatorio, un cabeza de turco y decir que ha sido un error humano. Después hemos visto que no, que era un fallo del sistema. No lo sé, no lo sabemos y os digo que no lo vamos a saber pronto, pero sobre todo os digo que no podemos creer absolutamente nada de lo que diga este gobierno antes del 29 de noviembre. Este es el gobierno de la mentira, este es el gobierno de la ruina y el gobierno de la traición. Y este es el gobierno que ha mentido a los propios militantes socialistas robándoles las elecciones y que ha mentido a los españoles sobre sus pactos, sobre las amnistías y sobre absolutamente todas las leyes que ha puesto en marcha durante esta legislatura. Por lo tanto, que lo tengan claro, estamos aquí para decir que no les creemos en absoluto y que hay un responsable de las tragedias que se están padeciendo en España. Por la corrupción, por los fanatismos ideológicos, y me refiero a sucesos como el del apagón, a sucesos como las riadas o como el crimen de Adamuz. Eso no ha pasado por casualidad, eso ha pasado porque la corrupción mata y porque el fanatismo ideológico, el fanatismo climático también mata. Lo que está pasando a los españoles no es simplemente un terremoto, no es simplemente algo inevitable, son cosas que se podían haber evitado. manteniendo las vías, construyendo infraestructuras para evitar las riadas y no jugando a meter molinos para decir que somos los más ecologistas del mundo y luego que se apague la luz a todos los españoles, cosa que no había pasado en España absolutamente con ningún gobierno. Insisto en que la corrupción mata y el fanatismo ideológico mata y que este gobierno, esta organización criminal que ha secuestrado el gobierno de España y otras muchas instituciones es responsable de la mayor parte de las tragedias que hemos vivido durante estos años. Pero ¿por qué estamos aquí ante la crítica de algunos que de nuevo, como ya ocurrió con Adamud, dijeron hay que suspender las campañas electorales? ¿Por qué Vox no cancela esa campaña electoral? Porque Vox no está de fiesta, porque Vox trabaja, porque es nuestro deber estar aquí, como trabajan los periodistas que han venido aquí, como trabajan los maquinistas, como trabajan los panaderos, como trabaja la gente que tiene que abrir un negocio. Todo el mundo sigue trabajando. Claro que estamos de luto, pero que no utilicen el luto para callarnos, que no utilicen el luto para decir que los políticos tenemos que ser plañideras en los funerales, que tenemos que ir a los minutitos de silencio, pero que tenemos que tener la boca cerrada, que no cuenten con nosotros para eso, porque si tenemos un deber hoy es defender a los españoles, defender a nuestros compatriotas frente a esta organización criminal. Aplausos Lo que sí deberían suspender otros son sus bailecitos.",
+   "marks": [
+    [
+     0,
+     1256.0
+    ],
+    [
+     64,
+     1260.5
+    ],
+    [
+     137,
+     1264.5
+    ],
+    [
+     209,
+     1269.9
+    ],
+    [
+     276,
+     1275.7
+    ],
+    [
+     347,
+     1279.7
+    ],
+    [
+     408,
+     1282.3
+    ],
+    [
+     468,
+     1285.7
+    ],
+    [
+     532,
+     1289.8
+    ],
+    [
+     575,
+     1293.5
+    ],
+    [
+     607,
+     1295.3
+    ],
+    [
+     673,
+     1299.2
+    ],
+    [
+     737,
+     1303.8
+    ],
+    [
+     801,
+     1311.1
+    ],
+    [
+     857,
+     1316.4
+    ],
+    [
+     873,
+     1318.1
+    ],
+    [
+     898,
+     1323.6
+    ],
+    [
+     945,
+     1326.3
+    ],
+    [
+     955,
+     1326.7
+    ],
+    [
+     1018,
+     1330.8
+    ],
+    [
+     1069,
+     1333.8
+    ],
+    [
+     1102,
+     1335.0
+    ],
+    [
+     1142,
+     1337.8
+    ],
+    [
+     1213,
+     1341.3
+    ],
+    [
+     1289,
+     1345.7
+    ],
+    [
+     1359,
+     1358.8
+    ],
+    [
+     1440,
+     1364.2
+    ],
+    [
+     1501,
+     1371.5
+    ],
+    [
+     1518,
+     1372.5
+    ],
+    [
+     1573,
+     1375.0
+    ],
+    [
+     1635,
+     1378.7
+    ],
+    [
+     1657,
+     1379.8
+    ],
+    [
+     1696,
+     1381.5
+    ],
+    [
+     1715,
+     1383.2
+    ],
+    [
+     1749,
+     1386.8
+    ],
+    [
+     1805,
+     1388.6
+    ],
+    [
+     1874,
+     1393.0
+    ],
+    [
+     1901,
+     1395.3
+    ],
+    [
+     1936,
+     1397.5
+    ],
+    [
+     1988,
+     1400.0
+    ],
+    [
+     1998,
+     1400.5
+    ],
+    [
+     2049,
+     1404.2
+    ],
+    [
+     2131,
+     1408.1
+    ],
+    [
+     2207,
+     1412.0
+    ],
+    [
+     2257,
+     1414.5
+    ],
+    [
+     2275,
+     1415.4
+    ],
+    [
+     2338,
+     1419.2
+    ],
+    [
+     2402,
+     1423.5
+    ],
+    [
+     2424,
+     1425.3
+    ],
+    [
+     2480,
+     1428.6
+    ],
+    [
+     2544,
+     1433.2
+    ],
+    [
+     2572,
+     1436.4
+    ],
+    [
+     2605,
+     1438.0
+    ],
+    [
+     2679,
+     1442.7
+    ],
+    [
+     2716,
+     1444.7
+    ],
+    [
+     2752,
+     1446.5
+    ],
+    [
+     2829,
+     1453.1
+    ],
+    [
+     2858,
+     1455.3
+    ],
+    [
+     2922,
+     1457.8
+    ],
+    [
+     2983,
+     1462.9
+    ],
+    [
+     3042,
+     1465.5
+    ],
+    [
+     3114,
+     1468.6
+    ],
+    [
+     3135,
+     1474.3
+    ],
+    [
+     3184,
+     1476.7
+    ],
+    [
+     3267,
+     1482.4
+    ],
+    [
+     3339,
+     1485.9
+    ],
+    [
+     3405,
+     1489.1
+    ],
+    [
+     3410,
+     1489.6
+    ],
+    [
+     3473,
+     1495.4
+    ],
+    [
+     3553,
+     1500.1
+    ],
+    [
+     3600,
+     1503.7
+    ],
+    [
+     3619,
+     1504.7
+    ],
+    [
+     3691,
+     1510.5
+    ],
+    [
+     3773,
+     1515.1
+    ],
+    [
+     3842,
+     1518.0
+    ],
+    [
+     3851,
+     1518.4
+    ],
+    [
+     3883,
+     1520.1
+    ],
+    [
+     3915,
+     1522.0
+    ],
+    [
+     3979,
+     1526.0
+    ],
+    [
+     4053,
+     1529.8
+    ],
+    [
+     4118,
+     1533.1
+    ],
+    [
+     4183,
+     1537.0
+    ],
+    [
+     4252,
+     1540.9
+    ],
+    [
+     4313,
+     1574.4
+    ],
+    [
+     4332,
+     1577.9
+    ]
+   ]
+  },
+  {
+   "start": 1581.77,
+   "end": 1583.58,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y deberían suspender los",
+   "marks": [
+    [
+     0,
+     1581.8
+    ]
+   ]
+  },
+  {
+   "start": 1587.83,
+   "end": 1752.36,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "chistes sobre la Renfe que hace unos pocos días, después de Adamuz, hacía el ministro Puente. Y deberían suspenderle la cuenta de Twitter a un ministro que, habiendo conocido la catástrofe, se estaba dedicando todavía a tuitear contra la oposición. Por cierto, dentro de unos días hay una huelga general contra la oposición, después de ocho años de gobierno. Esto es lo que tenemos enfrente y por eso nosotros estamos aquí y no vamos a actuar como en una situación normal. Si estuviésemos en una situación normal, en un país en el que las instituciones son respetadas, en el que las infraestructuras funcionan, probablemente no estaríamos subidos a esta tribuna hoy. Pero la situación de España es absolutamente excepcional y yo os pido que todos seamos conscientes hasta el 29 de noviembre de lo que tenemos entre manos. Nos lo estamos jugando todo y no está hecho porque han demostrado que están dispuestos a cualquier cosa, a cualquier tipo de trampa como las que hemos detenido en el Tribunal Supremo con el fraude de la ley de nietos o a cualquier tipo de violencia como la que se promueve contra Vox con permiso de los subdelegados del Gobierno. No vamos a aceptar un luto que nos amordace cuando los españoles mueren, cuando los españoles que deberían estar vivos mueren. No vamos a aceptar ningún tipo de silencio de un gobierno que ha robado la esperanza a los jóvenes que no pueden acceder a una vivienda ni formar una familia, que ha robado también la tranquilidad a los mayores, a las mujeres que no pueden caminar con la misma libertad que lo hacían hace unos pocos años en España, A los autónomos que ya no saben ni para qué levantan la persiana para que les saque un gobierno que luego manda el dinero fuera de España o para mantener a los que vienen de fuera. A los trabajadores a los que a través de impuestos directos o indirectos les arrebatan la mayor parte de su sueldo. Que nadie cuente con el silencio de Vox bajo ninguna circunstancia. Os agradezco mucho que hayáis venido hasta aquí, pero sobre todo quiero agradeceros el trabajo que tenemos por delante hasta el 29 de noviembre. España tiene que librarse de esta lacra como sea. No nos confiemos, hablemos con la gente de nuestro entorno, expliquemosles lo que está en juego y que el día 29 de noviembre nadie falle porque España se merece otra cosa. ¡Viva España!",
+   "marks": [
+    [
+     0,
+     1587.8
+    ],
+    [
+     68,
+     1594.8
+    ],
+    [
+     94,
+     1597.4
+    ],
+    [
+     140,
+     1599.7
+    ],
+    [
+     220,
+     1604.3
+    ],
+    [
+     249,
+     1606.3
+    ],
+    [
+     289,
+     1610.9
+    ],
+    [
+     359,
+     1617.1
+    ],
+    [
+     364,
+     1617.6
+    ],
+    [
+     425,
+     1621.9
+    ],
+    [
+     473,
+     1624.8
+    ],
+    [
+     492,
+     1625.8
+    ],
+    [
+     557,
+     1629.9
+    ],
+    [
+     649,
+     1635.3
+    ],
+    [
+     667,
+     1636.4
+    ],
+    [
+     726,
+     1640.9
+    ],
+    [
+     791,
+     1644.5
+    ],
+    [
+     822,
+     1647.2
+    ],
+    [
+     852,
+     1649.2
+    ],
+    [
+     927,
+     1652.9
+    ],
+    [
+     988,
+     1656.5
+    ],
+    [
+     1043,
+     1659.5
+    ],
+    [
+     1110,
+     1663.2
+    ],
+    [
+     1152,
+     1675.0
+    ],
+    [
+     1179,
+     1677.6
+    ],
+    [
+     1259,
+     1684.4
+    ],
+    [
+     1279,
+     1685.6
+    ],
+    [
+     1325,
+     1689.4
+    ],
+    [
+     1385,
+     1692.4
+    ],
+    [
+     1452,
+     1695.8
+    ],
+    [
+     1519,
+     1700.2
+    ],
+    [
+     1584,
+     1703.2
+    ],
+    [
+     1639,
+     1705.8
+    ],
+    [
+     1707,
+     1708.8
+    ],
+    [
+     1766,
+     1711.6
+    ],
+    [
+     1776,
+     1713.5
+    ],
+    [
+     1827,
+     1716.2
+    ],
+    [
+     1892,
+     1720.7
+    ],
+    [
+     1896,
+     1721.1
+    ],
+    [
+     1960,
+     1725.2
+    ],
+    [
+     1973,
+     1726.3
+    ],
+    [
+     2047,
+     1731.4
+    ],
+    [
+     2105,
+     1734.4
+    ],
+    [
+     2118,
+     1735.3
+    ],
+    [
+     2155,
+     1737.9
+    ],
+    [
+     2186,
+     1740.8
+    ],
+    [
+     2253,
+     1746.1
+    ],
+    [
+     2316,
+     1751.1
+    ],
+    [
+     2327,
+     1751.7
+    ]
+   ]
+  },
+  {
+   "start": 1762.66,
+   "end": 1768.62,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Para finalizar, como acostumbramos en los actos de Vox, nos ponemos en pie para escuchar nuestro himno nacional.",
+   "marks": [
+    [
+     0,
+     1762.7
+    ],
+    [
+     71,
+     1766.6
+    ]
+   ]
+  },
+  {
+   "start": 1813.57,
+   "end": 1827.55,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Buenas tardes. Todos aquellos que nos queráis acompañar al Ayuntamiento, nos vamos a dirigir ahora al mismo para celebrar allí el Minuto de Silencio organizado por la Federación Española de Municipios y Provincias. Gracias a todos por haber asistido.",
+   "marks": [
+    [
+     0,
+     1813.6
+    ],
+    [
+     15,
+     1814.8
+    ],
+    [
+     83,
+     1818.3
+    ],
+    [
+     149,
+     1821.5
+    ],
+    [
+     215,
+     1825.8
+    ],
+    [
+     231,
+     1826.7
+    ]
+   ]
+  }
+ ]
+}

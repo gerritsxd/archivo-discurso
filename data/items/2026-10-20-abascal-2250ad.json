@@ -1,0 +1,130 @@
+{
+ "id": "2026-10-20-abascal-2250ad",
+ "date": "2026-10-20",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "🟢 GRAN ACTO PÚBLICO DE PRESENTACIÓN DE CANDIDATOS con Santiago Abascal en Talavera de la Reina",
+ "url": "https://www.youtube.com/watch?v=tKIvQAHtLmE",
+ "language": "es",
+ "duration_s": 334.99,
+ "sha256": "ec9859e79e24e0929235e6aaa81293fe10622814088e7707bc74f060bb306d52",
+ "fetched_at": "2026-10-26T19:40:50+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T09:31:49+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.88, next 0.47",
+   "talk_s": 42.0
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 7.3
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 52.18,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "A los agricultores, a los ganaderos, a esas familias que generación tras generación han desarrollado los mismos trabajos que desarrollaron sus padres y sus abuelos, y esto lo digo también aquí en Talavera, a los artesanos que quedan poquitos, ojalá algún día otras generaciones puedan coger el testigo. Eso es lo que en España ya no es posible con este gobierno y también con la responsabilidad de los que estaban antes, pero muy especialmente con la culpabilidad de este gobierno secuestrado por una mafia y dirigido por un capo. El día 29 de noviembre nos lo jugamos todo. Contamos con vosotros y creo que si hay una gran movilización lo podremos conseguir. ¡Adelante españoles de Talavera de la Reina! ¡Sin miedo a nada ni a nadie! ¡Viva España!",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     73,
+     10.0
+    ],
+    [
+     156,
+     14.5
+    ],
+    [
+     222,
+     19.1
+    ],
+    [
+     303,
+     25.9
+    ],
+    [
+     353,
+     28.2
+    ],
+    [
+     426,
+     32.4
+    ],
+    [
+     507,
+     36.9
+    ],
+    [
+     531,
+     39.3
+    ],
+    [
+     561,
+     41.4
+    ],
+    [
+     575,
+     42.4
+    ],
+    [
+     624,
+     45.7
+    ],
+    [
+     660,
+     47.9
+    ],
+    [
+     705,
+     50.2
+    ],
+    [
+     710,
+     50.6
+    ],
+    [
+     735,
+     51.7
+    ]
+   ]
+  },
+  {
+   "start": 66.55,
+   "end": 72.43,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Para finalizar, como acostumbramos en los actos de Vox, nos ponemos en pie para escuchar nuestro himno nacional.",
+   "marks": [
+    [
+     0,
+     66.5
+    ],
+    [
+     71,
+     70.4
+    ]
+   ]
+  }
+ ]
+}

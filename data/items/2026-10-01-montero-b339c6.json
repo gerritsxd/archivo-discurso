@@ -1,0 +1,774 @@
+{
+ "id": "2026-10-01-montero-b339c6",
+ "date": "2026-10-01",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "elDiarioes YouTube",
+ "title": "Irene Montero: “El Gobierno ha separado los decretos para dejar caer la medida más estructural”",
+ "url": "https://www.youtube.com/watch?v=yH0WN16A5d0",
+ "language": "es",
+ "duration_s": 483.5,
+ "sha256": "254e17a4d4ae9eb9edde98b01dcab1a5078fee2feaedf7257e71100fc561177f",
+ "fetched_at": "2026-10-26T16:48:05+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T17:34:46+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.93, next 0.39",
+   "talk_s": 376.8
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.27 < 0.65",
+   "talk_s": 60.3
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 12.38,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Le quería empezar por preguntar, en primer lugar, precisamente por esta acampada que estamos viviendo, que es el tercer día de la acampada en la Puerta del Sol de Madrid para exigir medidas de vivienda. ¿Cómo valora usted lo que está ocurriendo?",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     81,
+     5.1
+    ],
+    [
+     142,
+     7.2
+    ],
+    [
+     203,
+     9.6
+    ],
+    [
+     209,
+     10.1
+    ]
+   ]
+  },
+  {
+   "start": 13.22,
+   "end": 50.36,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo creo que es lo mejor que le puede pasar a nuestro país. Si hay alguien que en este momento le puede ganar la batalla a los especuladores, es la gente organizada en acampada. y esa fuerza social no se contiene en un real decreto parche por mucho que el gobierno o Junts o el PNV lo intenten. Esta fuerza social está mandando un mensaje muy claro que es ampliamente mayoritario en la sociedad que es que se acabó el negocio de la vivienda y que hay que tomar medidas estructurales y serias. Que se acabó el negocio de la vivienda y hay que bajar el precio de los alquileres, no basta congelarlos",
+   "marks": [
+    [
+     0,
+     13.2
+    ],
+    [
+     53,
+     15.6
+    ],
+    [
+     59,
+     16.1
+    ],
+    [
+     112,
+     20.1
+    ],
+    [
+     177,
+     24.4
+    ],
+    [
+     183,
+     26.2
+    ],
+    [
+     248,
+     31.0
+    ],
+    [
+     294,
+     33.9
+    ],
+    [
+     306,
+     34.6
+    ],
+    [
+     382,
+     38.6
+    ],
+    [
+     440,
+     41.6
+    ],
+    [
+     492,
+     45.1
+    ],
+    [
+     505,
+     46.1
+    ],
+    [
+     560,
+     48.5
+    ]
+   ]
+  },
+  {
+   "start": 80.36,
+   "end": 88.94,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Están contenidas dentro del Real Decreto de Alquileres que se va a aprobar el martes. Entiendo que han recibido ya un primer borrador. ¿Cómo lo valoran?",
+   "marks": [
+    [
+     0,
+     80.4
+    ],
+    [
+     67,
+     84.3
+    ],
+    [
+     86,
+     85.8
+    ],
+    [
+     135,
+     88.3
+    ],
+    [
+     141,
+     88.5
+    ]
+   ]
+  },
+  {
+   "start": 89.8,
+   "end": 160.4,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Bueno, nosotras estamos muy acostumbradas a ver cómo el Partido Socialista negocia siempre primero con Junts y con el PNV para tener ese relato, esa excusa de que no se puede hacer nada más Y tratar de hacerle un trágala, de hacerle una imposición a la mayoría de la gente, que es la que está en las acampadas, la que está exigiendo que se acabe el negocio de la vivienda y que las casas sean para vivir y que se conformen con lo que hay. Lo que pasa es que yo creo que realmente esta fuerza social no se contiene con un real decreto que es un parche, que es una mentira, que no resuelve los problemas. Esta fuerza social exige medidas reales que puedan bajar el precio de la vivienda y acabar con esta crisis y que dejemos de estar en manos de los especuladores y de los rentistas. Por tanto, esta vez yo creo que se trágala, hay que hacérselo a los rentistas y los especuladores y creo que esta fuerza social puede hacer que el gobierno fracase en su enésimo intento de colársela a la gente para proteger los derechos de los especuladores.",
+   "marks": [
+    [
+     0,
+     89.8
+    ],
+    [
+     83,
+     94.8
+    ],
+    [
+     145,
+     99.9
+    ],
+    [
+     199,
+     104.2
+    ],
+    [
+     264,
+     108.7
+    ],
+    [
+     318,
+     111.0
+    ],
+    [
+     378,
+     113.7
+    ],
+    [
+     434,
+     116.6
+    ],
+    [
+     439,
+     117.0
+    ],
+    [
+     492,
+     120.1
+    ],
+    [
+     552,
+     127.4
+    ],
+    [
+     603,
+     130.7
+    ],
+    [
+     622,
+     132.4
+    ],
+    [
+     687,
+     137.6
+    ],
+    [
+     745,
+     142.3
+    ],
+    [
+     783,
+     144.4
+    ],
+    [
+     811,
+     146.4
+    ],
+    [
+     881,
+     149.9
+    ],
+    [
+     947,
+     154.7
+    ],
+    [
+     1011,
+     159.1
+    ]
+   ]
+  },
+  {
+   "start": 162.7,
+   "end": 168.3,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cuáles son esas medidas que ustedes consideran irrenunciables para dar su apoyo al decreto?",
+   "marks": [
+    [
+     0,
+     162.7
+    ],
+    [
+     81,
+     167.8
+    ]
+   ]
+  },
+  {
+   "start": 168.36,
+   "end": 246.36,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Bajar el precio de los alquileres por ley. No basta congelarlos, porque ya están muy altos. Si congelas una cosa que está muy alta, va a seguir muy alta, va a seguir siendo imposible de pagar. Los alquileres se pueden bajar, por tanto, hay que hacerlo. El precio de la vivienda tiene que bajar. Se pueden expropiar las viviendas a los fondos buitre, para ponerlas en alquiler social. y para que tengamos cientos de miles de viviendas a un precio justo para que la gente que lo necesite pueda vivir en casas por un precio justo y además así ampliamos el parque de vivienda que en España es muy pequeño. Necesitamos prohibir la compra para especular porque si las casas son para vivir lo que está generando el problema es que se permite en la sociedad una cosa que es injusta, que es que se puedan comprar casas para hacer negocio en lugar de para vivir en ellas. Se pueden prohibir los desahucios sin alternativa habitacional, todos, sin excepción, no con una lista de 20 situaciones en las que al final nadie cabe, como le ha pasado a Mari Carmen. Pues todas esas medidas no es que solamente sean posibles, es que son urgentes, es que ese es el mensaje social. Se acabó el negocio con la vivienda, si quieren hacer negocio, que lo hagan con relojes, que es seguramente un negocio también muy suculento, pero con las casas ya no más.",
+   "marks": [
+    [
+     0,
+     168.4
+    ],
+    [
+     43,
+     170.6
+    ],
+    [
+     72,
+     173.3
+    ],
+    [
+     92,
+     174.5
+    ],
+    [
+     132,
+     176.5
+    ],
+    [
+     193,
+     179.3
+    ],
+    [
+     253,
+     182.5
+    ],
+    [
+     263,
+     182.9
+    ],
+    [
+     295,
+     184.4
+    ],
+    [
+     331,
+     186.3
+    ],
+    [
+     384,
+     189.0
+    ],
+    [
+     404,
+     190.5
+    ],
+    [
+     464,
+     193.8
+    ],
+    [
+     527,
+     197.2
+    ],
+    [
+     589,
+     200.6
+    ],
+    [
+     602,
+     201.8
+    ],
+    [
+     668,
+     205.1
+    ],
+    [
+     727,
+     208.5
+    ],
+    [
+     786,
+     212.8
+    ],
+    [
+     852,
+     216.2
+    ],
+    [
+     862,
+     216.6
+    ],
+    [
+     937,
+     220.5
+    ],
+    [
+     997,
+     224.8
+    ],
+    [
+     1048,
+     228.4
+    ],
+    [
+     1059,
+     229.3
+    ],
+    [
+     1128,
+     234.5
+    ],
+    [
+     1161,
+     236.1
+    ],
+    [
+     1185,
+     237.7
+    ],
+    [
+     1254,
+     241.1
+    ],
+    [
+     1325,
+     246.1
+    ]
+   ]
+  },
+  {
+   "start": 246.58,
+   "end": 262.46,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hace dos semanas y media que propuso usted en primera persona hacer unas primarias abiertas a todo el conjunto de la ciudadanía para elegir un candidato unitario de toda la izquierda alternativa. ¿Ha recibido alguna respuesta por parte de los partidos de Sumar?",
+   "marks": [
+    [
+     0,
+     246.6
+    ],
+    [
+     68,
+     251.6
+    ],
+    [
+     140,
+     255.5
+    ],
+    [
+     196,
+     259.3
+    ],
+    [
+     226,
+     260.7
+    ]
+   ]
+  },
+  {
+   "start": 263.0,
+   "end": 390.02,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo percibo que es una forma de que las cosas se hagan bien, probablemente sea la única forma de hacer que las cosas salgan bien para las siguientes elecciones Y que la mayoría de la gente lo vea así, así que creo que hay que seguir empujándolo y que realmente de verdad las cosas pueden salir bien si hacemos un proceso participativo en el que realmente pueda participar quien quiera, que se pueda presentar quien quiera, que pueda votar todo el mundo y que se muevan las energías de la izquierda. La gente ya está en las calles y mostrando una fuerza social que a lo mejor hace dos semanas cualquiera diría bueno es impensable que esto pase y de repente las calles se llenan porque la gente necesita urgentemente que haya cosas que cambien con urgencia porque ya la vida no da, estas condiciones de vida no dan para vivir. Este sistema no permite vivir. Y la gente ve con mucha claridad que es el sistema lo que no funciona. Con Mari Carmen también se ve eso muy claro. Como una jueza que podría haber decidido paralizar el desahucio porque tenía una carta de Naciones Unidas diciendo que no se podía desahuciar a Mari Carmen sin alternativa y decide tirar para adelante sin sentir ni un ápice de remordimiento. Una policía que podría haber llegado con un dispositivo normal y no haber molido a palos a la gente Y haber dicho a la Comisión Judicial no se puede llevar a cabo este desahucio, pero que decide emplear toda la fuerza bruta policial para ejecutar el desahucio, la gente ve que es el sistema lo que no funciona, pero también ve que este gobierno no va a hacer nada para que las cosas cambien y que por tanto el gobierno a lo que es funcional es a un sistema que no funciona. Pues entonces hay que cambiar las cosas y eso yo creo que todo el mundo lo ve con claridad y que para eso necesitamos que esas energías se vean en las calles y también en un proceso que nos permita acompañar esa movilización social para cambiar las cosas con una movilización electoral e institucional.",
+   "marks": [
+    [
+     0,
+     263.0
+    ],
+    [
+     54,
+     266.9
+    ],
+    [
+     123,
+     270.3
+    ],
+    [
+     188,
+     274.0
+    ],
+    [
+     246,
+     278.3
+    ],
+    [
+     312,
+     283.8
+    ],
+    [
+     392,
+     288.4
+    ],
+    [
+     458,
+     291.7
+    ],
+    [
+     498,
+     297.2
+    ],
+    [
+     518,
+     298.5
+    ],
+    [
+     579,
+     303.1
+    ],
+    [
+     647,
+     306.5
+    ],
+    [
+     723,
+     312.6
+    ],
+    [
+     785,
+     318.4
+    ],
+    [
+     824,
+     320.0
+    ],
+    [
+     855,
+     322.5
+    ],
+    [
+     909,
+     326.4
+    ],
+    [
+     926,
+     327.2
+    ],
+    [
+     971,
+     329.0
+    ],
+    [
+     1048,
+     333.2
+    ],
+    [
+     1115,
+     337.2
+    ],
+    [
+     1186,
+     341.6
+    ],
+    [
+     1213,
+     343.1
+    ],
+    [
+     1257,
+     345.3
+    ],
+    [
+     1315,
+     348.8
+    ],
+    [
+     1376,
+     351.6
+    ],
+    [
+     1451,
+     357.3
+    ],
+    [
+     1511,
+     361.8
+    ],
+    [
+     1572,
+     365.6
+    ],
+    [
+     1632,
+     368.0
+    ],
+    [
+     1687,
+     371.5
+    ],
+    [
+     1745,
+     375.2
+    ],
+    [
+     1805,
+     378.8
+    ],
+    [
+     1861,
+     381.9
+    ],
+    [
+     1942,
+     387.3
+    ]
+   ]
+  },
+  {
+   "start": 390.18,
+   "end": 396.74,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué le parecería formar tándem con Ada Colau en una eventual lista conjunta, ya que ella se ha mostrado dispuesta estos últimos días a",
+   "marks": [
+    [
+     0,
+     390.2
+    ],
+    [
+     68,
+     393.4
+    ]
+   ]
+  },
+  {
+   "start": 396.74,
+   "end": 397.5,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "ser candidata de un",
+   "marks": [
+    [
+     0,
+     396.7
+    ]
+   ]
+  },
+  {
+   "start": 397.5,
+   "end": 399.12,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "frente realmente amplio, ha dicho?",
+   "marks": [
+    [
+     0,
+     397.5
+    ]
+   ]
+  },
+  {
+   "start": 399.66,
+   "end": 419.22,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo creo que eso es lo bueno de la propuesta de primarias, que se puede presentar quien quiera y que más allá de lo que opinemos unas u otras, que eso no pese tanto, que eso sea importante, pero que pese sobre todo lo que piensa un montón de gente que se involucre en ese proceso.",
+   "marks": [
+    [
+     0,
+     399.7
+    ],
+    [
+     58,
+     402.2
+    ],
+    [
+     115,
+     406.3
+    ],
+    [
+     173,
+     410.9
+    ],
+    [
+     238,
+     417.3
+    ]
+   ]
+  },
+  {
+   "start": 419.62,
+   "end": 421.6,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero usted lo vería bien, hacer tándem con ellas.",
+   "marks": [
+    [
+     0,
+     419.6
+    ]
+   ]
+  },
+  {
+   "start": 421.6,
+   "end": 433.16,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo, si eso es lo que sale de unas primarias, pues es que me va a parecer la mejor de las ideas. Cualquier cosa que salga de esas primarias me va a parecer que es la mejor garantía de que las cosas van a salir bien.",
+   "marks": [
+    [
+     0,
+     421.6
+    ],
+    [
+     53,
+     424.3
+    ],
+    [
+     96,
+     427.5
+    ],
+    [
+     111,
+     428.0
+    ],
+    [
+     165,
+     431.3
+    ]
+   ]
+  },
+  {
+   "start": 433.36,
+   "end": 435.7,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Ha hablado con ella, con Ada Colau, en los últimos días?",
+   "marks": [
+    [
+     0,
+     433.4
+    ]
+   ]
+  },
+  {
+   "start": 436.86,
+   "end": 475.06,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Hablamos con todo el mundo. Es que, ¿sabes lo que pasa? Que si no, de verdad, es como insistir en esa dinámica en la que parece que lo más determinante es lo que hablemos o lo que dejemos de hablar o cuando nos llamamos. Yo entiendo el interés periodístico que pueda tener, pero de verdad que es que la energía que necesitamos y la fuerza que se necesita para cambiar el sistema excede con creces de esa parte pequeñita, importante también, no la desprecio, pero que hay que mover esa energía a lo grande, no en la parte en la que llevamos ya muchos años dándole vueltas.",
+   "marks": [
+    [
+     0,
+     436.9
+    ],
+    [
+     28,
+     438.0
+    ],
+    [
+     56,
+     438.8
+    ],
+    [
+     60,
+     439.0
+    ],
+    [
+     117,
+     442.1
+    ],
+    [
+     176,
+     446.4
+    ],
+    [
+     221,
+     447.9
+    ],
+    [
+     244,
+     449.2
+    ],
+    [
+     311,
+     453.7
+    ],
+    [
+     379,
+     458.4
+    ],
+    [
+     458,
+     465.1
+    ],
+    [
+     512,
+     470.9
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+{
+ "id": "2026-10-28-feijoo-d042a3",
+ "date": "2026-10-28",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "Partido Popular YouTube",
+ "title": "🔵 DIRECTO: Feijóo ofrece una declaración tras el accidente ferroviario en Urda (Toledo)",
+ "url": "https://www.youtube.com/watch?v=dPWb0khC_Mg",
+ "language": "es",
+ "duration_s": 290.02,
+ "sha256": "82494ddcdaa72257ab7defc4e822cfce3650f5d3a57d53016e41037a7f6550a7",
+ "fetched_at": "2026-10-28T17:20:36+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T17:28:57+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.91, next 0.42",
+   "talk_s": 232.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 284.11,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "El accidente de tren ha ocurrido esta mañana, en Toledo esta vez, y en estos momentos de luto por la tragedia quiero compartir con los españoles tres sentimientos, dolor, solidaridad y exigencia. Acompaño en el dolor a las familias de los fallecidos, lo siento en lo más profundo de mi corazón. Deseo la pronta recuperación a los heridos y envío todo el apoyo a quienes aún esperan noticias de los suyos. No hay angustia comparable a esa espera. La sentimos en carne propia porque también la hemos sufrido, y sufrimos con gente muy querida para nosotros. Saben que me refiero a la exministra Fátima Báñez, de quien todavía no tenemos noticias confirmadas. En segundo lugar, quiero poner de relieve la respuesta del pueblo español. Señor, pienso por encima de todo en los profesionales de emergencias, en los sanitarios, en el conjunto de los vecinos que están asistiendo a las víctimas en primera línea. Sé lo que significa encontrarse pérdidas irreparables, vidas truncadas, heridas graves. Todo nuestro agradecimiento para ellos. Y también pienso en los trabajadores de RENCE, de ADIZ y de las operadoras ferroviarias. Ante dramas como este, España reacciona como siempre lo ha hecho, como una nación unida en lo bueno y en lo malo, como una comunidad de afectos que ningún muro puede separar. Agradezco la colaboración de todas las administraciones y de todos los ciudadanos. Aprovecho este altavoz para pedir que quien pueda acuda a donar sangre siguiendo el llamamiento de los hospitales. En tercer lugar, el dolor no nos obliga a callar. La serenidad no es silencio. Pero este es el momento del respeto a los muertos, a los heridos y a sus familiares. Eso no significa ignorar que los españoles se hacen preguntas con exigencia y que merecen respuestas. Y El dolor que están sufriendo demasiadas familias de los fallecidos y heridos exige, en primer lugar, insisto, respeto. Por supuesto, hemos anulado los actos de campaña. En segundo lugar, es imprescindible una investigación gubernamental inmediata y otra judicial en los tiempos que procedan, con todos los medios y sin interferencias. Y, en tercer lugar, una nación herida debe obtener la confianza de que este país puede volver a funcionar. Yo no voy a entrar ahora a discutir sobre las responsabilidades políticas. No es el día. Pero sí voy a detenerme en darle a los españoles una seguridad. España tiene derecho a saber qué está pasando con sus infraestructuras, en qué estado se de Seguridad y Seguridad de la Ciudad de México. Todo esto lo tendrá. Es lo que quieren los españoles. Y tiene razón. Los ciudadanos cumplen con sus obligaciones y esperan que las instituciones respondan con eficacia, que los servicios esenciales funcionen y que las infraestructuras estén a la altura de sus necesidades. Esa es una exigencia legítima y es una responsabilidad que las administraciones deben de asumir. Con este compromiso y con el recuerdo presente de las víctimas, les comunico que a las 8 estaremos ante todos los ayuntamientos de nuestro país, apoyando el minuto de silencio convocado por la Federación Española de Municipios y Provincias, Con dolor, con solidaridad y con exigencia. Y yo el primero. Deseo que los heridos evolucionen favorablemente y que las víctimas descansen en paz. Muchísimas gracias por su comparecencia y por su presencia.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     66,
+     3.6
+    ],
+    [
+     131,
+     7.5
+    ],
+    [
+     196,
+     15.5
+    ],
+    [
+     217,
+     16.4
+    ],
+    [
+     280,
+     21.1
+    ],
+    [
+     295,
+     22.9
+    ],
+    [
+     346,
+     26.4
+    ],
+    [
+     405,
+     30.1
+    ],
+    [
+     408,
+     31.5
+    ],
+    [
+     446,
+     34.6
+    ],
+    [
+     481,
+     36.9
+    ],
+    [
+     555,
+     42.1
+    ],
+    [
+     623,
+     46.2
+    ],
+    [
+     656,
+     50.5
+    ],
+    [
+     701,
+     53.1
+    ],
+    [
+     731,
+     54.5
+    ],
+    [
+     771,
+     57.3
+    ],
+    [
+     850,
+     61.4
+    ],
+    [
+     904,
+     65.4
+    ],
+    [
+     914,
+     66.9
+    ],
+    [
+     992,
+     72.3
+    ],
+    [
+     1025,
+     74.9
+    ],
+    [
+     1032,
+     75.5
+    ],
+    [
+     1089,
+     79.6
+    ],
+    [
+     1121,
+     82.8
+    ],
+    [
+     1174,
+     86.7
+    ],
+    [
+     1226,
+     89.7
+    ],
+    [
+     1296,
+     94.8
+    ],
+    [
+     1379,
+     100.6
+    ],
+    [
+     1450,
+     104.9
+    ],
+    [
+     1494,
+     109.1
+    ],
+    [
+     1523,
+     112.5
+    ],
+    [
+     1544,
+     114.0
+    ],
+    [
+     1573,
+     117.0
+    ],
+    [
+     1586,
+     118.8
+    ],
+    [
+     1642,
+     123.3
+    ],
+    [
+     1658,
+     124.5
+    ],
+    [
+     1720,
+     127.7
+    ],
+    [
+     1760,
+     135.7
+    ],
+    [
+     1791,
+     137.8
+    ],
+    [
+     1872,
+     143.5
+    ],
+    [
+     1881,
+     144.3
+    ],
+    [
+     1931,
+     149.0
+    ],
+    [
+     1949,
+     150.0
+    ],
+    [
+     2040,
+     156.9
+    ],
+    [
+     2097,
+     161.5
+    ],
+    [
+     2110,
+     162.5
+    ],
+    [
+     2178,
+     167.6
+    ],
+    [
+     2204,
+     169.6
+    ],
+    [
+     2240,
+     172.5
+    ],
+    [
+     2279,
+     175.1
+    ],
+    [
+     2293,
+     177.1
+    ],
+    [
+     2307,
+     177.9
+    ],
+    [
+     2357,
+     180.9
+    ],
+    [
+     2380,
+     182.5
+    ],
+    [
+     2449,
+     187.9
+    ],
+    [
+     2495,
+     217.2
+    ],
+    [
+     2516,
+     219.8
+    ],
+    [
+     2549,
+     225.8
+    ],
+    [
+     2564,
+     227.7
+    ],
+    [
+     2587,
+     229.4
+    ],
+    [
+     2668,
+     234.3
+    ],
+    [
+     2748,
+     238.7
+    ],
+    [
+     2768,
+     239.8
+    ],
+    [
+     2823,
+     245.2
+    ],
+    [
+     2865,
+     248.6
+    ],
+    [
+     2894,
+     251.8
+    ],
+    [
+     2964,
+     256.9
+    ],
+    [
+     3041,
+     262.6
+    ],
+    [
+     3121,
+     268.1
+    ],
+    [
+     3150,
+     270.4
+    ],
+    [
+     3167,
+     273.7
+    ],
+    [
+     3189,
+     275.4
+    ],
+    [
+     3253,
+     281.0
+    ],
+    [
+     3276,
+     282.2
+    ]
+   ]
+  }
+ ]
+}

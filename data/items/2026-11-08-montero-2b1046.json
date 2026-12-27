@@ -1,0 +1,165 @@
+{
+ "id": "2026-11-08-montero-2b1046",
+ "date": "2026-11-08",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "Europa Press (vídeo)",
+ "title": "Irene Montero acusa al Gobierno de un aumento \"premeditado\" de la \"violencia policial\" contra las movilizaciones",
+ "url": "https://video4.europapress.net/ep/H264/20261108/20261108140037.mp4",
+ "language": "es",
+ "duration_s": 91.93,
+ "sha256": "910c9afeaad73e23f28240c54bd8243d0447b74cac837bfed61d5101508528b9",
+ "fetched_at": "2026-11-10T08:10:54+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:23:16+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.81, next 0.44",
+   "talk_s": 80.6
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 91.54,
+   "label": "SPEAKER_00",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Estamos viendo en las últimas semanas un crecimiento de la violencia policial que es premeditado por parte del Gobierno, del Partido Socialista y del Frente Amplio. Es un aumento de la violencia policial premeditado, que busca asustar a la gente que quiere movilizarse para que no lo hagan, que busca meter miedo e impedir que las movilizaciones sean masivas. Y nosotras estamos muy preocupadas porque siempre vemos la violencia policial en un mismo sentido. Nunca vemos que manden a la policía a pegar palos a Núcleo Nacional, nunca vemos que traten mal a agitadores fascistas como Vito Quiles que van a provocar conflictos, a incrementar el nivel de odio y el nivel de violencia. Nunca vemos que se desarrolle esa violencia policial cuando hay racistas que están poniendo en peligro la vida de las personas y los vecinos y las vecinas migrantes. Siempre vemos la violencia policial en el mismo sentido. Contra las estudiantes en lucha, contra las profes en lucha, contra los sindicalistas que defienden los derechos laborales de todas y de todos. Siempre ha pasado igual. La violencia policial, la represión es un mecanismo para impedir que la gente se organice, para que la gente tenga miedo de utilizar las herramientas como la huelga o las manifestaciones que nos permiten avanzar en derechos. Y por eso nosotras vamos a seguir haciendo un llamamiento no solamente a movilizarnos, porque ese es el miedo, si sacan la represión a pasear es porque tienen miedo de que la gente salga a la calle y siga conquistando derechos.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     78,
+     4.3
+    ],
+    [
+     150,
+     10.1
+    ],
+    [
+     165,
+     10.9
+    ],
+    [
+     227,
+     14.9
+    ],
+    [
+     291,
+     18.2
+    ],
+    [
+     360,
+     22.8
+    ],
+    [
+     362,
+     25.1
+    ],
+    [
+     444,
+     29.7
+    ],
+    [
+     459,
+     30.6
+    ],
+    [
+     509,
+     33.9
+    ],
+    [
+     583,
+     39.7
+    ],
+    [
+     652,
+     45.2
+    ],
+    [
+     682,
+     47.1
+    ],
+    [
+     716,
+     48.9
+    ],
+    [
+     793,
+     54.9
+    ],
+    [
+     848,
+     57.1
+    ],
+    [
+     862,
+     57.8
+    ],
+    [
+     905,
+     59.6
+    ],
+    [
+     938,
+     61.2
+    ],
+    [
+     1018,
+     64.7
+    ],
+    [
+     1049,
+     66.2
+    ],
+    [
+     1074,
+     67.9
+    ],
+    [
+     1087,
+     68.7
+    ],
+    [
+     1155,
+     72.1
+    ],
+    [
+     1229,
+     76.0
+    ],
+    [
+     1299,
+     79.2
+    ],
+    [
+     1301,
+     79.7
+    ],
+    [
+     1372,
+     83.6
+    ],
+    [
+     1441,
+     88.1
+    ],
+    [
+     1497,
+     90.5
+    ]
+   ]
+  }
+ ]
+}

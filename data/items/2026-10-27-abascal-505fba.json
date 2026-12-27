@@ -1,0 +1,288 @@
+{
+ "id": "2026-10-27-abascal-505fba",
+ "date": "2026-10-27",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "TALAVERA DE LA REINA se vuelca con SANTIAGO ABASCAL: \"Vamos a cambiarlo todo\"",
+ "url": "https://www.youtube.com/watch?v=NVVueZYCWGY",
+ "language": "es",
+ "duration_s": 197.61,
+ "sha256": "8575876404417d6a0907fbb253e58aabf4c58229b4fdd402fc5d09bb6b7826c4",
+ "fetched_at": "2026-10-28T07:38:10+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T08:54:08+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.78, next 0.52",
+   "talk_s": 149.0
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 8s of speech",
+   "talk_s": 7.8
+  }
+ },
+ "turns": [
+  {
+   "start": 0.21,
+   "end": 179.66,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Muchas gracias a todos por estar aquí. Yo quiero en primer lugar, además de agradecer de todo corazón vuestro respaldo tan importante en esta campaña histórica para que nuestra patria recupere la libertad y la prosperidad, pero quiero pediros disculpas porque el acto está desbordado, no cabe más gente dentro. Gracias a todos los que nos han invitado a entrar dentro. Hemos reservado el lugar más grande que nos han dicho que había en Talavera, pero todos vosotros... ¿Hay algún campo de fútbol para la próxima? Bueno, quería daros las gracias, lamento que por circunstancias de aforo y circunstancias legales no todos podáis acceder, pero creo que todos debemos estar contentos de que seáis tantos. El cambio está muy cerca, si hay una movilización grande, no va a haber ni una sola trampa, ni ninguna violencia que pueda parar el cambio el 29 de noviembre. Las trampas, la violencia y la intimidación solo buscan dos cosas, impedir que echemos a los corruptos, a los traidores y que no hablemos de sus corrupciones y de sus traiciones Y también que no se escuche alto y claro el mensaje de Vox, que es un mensaje de prioridad nacional, que dicen los españoles primero en las ayudas sociales, en las ayudas al alquiler y absolutamente siempre los primeros ante el Estado. Un mensaje que es de sentido común, que exige acabar con las regulaciones excesivas, con los impuestos abusivos que llevan al espolio de los autónomos y de las familias Y un mensaje de repatriaciones, deportación y remigración para quienes no tienen derecho a estar en España Ese es el mensaje que quieren acallar, es el mensaje de Vox, pero sabemos que es el mensaje que quieren muchos españoles que han votado acciones políticas muy distintas Yo quiero pediros que hasta el día 29 de noviembre estéis peleando, convenciendo a todo vuestro entorno, que no demos el cambio por hecho, que desconfiemos de las encuestas, que enfrente tenemos a gente que ha hecho mucho daño a España, que ha robado mucho, que ha mentido todos los días, que se ha corrompido y que está dispuesta absolutamente a cualquier cosa con tal de permanecer en el poder. Por favor, no demos estas elecciones por ganadas. No pensemos que Sánchez ya está derrotado. Depende de todos vosotros, depende de nosotros. Si hasta el día 29 de noviembre todos hacemos lo que debemos, no tengamos ninguna duda de que podremos levantarnos el día 30 con esperanza de poder reconstruir España, de recobrar la esperanza para los jóvenes, para los mayores, para las mujeres. Una España segura, una España libertad y una España próspera. Gracias por estar aquí y disculpadme porque tenga que entrar dentro a presentar a nuestros candidatos.",
+   "marks": [
+    [
+     0,
+     0.2
+    ],
+    [
+     39,
+     2.7
+    ],
+    [
+     66,
+     4.2
+    ],
+    [
+     142,
+     9.5
+    ],
+    [
+     223,
+     14.9
+    ],
+    [
+     297,
+     19.8
+    ],
+    [
+     311,
+     20.2
+    ],
+    [
+     361,
+     20.9
+    ],
+    [
+     369,
+     20.9
+    ],
+    [
+     427,
+     23.3
+    ],
+    [
+     469,
+     28.3
+    ],
+    [
+     501,
+     29.8
+    ],
+    [
+     513,
+     30.8
+    ],
+    [
+     580,
+     34.3
+    ],
+    [
+     656,
+     39.0
+    ],
+    [
+     701,
+     41.4
+    ],
+    [
+     727,
+     47.4
+    ],
+    [
+     785,
+     50.1
+    ],
+    [
+     849,
+     54.4
+    ],
+    [
+     860,
+     60.6
+    ],
+    [
+     927,
+     66.9
+    ],
+    [
+     989,
+     70.3
+    ],
+    [
+     1055,
+     73.8
+    ],
+    [
+     1108,
+     77.2
+    ],
+    [
+     1185,
+     81.8
+    ],
+    [
+     1263,
+     88.0
+    ],
+    [
+     1274,
+     89.3
+    ],
+    [
+     1327,
+     92.4
+    ],
+    [
+     1408,
+     97.2
+    ],
+    [
+     1475,
+     101.2
+    ],
+    [
+     1550,
+     105.7
+    ],
+    [
+     1611,
+     112.8
+    ],
+    [
+     1679,
+     116.9
+    ],
+    [
+     1754,
+     120.5
+    ],
+    [
+     1831,
+     125.7
+    ],
+    [
+     1906,
+     130.6
+    ],
+    [
+     1963,
+     133.1
+    ],
+    [
+     2029,
+     137.9
+    ],
+    [
+     2103,
+     143.1
+    ],
+    [
+     2116,
+     143.6
+    ],
+    [
+     2166,
+     146.4
+    ],
+    [
+     2169,
+     146.9
+    ],
+    [
+     2209,
+     149.5
+    ],
+    [
+     2247,
+     152.2
+    ],
+    [
+     2257,
+     153.2
+    ],
+    [
+     2310,
+     156.5
+    ],
+    [
+     2382,
+     161.5
+    ],
+    [
+     2459,
+     166.3
+    ],
+    [
+     2504,
+     169.0
+    ],
+    [
+     2534,
+     171.0
+    ],
+    [
+     2566,
+     173.9
+    ],
+    [
+     2610,
+     177.0
+    ]
+   ]
+  },
+  {
+   "start": 180.82,
+   "end": 184.98,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¡Adelante españoles de Talavera! ¡Sin miedo a nada ni a nadie!",
+   "marks": [
+    [
+     0,
+     180.8
+    ],
+    [
+     33,
+     183.2
+    ]
+   ]
+  },
+  {
+   "start": 185.28,
+   "end": 186.06,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "¡Viva España!",
+   "marks": [
+    [
+     0,
+     185.3
+    ]
+   ]
+  }
+ ]
+}

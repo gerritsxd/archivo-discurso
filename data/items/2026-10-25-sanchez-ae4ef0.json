@@ -1,0 +1,292 @@
+{
+ "id": "2026-10-25-sanchez-ae4ef0",
+ "date": "2026-10-25",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "EL PAÍS YouTube",
+ "title": "ENTREVISTA a Pedro Sánchez: “Un Gobierno del PP con Vox no es alternancia, es retroceder 50 años”",
+ "url": "https://www.youtube.com/watch?v=MqXIxqFrLwk",
+ "language": "es",
+ "duration_s": 160.96,
+ "sha256": "3c12dea87b64ebc2ae552066e4365c395ab1f354f6b31827c1d7682ee404d9a7",
+ "fetched_at": "2026-10-26T16:45:35+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T16:58:53+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.89, next 0.20",
+   "talk_s": 135.4
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 12s of speech",
+   "talk_s": 12.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 64.7,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "El Partido Popular y Vox, allí donde gobiernan, se niegan a aplicar la ley estatal de vivienda. Cuando, por cierto, ya empezamos a tener evidencia científica de que allí donde se están aplicando el control de precios en las zonas tensionadas, por ejemplo, el Ayuntamiento de Barcelona, durante estos dos últimos años, hemos visto cómo ha bajado el precio del alquiler en un 5%, mientras que en una gran capital como Madrid el precio del alquiler no ha parado de subir. El sistema público de pensiones es un sistema saneado con unas cuentas públicas sólidas, que además contempla en esa reforma factores de corrección en caso de que haya una desviación de gasto. Pero no es el caso. El diseño de esos algoritmos claramente polariza y claramente está propagando mensajes de odio y mensajes de ultraderecha. Y la pena ha sido precisamente la utilización, la suplantación mediante la inteligencia artificial de la imagen de las personas. Claro, el que lo haga todo un partido como el Partido Popular, que aspira a gobernar, me parece lamentable.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     68,
+     3.1
+    ],
+    [
+     96,
+     4.7
+    ],
+    [
+     137,
+     6.5
+    ],
+    [
+     209,
+     11.5
+    ],
+    [
+     294,
+     15.6
+    ],
+    [
+     359,
+     19.2
+    ],
+    [
+     423,
+     22.8
+    ],
+    [
+     469,
+     25.0
+    ],
+    [
+     488,
+     25.9
+    ],
+    [
+     562,
+     32.1
+    ],
+    [
+     632,
+     36.0
+    ],
+    [
+     662,
+     38.0
+    ],
+    [
+     682,
+     39.1
+    ],
+    [
+     692,
+     39.9
+    ],
+    [
+     777,
+     44.5
+    ],
+    [
+     805,
+     46.7
+    ],
+    [
+     852,
+     50.4
+    ],
+    [
+     934,
+     58.1
+    ],
+    [
+     997,
+     61.6
+    ]
+   ]
+  },
+  {
+   "start": 64.8,
+   "end": 68.02,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vox es quien pone las ideas y el Partido Popular pone la ambición de poder.",
+   "marks": [
+    [
+     0,
+     64.8
+    ]
+   ]
+  },
+  {
+   "start": 68.84,
+   "end": 88.86,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Esta semana no se han hecho una foto con Milley, por extrema vergüenza, ninguno de los dos, Pero es evidente que comparten su manual de instrucciones de recortes, de tijeretazos o de motoserras. Yo como presidente del gobierno no puedo decidir y sobre todo abrir una escalada de crisis diplomática con un país vecino simplemente por suposiciones.",
+   "marks": [
+    [
+     0,
+     68.8
+    ],
+    [
+     61,
+     72.4
+    ],
+    [
+     133,
+     76.4
+    ],
+    [
+     195,
+     80.0
+    ],
+    [
+     214,
+     80.5
+    ],
+    [
+     279,
+     85.2
+    ]
+   ]
+  },
+  {
+   "start": 89.12,
+   "end": 95.46,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Usted ha sido durante ocho años presidente de España, lo es todavía. ¿Cuál ha sido su mayor error?",
+   "marks": [
+    [
+     0,
+     89.1
+    ],
+    [
+     69,
+     93.7
+    ]
+   ]
+  },
+  {
+   "start": 96.68,
+   "end": 133.16,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Lo he dicho, desde luego, para mí, ese doble error de no haberlo visto y, por supuesto, de que sucediera que fue la corrupción de Ábalos. Nosotros consideramos el gobierno de coalición en su conjunto, y creo que además una amplia parte de la sociedad española y de fuerzas parlamentarias, que es una sentencia injusta y, por tanto, cuando llegue el momento y se cierre el procedimiento, decidiremos. Tendremos que hablar con José Luis para ver si quiere, tiene ganas de participar en la campaña, pero él desde luego es un activo para el Partido Socialista.",
+   "marks": [
+    [
+     0,
+     96.7
+    ],
+    [
+     57,
+     102.6
+    ],
+    [
+     127,
+     109.8
+    ],
+    [
+     138,
+     110.4
+    ],
+    [
+     203,
+     114.1
+    ],
+    [
+     265,
+     117.1
+    ],
+    [
+     346,
+     121.6
+    ],
+    [
+     400,
+     124.0
+    ],
+    [
+     425,
+     125.1
+    ],
+    [
+     487,
+     129.4
+    ]
+   ]
+  },
+  {
+   "start": 133.2,
+   "end": 136.06,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Los nietos del régimen franquista van a poder votar y los nietos",
+   "marks": [
+    [
+     0,
+     133.2
+    ]
+   ]
+  },
+  {
+   "start": 136.06,
+   "end": 150.92,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "del exilio republicano no van a poder votar. Muchos de los que dijeron que hoy va a ganar el Partido Popular con Vox y que tienen ya garantizado una mayoría parlamentaria, fueron los que dijeron que en 2019 iba a perder y en 2023 también las opciones progresistas iban a perder.",
+   "marks": [
+    [
+     0,
+     136.1
+    ],
+    [
+     45,
+     137.9
+    ],
+    [
+     63,
+     138.6
+    ],
+    [
+     119,
+     143.0
+    ],
+    [
+     199,
+     146.5
+    ],
+    [
+     264,
+     150.4
+    ]
+   ]
+  }
+ ]
+}

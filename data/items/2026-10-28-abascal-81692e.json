@@ -1,0 +1,396 @@
+{
+ "id": "2026-10-28-abascal-81692e",
+ "date": "2026-10-28",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "🔴 ABASCAL EN CANTABRIA: declaración a medios desde Santander",
+ "url": "https://www.youtube.com/watch?v=iUX0LRtZ3Wo",
+ "language": "es",
+ "duration_s": 1265.07,
+ "sha256": "02c9fb828173a55523ab3e06f42646d6096dc005c855a140d4afb405c0206c4b",
+ "fetched_at": "2026-10-28T13:19:46+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T13:32:23+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.39",
+   "talk_s": 258.6
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 15s of speech",
+   "talk_s": 14.7
+  }
+ },
+ "turns": [
+  {
+   "start": 718.96,
+   "end": 1099.52,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Buenos días, buenos días, disculpen porque creo que la megafonía no es suficiente para todas las personas que están aquí y es una declaración a los medios de comunicación en un día muy triste para los españoles. Señoras y señores, quiero en primer lugar enviar mi pésame a los familiares de los muertos en el accidente ferroviario gravísimo que se ha producido esta mañana y quiero mandar un abrazo muy fuerte a los heridos y a todas esas personas que aún no saben cuál es la situación de sus familiares. Un abrazo también a todos los españoles que estos días tienen que tomar el tren. Bueno, quería en primer lugar enviar ese pésame, pero también manifestar mi absoluta rabia ante un gobierno que es una organización criminal, ante un gobierno que lo ha destruido absolutamente todo, ante un gobierno que ha destruido las infraestructuras en España, para gastarse el dinero de los impuestos de los españoles en señoritas de compañía, en fanatismos ideológicos, En una invasión mantenida con los impuestos de la gente y para llevarse mordidas y joyas. Padecemos hoy otra tragedia de la que ya conoceremos sus causas, pero lo que ya puedo decirles es que no vamos a creer ninguna de las explicaciones de este gobierno que aún no ha dado explicaciones ni de Adamud, ni del apagón, ni de muchas de las otras tragedias que está padeciendo nuestro pueblo. Pero tenemos claro quién es el responsable, por sus corrupciones y por su fanatismo ideológico. Y hoy volvemos a decir que la corrupción mata y que el fanatismo ideológico mata. Repito mi denuncia de que este gobierno es una organización criminal que ha estado saqueando a los españoles, traicionándoles y poniendo en riesgo tanto a España, en Ceuta, como a los españoles permanentemente. Y por eso pienso que Sánchez ni siquiera debería haberse presentado a estas elecciones y que no debería esperar al 1 de diciembre para ponerse a disposición judicial. Sé que hoy muchos querrán introducir un nuevo elemento de debate pidiendo la suspensión de la campaña electoral como consecuencia del accidente ferroviario. Y querrán usar el dolor y el luto, como ya hicieron en Adamuz, para intentar acallar las denuncias y las protestas ante una degradación de las infraestructuras que ya no podemos soportar más. Yo quiero decir que lo que algunos deberían suspender no es la campaña electoral, sino sus bailes y sus chistes sobre la Renfe, como hizo recientemente en televisión el ministro Óscar Puente. Presidente, nosotros lo que vamos a hacer es continuar nuestro trabajo, porque no estamos de fiesta. Estamos trabajando y estamos denunciando la degradación de las infraestructuras en España. Lo estamos haciendo todos los días, no solo hoy. Estamos denunciando la degradación de las instituciones y la degradación de los servicios públicos, también de la atención sanitaria. Otros siguen con sus bailes, siguen con sus chistes macabros y de mal gusto, y mientras tanto los españoles pagan el pato. Les pido disculpas por la megafonía y porque todas las personas que han venido a escuchar esta rueda de prensa no hayan podido escuchar lo que queríamos decir y me pongo a disposición de los medios de comunicación para contestar a cualquier pregunta. Bueno, como decía, estamos ya muy acostumbrados a que algunos después de una tragedia quieran suspender las campañas electorales y quieran convertir a los políticos en plañideras en los funerales. Los políticos tenemos una responsabilidad, una responsabilidad para denunciar la situación que están padeciendo los españoles en muchas cuestiones, especialmente en lo que ha ocurrido hoy, y también la responsabilidad de dar soluciones y de dar alternativas. Nosotros no vamos a dejar de hacerlo, no vamos a permitir que utilicen el luto que compartimos, que utilicen los sentimientos de rabia, de dolor y de indignación que comparten todos los españoles para callar ni por un segundo las denuncias de lo que está pasando en España. Llevamos mucho tiempo denunciando la degradación de las infraestructuras y el homenaje que nosotros vamos a hacer a los españoles que han muerto en el día de hoy y a los heridos es continuar con esa denuncia, continuar con nuestro trabajo. No estamos de fiesta, estamos trabajando, no estamos con bailecitos ni estamos con los chistes macabros de Óscar Puente en televisión sobre la Renfe. Perdón, ¿eh? Mire, francamente, no sé ni de qué me está hablando y además me importa muy poco en el día de hoy. No conozco nada de lo que me habla y los jueces resolverán lo que crean que tienen que resolver. Venga, muchísimas gracias a todos. Que tengan un buen día.",
+   "marks": [
+    [
+     0,
+     719.0
+    ],
+    [
+     71,
+     745.5
+    ],
+    [
+     142,
+     748.6
+    ],
+    [
+     201,
+     753.0
+    ],
+    [
+     212,
+     753.5
+    ],
+    [
+     273,
+     760.9
+    ],
+    [
+     348,
+     766.9
+    ],
+    [
+     412,
+     772.1
+    ],
+    [
+     470,
+     775.6
+    ],
+    [
+     505,
+     777.6
+    ],
+    [
+     535,
+     779.2
+    ],
+    [
+     586,
+     783.2
+    ],
+    [
+     603,
+     795.4
+    ],
+    [
+     682,
+     802.5
+    ],
+    [
+     752,
+     807.1
+    ],
+    [
+     840,
+     812.0
+    ],
+    [
+     909,
+     816.2
+    ],
+    [
+     992,
+     822.4
+    ],
+    [
+     1052,
+     828.1
+    ],
+    [
+     1062,
+     828.6
+    ],
+    [
+     1125,
+     833.9
+    ],
+    [
+     1182,
+     837.7
+    ],
+    [
+     1253,
+     842.3
+    ],
+    [
+     1315,
+     846.1
+    ],
+    [
+     1351,
+     848.0
+    ],
+    [
+     1395,
+     850.7
+    ],
+    [
+     1447,
+     854.4
+    ],
+    [
+     1464,
+     855.6
+    ],
+    [
+     1529,
+     860.8
+    ],
+    [
+     1536,
+     861.3
+    ],
+    [
+     1605,
+     865.3
+    ],
+    [
+     1684,
+     870.1
+    ],
+    [
+     1740,
+     874.3
+    ],
+    [
+     1757,
+     875.5
+    ],
+    [
+     1833,
+     879.5
+    ],
+    [
+     1907,
+     883.6
+    ],
+    [
+     1981,
+     888.7
+    ],
+    [
+     2064,
+     895.3
+    ],
+    [
+     2066,
+     895.8
+    ],
+    [
+     2127,
+     900.0
+    ],
+    [
+     2203,
+     904.9
+    ],
+    [
+     2256,
+     908.4
+    ],
+    [
+     2276,
+     909.4
+    ],
+    [
+     2347,
+     914.0
+    ],
+    [
+     2422,
+     920.3
+    ],
+    [
+     2448,
+     922.1
+    ],
+    [
+     2493,
+     924.3
+    ],
+    [
+     2549,
+     926.9
+    ],
+    [
+     2578,
+     928.9
+    ],
+    [
+     2640,
+     932.4
+    ],
+    [
+     2666,
+     933.3
+    ],
+    [
+     2689,
+     934.3
+    ],
+    [
+     2745,
+     936.8
+    ],
+    [
+     2823,
+     941.3
+    ],
+    [
+     2889,
+     945.9
+    ],
+    [
+     2946,
+     949.8
+    ],
+    [
+     2955,
+     950.6
+    ],
+    [
+     3025,
+     954.5
+    ],
+    [
+     3089,
+     958.2
+    ],
+    [
+     3160,
+     960.6
+    ],
+    [
+     3197,
+     987.5
+    ],
+    [
+     3245,
+     993.3
+    ],
+    [
+     3326,
+     998.0
+    ],
+    [
+     3394,
+     1001.7
+    ],
+    [
+     3398,
+     1002.2
+    ],
+    [
+     3495,
+     1007.1
+    ],
+    [
+     3578,
+     1011.0
+    ],
+    [
+     3653,
+     1015.2
+    ],
+    [
+     3715,
+     1018.8
+    ],
+    [
+     3792,
+     1023.3
+    ],
+    [
+     3864,
+     1027.0
+    ],
+    [
+     3927,
+     1029.8
+    ],
+    [
+     4014,
+     1034.5
+    ],
+    [
+     4075,
+     1037.7
+    ],
+    [
+     4126,
+     1039.9
+    ],
+    [
+     4167,
+     1042.0
+    ],
+    [
+     4212,
+     1044.6
+    ],
+    [
+     4287,
+     1048.6
+    ],
+    [
+     4317,
+     1054.8
+    ],
+    [
+     4330,
+     1074.6
+    ],
+    [
+     4358,
+     1075.6
+    ],
+    [
+     4414,
+     1077.7
+    ],
+    [
+     4429,
+     1086.8
+    ],
+    [
+     4464,
+     1088.3
+    ],
+    [
+     4526,
+     1097.4
+    ],
+    [
+     4533,
+     1097.7
+    ],
+    [
+     4561,
+     1098.8
+    ]
+   ]
+  }
+ ]
+}

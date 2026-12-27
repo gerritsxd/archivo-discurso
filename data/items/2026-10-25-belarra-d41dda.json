@@ -14,13 +14,13 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T20:59:43+00:00",
+  "processed_at": "2026-10-26T14:38:26+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_00": {
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "decision": "match",
    "reason": "sim 0.76, next 0.44",
    "talk_s": 559.1
@@ -65,7 +65,7 @@
    "end": 17.32,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "es terrible igualmente,",
    "marks": [
     [
@@ -157,7 +157,7 @@
    "end": 110.62,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Buenas Saif, ¿cómo estás?",
    "marks": [
     [
@@ -185,7 +185,7 @@
    "end": 114.9,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "De tantos viajes, ¿no?",
    "marks": [
     [
@@ -229,7 +229,7 @@
    "end": 190.52,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Saif, tú eres uno de los impulsores de la Global Sumud Flotilla, primero de la Marcha Gaza, después de la primera edición, también de la segunda edición. Te has hecho muy conocido en nuestro país porque fuiste junto a Tiago Ávila, una de las dos personas que estuvo más tiempo secuestrada por el Estado terrorista de Israel en la última flotilla, la que se produjo en la primavera del año 2026. En 2016 estuvimos muy preocupadas por ti, tengo que decirlo, porque a pesar de que tienes nacionalidad española, todo el mundo sabe que eso para el Estado genocida no significa absolutamente nada. Tu vida estuvo en riesgo, yo lo pienso así. Yo quería hacer esta entrevista para, en primer lugar, darte las gracias por tu compromiso, por todo lo que nos has enseñado tú y lo que nos ha enseñado tu pueblo, la importancia de resistir incluso en los momentos más difíciles. Y a mí me gustaría mucho que la gente te conociera un poquito más. Así que, en primer lugar, quería preguntarte cómo empiezas tú a tomar conciencia de lo que le están haciendo a tu pueblo y a luchar por sus derechos.",
    "marks": [
     [
@@ -409,7 +409,7 @@
    "end": 254.56,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Vamos, que casi te matan.",
    "marks": [
     [
@@ -545,7 +545,7 @@
    "end": 364.7,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Tengo tres niños, como sabes,",
    "marks": [
     [
@@ -577,7 +577,7 @@
    "end": 374.32,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "futuro más justo.",
    "marks": [
     [
@@ -605,7 +605,7 @@
    "end": 392.12,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿Vosotros lanzáis esta iniciativa de la Global Sumo Flotilla? ¿Cuál es el objetivo? Cuando empezáis con este, que entiendo que tiene como objetivo romper el bloqueo al criminal al que están sometiendo a la Franja de Gaza.",
    "marks": [
     [
@@ -725,7 +725,7 @@
    "end": 472.32,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Entonces, también, exactamente,",
    "marks": [
     [
@@ -781,7 +781,7 @@
    "end": 522.44,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿Cómo viviste todo el proceso de participar en la flotilla? ¿Tú personalmente, el secuestro, todo lo que os pasó en las cárceles israelíes?",
    "marks": [
     [
@@ -821,7 +821,7 @@
    "end": 529.0,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "participación.",
    "marks": [
     [
@@ -889,7 +889,7 @@
    "end": 576.34,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "preparado para ello.",
    "marks": [
     [
@@ -917,7 +917,7 @@
    "end": 595.74,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "se metieron hasta la cocina de Europa, claro, o sea, yo creo que no sé si todo el mundo es consciente de que metieron a la Armada israelí hasta el corazón de Europa para secuestrar un barco con ayuda humanitaria. O sea, que es una violación del derecho internacional que cada vez va a más, ¿no? Cada vez rompe más líneas rojas.",
    "marks": [
     [
@@ -977,7 +977,7 @@
    "end": 608.98,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "genocidio de una manera activa,",
    "marks": [
     [
@@ -1025,7 +1025,7 @@
    "end": 635.02,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Totalmente.",
    "marks": [
     [
@@ -1057,7 +1057,7 @@
    "end": 644.26,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "No hubo respuesta.",
    "marks": [
     [
@@ -1121,7 +1121,7 @@
    "end": 684.22,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿El 30 de? El",
    "marks": [
     [
@@ -1153,7 +1153,7 @@
    "end": 687.1,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "El 30 de abril es el cumpleaños de mi hija también.",
    "marks": [
     [
@@ -1189,7 +1189,7 @@
    "end": 701.56,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "no lo esperaba,",
    "marks": [
     [
@@ -1237,7 +1237,7 @@
    "end": 734.96,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "responsabilidad principal, que",
    "marks": [
     [
@@ -1353,7 +1353,7 @@
    "end": 829.02,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Qué importante eso, qué importante.",
    "marks": [
     [
@@ -1401,7 +1401,7 @@
    "end": 854.24,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Y todas las movilizaciones,",
    "marks": [
     [
@@ -1449,7 +1449,7 @@
    "end": 883.94,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Me imagino, claro. Muchas estuvimos muy preocupadas, efectivamente.",
    "marks": [
     [
@@ -1525,7 +1525,7 @@
    "end": 958.58,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Auténtica gentuza, la verdad.",
    "marks": [
     [
@@ -1553,7 +1553,7 @@
    "end": 1009.5,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Total, y seguimos, que yo creo que ese es el mensaje principal de tu trayectoria y de tu vida, que a pesar de las dificultades, a pesar del enorme precio que os hacen pagar por vuestra lucha, Ángeles Todo el uso de drones, de la militarización de las fronteras, bebe de ese laboratorio que es la Franja de Gaza, ¿no?",
    "marks": [
     [
@@ -1657,7 +1657,7 @@
    "end": 1061.78,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "mujer no es que hacerme",
    "marks": [
     [
@@ -1693,7 +1693,7 @@
    "end": 1077.62,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Si no es imposible, por mi experiencia, si no tienes ese apoyo No,",
    "marks": [
     [
@@ -1761,7 +1761,7 @@
    "end": 1165.16,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Yo creo que toda la construcción mediática, incluso de Israel como concepto, como si fuera una democracia, como si fuera la cuna de la defensa de los derechos LGTBI, toda una gran mentira internacional para justificar un genocidio y un intento de exterminio. Bueno, precisamente hablando de esto que lo comentábamos antes, yo creo que la operación mediática del falso alto al fuego, del mal llamado plan de paz, es una de las operaciones mediáticas internacionales más bestias que hemos vivido nunca, porque a pesar de eso siguen asesinando gente cada día en la franja de Gaza y en Cisjordania. ¿Cómo está la situación después de ese falso alto al fuego?",
    "marks": [
     [
@@ -1837,7 +1837,7 @@
    "end": 1177.2,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "es además fruto de esas movilizaciones masivas en todo el mundo De hecho",
    "marks": [
     [
@@ -1881,7 +1881,7 @@
    "end": 1194.84,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "saliendo",
    "marks": [
     [
@@ -1925,7 +1925,7 @@
    "end": 1212.78,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Sí, la pérdida de foco total.",
    "marks": [
     [
@@ -2017,7 +2017,7 @@
    "end": 1270.06,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Totalmente. Y es irrepetible, además.",
    "marks": [
     [
@@ -2061,7 +2061,7 @@
    "end": 1289.04,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "es terrible igualmente,",
    "marks": [
     [
@@ -2153,7 +2153,7 @@
    "end": 1358.26,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "izquierda es israelí y",
    "marks": [
     [
@@ -2185,7 +2185,7 @@
    "end": 1364.16,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Bueno, es que el sionismo es...",
    "marks": [
     [
@@ -2249,7 +2249,7 @@
    "end": 1398.0,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "vida.",
    "marks": [
     [
@@ -2281,7 +2281,7 @@
    "end": 1447.16,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Bueno, yo creo que esto es más grave que lo que pasó hace un siglo y el holocausto, porque en ese momento la comunidad internacional pudo contar después que no sabían lo que estaba pasando. Pero es que hoy absolutamente nadie en el mundo puede decir que no saben lo que está pasando en Palestina, Que no saben el exterminio al que se ha intentado someter al pueblo de Palestina Porque ha sido un genocidio retransmitido en prime time Yo recuerdo muy poquito después del 7 de octubre, la primera vez que bombardearon un hospital Como hubo primero mensajes contradictorios, sobre si ellos mismos desmintieron, si habían sido ellos o no Acusaron a un grupo palestino",
    "marks": [
     [
@@ -2349,7 +2349,7 @@
    "end": 1479.16,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Y después, como no, la línea oficial del gobierno israelí fue que efectivamente estaban bombardeando hospitales porque parte de su objetivo era llevar la línea de lo posible más allá. Es decir, claro que si yo puedo bombardear hospitales, puedo bombardear población civil, puedo no respetar a las organizaciones sociales y lo voy a hacer. Es decir, han llevado el límite del horror mucho más lejos, que yo creo que es lo que ha perdido la humanidad en este envite.",
    "marks": [
     [
@@ -2417,7 +2417,7 @@
    "end": 1497.18,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Totalmente.",
    "marks": [
     [
@@ -2445,7 +2445,7 @@
    "end": 1499.78,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "pasando hoy en Francia, lo que",
    "marks": [
     [
@@ -2473,7 +2473,7 @@
    "end": 1505.94,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "estudiantes el otro día, y ayer contra los",
    "marks": [
     [
@@ -2505,7 +2505,7 @@
    "end": 1517.52,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "matando gente y tal,",
    "marks": [
     [
@@ -2553,7 +2553,7 @@
    "end": 1542.02,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "que lo más",
    "marks": [
     [
@@ -2581,7 +2581,7 @@
    "end": 1568.88,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Yo creo que hay muchos dictadores y muchos regímenes totalitarios que han tomado buena nota de lo que ha pasado en Palestina. Pensaba en concreto en Marruecos, con todo lo que ha pasado en Ceuta y como no ha tenido ningún problema en usar a su propio pueblo como arma arrojadiza, con más de 100 muertos y con un nivel de violencia que igual hace unos años hubiera sido mucho más inaceptable.",
    "marks": [
     [
@@ -2645,7 +2645,7 @@
    "end": 1653.76,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Yo creo que es una alianza internacional del terror, de la violencia y al final es la internacional fascista, yo creo. Y yo quería preguntarte, porque a pesar de lo que se ha dicho y a pesar de que la narrativa del gobierno español ha sido, entre comillas, de las mejores a nivel internacional, Luego, quienes hemos estado siguiendo el tema en detalle, hemos visto que por los puertos españoles han pasado gran parte de las armas, sobre todo a través del puerto de Algeciras, de Valencia, de Barcelona, y que sin ese punto logístico el genocidio lo habría tenido mucho más difícil. Esa relación se ha mantenido durante muchísimo tiempo. Yo quería preguntarte, si tú fueras el presidente del gobierno, te eligen mañana, Saif, ¿qué sería la primera cosa que harías, qué decisiones tomarías para frenar el genocidio, por supuesto, pero en general para beneficiar a la sociedad que vive en nuestro país?",
    "marks": [
     [
@@ -2761,7 +2761,7 @@
    "end": 1689.98,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Total.",
    "marks": [
     [
@@ -2909,7 +2909,7 @@
    "end": 1858.38,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "De hecho, ahora que comentas esto de la guerra civil y de la lucha contra el fascismo en España, Yo recuerdo que cuando nos hacían entrevistas internacionales, al principio después del 7 de octubre, nos preguntaban por qué España había sido tan solidaria con el pueblo de Palestina. Yo tengo varias teorías sobre eso. Una, que creo que lleváis muchos años haciendo un trabajo de activismo para sostener esa movilización. Dos, que yo creo que por suerte el sionismo tiene una penetración escasa en el poder económico y mediático en España. Pero también yo creo que hay una especie de pozo en la sociedad española que sabe que en el peor momento posible para nuestro país la comunidad internacional nos dejó tirados. Y yo creo que ese aprendizaje, eso que está de alguna manera en nuestra historia como país, hace también que las causas justas en otro lugar nos hagan no podernos ser solidarios con quien está sufriendo también un abandono internacional. Yo creo que ahora no, ahora menos, pero que durante mucho tiempo claramente Israel iba ganando la narrativa contra el pueblo palestino.",
    "marks": [
     [
@@ -3021,7 +3021,7 @@
    "end": 1867.48,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Entonces gente vino, las plegadas",
    "marks": [
     [
@@ -3049,7 +3049,7 @@
    "end": 1870.6,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "apoyar y para luchar.",
    "marks": [
     [
@@ -3141,7 +3141,7 @@
    "end": 1937.4,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Estamos en un momento histórico.",
    "marks": [
     [
@@ -3177,7 +3177,7 @@
    "end": 1954.68,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Sí, sí, totalmente.",
    "marks": [
     [
@@ -3233,7 +3233,7 @@
    "end": 2004.7,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Yo creo que esto es súper importante porque a veces da la sensación de que en estos años en España se ha delegado en la política institucional, en un gobierno, como el hacer política. Y yo creo que la gente tiene que ser consciente que para frenar esta ola fascista internacional la gente tiene que hacer política en primera persona, o sea que nadie lo va a hacer por nosotras, que tenemos que movilizarnos y organizarnos.",
    "marks": [
     [
@@ -3289,7 +3289,7 @@
    "end": 2024.16,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Pues Saif, yo personalmente quería darte de verdad de corazón las gracias por tu ejemplo, por tu ejemplo de compromiso y tu lucha, y que sepas que hemos aprendido mucho de vosotros Y que ojalá podamos tener un poquito de esa convicción profunda, de esos valores profundos que os mueve a ti y a tu pueblo.",
    "marks": [
     [
@@ -3345,7 +3345,7 @@
    "end": 2043.52,
    "label": "SPEAKER_00",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Era lo mínimo que había que hacer. Muchas gracias. Gracias.",
    "marks": [
     [

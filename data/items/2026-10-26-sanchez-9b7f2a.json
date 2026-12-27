@@ -1,0 +1,6048 @@
+{
+ "id": "2026-10-26-sanchez-9b7f2a",
+ "date": "2026-10-26",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "RTVE Play - La Revuelta",
+ "title": "La Revuelta | Candela Peña estalla contra el edadismo",
+ "url": "https://www.rtve.es/play/videos/la-revuelta/candela-pena-estalla-contra-edadismo/17284403/",
+ "language": "es",
+ "duration_s": 1396.52,
+ "sha256": "16f9e41ab7187d0e3ba4c9d07b3de31dc1a430f6a4f0d22da03f0db7bb4eaf82",
+ "fetched_at": "2026-10-28T07:24:35+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T09:14:14+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 11s of speech",
+   "talk_s": 10.6
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.36 < 0.65",
+   "talk_s": 34.0
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.29 < 0.65",
+   "talk_s": 668.0
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.27 < 0.65",
+   "talk_s": 352.7
+  },
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "unknown",
+   "reason": "best sim 0.25 < 0.65",
+   "talk_s": 59.0
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "decision": "too_short",
+   "reason": "only 3s of speech",
+   "talk_s": 2.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.56,
+   "end": 14.12,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Estáis esperando ya? Estoy contento de que venga. A día de hoy quizá tenemos suerte de contar con ella porque a día de hoy creo que es la persona más hot a nivel social y mediático en España, seguramente. La persona que está más en las conversaciones, la mayor estrella diría a día de hoy.",
+   "marks": [
+    [
+     0,
+     0.6
+    ],
+    [
+     22,
+     2.2
+    ],
+    [
+     51,
+     3.4
+    ],
+    [
+     64,
+     4.0
+    ],
+    [
+     124,
+     6.3
+    ],
+    [
+     182,
+     10.4
+    ],
+    [
+     206,
+     11.3
+    ],
+    [
+     256,
+     13.0
+    ]
+   ]
+  },
+  {
+   "start": 14.44,
+   "end": 16.66,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Aparte de sensacional profesional también.",
+   "marks": [
+    [
+     0,
+     14.4
+    ]
+   ]
+  },
+  {
+   "start": 17.04,
+   "end": 27.12,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Excelente profesional, pero encima han pasado cosas, ha dicho algunas cosas últimamente que han llamado la atención. El otro día dijo que no le daba tiempo a contar una cosa que quería contar.",
+   "marks": [
+    [
+     0,
+     17.0
+    ],
+    [
+     88,
+     22.4
+    ],
+    [
+     117,
+     24.3
+    ],
+    [
+     144,
+     25.6
+    ]
+   ]
+  },
+  {
+   "start": 27.22,
+   "end": 28.36,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Ahora se quedó con una cosa a medio, sí.",
+   "marks": [
+    [
+     0,
+     27.2
+    ]
+   ]
+  },
+  {
+   "start": 28.36,
+   "end": 32.62,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Así que, que menos que de nuevo vuelva aquí a su casa, la más grande, Candela Peña.",
+   "marks": [
+    [
+     0,
+     28.4
+    ],
+    [
+     55,
+     31.1
+    ]
+   ]
+  },
+  {
+   "start": 33.14,
+   "end": 88.32,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Has dicho la persona más hot? De España, actualmente, sin duda. ¡Ay, tío! ¡Me encanta la persona más hot! Ha habido un momento que estaba a punto de decirle a la Miguel, que ya sé que no está Elena ya, que está Miguel.",
+   "marks": [
+    [
+     0,
+     33.1
+    ],
+    [
+     31,
+     78.8
+    ],
+    [
+     65,
+     79.6
+    ],
+    [
+     70,
+     80.0
+    ],
+    [
+     75,
+     81.2
+    ],
+    [
+     107,
+     83.6
+    ],
+    [
+     132,
+     84.6
+    ],
+    [
+     185,
+     87.0
+    ]
+   ]
+  },
+  {
+   "start": 88.48,
+   "end": 89.54,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, porque ha vuelto Miguel de la primera.",
+   "marks": [
+    [
+     0,
+     88.5
+    ]
+   ]
+  },
+  {
+   "start": 89.68,
+   "end": 96.1,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y he estado a punto de decirle, Miguel, ponme Happy Birthday, Mr. President, para yo entrar como si fuera Marilyn.",
+   "marks": [
+    [
+     0,
+     89.7
+    ],
+    [
+     66,
+     94.0
+    ]
+   ]
+  },
+  {
+   "start": 97.08,
+   "end": 100.0,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Eso tenía que haberlo hecho el otro día. Eso lo tenía que haber hecho el otro",
+   "marks": [
+    [
+     0,
+     97.1
+    ],
+    [
+     41,
+     98.6
+    ],
+    [
+     58,
+     99.4
+    ]
+   ]
+  },
+  {
+   "start": 100.0,
+   "end": 100.4,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "día, Marita.",
+   "marks": [
+    [
+     0,
+     100.0
+    ]
+   ]
+  },
+  {
+   "start": 100.7,
+   "end": 102.46,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Se habría anotado ya demasiado todo, claro, ya.",
+   "marks": [
+    [
+     0,
+     100.7
+    ]
+   ]
+  },
+  {
+   "start": 102.82,
+   "end": 104.7,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Uy, tienes cara, te has acostado en la siesta.",
+   "marks": [
+    [
+     0,
+     102.8
+    ]
+   ]
+  },
+  {
+   "start": 104.96,
+   "end": 105.4,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Por qué?",
+   "marks": [
+    [
+     0,
+     105.0
+    ]
+   ]
+  },
+  {
+   "start": 105.62,
+   "end": 110.26,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Has echado siesta. No, pero yo he dormido bastante. Es el voto que me está fallando. Tienes cariño, tienes cariño. No es el voto, no es",
+   "marks": [
+    [
+     0,
+     105.6
+    ],
+    [
+     19,
+     106.7
+    ],
+    [
+     52,
+     107.4
+    ],
+    [
+     63,
+     107.9
+    ],
+    [
+     85,
+     108.6
+    ],
+    [
+     115,
+     109.4
+    ],
+    [
+     130,
+     110.0
+    ]
+   ]
+  },
+  {
+   "start": 110.26,
+   "end": 114.14,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "el voto. Es el voto, son como los globos estos de cumpleaños, dos o tres días después, que se van desgastando así.",
+   "marks": [
+    [
+     0,
+     110.3
+    ],
+    [
+     9,
+     110.3
+    ],
+    [
+     62,
+     112.5
+    ]
+   ]
+  },
+  {
+   "start": 115.16,
+   "end": 117.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es que tienes carita así como de siestita.",
+   "marks": [
+    [
+     0,
+     115.2
+    ]
+   ]
+  },
+  {
+   "start": 117.78,
+   "end": 119.14,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es que he dormido mucho. De bulldog francés.",
+   "marks": [
+    [
+     0,
+     117.8
+    ],
+    [
+     25,
+     118.5
+    ]
+   ]
+  },
+  {
+   "start": 119.18,
+   "end": 119.86,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Has dormido, ¿no?",
+   "marks": [
+    [
+     0,
+     119.2
+    ]
+   ]
+  },
+  {
+   "start": 120.0,
+   "end": 120.46,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "He dormido, sí, sí.",
+   "marks": [
+    [
+     0,
+     120.0
+    ]
+   ]
+  },
+  {
+   "start": 120.54,
+   "end": 122.9,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Has ido para eso. Madre mía, qué trajín de vida, ¿no?",
+   "marks": [
+    [
+     0,
+     120.5
+    ],
+    [
+     18,
+     121.1
+    ]
+   ]
+  },
+  {
+   "start": 123.16,
+   "end": 130.36,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Muchas cosas, sí. Sí, Candela, lo he comentado al principio, el otro día, saliste aquí con el presidente, un poco para ver qué pasaba y de pronto salía una tremenda porque dijiste...",
+   "marks": [
+    [
+     0,
+     123.2
+    ],
+    [
+     18,
+     123.9
+    ],
+    [
+     69,
+     125.7
+    ],
+    [
+     134,
+     128.6
+    ]
+   ]
+  },
+  {
+   "start": 130.36,
+   "end": 131.66,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, no, no, ¿qué te iba a decir?",
+   "marks": [
+    [
+     0,
+     130.4
+    ]
+   ]
+  },
+  {
+   "start": 131.74,
+   "end": 138.22,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Le cogiste del brazo, le dijiste la Peter, Pedra, que iba marcando polla, le dijiste...",
+   "marks": [
+    [
+     0,
+     131.7
+    ],
+    [
+     67,
+     137.0
+    ]
+   ]
+  },
+  {
+   "start": 138.86,
+   "end": 139.18,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "¿Yo?",
+   "marks": [
+    [
+     0,
+     138.9
+    ]
+   ]
+  },
+  {
+   "start": 140.68,
+   "end": 143.9,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, perdona, eso es que Nana y yo comentamos cosas aquí dentro.",
+   "marks": [
+    [
+     0,
+     140.7
+    ]
+   ]
+  },
+  {
+   "start": 143.9,
+   "end": 147.5,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, dijiste, sí, sí. El presidente del gobierno, Candela, que va marcando polla decirle eso.",
+   "marks": [
+    [
+     0,
+     143.9
+    ],
+    [
+     21,
+     144.6
+    ],
+    [
+     74,
+     146.8
+    ]
+   ]
+  },
+  {
+   "start": 147.52,
+   "end": 152.5,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero como digo, no me manipules porque no es mi estilo en absoluto.",
+   "marks": [
+    [
+     0,
+     147.5
+    ],
+    [
+     58,
+     152.0
+    ]
+   ]
+  },
+  {
+   "start": 152.5,
+   "end": 152.84,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Pero el mío sí.",
+   "marks": [
+    [
+     0,
+     152.5
+    ]
+   ]
+  },
+  {
+   "start": 152.84,
+   "end": 156.08,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Le dije que estaba delgado.",
+   "marks": [
+    [
+     0,
+     152.8
+    ]
+   ]
+  },
+  {
+   "start": 156.18,
+   "end": 157.6,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Dijiste que iba marcón con los pantalones.",
+   "marks": [
+    [
+     0,
+     156.2
+    ]
+   ]
+  },
+  {
+   "start": 157.62,
+   "end": 162.6,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, le dije que el pantalón se lo tiene que comprar un poquito más ancho porque era muy slim. Era un poquito maya vaquera.",
+   "marks": [
+    [
+     0,
+     157.6
+    ],
+    [
+     55,
+     160.0
+    ],
+    [
+     94,
+     161.6
+    ]
+   ]
+  },
+  {
+   "start": 162.6,
+   "end": 163.78,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y que parecía maya, sí, sí.",
+   "marks": [
+    [
+     0,
+     162.6
+    ]
+   ]
+  },
+  {
+   "start": 163.9,
+   "end": 164.56,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Era un poquito maya vaquera.",
+   "marks": [
+    [
+     0,
+     163.9
+    ]
+   ]
+  },
+  {
+   "start": 164.56,
+   "end": 166.12,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y que te había fijado en muchas cosas.",
+   "marks": [
+    [
+     0,
+     164.6
+    ]
+   ]
+  },
+  {
+   "start": 166.82,
+   "end": 173.98,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Eso sí lo dijiste. ¿Qué dijiste? David, tú a mucha gente que viene aquí no le dices en todo lo que te fijas.",
+   "marks": [
+    [
+     0,
+     166.8
+    ],
+    [
+     19,
+     167.8
+    ],
+    [
+     33,
+     168.5
+    ],
+    [
+     61,
+     171.7
+    ]
+   ]
+  },
+  {
+   "start": 174.04,
+   "end": 174.86,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No, no, porque...",
+   "marks": [
+    [
+     0,
+     174.0
+    ]
+   ]
+  },
+  {
+   "start": 174.86,
+   "end": 175.68,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "O se me escaparía.",
+   "marks": [
+    [
+     0,
+     174.9
+    ]
+   ]
+  },
+  {
+   "start": 175.78,
+   "end": 176.3,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yo también me...",
+   "marks": [
+    [
+     0,
+     175.8
+    ]
+   ]
+  },
+  {
+   "start": 184.1,
+   "end": 197.98,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero lo mejor del otro día es que luego conocí a la madre de la serquia. Es que había mucha gente aquí. Es que ese pavo está golosón, eh. Queríamos todas aquí como un poco verlo, ¿no? Ver si era alto, si no sé qué.",
+   "marks": [
+    [
+     0,
+     184.1
+    ],
+    [
+     52,
+     188.0
+    ],
+    [
+     73,
+     189.4
+    ],
+    [
+     104,
+     191.5
+    ],
+    [
+     111,
+     191.8
+    ],
+    [
+     138,
+     193.4
+    ],
+    [
+     179,
+     195.4
+    ],
+    [
+     184,
+     196.2
+    ]
+   ]
+  },
+  {
+   "start": 198.22,
+   "end": 199.48,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Y qué opinaste?",
+   "marks": [
+    [
+     0,
+     198.2
+    ]
+   ]
+  },
+  {
+   "start": 200.46,
+   "end": 205.9,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Como caballero? No, no digo nada, no digo nada. Fue majo con nosotros, ¿no?",
+   "marks": [
+    [
+     0,
+     200.5
+    ],
+    [
+     17,
+     202.7
+    ],
+    [
+     49,
+     204.7
+    ],
+    [
+     62,
+     205.3
+    ]
+   ]
+  },
+  {
+   "start": 205.98,
+   "end": 207.68,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Luego dijiste, a ver si nos va bien, hablando en plural.",
+   "marks": [
+    [
+     0,
+     206.0
+    ]
+   ]
+  },
+  {
+   "start": 207.68,
+   "end": 212.4,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "David, no me metas en más bretes porque yo soy una persona absolutamente imparcial.",
+   "marks": [
+    [
+     0,
+     207.7
+    ],
+    [
+     59,
+     211.6
+    ]
+   ]
+  },
+  {
+   "start": 213.68,
+   "end": 215.98,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "La entrevista estaba en la neutralidad y de pronto le das tú una aquí.",
+   "marks": [
+    [
+     0,
+     213.7
+    ],
+    [
+     61,
+     215.8
+    ]
+   ]
+  },
+  {
+   "start": 216.14,
+   "end": 219.94,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "David, me encantaría, daría mi vida porque viniera la Santi.",
+   "marks": [
+    [
+     0,
+     216.1
+    ]
+   ]
+  },
+  {
+   "start": 220.68,
+   "end": 222.24,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, no del lado de tu vida tampoco.",
+   "marks": [
+    [
+     0,
+     220.7
+    ]
+   ]
+  },
+  {
+   "start": 223.46,
+   "end": 225.06,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Bueno, pero si la tengo que dar la doy, ¿eh?",
+   "marks": [
+    [
+     0,
+     223.5
+    ]
+   ]
+  },
+  {
+   "start": 225.08,
+   "end": 225.46,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, una vez que tal.",
+   "marks": [
+    [
+     0,
+     225.1
+    ]
+   ]
+  },
+  {
+   "start": 225.56,
+   "end": 229.74,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "O sea, quiero decir, me encantaría porque tú sabes que la gente joven de Vox se llaman revuelta.",
+   "marks": [
+    [
+     0,
+     225.6
+    ],
+    [
+     64,
+     227.7
+    ]
+   ]
+  },
+  {
+   "start": 230.36,
+   "end": 265.44,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Creo que lo quitaron, lo dejaron de poner. No va a venir, entonces no va a venir. Si no recuerdo mal, luego lo chequeamos y si no es verdad, todo esto se quita. Porque había habido un pequeño caso de ligera corrupcioncilla con Revuelta, que son como las juventudes de Vox, las Vox Jugend. ¡Qué gracia! Y creo que lo han desestimado. Pero esto te va a gustar. El otro día, desayunando con Sergio y otro amigo, en la mesa de al lado había unas chicas que nos dijeron, empezamos a hablar con ellas y nos dijeron que ellas también se llaman Revuelta y es una asociación o un grupo de católicas feministas.",
+   "marks": [
+    [
+     0,
+     230.4
+    ],
+    [
+     43,
+     233.0
+    ],
+    [
+     58,
+     233.8
+    ],
+    [
+     82,
+     235.8
+    ],
+    [
+     122,
+     237.8
+    ],
+    [
+     161,
+     239.8
+    ],
+    [
+     181,
+     240.6
+    ],
+    [
+     254,
+     244.5
+    ],
+    [
+     289,
+     249.6
+    ],
+    [
+     302,
+     250.4
+    ],
+    [
+     316,
+     251.4
+    ],
+    [
+     333,
+     251.9
+    ],
+    [
+     359,
+     253.5
+    ],
+    [
+     384,
+     254.4
+    ],
+    [
+     437,
+     257.1
+    ],
+    [
+     501,
+     259.3
+    ],
+    [
+     568,
+     263.5
+    ]
+   ]
+  },
+  {
+   "start": 265.64,
+   "end": 266.66,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Dentro de la Iglesia Católica.",
+   "marks": [
+    [
+     0,
+     265.6
+    ]
+   ]
+  },
+  {
+   "start": 266.96,
+   "end": 274.4,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, hay una especie de movimiento dentro de la Iglesia Católica que son católicas feministas que dicen que, claro, que las había pero no estaban agrupadas. Así que les mandamos de aquí un abrazo.",
+   "marks": [
+    [
+     0,
+     267.0
+    ],
+    [
+     68,
+     269.4
+    ],
+    [
+     137,
+     272.3
+    ],
+    [
+     156,
+     273.1
+    ]
+   ]
+  },
+  {
+   "start": 274.44,
+   "end": 283.7,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Un abrazo. Pero, David, David, si vienen más gentes, por favor, dímelo. Me encantaría venir.",
+   "marks": [
+    [
+     0,
+     274.4
+    ],
+    [
+     11,
+     278.2
+    ],
+    [
+     72,
+     283.0
+    ]
+   ]
+  },
+  {
+   "start": 283.9,
+   "end": 284.74,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Tú quieres venir a saludar a todos?",
+   "marks": [
+    [
+     0,
+     283.9
+    ]
+   ]
+  },
+  {
+   "start": 284.86,
+   "end": 287.32,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, sí, me gustaría para también saber sus rolletes.",
+   "marks": [
+    [
+     0,
+     284.9
+    ]
+   ]
+  },
+  {
+   "start": 287.46,
+   "end": 288.06,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, se puede venir.",
+   "marks": [
+    [
+     0,
+     287.5
+    ]
+   ]
+  },
+  {
+   "start": 288.14,
+   "end": 291.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Porque ya vi que los políticos nunca dicen uy, yo esto mal, yo esto tal.",
+   "marks": [
+    [
+     0,
+     288.1
+    ],
+    [
+     60,
+     291.4
+    ]
+   ]
+  },
+  {
+   "start": 292.08,
+   "end": 299.7,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yo tengo que insistir con varias cosas. Yo pensé que diciéndoles varias cosas les dije, Pedro, esto lo habéis hecho mal, o qué dirías, y digo, igual, pero son incapaces de decir, hombre, sí, esto lo hicimos mal.",
+   "marks": [
+    [
+     0,
+     292.1
+    ],
+    [
+     40,
+     293.6
+    ],
+    [
+     72,
+     294.7
+    ],
+    [
+     135,
+     296.3
+    ],
+    [
+     199,
+     299.6
+    ]
+   ]
+  },
+  {
+   "start": 299.84,
+   "end": 300.0,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es",
+   "marks": [
+    [
+     0,
+     299.8
+    ]
+   ]
+  },
+  {
+   "start": 300.0,
+   "end": 309.2,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Fox, es Fox. Bueno, lo dicen un poco genérico de, por supuesto, lo podríamos haber hecho mejor, pero, por lo que sea, esto lo hicimos mal tal cual, no lo dicen, ¿eh? Cosa que yo creo que se agradecería por parte del pueblo, porque la gente se...",
+   "marks": [
+    [
+     0,
+     300.0
+    ],
+    [
+     13,
+     300.8
+    ],
+    [
+     64,
+     302.6
+    ],
+    [
+     126,
+     306.0
+    ],
+    [
+     166,
+     307.7
+    ],
+    [
+     183,
+     307.9
+    ]
+   ]
+  },
+  {
+   "start": 309.72,
+   "end": 336.88,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "La verdad es que sí, la verdad es que sí. Mi entorno nadie me ha dicho nada, ¿te acuerdas? Yo te dije lo que pasó. A partir de aquí yo me fui al súper a buscar al niño, cena, tal, y lo oía por detrás y de repente me asomé y dije, vaya mojonerío lo que he hecho, cortea, me voy a acostar a la mañana siguiente, madre del señor, digo, ¿qué ha pasado?",
+   "marks": [
+    [
+     0,
+     309.7
+    ],
+    [
+     42,
+     319.0
+    ],
+    [
+     53,
+     319.5
+    ],
+    [
+     91,
+     321.0
+    ],
+    [
+     109,
+     321.8
+    ],
+    [
+     115,
+     322.3
+    ],
+    [
+     160,
+     325.1
+    ],
+    [
+     213,
+     328.1
+    ],
+    [
+     273,
+     331.9
+    ],
+    [
+     338,
+     336.5
+    ]
+   ]
+  },
+  {
+   "start": 337.06,
+   "end": 337.88,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Te vibraba el móvil, ¿no?",
+   "marks": [
+    [
+     0,
+     337.1
+    ]
+   ]
+  },
+  {
+   "start": 338.0,
+   "end": 339.64,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero me vibraba a cascoporro, ¿eh?",
+   "marks": [
+    [
+     0,
+     338.0
+    ]
+   ]
+  },
+  {
+   "start": 339.68,
+   "end": 340.02,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ya, ya, ya.",
+   "marks": [
+    [
+     0,
+     339.7
+    ]
+   ]
+  },
+  {
+   "start": 340.06,
+   "end": 340.66,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Al día siguiente...",
+   "marks": [
+    [
+     0,
+     340.1
+    ]
+   ]
+  },
+  {
+   "start": 340.66,
+   "end": 353.14,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Pero es que, perdón, hemos dicho las audiencias, la media fue un 33,9, ¿no? Casi 34%, pero como por suerte, porque creo que el programa estaba bien y estaba interesante, fue subiendo en el rato... ¿Y eso qué es? Bueno, pues el porcentaje de gente que está viendo la televisión que está viendo ese programa en concreto.",
+   "marks": [
+    [
+     0,
+     340.7
+    ],
+    [
+     65,
+     342.9
+    ],
+    [
+     76,
+     344.6
+    ],
+    [
+     124,
+     346.8
+    ],
+    [
+     197,
+     349.2
+    ],
+    [
+     212,
+     349.2
+    ],
+    [
+     256,
+     351.8
+    ]
+   ]
+  },
+  {
+   "start": 353.14,
+   "end": 354.38,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y es muchísimo este 33, ¿verdad?",
+   "marks": [
+    [
+     0,
+     353.1
+    ]
+   ]
+  },
+  {
+   "start": 354.4,
+   "end": 359.34,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Muchísimo, es mucho, sí, sí. Y es como un partido de Champions, como un partido de fútbol.",
+   "marks": [
+    [
+     0,
+     354.4
+    ],
+    [
+     29,
+     355.3
+    ],
+    [
+     64,
+     358.8
+    ]
+   ]
+  },
+  {
+   "start": 359.96,
+   "end": 363.5,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Esa gente que se va quedando dormida con el mando y ya luego no cambian.",
+   "marks": [
+    [
+     0,
+     360.0
+    ],
+    [
+     55,
+     362.8
+    ]
+   ]
+  },
+  {
+   "start": 363.64,
+   "end": 384.06,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ahí lo deja, claro. Pero en lo tuyo, por si tú has notado mucha actividad estos días, como el programa fue manteniendo al público y tal, en el trozo tuyo, había casi un 50% de audiencias, en el trozo tuyo... Media España. Candela Peña...",
+   "marks": [
+    [
+     0,
+     363.6
+    ],
+    [
+     20,
+     364.8
+    ],
+    [
+     51,
+     366.2
+    ],
+    [
+     130,
+     369.8
+    ],
+    [
+     176,
+     372.3
+    ],
+    [
+     208,
+     373.3
+    ],
+    [
+     222,
+     383.4
+    ]
+   ]
+  },
+  {
+   "start": 385.06,
+   "end": 385.62,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, no sé.",
+   "marks": [
+    [
+     0,
+     385.1
+    ]
+   ]
+  },
+  {
+   "start": 385.78,
+   "end": 388.22,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Efectivamente, Candela Peña al nivel de un París Saint Germain Real Madrid.",
+   "marks": [
+    [
+     0,
+     385.8
+    ]
+   ]
+  },
+  {
+   "start": 389.1,
+   "end": 396.7,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¡Qué gilipollas! ¿Cómo me gustaría a mí sacarle provecho a esto? Y se lo voy a sacar de la siguiente manera, David, por favor. ¿Puedo decir una cosa?",
+   "marks": [
+    [
+     0,
+     389.1
+    ],
+    [
+     17,
+     390.4
+    ],
+    [
+     65,
+     393.7
+    ],
+    [
+     67,
+     394.0
+    ],
+    [
+     127,
+     396.1
+    ]
+   ]
+  },
+  {
+   "start": 397.02,
+   "end": 397.42,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, claro.",
+   "marks": [
+    [
+     0,
+     397.0
+    ]
+   ]
+  },
+  {
+   "start": 397.9,
+   "end": 401.46,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Mira, quiero contar que el otro día me hubiera encantado contárselo al presidente. ¿Qué es lo",
+   "marks": [
+    [
+     0,
+     397.9
+    ],
+    [
+     71,
+     400.9
+    ],
+    [
+     83,
+     401.2
+    ]
+   ]
+  },
+  {
+   "start": 401.34,
+   "end": 401.94,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "que ibas a contar?",
+   "marks": [
+    [
+     0,
+     401.3
+    ]
+   ]
+  },
+  {
+   "start": 402.06,
+   "end": 402.96,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es lo que iba yo a contar.",
+   "marks": [
+    [
+     0,
+     402.1
+    ]
+   ]
+  },
+  {
+   "start": 402.98,
+   "end": 403.38,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No daba tiempo, claro.",
+   "marks": [
+    [
+     0,
+     403.0
+    ]
+   ]
+  },
+  {
+   "start": 403.54,
+   "end": 414.36,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No daba tiempo, pero por favor, no me interrumpas mucho porque esto es muy importante. El otro día estoy yo en Salamanca. Iba a hacer unas mierdas de esas que lo llamo la estafa. Ya me contarás.",
+   "marks": [
+    [
+     0,
+     403.5
+    ],
+    [
+     68,
+     406.1
+    ],
+    [
+     87,
+     407.3
+    ],
+    [
+     122,
+     409.8
+    ],
+    [
+     128,
+     410.1
+    ],
+    [
+     179,
+     413.3
+    ],
+    [
+     185,
+     413.9
+    ]
+   ]
+  },
+  {
+   "start": 414.36,
+   "end": 416.02,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es una actuación que haces tú.",
+   "marks": [
+    [
+     0,
+     414.4
+    ]
+   ]
+  },
+  {
+   "start": 416.08,
+   "end": 454.42,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Una actuación que hago con Second de la Rosa. Y lo tuve que cancelar, o sea, me puse mala, pero mala, porque la vida no la estoy digiriendo. Y entonces todo lo que me... Yo empecé a vomitar allí como si fuera, bueno, a cascoporro, total. Corte A, llego a mi casa. Buzón. Muy bien, gracias, Grison. Es que Grison siempre me da... Gracias, Grison. Buzón. Abro buzón. Saco carta. Saco carta, abro. Felicidades por haber llegado a esta edad en la que tú estás ahora.",
+   "marks": [
+    [
+     0,
+     416.1
+    ],
+    [
+     46,
+     417.8
+    ],
+    [
+     56,
+     418.8
+    ],
+    [
+     117,
+     422.7
+    ],
+    [
+     141,
+     424.2
+    ],
+    [
+     170,
+     425.0
+    ],
+    [
+     180,
+     425.7
+    ],
+    [
+     238,
+     428.5
+    ],
+    [
+     247,
+     429.2
+    ],
+    [
+     264,
+     431.5
+    ],
+    [
+     271,
+     434.0
+    ],
+    [
+     298,
+     435.7
+    ],
+    [
+     312,
+     436.9
+    ],
+    [
+     329,
+     437.7
+    ],
+    [
+     346,
+     438.4
+    ],
+    [
+     353,
+     439.3
+    ],
+    [
+     365,
+     441.9
+    ],
+    [
+     377,
+     444.9
+    ],
+    [
+     389,
+     446.0
+    ],
+    [
+     395,
+     449.3
+    ],
+    [
+     450,
+     453.6
+    ]
+   ]
+  },
+  {
+   "start": 454.76,
+   "end": 455.52,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Qué cuál es?",
+   "marks": [
+    [
+     0,
+     454.8
+    ]
+   ]
+  },
+  {
+   "start": 455.8,
+   "end": 458.68,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "La que sea, David. La que sea.",
+   "marks": [
+    [
+     0,
+     455.8
+    ],
+    [
+     19,
+     457.9
+    ]
+   ]
+  },
+  {
+   "start": 464.53,
+   "end": 469.13,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, pero Candela, entiéndeme que quizá para el contexto de la historia...",
+   "marks": [
+    [
+     0,
+     464.5
+    ]
+   ]
+  },
+  {
+   "start": 469.13,
+   "end": 486.17,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, pero ahora lo vais a entender. La edad que sea, pero una edad que ya has hecho así un poquito lo que es en el 5. Muy bien, marica. Y ahora, felicidades, no sé qué, no sé cuántos, y detrás, mira, David, por favor, o sea, me voy...",
+   "marks": [
+    [
+     0,
+     469.1
+    ],
+    [
+     35,
+     470.8
+    ],
+    [
+     57,
+     472.1
+    ],
+    [
+     108,
+     475.7
+    ],
+    [
+     117,
+     476.4
+    ],
+    [
+     135,
+     477.6
+    ],
+    [
+     168,
+     480.0
+    ],
+    [
+     227,
+     485.7
+    ]
+   ]
+  },
+  {
+   "start": 486.17,
+   "end": 487.15,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Pero de quién la firmaba?",
+   "marks": [
+    [
+     0,
+     486.2
+    ]
+   ]
+  },
+  {
+   "start": 487.27,
+   "end": 489.51,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Un momento, me voy 13 años atrás, ¿vale?",
+   "marks": [
+    [
+     0,
+     487.3
+    ]
+   ]
+  },
+  {
+   "start": 489.67,
+   "end": 490.59,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¡Ay, historia con flashback!",
+   "marks": [
+    [
+     0,
+     489.7
+    ]
+   ]
+  },
+  {
+   "start": 490.65,
+   "end": 504.53,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¡Ah, con súper flashback! O sea, me voy años atrás, cuando mi hijo nació yo estaba en un momento muy fatigante, porque ya os lo he contado alguna vez, que yo salí de cuentas el día que mi padre falleció. Total, que yo, un poquito canina...",
+   "marks": [
+    [
+     0,
+     490.6
+    ],
+    [
+     26,
+     492.4
+    ],
+    [
+     62,
+     495.8
+    ],
+    [
+     125,
+     498.4
+    ],
+    [
+     181,
+     500.4
+    ],
+    [
+     204,
+     502.2
+    ]
+   ]
+  },
+  {
+   "start": 504.53,
+   "end": 506.53,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿El día de antes murió tu padre y el día siguiente...?",
+   "marks": [
+    [
+     0,
+     504.5
+    ]
+   ]
+  },
+  {
+   "start": 506.53,
+   "end": 516.23,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, no, mi padre, o sea, murió el día que yo salía de cuentas. Lo que pasa es que mi hijo majísimo se esperó una semana porque dijo, esta señora, chico maracumbé, tiene aquí...",
+   "marks": [
+    [
+     0,
+     506.5
+    ],
+    [
+     51,
+     510.8
+    ],
+    [
+     63,
+     511.5
+    ],
+    [
+     109,
+     513.1
+    ]
+   ]
+  },
+  {
+   "start": 516.23,
+   "end": 516.75,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Todo junto, todo junto, ¿no?",
+   "marks": [
+    [
+     0,
+     516.2
+    ]
+   ]
+  },
+  {
+   "start": 516.89,
+   "end": 518.31,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Todo junto es mucha tela, Marínez.",
+   "marks": [
+    [
+     0,
+     516.9
+    ]
+   ]
+  },
+  {
+   "start": 518.39,
+   "end": 519.21,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Vaya, vaya intensidad, ¿eh, Candela?",
+   "marks": [
+    [
+     0,
+     518.4
+    ]
+   ]
+  },
+  {
+   "start": 519.63,
+   "end": 539.05,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Vaya intensidad de vida que hay. A mí, es que te lo juro, no me pueden pasar... Soy una persona que le pasan cosas, ¿no? Total, que tú imagínate, tú no trabajas, tú no nada, y yo me di de alta en una empresa de pañales, Comunidades, cocinas para chiquillos, para ofertas, porque yo una desgraciada, ¿vale?",
+   "marks": [
+    [
+     0,
+     519.6
+    ],
+    [
+     33,
+     520.5
+    ],
+    [
+     52,
+     521.2
+    ],
+    [
+     80,
+     523.2
+    ],
+    [
+     116,
+     524.7
+    ],
+    [
+     121,
+     525.2
+    ],
+    [
+     176,
+     528.2
+    ],
+    [
+     241,
+     535.5
+    ]
+   ]
+  },
+  {
+   "start": 539.17,
+   "end": 540.47,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Le diste de alta? No lo entiendo.",
+   "marks": [
+    [
+     0,
+     539.2
+    ],
+    [
+     19,
+     539.8
+    ]
+   ]
+  },
+  {
+   "start": 540.67,
+   "end": 548.39,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Me di de alta? Pues promoseó de no sé cuánto. Si usted mete los datos, pues en vez de 40 pañales, a 20 igual a 17. Ah, como una empresa que",
+   "marks": [
+    [
+     0,
+     540.7
+    ],
+    [
+     16,
+     541.2
+    ],
+    [
+     47,
+     543.2
+    ],
+    [
+     56,
+     543.5
+    ],
+    [
+     110,
+     547.4
+    ],
+    [
+     116,
+     547.7
+    ]
+   ]
+  },
+  {
+   "start": 548.39,
+   "end": 549.03,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "te hacía descuentos para los pañales.",
+   "marks": [
+    [
+     0,
+     548.4
+    ]
+   ]
+  },
+  {
+   "start": 549.57,
+   "end": 558.45,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Una empresa que tú te metes allí y haces descuentos. Vale, pues cortea después de Salamanca, buzón. Esa empresa...",
+   "marks": [
+    [
+     0,
+     549.6
+    ],
+    [
+     53,
+     551.2
+    ],
+    [
+     64,
+     551.7
+    ],
+    [
+     100,
+     557.7
+    ]
+   ]
+  },
+  {
+   "start": 558.45,
+   "end": 559.37,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "La de los pañales.",
+   "marks": [
+    [
+     0,
+     558.5
+    ]
+   ]
+  },
+  {
+   "start": 561.97,
+   "end": 571.49,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Exactamente. Saltándose la ley de protección de datos, porque han pasado más de 10 años por todo el arco del mismísimo triunfo, aquello no era una felicitación.",
+   "marks": [
+    [
+     0,
+     562.0
+    ],
+    [
+     13,
+     562.4
+    ],
+    [
+     77,
+     564.9
+    ],
+    [
+     139,
+     569.8
+    ]
+   ]
+  },
+  {
+   "start": 571.65,
+   "end": 571.99,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Era.",
+   "marks": [
+    [
+     0,
+     571.6
+    ]
+   ]
+  },
+  {
+   "start": 572.27,
+   "end": 577.93,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Una trampa, David. Aquello era una trampa. Porque ¿sabes qué había detrás de la felicitación?",
+   "marks": [
+    [
+     0,
+     572.3
+    ],
+    [
+     19,
+     573.9
+    ],
+    [
+     43,
+     575.2
+    ],
+    [
+     74,
+     577.1
+    ]
+   ]
+  },
+  {
+   "start": 578.05,
+   "end": 582.12,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Qué había? Es que no sé cómo de grave esto lo es.",
+   "marks": [
+    [
+     0,
+     578.0
+    ],
+    [
+     12,
+     580.8
+    ]
+   ]
+  },
+  {
+   "start": 582.12,
+   "end": 596.18,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Una compresa para pérdidas de orina. Entonces, entonces, por favor, perdóname David, perdóname David que me quiero adelantar Es grave,",
+   "marks": [
+    [
+     0,
+     582.1
+    ],
+    [
+     37,
+     587.5
+    ],
+    [
+     85,
+     594.0
+    ]
+   ]
+  },
+  {
+   "start": 596.24,
+   "end": 596.6,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "es grave",
+   "marks": [
+    [
+     0,
+     596.2
+    ]
+   ]
+  },
+  {
+   "start": 596.6,
+   "end": 602.4,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "David, perdóname que me quiero adelantar La persona, el estratega de marketing No",
+   "marks": [
+    [
+     0,
+     596.6
+    ],
+    [
+     79,
+     602.2
+    ]
+   ]
+  },
+  {
+   "start": 602.4,
+   "end": 602.72,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "amenaces,",
+   "marks": [
+    [
+     0,
+     602.4
+    ]
+   ]
+  },
+  {
+   "start": 603.56,
+   "end": 607.88,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "David, tengo que amenazar, David, por favor David, pues entonces me callo Pero amenazas",
+   "marks": [
+    [
+     0,
+     603.6
+    ],
+    [
+     74,
+     607.3
+    ]
+   ]
+  },
+  {
+   "start": 607.88,
+   "end": 608.54,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "así a cámara, ¿no?",
+   "marks": [
+    [
+     0,
+     607.9
+    ]
+   ]
+  },
+  {
+   "start": 608.64,
+   "end": 610.06,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Porque Pues no, ¿cómo amenazo?",
+   "marks": [
+    [
+     0,
+     608.6
+    ]
+   ]
+  },
+  {
+   "start": 610.12,
+   "end": 610.86,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, amenaza, amenaza",
+   "marks": [
+    [
+     0,
+     610.1
+    ]
+   ]
+  },
+  {
+   "start": 612.28,
+   "end": 629.52,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sin dedito, pero a la persona, mirad, es que aparte, o sea, tengo yo la ira de Dios dentro de mí. Espero que seas un caballero, espero que seas un caballero. Y si eres una chica que ha hecho marketing, ha hecho esto que estudiaste tú, ¿cómo es?",
+   "marks": [
+    [
+     0,
+     612.3
+    ],
+    [
+     60,
+     618.1
+    ],
+    [
+     98,
+     621.7
+    ],
+    [
+     114,
+     622.6
+    ],
+    [
+     158,
+     625.5
+    ],
+    [
+     178,
+     626.8
+    ]
+   ]
+  },
+  {
+   "start": 629.94,
+   "end": 630.9,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Publicidad de relaciones públicas.",
+   "marks": [
+    [
+     0,
+     629.9
+    ]
+   ]
+  },
+  {
+   "start": 631.04,
+   "end": 636.72,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Esta tontada, perdonadme. Perdonadme. Carrera.",
+   "marks": [
+    [
+     0,
+     631.0
+    ],
+    [
+     26,
+     633.6
+    ],
+    [
+     38,
+     636.4
+    ]
+   ]
+  },
+  {
+   "start": 641.98,
+   "end": 643.48,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Carrera de broma, si es carrera de broma.",
+   "marks": [
+    [
+     0,
+     642.0
+    ]
+   ]
+  },
+  {
+   "start": 643.48,
+   "end": 694.83,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Bueno, pues si es una chica entre 20 y 35 años, esta estrategia de marketing, por favor, solo os deseo una cosa, que os ahoguéis en el orín de todas las señoras. O sea, que quien cumple 50 años, por favor, le quedan 15 años para jubilarse, punto uno. Y punto dos, que más nos falta que nos digáis al mundo, tú cumples 50 y es que te... O sea, abre esto, haz un hueco y enterrarme dentro, por favor. O sea, ¿pero qué está pasando? No se pueden decir marcas, pero empieza por... y acaba por... ¡Lo siento! ¿Sabes? Es que... ¡Perdonadme!",
+   "marks": [
+    [
+     0,
+     643.5
+    ],
+    [
+     53,
+     648.2
+    ],
+    [
+     120,
+     651.8
+    ],
+    [
+     162,
+     658.9
+    ],
+    [
+     179,
+     668.2
+    ],
+    [
+     246,
+     671.6
+    ],
+    [
+     251,
+     672.0
+    ],
+    [
+     300,
+     675.9
+    ],
+    [
+     336,
+     678.6
+    ],
+    [
+     354,
+     680.9
+    ],
+    [
+     399,
+     683.0
+    ],
+    [
+     416,
+     684.1
+    ],
+    [
+     430,
+     685.0
+    ],
+    [
+     477,
+     687.6
+    ],
+    [
+     485,
+     688.4
+    ],
+    [
+     492,
+     688.9
+    ],
+    [
+     504,
+     691.8
+    ],
+    [
+     512,
+     692.4
+    ],
+    [
+     522,
+     693.1
+    ]
+   ]
+  },
+  {
+   "start": 695.15,
+   "end": 698.09,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Los de... mandándote movidas de compresa?",
+   "marks": [
+    [
+     0,
+     695.1
+    ],
+    [
+     11,
+     696.1
+    ]
+   ]
+  },
+  {
+   "start": 698.65,
+   "end": 699.87,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Pero tú me entiendes?",
+   "marks": [
+    [
+     0,
+     698.6
+    ]
+   ]
+  },
+  {
+   "start": 700.01,
+   "end": 700.69,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, sí, te lo digo",
+   "marks": [
+    [
+     0,
+     700.0
+    ]
+   ]
+  },
+  {
+   "start": 700.69,
+   "end": 700.95,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "a la chorrea.",
+   "marks": [
+    [
+     0,
+     700.7
+    ]
+   ]
+  },
+  {
+   "start": 700.95,
+   "end": 703.23,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Oye, por favor, David. Pero ponía algo, ponía algo, algún texto.",
+   "marks": [
+    [
+     0,
+     701.0
+    ],
+    [
+     23,
+     702.0
+    ]
+   ]
+  },
+  {
+   "start": 703.27,
+   "end": 705.03,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, felicidades, felicidades por tu edad.",
+   "marks": [
+    [
+     0,
+     703.3
+    ]
+   ]
+  },
+  {
+   "start": 705.19,
+   "end": 706.31,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y lleva cuidado que ahora te vas a mear.",
+   "marks": [
+    [
+     0,
+     705.2
+    ]
+   ]
+  },
+  {
+   "start": 706.35,
+   "end": 709.39,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, exacto. Hombre, por favor, David. Pero no te cierra bien,",
+   "marks": [
+    [
+     0,
+     706.4
+    ],
+    [
+     12,
+     708.1
+    ],
+    [
+     38,
+     709.0
+    ]
+   ]
+  },
+  {
+   "start": 709.45,
+   "end": 712.05,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "como los figuríficos estos que no cierran bien.",
+   "marks": [
+    [
+     0,
+     709.5
+    ]
+   ]
+  },
+  {
+   "start": 712.05,
+   "end": 718.53,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero y aparte la marca, o sea, por favor, pero qué psicópata el estratega de marketing de esa mierda, por favor.",
+   "marks": [
+    [
+     0,
+     712.0
+    ],
+    [
+     61,
+     716.2
+    ]
+   ]
+  },
+  {
+   "start": 718.63,
+   "end": 721.77,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Muy difícil que eso funcione, claro, que es ofensivo, claro.",
+   "marks": [
+    [
+     0,
+     718.6
+    ]
+   ]
+  },
+  {
+   "start": 721.93,
+   "end": 732.63,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y aparte, o sea, yo lo recibí y pensé, contenido para mi movida. O sea, se lo contaré a la David y a las personas que nos queráis ver, pero es que si a ti te pilla, porque David...",
+   "marks": [
+    [
+     0,
+     721.9
+    ],
+    [
+     57,
+     726.1
+    ],
+    [
+     65,
+     726.6
+    ],
+    [
+     105,
+     728.4
+    ],
+    [
+     158,
+     731.0
+    ]
+   ]
+  },
+  {
+   "start": 732.63,
+   "end": 733.57,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Está feo, está feo, Candela.",
+   "marks": [
+    [
+     0,
+     732.6
+    ]
+   ]
+  },
+  {
+   "start": 733.69,
+   "end": 734.75,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Está feo mil.",
+   "marks": [
+    [
+     0,
+     733.7
+    ]
+   ]
+  },
+  {
+   "start": 735.15,
+   "end": 735.71,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Está feo, sí.",
+   "marks": [
+    [
+     0,
+     735.1
+    ]
+   ]
+  },
+  {
+   "start": 735.79,
+   "end": 742.43,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Aparte, usted no me está felicitando, usted me está abriendo la puerta a la muerte negra. ¿Sabes lo que te digo?",
+   "marks": [
+    [
+     0,
+     735.8
+    ],
+    [
+     71,
+     739.5
+    ],
+    [
+     90,
+     741.6
+    ]
+   ]
+  },
+  {
+   "start": 742.61,
+   "end": 745.11,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y perdón, estás aprovechando Felicitarme para querer vender algo y encima mal.",
+   "marks": [
+    [
+     0,
+     742.6
+    ]
+   ]
+  },
+  {
+   "start": 745.29,
+   "end": 747.17,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y encima mal, ¿no? Y aparte ponía...",
+   "marks": [
+    [
+     0,
+     745.3
+    ],
+    [
+     19,
+     746.2
+    ]
+   ]
+  },
+  {
+   "start": 747.17,
+   "end": 747.79,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Oye, pero se han",
+   "marks": [
+    [
+     0,
+     747.2
+    ]
+   ]
+  },
+  {
+   "start": 747.79,
+   "end": 748.45,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "acordado, ¿verdad?",
+   "marks": [
+    [
+     0,
+     747.8
+    ]
+   ]
+  },
+  {
+   "start": 748.45,
+   "end": 751.01,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Prueba, prueba, prueba gratuita.",
+   "marks": [
+    [
+     0,
+     748.5
+    ]
+   ]
+  },
+  {
+   "start": 752.33,
+   "end": 755.27,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Es que la primera te la regalan, pero la siguiente te las cobras, ¿eh?",
+   "marks": [
+    [
+     0,
+     752.3
+    ],
+    [
+     58,
+     754.9
+    ]
+   ]
+  },
+  {
+   "start": 755.55,
+   "end": 762.59,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Prueba, o sea, si es un señor, yo le quitaba lo de atrás, se lo pegaba en la frente, pero por favor, ahogaros en la orina.",
+   "marks": [
+    [
+     0,
+     755.5
+    ],
+    [
+     51,
+     759.0
+    ],
+    [
+     113,
+     762.2
+    ]
+   ]
+  },
+  {
+   "start": 762.61,
+   "end": 770.55,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Venía una, muestra gratuita, gratis. Para que pruebes un poco la sensación. A lo mejor se puede lavar y se queda.",
+   "marks": [
+    [
+     0,
+     762.6
+    ],
+    [
+     37,
+     769.1
+    ],
+    [
+     76,
+     769.9
+    ]
+   ]
+  },
+  {
+   "start": 770.67,
+   "end": 771.97,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Eh, David, es que, es que...",
+   "marks": [
+    [
+     0,
+     770.7
+    ]
+   ]
+  },
+  {
+   "start": 771.97,
+   "end": 773.37,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Claro, si la pones al sol.",
+   "marks": [
+    [
+     0,
+     772.0
+    ]
+   ]
+  },
+  {
+   "start": 773.57,
+   "end": 774.39,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Qué has dicho, marica?",
+   "marks": [
+    [
+     0,
+     773.6
+    ]
+   ]
+  },
+  {
+   "start": 774.55,
+   "end": 775.63,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "No, no he dicho nada, no he dicho nada.",
+   "marks": [
+    [
+     0,
+     774.5
+    ]
+   ]
+  },
+  {
+   "start": 776.43,
+   "end": 778.83,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Que tu madre te caerá sobre ti, ¿eh?",
+   "marks": [
+    [
+     0,
+     776.4
+    ]
+   ]
+  },
+  {
+   "start": 778.95,
+   "end": 780.11,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "No, sí, no ha dicho nada, no ha",
+   "marks": [
+    [
+     0,
+     779.0
+    ]
+   ]
+  },
+  {
+   "start": 780.11,
+   "end": 780.29,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "dicho nada.",
+   "marks": [
+    [
+     0,
+     780.1
+    ]
+   ]
+  },
+  {
+   "start": 780.85,
+   "end": 785.25,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, sí, ha dicho, ha dicho, se puede lavar. No, eso sí, eso eran las gasas en el río.",
+   "marks": [
+    [
+     0,
+     780.9
+    ],
+    [
+     44,
+     783.1
+    ],
+    [
+     56,
+     783.7
+    ]
+   ]
+  },
+  {
+   "start": 785.27,
+   "end": 786.19,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Antes, antes se hacía, claro.",
+   "marks": [
+    [
+     0,
+     785.3
+    ]
+   ]
+  },
+  {
+   "start": 786.35,
+   "end": 786.99,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, eso se hacía.",
+   "marks": [
+    [
+     0,
+     786.4
+    ]
+   ]
+  },
+  {
+   "start": 787.13,
+   "end": 788.85,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y claro, y te llevaste un sofoco que...",
+   "marks": [
+    [
+     0,
+     787.1
+    ]
+   ]
+  },
+  {
+   "start": 788.85,
+   "end": 807.79,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero, David, un sofoco no. Es que yo, o sea, no sé cómo decirte. Si hubiera tenido uña muy larga, es que me hubiera ido arrastrándote al despacho de ese señor Con un orinal, así, y hubiera ido con un orinal, con una cuña, hubiera hecho pipi y lo hubiera hecho. ¡Abre tu ordenador!",
+   "marks": [
+    [
+     0,
+     788.9
+    ],
+    [
+     27,
+     790.7
+    ],
+    [
+     51,
+     792.2
+    ],
+    [
+     65,
+     793.8
+    ],
+    [
+     116,
+     796.6
+    ],
+    [
+     181,
+     801.6
+    ],
+    [
+     243,
+     806.1
+    ],
+    [
+     261,
+     806.9
+    ]
+   ]
+  },
+  {
+   "start": 816.61,
+   "end": 820.45,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Perdón, perdón. Arrastrando, arrastrando por la cara.",
+   "marks": [
+    [
+     0,
+     816.6
+    ],
+    [
+     16,
+     818.9
+    ]
+   ]
+  },
+  {
+   "start": 822.59,
+   "end": 828.41,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Porque esto es que estás muy enfurecida, ¿sabes? Porque si tú vengas normal, no. Tú tienes que llegar como una gárgola.",
+   "marks": [
+    [
+     0,
+     822.6
+    ],
+    [
+     49,
+     824.9
+    ],
+    [
+     69,
+     825.6
+    ],
+    [
+     81,
+     826.2
+    ]
+   ]
+  },
+  {
+   "start": 828.41,
+   "end": 833.41,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Yo sé dónde la tienen, la sucursal. ¿Estas señoras? Son vascos, sí.",
+   "marks": [
+    [
+     0,
+     828.4
+    ],
+    [
+     36,
+     831.7
+    ],
+    [
+     52,
+     832.8
+    ]
+   ]
+  },
+  {
+   "start": 833.51,
+   "end": 834.33,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No le digan más que...",
+   "marks": [
+    [
+     0,
+     833.5
+    ]
+   ]
+  },
+  {
+   "start": 834.33,
+   "end": 836.53,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Son de Toligo Lechorrea. ¿En serio?",
+   "marks": [
+    [
+     0,
+     834.3
+    ],
+    [
+     25,
+     836.3
+    ]
+   ]
+  },
+  {
+   "start": 838.79,
+   "end": 842.21,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es verdad. Qué cerraíllo he caído.",
+   "marks": [
+    [
+     0,
+     838.8
+    ],
+    [
+     11,
+     840.7
+    ]
+   ]
+  },
+  {
+   "start": 842.67,
+   "end": 843.87,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ha caído, ha caído.",
+   "marks": [
+    [
+     0,
+     842.7
+    ]
+   ]
+  },
+  {
+   "start": 844.19,
+   "end": 850.33,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Lechorrea he caído. Pero aparte, David, yo pienso. Yo pienso.",
+   "marks": [
+    [
+     0,
+     844.2
+    ],
+    [
+     20,
+     845.5
+    ],
+    [
+     51,
+     849.4
+    ]
+   ]
+  },
+  {
+   "start": 850.39,
+   "end": 851.29,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Huele bien el perfume...",
+   "marks": [
+    [
+     0,
+     850.4
+    ]
+   ]
+  },
+  {
+   "start": 852.45,
+   "end": 853.43,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Qué estás haciendo?",
+   "marks": [
+    [
+     0,
+     852.5
+    ]
+   ]
+  },
+  {
+   "start": 853.73,
+   "end": 853.89,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Nada.",
+   "marks": [
+    [
+     0,
+     853.7
+    ]
+   ]
+  },
+  {
+   "start": 854.25,
+   "end": 855.03,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Ah, perdona.",
+   "marks": [
+    [
+     0,
+     854.2
+    ]
+   ]
+  },
+  {
+   "start": 855.23,
+   "end": 856.55,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Huele bien el perfume de hoy, ¿eh?",
+   "marks": [
+    [
+     0,
+     855.2
+    ]
+   ]
+  },
+  {
+   "start": 856.55,
+   "end": 858.41,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es fuerte, me lo ha regalado mi amiga Sonia Plaza.",
+   "marks": [
+    [
+     0,
+     856.5
+    ]
+   ]
+  },
+  {
+   "start": 858.59,
+   "end": 859.27,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es intenso, ¿eh?",
+   "marks": [
+    [
+     0,
+     858.6
+    ]
+   ]
+  },
+  {
+   "start": 859.37,
+   "end": 860.69,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es intenso. ¿Te agobia?",
+   "marks": [
+    [
+     0,
+     859.4
+    ],
+    [
+     12,
+     860.1
+    ]
+   ]
+  },
+  {
+   "start": 860.95,
+   "end": 861.47,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "No, no, no.",
+   "marks": [
+    [
+     0,
+     861.0
+    ]
+   ]
+  },
+  {
+   "start": 861.61,
+   "end": 862.65,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Por eso un poco me alejo a veces.",
+   "marks": [
+    [
+     0,
+     861.6
+    ]
+   ]
+  },
+  {
+   "start": 862.67,
+   "end": 864.11,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "No, me gusta, me gusta. Pero es normal eso.",
+   "marks": [
+    [
+     0,
+     862.7
+    ],
+    [
+     24,
+     863.4
+    ]
+   ]
+  },
+  {
+   "start": 864.47,
+   "end": 865.25,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, no es normal.",
+   "marks": [
+    [
+     0,
+     864.5
+    ]
+   ]
+  },
+  {
+   "start": 865.37,
+   "end": 866.43,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "A mí se me escapa también, ¿eh?",
+   "marks": [
+    [
+     0,
+     865.4
+    ]
+   ]
+  },
+  {
+   "start": 866.47,
+   "end": 886.33,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, no es normal. Y aparte, si esa señora, si esa persona cree que va a poder vender compresas porque se dedica a pañalería, a compreserío y a tal, que te formen como mujer en una edad. Oiga, pues a partir de ahora vas a hacer unos cursos porque esto podría suceder. O sea, que te explique la movida. Que no te venga de golpe. ¡Así a muerte!",
+   "marks": [
+    [
+     0,
+     866.5
+    ],
+    [
+     18,
+     867.3
+    ],
+    [
+     58,
+     869.8
+    ],
+    [
+     125,
+     874.0
+    ],
+    [
+     180,
+     879.8
+    ],
+    [
+     186,
+     880.1
+    ],
+    [
+     239,
+     882.3
+    ],
+    [
+     267,
+     883.6
+    ],
+    [
+     301,
+     884.9
+    ],
+    [
+     305,
+     885.0
+    ],
+    [
+     327,
+     885.5
+    ]
+   ]
+  },
+  {
+   "start": 886.83,
+   "end": 887.09,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Claro.",
+   "marks": [
+    [
+     0,
+     886.8
+    ]
+   ]
+  },
+  {
+   "start": 888.35,
+   "end": 888.75,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Aparte, aparte, David.",
+   "marks": [
+    [
+     0,
+     888.4
+    ]
+   ]
+  },
+  {
+   "start": 889.37,
+   "end": 890.87,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es verdad que hacía tradiciones muy...",
+   "marks": [
+    [
+     0,
+     889.4
+    ]
+   ]
+  },
+  {
+   "start": 890.87,
+   "end": 900.97,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Hombre, el estrógeno, el niño, el hueso, el secor, tal, y también un orín en lo alto. Entonces, o sea... ¿Qué me queda?",
+   "marks": [
+    [
+     0,
+     890.9
+    ],
+    [
+     66,
+     895.9
+    ],
+    [
+     86,
+     898.1
+    ],
+    [
+     105,
+     900.2
+    ]
+   ]
+  },
+  {
+   "start": 900.97,
+   "end": 901.55,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Dónde te agarras?",
+   "marks": [
+    [
+     0,
+     901.0
+    ]
+   ]
+  },
+  {
+   "start": 901.59,
+   "end": 909.71,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Qué me queda? Que el otro día decía la gente, uy, Candela, las mujeres no somos minoría, somos la mitad. Sí, no somos minoría en cantidad, pero sí en todo lo demás.",
+   "marks": [
+    [
+     0,
+     901.6
+    ],
+    [
+     15,
+     902.2
+    ],
+    [
+     60,
+     904.2
+    ],
+    [
+     106,
+     906.8
+    ],
+    [
+     127,
+     908.0
+    ]
+   ]
+  },
+  {
+   "start": 909.89,
+   "end": 910.75,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, en representación.",
+   "marks": [
+    [
+     0,
+     909.9
+    ]
+   ]
+  },
+  {
+   "start": 910.75,
+   "end": 930.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "David, David, pues todo esto. Esto y que tengo un cachorro en mi casa, porque perro llegó a mi casa también.",
+   "marks": [
+    [
+     0,
+     910.8
+    ],
+    [
+     30,
+     925.3
+    ],
+    [
+     62,
+     928.3
+    ]
+   ]
+  },
+  {
+   "start": 931.6,
+   "end": 932.76,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Cómo, cómo? ¿Es una metáfora?",
+   "marks": [
+    [
+     0,
+     931.6
+    ],
+    [
+     13,
+     932.3
+    ]
+   ]
+  },
+  {
+   "start": 932.8,
+   "end": 934.38,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "O sea, que el sábado llegó un perro a mi casa.",
+   "marks": [
+    [
+     0,
+     932.8
+    ]
+   ]
+  },
+  {
+   "start": 934.7,
+   "end": 935.1,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Pero no te lo mandaría...",
+   "marks": [
+    [
+     0,
+     934.7
+    ]
+   ]
+  },
+  {
+   "start": 935.5,
+   "end": 937.72,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Yo no era Sánchez, era un perro, un cachorro de perro.",
+   "marks": [
+    [
+     0,
+     935.5
+    ]
+   ]
+  },
+  {
+   "start": 937.98,
+   "end": 939.86,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Amigo, te has seguido desde aquí, desde el teatro.",
+   "marks": [
+    [
+     0,
+     938.0
+    ]
+   ]
+  },
+  {
+   "start": 940.4,
+   "end": 940.76,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Exacto.",
+   "marks": [
+    [
+     0,
+     940.4
+    ]
+   ]
+  },
+  {
+   "start": 940.76,
+   "end": 942.76,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No fue un regalo, no te lo mandó el perro grande.",
+   "marks": [
+    [
+     0,
+     940.8
+    ]
+   ]
+  },
+  {
+   "start": 943.06,
+   "end": 945.8,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Bueno, ha sido un regalo, pero me lo trajo un señor de Extremadura.",
+   "marks": [
+    [
+     0,
+     943.1
+    ],
+    [
+     55,
+     945.5
+    ]
+   ]
+  },
+  {
+   "start": 946.14,
+   "end": 946.68,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ha sido casualidad.",
+   "marks": [
+    [
+     0,
+     946.1
+    ]
+   ]
+  },
+  {
+   "start": 946.78,
+   "end": 947.58,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Ponle la compresa.",
+   "marks": [
+    [
+     0,
+     946.8
+    ]
+   ]
+  },
+  {
+   "start": 948.04,
+   "end": 949.22,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ahora que son pequeñitos...",
+   "marks": [
+    [
+     0,
+     948.0
+    ]
+   ]
+  },
+  {
+   "start": 949.22,
+   "end": 964.16,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Cállate, cállate. David, estoy ennegrecida también con este tema. ¿Por qué? Porque se me ha hecho caca encima, en la cama, se ha hecho pipi los dos días, estoy de lavar mantas, que me quiero yo matar. No sé si llamar a esa empresa en vez de un empapador.",
+   "marks": [
+    [
+     0,
+     949.2
+    ],
+    [
+     18,
+     951.4
+    ],
+    [
+     66,
+     954.2
+    ],
+    [
+     76,
+     954.9
+    ],
+    [
+     83,
+     955.3
+    ],
+    [
+     135,
+     958.0
+    ],
+    [
+     194,
+     960.9
+    ],
+    [
+     201,
+     961.2
+    ],
+    [
+     244,
+     963.6
+    ]
+   ]
+  },
+  {
+   "start": 964.48,
+   "end": 965.48,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Es chiquitín el perro?",
+   "marks": [
+    [
+     0,
+     964.5
+    ]
+   ]
+  },
+  {
+   "start": 965.64,
+   "end": 968.16,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es chiquitín, claro, si todavía no puede pisar suelo.",
+   "marks": [
+    [
+     0,
+     965.6
+    ]
+   ]
+  },
+  {
+   "start": 968.38,
+   "end": 970.56,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Cómo no puede pisar suelo?",
+   "marks": [
+    [
+     0,
+     968.4
+    ]
+   ]
+  },
+  {
+   "start": 970.58,
+   "end": 974.24,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Porque es tan bebé que todavía le falta una última vaquina, vacuna.",
+   "marks": [
+    [
+     0,
+     970.6
+    ]
+   ]
+  },
+  {
+   "start": 974.56,
+   "end": 977.24,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ah, tiene que ir como un hovercraft.",
+   "marks": [
+    [
+     0,
+     974.6
+    ]
+   ]
+  },
+  {
+   "start": 1007.24,
+   "end": 1009.14,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¡Ella es fan! A la Peter esto le llegará.",
+   "marks": [
+    [
+     0,
+     1007.2
+    ],
+    [
+     14,
+     1008.1
+    ]
+   ]
+  },
+  {
+   "start": 1009.44,
+   "end": 1010.02,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Supongo que lo verá.",
+   "marks": [
+    [
+     0,
+     1009.4
+    ]
+   ]
+  },
+  {
+   "start": 1010.06,
+   "end": 1011.88,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y si no, lo escuchará a Bego y Bego se lo dirá.",
+   "marks": [
+    [
+     0,
+     1010.1
+    ]
+   ]
+  },
+  {
+   "start": 1012.02,
+   "end": 1015.5,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Quieres saludar a la persona que viene ahora? No sé si te lo habrás cruzado alguna vez o le conoces o tal.",
+   "marks": [
+    [
+     0,
+     1012.0
+    ],
+    [
+     47,
+     1013.5
+    ],
+    [
+     59,
+     1013.9
+    ]
+   ]
+  },
+  {
+   "start": 1016.24,
+   "end": 1016.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No sé.",
+   "marks": [
+    [
+     0,
+     1016.2
+    ]
+   ]
+  },
+  {
+   "start": 1016.98,
+   "end": 1019.06,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, hay algo más que... Ya está. No, no, yo con esto...",
+   "marks": [
+    [
+     0,
+     1017.0
+    ],
+    [
+     27,
+     1017.9
+    ],
+    [
+     36,
+     1018.6
+    ]
+   ]
+  },
+  {
+   "start": 1019.86,
+   "end": 1021.32,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Y te quedas tú tranquilo también?",
+   "marks": [
+    [
+     0,
+     1019.9
+    ]
+   ]
+  },
+  {
+   "start": 1021.58,
+   "end": 1022.02,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, sí, sí.",
+   "marks": [
+    [
+     0,
+     1021.6
+    ]
+   ]
+  },
+  {
+   "start": 1022.14,
+   "end": 1022.32,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, no, no.",
+   "marks": [
+    [
+     0,
+     1022.1
+    ]
+   ]
+  },
+  {
+   "start": 1022.5,
+   "end": 1023.44,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Increíble material y además",
+   "marks": [
+    [
+     0,
+     1022.5
+    ]
+   ]
+  },
+  {
+   "start": 1023.44,
+   "end": 1024.02,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "muy bien dicho.",
+   "marks": [
+    [
+     0,
+     1023.4
+    ]
+   ]
+  },
+  {
+   "start": 1024.5,
+   "end": 1025.36,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Quieres saludar a esta persona?",
+   "marks": [
+    [
+     0,
+     1024.5
+    ]
+   ]
+  },
+  {
+   "start": 1025.68,
+   "end": 1029.82,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es que no sé quién es, David. Bueno, y ahora me lo enseñas y digo no. No.",
+   "marks": [
+    [
+     0,
+     1025.7
+    ],
+    [
+     30,
+     1027.3
+    ],
+    [
+     51,
+     1028.0
+    ],
+    [
+     70,
+     1029.5
+    ]
+   ]
+  },
+  {
+   "start": 1030.38,
+   "end": 1031.42,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Vas a decir que sí, hombre.",
+   "marks": [
+    [
+     0,
+     1030.4
+    ]
+   ]
+  },
+  {
+   "start": 1031.58,
+   "end": 1031.86,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Hombre.",
+   "marks": [
+    [
+     0,
+     1031.6
+    ]
+   ]
+  },
+  {
+   "start": 1031.86,
+   "end": 1032.86,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, vas a decir que no es de hombre.",
+   "marks": [
+    [
+     0,
+     1031.9
+    ]
+   ]
+  },
+  {
+   "start": 1033.3,
+   "end": 1040.36,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, pero fíjate, yo con todo el mundo tendría algo que decirle. Le diría yo una cosa de una vez de una cosa, que le oí.",
+   "marks": [
+    [
+     0,
+     1033.3
+    ],
+    [
+     64,
+     1037.7
+    ],
+    [
+     113,
+     1040.1
+    ]
+   ]
+  },
+  {
+   "start": 1040.54,
+   "end": 1040.88,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿A él?",
+   "marks": [
+    [
+     0,
+     1040.5
+    ]
+   ]
+  },
+  {
+   "start": 1041.7,
+   "end": 1050.08,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, mira la gente, qué pesada. No, porque es que soy cezañero. Tengo un carácter que para este programa no viene bien, David. Sí viene bien.",
+   "marks": [
+    [
+     0,
+     1041.7
+    ],
+    [
+     31,
+     1043.5
+    ],
+    [
+     63,
+     1047.0
+    ],
+    [
+     126,
+     1049.7
+    ],
+    [
+     129,
+     1049.7
+    ]
+   ]
+  },
+  {
+   "start": 1051.36,
+   "end": 1052.1,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Pero qué dijo?",
+   "marks": [
+    [
+     0,
+     1051.4
+    ]
+   ]
+  },
+  {
+   "start": 1053.4,
+   "end": 1054.42,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Chicos, me quiero ir.",
+   "marks": [
+    [
+     0,
+     1053.4
+    ]
+   ]
+  },
+  {
+   "start": 1054.5,
+   "end": 1054.74,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es que si lo dices...",
+   "marks": [
+    [
+     0,
+     1054.5
+    ]
+   ]
+  },
+  {
+   "start": 1055.24,
+   "end": 1056.98,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Me la has liado con cosas.",
+   "marks": [
+    [
+     0,
+     1055.2
+    ]
+   ]
+  },
+  {
+   "start": 1057.4,
+   "end": 1057.68,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Yo?",
+   "marks": [
+    [
+     0,
+     1057.4
+    ]
+   ]
+  },
+  {
+   "start": 1058.0,
+   "end": 1059.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, es... Me quiero ir.",
+   "marks": [
+    [
+     0,
+     1058.0
+    ],
+    [
+     10,
+     1058.7
+    ]
+   ]
+  },
+  {
+   "start": 1059.84,
+   "end": 1063.46,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ah, bueno, es que el otro día se comentó aquí lo de la película, claro.",
+   "marks": [
+    [
+     0,
+     1059.8
+    ],
+    [
+     52,
+     1062.8
+    ]
+   ]
+  },
+  {
+   "start": 1063.48,
+   "end": 1065.42,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¡David, por favor! ¡David!",
+   "marks": [
+    [
+     0,
+     1063.5
+    ],
+    [
+     19,
+     1065.1
+    ]
+   ]
+  },
+  {
+   "start": 1066.1,
+   "end": 1067.54,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es que hay gente",
+   "marks": [
+    [
+     0,
+     1066.1
+    ]
+   ]
+  },
+  {
+   "start": 1067.54,
+   "end": 1072.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "que me invita también en este programa. El otro día Isabel Coixet en una gala de premios y me mandó y te estaban invitando a ti y a mí.",
+   "marks": [
+    [
+     0,
+     1067.5
+    ],
+    [
+     40,
+     1069.0
+    ],
+    [
+     66,
+     1070.5
+    ],
+    [
+     123,
+     1072.5
+    ]
+   ]
+  },
+  {
+   "start": 1073.56,
+   "end": 1074.2,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿A qué?",
+   "marks": [
+    [
+     0,
+     1073.6
+    ]
+   ]
+  },
+  {
+   "start": 1074.72,
+   "end": 1076.1,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "En la gala de premios",
+   "marks": [
+    [
+     0,
+     1074.7
+    ]
+   ]
+  },
+  {
+   "start": 1076.1,
+   "end": 1077.26,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "salían como unos cómicos.",
+   "marks": [
+    [
+     0,
+     1076.1
+    ]
+   ]
+  },
+  {
+   "start": 1077.92,
+   "end": 1078.14,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Ah, pero estaban imitando.",
+   "marks": [
+    [
+     0,
+     1077.9
+    ]
+   ]
+  },
+  {
+   "start": 1079.0,
+   "end": 1080.12,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Imitando. Había tenido invitando.",
+   "marks": [
+    [
+     0,
+     1079.0
+    ],
+    [
+     10,
+     1079.3
+    ]
+   ]
+  },
+  {
+   "start": 1080.12,
+   "end": 1081.46,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero ya lo que me faltaba, David.",
+   "marks": [
+    [
+     0,
+     1080.1
+    ]
+   ]
+  },
+  {
+   "start": 1081.74,
+   "end": 1084.78,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Y te invitaban a ti y a mí? A los dos. Hacían bien, estaban graciosos.",
+   "marks": [
+    [
+     0,
+     1081.7
+    ],
+    [
+     29,
+     1083.2
+    ],
+    [
+     40,
+     1083.9
+    ],
+    [
+     47,
+     1084.0
+    ]
+   ]
+  },
+  {
+   "start": 1084.94,
+   "end": 1097.56,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, la verdad es que la muchacha lo hacía divinamente. Pero... Ay, con que no me lo pregunte, ahora me lo va a preguntar.",
+   "marks": [
+    [
+     0,
+     1084.9
+    ],
+    [
+     55,
+     1088.7
+    ],
+    [
+     63,
+     1091.6
+    ],
+    [
+     67,
+     1094.6
+    ]
+   ]
+  },
+  {
+   "start": 1098.68,
+   "end": 1101.7,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Uf, mira, mira, luto en un pueblo de Extremadura, ¿eh?",
+   "marks": [
+    [
+     0,
+     1098.7
+    ]
+   ]
+  },
+  {
+   "start": 1103.36,
+   "end": 1117.86,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Mira, y mira, José, mira José de sonido, que tenemos un equipo de sonido que es un sueño. Mira, este pendiente es como es, pero este, mira, me lo ha pegado aquí para que no haga ruido.",
+   "marks": [
+    [
+     0,
+     1103.4
+    ],
+    [
+     63,
+     1110.6
+    ],
+    [
+     90,
+     1112.1
+    ],
+    [
+     123,
+     1115.3
+    ],
+    [
+     178,
+     1117.7
+    ]
+   ]
+  },
+  {
+   "start": 1117.86,
+   "end": 1118.66,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Para que no de con el micro, claro.",
+   "marks": [
+    [
+     0,
+     1117.9
+    ]
+   ]
+  },
+  {
+   "start": 1119.82,
+   "end": 1120.14,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "José...",
+   "marks": [
+    [
+     0,
+     1119.8
+    ]
+   ]
+  },
+  {
+   "start": 1120.14,
+   "end": 1126.66,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, entonces, otro día... Otro día contamos lo de la película, entonces, si quieres. Lo contamos otro día.",
+   "marks": [
+    [
+     0,
+     1120.1
+    ],
+    [
+     29,
+     1122.4
+    ],
+    [
+     76,
+     1125.3
+    ],
+    [
+     88,
+     1125.9
+    ]
+   ]
+  },
+  {
+   "start": 1127.12,
+   "end": 1127.44,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "David.",
+   "marks": [
+    [
+     0,
+     1127.1
+    ]
+   ]
+  },
+  {
+   "start": 1127.66,
+   "end": 1130.12,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Sí, otro día, que está el invitado ahí esperando. Sí, no, no. Es mayor, además.",
+   "marks": [
+    [
+     0,
+     1127.7
+    ],
+    [
+     50,
+     1129.1
+    ],
+    [
+     62,
+     1129.6
+    ]
+   ]
+  },
+  {
+   "start": 1130.34,
+   "end": 1131.76,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, oye, no le digas eso, por favor.",
+   "marks": [
+    [
+     0,
+     1130.3
+    ]
+   ]
+  },
+  {
+   "start": 1132.98,
+   "end": 1140.52,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Él? A este le han mandado la carta ya tres o cuatro veces. Pero... Oigo, que tampoco le vamos a tener... No, no, trae... Efectivamente, es que esta...",
+   "marks": [
+    [
+     0,
+     1133.0
+    ],
+    [
+     5,
+     1133.4
+    ],
+    [
+     53,
+     1135.1
+    ],
+    [
+     60,
+     1135.5
+    ],
+    [
+     68,
+     1136.8
+    ],
+    [
+     106,
+     1138.1
+    ],
+    [
+     122,
+     1139.6
+    ]
+   ]
+  },
+  {
+   "start": 1150.93,
+   "end": 1155.41,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es que yo hoy quería dar... Es que mira cómo lo capta todo, Miguel. Yo hoy quería dar Lorca.",
+   "marks": [
+    [
+     0,
+     1150.9
+    ],
+    [
+     28,
+     1152.9
+    ],
+    [
+     54,
+     1154.0
+    ],
+    [
+     68,
+     1154.5
+    ]
+   ]
+  },
+  {
+   "start": 1155.67,
+   "end": 1156.35,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ha muerto madre.",
+   "marks": [
+    [
+     0,
+     1155.7
+    ]
+   ]
+  },
+  {
+   "start": 1156.35,
+   "end": 1166.39,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Yo hoy quería dar un poco de Bernarda Alba, un poco de Somos el Pueblo, un poco Pedro se ha ido y el pueblo se queda, o sea, todo esto quería yo aportar con mi look hoy.",
+   "marks": [
+    [
+     0,
+     1156.3
+    ],
+    [
+     55,
+     1160.4
+    ],
+    [
+     108,
+     1163.1
+    ],
+    [
+     165,
+     1166.2
+    ]
+   ]
+  },
+  {
+   "start": 1166.53,
+   "end": 1168.95,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "No, no se ha ido, sacadle la bola blanca al invitado.",
+   "marks": [
+    [
+     0,
+     1166.5
+    ]
+   ]
+  },
+  {
+   "start": 1169.05,
+   "end": 1183.33,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Le presento, le presento, estamos muy contentos de recibir, presenta un libro, ¿no? Persona muy importante para el programa porque ha venido varias veces y siempre en momentos especiales, un excelente escritor, una de las mentes más ágiles del país. Algo te dijo a ti, pero no sabemos quién y si lo vas a comentar.",
+   "marks": [
+    [
+     0,
+     1169.0
+    ],
+    [
+     79,
+     1172.3
+    ],
+    [
+     84,
+     1173.8
+    ],
+    [
+     154,
+     1175.9
+    ],
+    [
+     229,
+     1179.7
+    ],
+    [
+     250,
+     1181.4
+    ],
+    [
+     285,
+     1182.5
+    ]
+   ]
+  },
+  {
+   "start": 1183.79,
+   "end": 1185.65,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Además que creo que fue el programa menos visto.",
+   "marks": [
+    [
+     0,
+     1183.8
+    ]
+   ]
+  },
+  {
+   "start": 1186.91,
+   "end": 1188.35,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y el más, que",
+   "marks": [
+    [
+     0,
+     1186.9
+    ]
+   ]
+  },
+  {
+   "start": 1188.35,
+   "end": 1190.73,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "vino con su amigo, el pensador.",
+   "marks": [
+    [
+     0,
+     1188.3
+    ]
+   ]
+  },
+  {
+   "start": 1190.87,
+   "end": 1195.55,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Estamos muy contentos de recibir una eminencia, un aplauso hoy en la revuelta para Juan José Millas. ¡Bravo!",
+   "marks": [
+    [
+     0,
+     1190.9
+    ],
+    [
+     69,
+     1193.8
+    ],
+    [
+     101,
+     1195.2
+    ]
+   ]
+  },
+  {
+   "start": 1195.89,
+   "end": 1213.66,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es una estrella del rock, ¿no?",
+   "marks": [
+    [
+     0,
+     1195.9
+    ]
+   ]
+  },
+  {
+   "start": 1214.52,
+   "end": 1214.88,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ah,",
+   "marks": [
+    [
+     0,
+     1214.5
+    ]
+   ]
+  },
+  {
+   "start": 1214.94,
+   "end": 1215.52,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿qué dices?",
+   "marks": [
+    [
+     0,
+     1214.9
+    ]
+   ]
+  },
+  {
+   "start": 1215.84,
+   "end": 1216.88,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ha venido como Bob Dylan, ¿eh?",
+   "marks": [
+    [
+     0,
+     1215.8
+    ]
+   ]
+  },
+  {
+   "start": 1217.2,
+   "end": 1218.76,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, has venido como Bob Dylan.",
+   "marks": [
+    [
+     0,
+     1217.2
+    ]
+   ]
+  },
+  {
+   "start": 1219.0,
+   "end": 1221.62,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ha venido muy atractivo. Juanjo, ponte por aquí, que se te vea, ponte aquí, cantar en medio.",
+   "marks": [
+    [
+     0,
+     1219.0
+    ],
+    [
+     25,
+     1219.7
+    ],
+    [
+     64,
+     1220.9
+    ]
+   ]
+  },
+  {
+   "start": 1223.24,
+   "end": 1225.08,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Le escucho todo yo los sábados también.",
+   "marks": [
+    [
+     0,
+     1223.2
+    ]
+   ]
+  },
+  {
+   "start": 1225.4,
+   "end": 1227.26,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "En Avivir, ¿no? Con Javier, ahí en la sede.",
+   "marks": [
+    [
+     0,
+     1225.4
+    ],
+    [
+     16,
+     1226.1
+    ]
+   ]
+  },
+  {
+   "start": 1227.34,
+   "end": 1229.98,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Los domingos, perdona. Te gusta mucho, ¿no?",
+   "marks": [
+    [
+     0,
+     1227.3
+    ],
+    [
+     23,
+     1228.9
+    ]
+   ]
+  },
+  {
+   "start": 1230.5,
+   "end": 1230.86,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Te gusta mucho.",
+   "marks": [
+    [
+     0,
+     1230.5
+    ]
+   ]
+  },
+  {
+   "start": 1232.06,
+   "end": 1233.6,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Ya me ha tenido que regañar, bueno, Domingo.",
+   "marks": [
+    [
+     0,
+     1232.1
+    ]
+   ]
+  },
+  {
+   "start": 1233.74,
+   "end": 1239.98,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No, bueno. ¿No queréis que profundice en ese incidente que hubo? ¿A qué te refieres?",
+   "marks": [
+    [
+     0,
+     1233.7
+    ],
+    [
+     11,
+     1235.7
+    ],
+    [
+     65,
+     1238.5
+    ],
+    [
+     68,
+     1239.0
+    ]
+   ]
+  },
+  {
+   "start": 1240.06,
+   "end": 1242.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No es ningún incidente, no le hagas caso, que es un horror.",
+   "marks": [
+    [
+     0,
+     1240.1
+    ]
+   ]
+  },
+  {
+   "start": 1243.02,
+   "end": 1254.44,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Yo la entrevisté hace muchos años con... ¿La entrevistaste? Con Gemma Nierga. Ahí vino el problema. Sí, y fue una entrevistada muy benigerante, porque acababas de estrenar Princesas, me parece, ¿no?",
+   "marks": [
+    [
+     0,
+     1243.0
+    ],
+    [
+     41,
+     1245.2
+    ],
+    [
+     60,
+     1246.0
+    ],
+    [
+     78,
+     1247.2
+    ],
+    [
+     100,
+     1248.4
+    ],
+    [
+     151,
+     1252.2
+    ]
+   ]
+  },
+  {
+   "start": 1254.54,
+   "end": 1257.24,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y fuisteis unos prejuiciosos con las putas.",
+   "marks": [
+    [
+     0,
+     1254.5
+    ]
+   ]
+  },
+  {
+   "start": 1259.88,
+   "end": 1260.9,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "No, ¿por qué?",
+   "marks": [
+    [
+     0,
+     1259.9
+    ]
+   ]
+  },
+  {
+   "start": 1260.9,
+   "end": 1274.08,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Sí, que la que fue, la que fue no os pareció físicamente como para ese trabajo y fuisteis unos cochabres. Y con todo esto me voy.",
+   "marks": [
+    [
+     0,
+     1260.9
+    ],
+    [
+     57,
+     1269.9
+    ],
+    [
+     106,
+     1272.9
+    ],
+    [
+     122,
+     1273.8
+    ]
+   ]
+  },
+  {
+   "start": 1275.08,
+   "end": 1278.46,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Se lo ha inventado todo. Y con todo esto me voy.",
+   "marks": [
+    [
+     0,
+     1275.1
+    ],
+    [
+     25,
+     1277.5
+    ]
+   ]
+  },
+  {
+   "start": 1278.98,
+   "end": 1279.98,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Se lo ha inventado todo.",
+   "marks": [
+    [
+     0,
+     1279.0
+    ]
+   ]
+  },
+  {
+   "start": 1280.44,
+   "end": 1282.0,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Te dejo a ti con todo esto.",
+   "marks": [
+    [
+     0,
+     1280.4
+    ]
+   ]
+  },
+  {
+   "start": 1282.4,
+   "end": 1284.46,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Pero te diré que...",
+   "marks": [
+    [
+     0,
+     1282.4
+    ]
+   ]
+  },
+  {
+   "start": 1285.08,
+   "end": 1288.34,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Eso, perdón, Juanjo, para El País, supongo, sería una entrevista para El País o algo así.",
+   "marks": [
+    [
+     0,
+     1285.1
+    ],
+    [
+     73,
+     1287.8
+    ]
+   ]
+  },
+  {
+   "start": 1288.5,
+   "end": 1289.68,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "No, era en La Ventana.",
+   "marks": [
+    [
+     0,
+     1288.5
+    ]
+   ]
+  },
+  {
+   "start": 1289.68,
+   "end": 1290.38,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "No, era en La Ventana.",
+   "marks": [
+    [
+     0,
+     1289.7
+    ]
+   ]
+  },
+  {
+   "start": 1290.38,
+   "end": 1290.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Ah, en la radio, vale, vale.",
+   "marks": [
+    [
+     0,
+     1290.4
+    ]
+   ]
+  },
+  {
+   "start": 1291.2,
+   "end": 1292.4,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Ah, vale, vale.",
+   "marks": [
+    [
+     0,
+     1291.2
+    ]
+   ]
+  },
+  {
+   "start": 1292.54,
+   "end": 1293.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Pero ves cómo te acuerdas, Meri?",
+   "marks": [
+    [
+     0,
+     1292.5
+    ]
+   ]
+  },
+  {
+   "start": 1295.0,
+   "end": 1298.72,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Me acuerdo de que ella fue muy benigerante, pero no recuerdo por qué.",
+   "marks": [
+    [
+     0,
+     1295.0
+    ],
+    [
+     65,
+     1298.5
+    ]
+   ]
+  },
+  {
+   "start": 1298.78,
+   "end": 1299.94,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Los motivos, claro, es que los motivos son importantes.",
+   "marks": [
+    [
+     0,
+     1298.8
+    ]
+   ]
+  },
+  {
+   "start": 1300.54,
+   "end": 1301.0,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Pero eso que ha dicho no.",
+   "marks": [
+    [
+     0,
+     1300.5
+    ]
+   ]
+  },
+  {
+   "start": 1301.94,
+   "end": 1302.6,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ah, claro.",
+   "marks": [
+    [
+     0,
+     1301.9
+    ]
+   ]
+  },
+  {
+   "start": 1302.8,
+   "end": 1306.88,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Pero ella estaba, no sé, muy... se enrollaba mal.",
+   "marks": [
+    [
+     0,
+     1302.8
+    ],
+    [
+     32,
+     1305.2
+    ]
+   ]
+  },
+  {
+   "start": 1307.8,
+   "end": 1309.94,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Quien se pelea se desea. Bueno, bueno, bueno.",
+   "marks": [
+    [
+     0,
+     1307.8
+    ],
+    [
+     25,
+     1309.2
+    ]
+   ]
+  },
+  {
+   "start": 1310.52,
+   "end": 1312.34,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Quien se pelea se desea.",
+   "marks": [
+    [
+     0,
+     1310.5
+    ]
+   ]
+  },
+  {
+   "start": 1312.34,
+   "end": 1313.28,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Apreciaciones de instituto.",
+   "marks": [
+    [
+     0,
+     1312.3
+    ]
+   ]
+  },
+  {
+   "start": 1313.34,
+   "end": 1313.74,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Juanjo.",
+   "marks": [
+    [
+     0,
+     1313.3
+    ]
+   ]
+  },
+  {
+   "start": 1318.12,
+   "end": 1319.0,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, perdón.",
+   "marks": [
+    [
+     0,
+     1318.1
+    ]
+   ]
+  },
+  {
+   "start": 1319.12,
+   "end": 1325.64,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Te tengo que felicitar. Pasó el tiempo. Gracias por la entrevista con Pedro Sánchez. Es que le encanta que...",
+   "marks": [
+    [
+     0,
+     1319.1
+    ],
+    [
+     24,
+     1320.7
+    ],
+    [
+     40,
+     1321.7
+    ],
+    [
+     70,
+     1323.5
+    ],
+    [
+     85,
+     1324.5
+    ]
+   ]
+  },
+  {
+   "start": 1325.64,
+   "end": 1326.8,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Lo viste el otro día?",
+   "marks": [
+    [
+     0,
+     1325.6
+    ]
+   ]
+  },
+  {
+   "start": 1326.94,
+   "end": 1327.84,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Lo hizo bien Candela, ¿eh?",
+   "marks": [
+    [
+     0,
+     1326.9
+    ]
+   ]
+  },
+  {
+   "start": 1327.92,
+   "end": 1331.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero me encanta, la entrevista la hizo él. Yo solo hice una mierda seca. No, pero lo tuyo fue muy importante, Candela.",
+   "marks": [
+    [
+     0,
+     1327.9
+    ],
+    [
+     43,
+     1329.7
+    ],
+    [
+     60,
+     1330.6
+    ],
+    [
+     73,
+     1331.2
+    ]
+   ]
+  },
+  {
+   "start": 1332.58,
+   "end": 1333.7,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "La mejor pregunta fue la tuya.",
+   "marks": [
+    [
+     0,
+     1332.6
+    ]
+   ]
+  },
+  {
+   "start": 1334.06,
+   "end": 1334.88,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿La del psicópata, no?",
+   "marks": [
+    [
+     0,
+     1334.1
+    ]
+   ]
+  },
+  {
+   "start": 1335.02,
+   "end": 1335.3,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No,",
+   "marks": [
+    [
+     0,
+     1335.0
+    ]
+   ]
+  },
+  {
+   "start": 1335.3,
+   "end": 1336.12,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "¿vas a terapia?",
+   "marks": [
+    [
+     0,
+     1335.3
+    ]
+   ]
+  },
+  {
+   "start": 1336.5,
+   "end": 1338.94,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "La de si va a terapia, claro, y la de cómo aguanta todavía con eso.",
+   "marks": [
+    [
+     0,
+     1336.5
+    ],
+    [
+     51,
+     1338.4
+    ]
+   ]
+  },
+  {
+   "start": 1339.38,
+   "end": 1341.88,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y creo que nos mintió. Yo fíjate que creo que va a terapia.",
+   "marks": [
+    [
+     0,
+     1339.4
+    ],
+    [
+     23,
+     1340.4
+    ],
+    [
+     51,
+     1341.5
+    ]
+   ]
+  },
+  {
+   "start": 1342.64,
+   "end": 1344.2,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "No, te iba a decir...",
+   "marks": [
+    [
+     0,
+     1342.6
+    ]
+   ]
+  },
+  {
+   "start": 1344.2,
+   "end": 1345.0,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Pero y por qué nos va a mentir?",
+   "marks": [
+    [
+     0,
+     1344.2
+    ]
+   ]
+  },
+  {
+   "start": 1345.0,
+   "end": 1351.12,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Él se quedó así, porque esa pregunta me desconcertó, se quedó así. Sí, sí, es verdad. Y luego nos emocionó...",
+   "marks": [
+    [
+     0,
+     1345.0
+    ],
+    [
+     67,
+     1349.2
+    ],
+    [
+     86,
+     1349.6
+    ]
+   ]
+  },
+  {
+   "start": 1351.12,
+   "end": 1352.22,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Con la meditación, ¿no?",
+   "marks": [
+    [
+     0,
+     1351.1
+    ]
+   ]
+  },
+  {
+   "start": 1352.22,
+   "end": 1357.5,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Con la meditación, que ahí, si hubierais tenido tiempo, habría abierto un... Ya, ya.",
+   "marks": [
+    [
+     0,
+     1352.2
+    ],
+    [
+     77,
+     1357.3
+    ]
+   ]
+  },
+  {
+   "start": 1357.54,
+   "end": 1359.24,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Si hubiéramos tenido tiempo...",
+   "marks": [
+    [
+     0,
+     1357.5
+    ]
+   ]
+  },
+  {
+   "start": 1359.24,
+   "end": 1360.78,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Madre mía, lo que",
+   "marks": [
+    [
+     0,
+     1359.2
+    ]
+   ]
+  },
+  {
+   "start": 1360.78,
+   "end": 1361.54,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "hubiera sido...",
+   "marks": [
+    [
+     0,
+     1360.8
+    ]
+   ]
+  },
+  {
+   "start": 1361.54,
+   "end": 1362.18,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "La que se habría liado.",
+   "marks": [
+    [
+     0,
+     1361.5
+    ]
+   ]
+  },
+  {
+   "start": 1362.28,
+   "end": 1363.64,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Juanjo, ¿presentas libro?",
+   "marks": [
+    [
+     0,
+     1362.3
+    ]
+   ]
+  },
+  {
+   "start": 1365.08,
+   "end": 1365.76,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Bueno, traigo una...",
+   "marks": [
+    [
+     0,
+     1365.1
+    ]
+   ]
+  },
+  {
+   "start": 1365.76,
+   "end": 1366.54,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Ya lo quiero comprar mañana.",
+   "marks": [
+    [
+     0,
+     1365.8
+    ]
+   ]
+  },
+  {
+   "start": 1366.76,
+   "end": 1369.5,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Traigo una reedición, pero digo yo que te lo envíen.",
+   "marks": [
+    [
+     0,
+     1366.8
+    ]
+   ]
+  },
+  {
+   "start": 1369.72,
+   "end": 1376.1,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ahora te... Por favor. Vaya tocho. Bueno, ahora se lo damos. Es que... Vale, candela. Es una buena propuesta. Vaya tocho, lo vi.",
+   "marks": [
+    [
+     0,
+     1369.7
+    ],
+    [
+     12,
+     1370.1
+    ],
+    [
+     23,
+     1370.6
+    ],
+    [
+     35,
+     1371.2
+    ],
+    [
+     61,
+     1372.8
+    ],
+    [
+     64,
+     1372.8
+    ],
+    [
+     71,
+     1373.7
+    ],
+    [
+     86,
+     1374.4
+    ],
+    [
+     110,
+     1375.1
+    ]
+   ]
+  },
+  {
+   "start": 1376.42,
+   "end": 1376.78,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Vale.",
+   "marks": [
+    [
+     0,
+     1376.4
+    ]
+   ]
+  },
+  {
+   "start": 1377.88,
+   "end": 1383.54,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Menudo ladrillo. Perdón, Candela, ya está. Esto, bueno, Juanjo Millás, Candela Peña, es que... Sí, sí.",
+   "marks": [
+    [
+     0,
+     1377.9
+    ],
+    [
+     17,
+     1380.2
+    ],
+    [
+     43,
+     1381.3
+    ],
+    [
+     85,
+     1382.7
+    ],
+    [
+     95,
+     1383.0
+    ]
+   ]
+  },
+  {
+   "start": 1386.4,
+   "end": 1387.04,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Muchas gracias.",
+   "marks": [
+    [
+     0,
+     1386.4
+    ]
+   ]
+  }
+ ]
+}

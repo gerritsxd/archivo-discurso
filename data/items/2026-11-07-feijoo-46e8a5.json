@@ -1,0 +1,240 @@
+{
+ "id": "2026-11-07-feijoo-46e8a5",
+ "date": "2026-11-07",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "RTVE Play - Telediario fin de semana",
+ "title": "Feijóo se compromete a llevar el cambio al gobierno tras el 29N y a auditar el sistema ferroviario \"hasta la última traviesa\"",
+ "url": "https://www.rtve.es/play/videos/telediario-fin-de-semana/feijoo-se-compromete-llevar-cambio-gobierno-tras-29n-auditar-sistema-ferroviario-hasta-ultima-traviesa/17304789/",
+ "language": "es",
+ "duration_s": 68.99,
+ "sha256": "ea6882f7e693a8fa9012a101edbdcae94ae27f2ffbc0f490a26ad040eefce37f",
+ "fetched_at": "2026-11-10T08:43:14+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:38:44+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.76, next 0.36",
+   "talk_s": 42.5
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.48 < 0.65",
+   "talk_s": 24.1
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 3.34,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "El PP se compromete a empezar una nueva etapa tras el 29N.",
+   "marks": [
+    [
+     0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "start": 3.48,
+   "end": 7.38,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Vamos a bajar el telón y vamos a levantar las alfombras.",
+   "marks": [
+    [
+     0,
+     3.5
+    ]
+   ]
+  },
+  {
+   "start": 7.68,
+   "end": 12.86,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Feijóo pone el foco en el accidente de Urda y critica que el Gobierno haya puesto de ejemplo a Óscar Puente tras su dimisión.",
+   "marks": [
+    [
+     0,
+     7.7
+    ],
+    [
+     58,
+     10.1
+    ]
+   ]
+  },
+  {
+   "start": 13.04,
+   "end": 19.42,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Hemos visto más abrazos del PSOE y de sus socios al ministro dimitido que a las víctimas.",
+   "marks": [
+    [
+     0,
+     13.0
+    ],
+    [
+     61,
+     17.6
+    ]
+   ]
+  },
+  {
+   "start": 19.64,
+   "end": 24.9,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "El líder del PP asegura que el Ministerio de Transportes es el reflejo de la gestión de Sánchez y se compromete.",
+   "marks": [
+    [
+     0,
+     19.6
+    ],
+    [
+     63,
+     22.5
+    ]
+   ]
+  },
+  {
+   "start": 25.02,
+   "end": 30.38,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "También auditaremos el transporte ferroviario. Los más preparados volverán a estar al frente y",
+   "marks": [
+    [
+     0,
+     25.0
+    ],
+    [
+     47,
+     27.1
+    ],
+    [
+     86,
+     29.7
+    ]
+   ]
+  },
+  {
+   "start": 30.38,
+   "end": 30.92,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "avisan.",
+   "marks": [
+    [
+     0,
+     30.4
+    ]
+   ]
+  },
+  {
+   "start": 31.04,
+   "end": 42.98,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Si el dinero de la seguridad de los trenes ha acabado en el Partido Socialista o en el bolsillo de alguno de los suyos, no bastará con que se marchen. Tendrán que responder ante la justicia.",
+   "marks": [
+    [
+     0,
+     31.0
+    ],
+    [
+     57,
+     34.0
+    ],
+    [
+     120,
+     37.8
+    ],
+    [
+     151,
+     40.5
+    ]
+   ]
+  },
+  {
+   "start": 43.12,
+   "end": 44.56,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Dice que es momento de...",
+   "marks": [
+    [
+     0,
+     43.1
+    ]
+   ]
+  },
+  {
+   "start": 44.56,
+   "end": 54.32,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Toca mirar a Ceuta, pero también toca mirar a las neveras. Las mujeres que levantan este país también merecen que el gobierno de las orgías se vaya.",
+   "marks": [
+    [
+     0,
+     44.6
+    ],
+    [
+     59,
+     47.8
+    ],
+    [
+     63,
+     48.1
+    ],
+    [
+     133,
+     52.7
+    ]
+   ]
+  },
+  {
+   "start": 54.32,
+   "end": 67.64,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Acusa al gobierno también de asustar con temas como las pensiones Y pide a los suyos Ir a votar unidos",
+   "marks": [
+    [
+     0,
+     54.3
+    ],
+    [
+     68,
+     63.6
+    ]
+   ]
+  }
+ ]
+}

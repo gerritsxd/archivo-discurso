@@ -1,0 +1,900 @@
+{
+ "id": "2026-09-24-montero-fd8543",
+ "date": "2026-09-24",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "Podemos YouTube",
+ "title": "Urbagestión desahucia a Maricarmen - Irene Montero en RTVE",
+ "url": "https://www.youtube.com/watch?v=-wlCU3AqyH4",
+ "language": "es",
+ "duration_s": 496.41,
+ "sha256": "b76bf2b660ec95f6cc5fd19bf4cd20ade87545d7d5c1178c6cabacf7ab048a48",
+ "fetched_at": "2026-10-26T16:39:39+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T11:49:31+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.82, next 0.32",
+   "talk_s": 397.7
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.37 < 0.65",
+   "talk_s": 46.4
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 6s of speech",
+   "talk_s": 6.0
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.31 < 0.65",
+   "talk_s": 24.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 0.82,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Buenas tardes.",
+   "marks": [
+    [
+     0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "start": 2.29,
+   "end": 3.63,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "¿Qué tal? Buenas tardes, Gonzalo.",
+   "marks": [
+    [
+     0,
+     2.3
+    ],
+    [
+     10,
+     2.8
+    ]
+   ]
+  },
+  {
+   "start": 4.95,
+   "end": 5.43,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Por decir algo.",
+   "marks": [
+    [
+     0,
+     5.0
+    ]
+   ]
+  },
+  {
+   "start": 5.73,
+   "end": 5.87,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Señora",
+   "marks": [
+    [
+     0,
+     5.7
+    ]
+   ]
+  },
+  {
+   "start": 5.87,
+   "end": 10.21,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Montero, ¿de quién es la responsabilidad política de lo que ha ocurrido hoy en el desahucio de Mari Carmen?",
+   "marks": [
+    [
+     0,
+     5.9
+    ],
+    [
+     72,
+     8.9
+    ]
+   ]
+  },
+  {
+   "start": 12.84,
+   "end": 116.2,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Pues es muy buena pregunta, porque ninguna de las personas que podían haber hecho algo para evitar este desahucio van a sentir ni por asomo el miedo que había sentido Mari Carmen y que sienten a diario muchas Mari Carmenes que están en riesgo de desahucio, que pueden ser desahuciadas. Y eso es lo terrorífico, que aquí hay un gobierno que tenía que haber hecho un real decreto, que tenía que haber mandatado otro tipo de dispositivo policial que no abusase de la fuerza como han abusado hoy. Y tenemos un fondo buitre UrbaGestión que no sabemos qué habrán hecho los señores que están al frente de UrbaGestión, no les conocemos sus caras, no tienen que dar la cara, no sabemos dónde viven, No sabemos si están comiendo, disfrutando de haber desahuciado a una señora que nunca tienen que responder ante la sociedad pero que están tomando estas decisiones. Hay una jueza que tiene una carta del Comité desde Naciones Unidas diciendo que este desalojo es ilegal y aún así ha priorizado el derecho de una empresa, supuesto derecho, a rentabilizar sus posesiones a que una señora de 87 años viva en su casa en la que yo he ido viviendo 71 años. Que no siga nuestra vida como si nada después de que dejen en la calle a una mujer anciana de 87 años sin alternativa habitacional mientras los fondos buitres están forrándolas y frotando las manos especulando.",
+   "marks": [
+    [
+     0,
+     12.8
+    ],
+    [
+     70,
+     16.3
+    ],
+    [
+     134,
+     19.6
+    ],
+    [
+     195,
+     22.6
+    ],
+    [
+     268,
+     26.2
+    ],
+    [
+     286,
+     27.1
+    ],
+    [
+     336,
+     30.6
+    ],
+    [
+     399,
+     34.0
+    ],
+    [
+     471,
+     38.2
+    ],
+    [
+     493,
+     39.4
+    ],
+    [
+     538,
+     42.6
+    ],
+    [
+     611,
+     45.4
+    ],
+    [
+     669,
+     48.2
+    ],
+    [
+     753,
+     52.6
+    ],
+    [
+     819,
+     56.2
+    ],
+    [
+     855,
+     58.2
+    ],
+    [
+     889,
+     60.2
+    ],
+    [
+     961,
+     64.2
+    ],
+    [
+     1030,
+     68.9
+    ],
+    [
+     1094,
+     73.5
+    ],
+    [
+     1140,
+     105.4
+    ],
+    [
+     1144,
+     105.4
+    ],
+    [
+     1202,
+     107.9
+    ],
+    [
+     1271,
+     111.9
+    ]
+   ]
+  },
+  {
+   "start": 116.62,
+   "end": 134.44,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Estamos viendo de hecho las imágenes mientras hablamos y parece que esa convocatoria puede terminar siendo masiva. A Madrid se viene a ser propietario, son palabras de la presidenta de la Comunidad de Madrid, de Díaz Ayuso. ¿Es la capital un sitio en el que ya solo puede vivir gente que se pueda permitir comprar una casa?",
+   "marks": [
+    [
+     0,
+     116.6
+    ],
+    [
+     72,
+     120.2
+    ],
+    [
+     115,
+     123.0
+    ],
+    [
+     152,
+     125.3
+    ],
+    [
+     217,
+     127.9
+    ],
+    [
+     224,
+     128.6
+    ],
+    [
+     272,
+     132.7
+    ]
+   ]
+  },
+  {
+   "start": 137.61,
+   "end": 219.03,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Es mentira. La mayoría de las familias no pueden ni siquiera dar una entrada para una hipoteca. No. Madrid es para los especuladores. Madrid con Ayuso es para quienes quieren hacer negocio con la vivienda. El problema es que las casas son para vivir y que ahora mismo las familias no pueden ni alquilar ni comprar. No es verdad que Madrid sea para los propietarios. Madrid con Ayuso es para los especuladores. Y eso es lo que tiene que acabar en Madrid y en toda España. Si las casas son para vivir hay que prohibir la compra para especular. Si prohibiésemos la compra para especular, Urbagestión no sería propietaria de la casa de Mari Carmen. Vamos a expropiar el uso de las casas que acumulan esos grandes tenedores, entonces no se habría producido el desahucio de Mari Carmen. Vamos a prohibir los desahucios en situaciones de vulnerabilidad, todos los desalojos sin alternativa habitacional. Es que, de verdad, las medidas están ahí, vamos a bajar el precio de los alquileres por ley. Pero es que no, es que le dejamos una alfombra roja a los especuladores para que campen a sus anchas. Y todavía esta señora que si no llega a ver una investigación periodística estaría viviendo en este ático diciendo que pobre Mari Carmen pero que es el libre mercado, que hay que esforzarse más para que no te desahucien, pues eso es lo que tiene que acabar. Eso es lo que tiene que acabar. Que hagan lo que quieran con nuestras vidas y que la riqueza deje de concentrarse y que acabemos ya con la compra de viviendas para especular, que las casas son para vivir y es muy sencillo prohibirlo, de verdad, con un poco de voluntad política.",
+   "marks": [
+    [
+     0,
+     137.6
+    ],
+    [
+     12,
+     138.2
+    ],
+    [
+     65,
+     141.2
+    ],
+    [
+     96,
+     142.6
+    ],
+    [
+     100,
+     143.3
+    ],
+    [
+     134,
+     145.4
+    ],
+    [
+     141,
+     145.8
+    ],
+    [
+     206,
+     148.9
+    ],
+    [
+     209,
+     149.4
+    ],
+    [
+     268,
+     152.9
+    ],
+    [
+     315,
+     155.6
+    ],
+    [
+     332,
+     157.0
+    ],
+    [
+     366,
+     158.5
+    ],
+    [
+     410,
+     160.8
+    ],
+    [
+     458,
+     163.3
+    ],
+    [
+     471,
+     164.1
+    ],
+    [
+     519,
+     166.3
+    ],
+    [
+     542,
+     167.6
+    ],
+    [
+     606,
+     170.3
+    ],
+    [
+     645,
+     172.2
+    ],
+    [
+     670,
+     173.9
+    ],
+    [
+     742,
+     177.3
+    ],
+    [
+     781,
+     178.8
+    ],
+    [
+     816,
+     180.8
+    ],
+    [
+     897,
+     185.3
+    ],
+    [
+     908,
+     185.9
+    ],
+    [
+     970,
+     188.2
+    ],
+    [
+     990,
+     189.3
+    ],
+    [
+     1028,
+     191.1
+    ],
+    [
+     1092,
+     194.1
+    ],
+    [
+     1094,
+     194.3
+    ],
+    [
+     1167,
+     198.3
+    ],
+    [
+     1238,
+     201.7
+    ],
+    [
+     1298,
+     204.4
+    ],
+    [
+     1350,
+     206.7
+    ],
+    [
+     1357,
+     207.2
+    ],
+    [
+     1382,
+     208.1
+    ],
+    [
+     1420,
+     209.3
+    ],
+    [
+     1482,
+     213.1
+    ],
+    [
+     1548,
+     215.7
+    ],
+    [
+     1610,
+     218.4
+    ]
+   ]
+  },
+  {
+   "start": 219.95,
+   "end": 229.41,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Señora Montero, esta mañana usted ha tenido un enfrentamiento con la policía que le ha acusado de soliviantar a las masas. ¿Qué ha ocurrido? Vamos a ver primero el momento en imagen.",
+   "marks": [
+    [
+     0,
+     219.9
+    ],
+    [
+     77,
+     223.5
+    ],
+    [
+     123,
+     226.4
+    ],
+    [
+     141,
+     227.3
+    ]
+   ]
+  },
+  {
+   "start": 230.09,
+   "end": 237.4,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "O deja de soliviantar a las masas o se la lleva",
+   "marks": [
+    [
+     0,
+     230.1
+    ]
+   ]
+  },
+  {
+   "start": 237.4,
+   "end": 238.16,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "a las masas.",
+   "marks": [
+    [
+     0,
+     237.4
+    ]
+   ]
+  },
+  {
+   "start": 239.18,
+   "end": 239.44,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Estoy acusada.",
+   "marks": [
+    [
+     0,
+     239.2
+    ]
+   ]
+  },
+  {
+   "start": 240.5,
+   "end": 241.92,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Estoy acusada.",
+   "marks": [
+    [
+     0,
+     240.5
+    ]
+   ]
+  },
+  {
+   "start": 245.02,
+   "end": 246.58,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Cuéntenos, ¿qué ha pasado en ese momento?",
+   "marks": [
+    [
+     0,
+     245.0
+    ]
+   ]
+  },
+  {
+   "start": 249.13,
+   "end": 363.79,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Bueno, era un momento de mucha tensión en el que la policía estaba haciendo un uso claramente desproporcionado de la fuerza. Había centenares de personas ejerciendo un derecho constitucional que está especialmente protegido. La policía debería proteger el ejercicio de ese derecho. Eran personas que estábamos allí ejerciendo el derecho de reunión pacíficamente, acompañando a Mari Carmen en un momento crítico en el que iba a ser desahuciada y estaban haciendo un uso desproporcionado de la fuerza. Entonces, de pronto ha llegado este mando, ha salido de la nada este mando policial, me ha amenazado diciendo que me tuviese a las consecuencias y seguía soliviantando a las masas La gente está soliviantada. Claro que está soliviantada. Si desahucian a una vecina de 87 años y la dejan en la puñetera calle, cualquier persona decente se solivianta. Y entonces le he explicado que es mi trabajo observar que no haya un uso desproporcionado de la fuerza. Es parte del trabajo que tenemos los cargos públicos, también para velar por los derechos constitucionales como es el derecho de reunión. El problema es quién ha dado la orden de que este dispositivo policial se dedique a pegar palos. Porque en Ceuta el otro día, con nazis apaleando y pegando, tirando piedras a un coche con gente dentro, pudiendo haber habido una desgracia mucho mayor de la que ya estamos viendo en Ceuta, la policía estaba con la gorrita y con los brazos descamisados. Y hoy, ante centenares de personas que iban a impedir un desahucio sin alternativa habitacional, que iban a defender a una anciana de 87 años, se han puesto el casco a las 7 de la mañana, dos horas y media antes de que el dispositivo policial tuviese que, de que llegase la comisión judicial para efectuar ese desahucio. Entonces, ¿ahí qué hace delegación de gobierno y qué hace el gobierno de España para que la policía se sienta con manga ancha para poder ejercer un uso desproporcionado de la fuerza? Y de verdad, mira, lo que les gritaba la gente, que es lo que creo que siente cualquiera, es que si fuese su madre, si fuese la madre de cualquiera de esos agentes, nosotros estaríamos en el mismo sitio donde estarían ellos.",
+   "marks": [
+    [
+     0,
+     249.1
+    ],
+    [
+     60,
+     252.0
+    ],
+    [
+     125,
+     254.8
+    ],
+    [
+     145,
+     256.5
+    ],
+    [
+     225,
+     260.8
+    ],
+    [
+     244,
+     261.8
+    ],
+    [
+     282,
+     264.1
+    ],
+    [
+     326,
+     266.6
+    ],
+    [
+     403,
+     271.7
+    ],
+    [
+     465,
+     274.9
+    ],
+    [
+     500,
+     276.3
+    ],
+    [
+     543,
+     278.3
+    ],
+    [
+     610,
+     281.2
+    ],
+    [
+     680,
+     284.4
+    ],
+    [
+     708,
+     287.3
+    ],
+    [
+     737,
+     288.6
+    ],
+    [
+     757,
+     289.4
+    ],
+    [
+     818,
+     292.9
+    ],
+    [
+     849,
+     294.8
+    ],
+    [
+     886,
+     296.4
+    ],
+    [
+     953,
+     299.3
+    ],
+    [
+     956,
+     299.7
+    ],
+    [
+     1030,
+     303.7
+    ],
+    [
+     1091,
+     306.2
+    ],
+    [
+     1106,
+     307.2
+    ],
+    [
+     1173,
+     310.8
+    ],
+    [
+     1188,
+     311.6
+    ],
+    [
+     1237,
+     314.9
+    ],
+    [
+     1308,
+     318.9
+    ],
+    [
+     1372,
+     321.4
+    ],
+    [
+     1443,
+     325.1
+    ],
+    [
+     1510,
+     329.5
+    ],
+    [
+     1580,
+     333.6
+    ],
+    [
+     1631,
+     336.5
+    ],
+    [
+     1699,
+     340.0
+    ],
+    [
+     1764,
+     342.8
+    ],
+    [
+     1779,
+     343.5
+    ],
+    [
+     1844,
+     346.0
+    ],
+    [
+     1909,
+     351.3
+    ],
+    [
+     1947,
+     352.8
+    ],
+    [
+     1973,
+     354.6
+    ],
+    [
+     2037,
+     357.7
+    ],
+    [
+     2095,
+     360.4
+    ]
+   ]
+  },
+  {
+   "start": 364.11,
+   "end": 385.69,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Medio centenar de agentes y 15 furgones de la Policía Nacional. Y sin embargo, el delegado del gobierno ha dicho esta mañana que él no tenía nada que ver con el despliegue. ¿A quién hay que pedir responsabilidades? Porque él ha lanzado la pelota a la Policía Judicial. No sé si ustedes han tenido ocasión de pedirle explicaciones al delegado del gobierno que se ha quitado la escena de en medio.",
+   "marks": [
+    [
+     0,
+     364.1
+    ],
+    [
+     64,
+     369.1
+    ],
+    [
+     66,
+     369.4
+    ],
+    [
+     132,
+     372.2
+    ],
+    [
+     173,
+     374.2
+    ],
+    [
+     190,
+     375.0
+    ],
+    [
+     215,
+     376.0
+    ],
+    [
+     269,
+     379.3
+    ],
+    [
+     342,
+     383.4
+    ]
+   ]
+  },
+  {
+   "start": 388.64,
+   "end": 464.16,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Es que basta ya de tirarse la pelota de un lado para otro, porque cuando la policía quiere, la policía y los mandos policiales informan de que no tienen capacidad por la cantidad de gente que hay o por las condiciones de vulnerabilidad en la que está esa señora, por su obligación de respetar los derechos constitucionales, por su obligación de garantizar los derechos humanos, podrían perfectamente haberse puesto a jugar a favor de obra, haber impedido el desahucio. Igual que la jueza y la comisión judicial, al ver que Mari Carmen, que la han tenido que sacar a llevársela al hospital, que es una mujer de 87 años, pues la comisión judicial podía haber dicho no se puede ejecutar este desahucio en este momento, no le han dado ni dos horas para sacar sus enseres personales de la vivienda en el primer intento de desahucio en domicilio Este era el primer intento de desahucio. ¿Por qué no ha jugado la policía, la jueza, la comisión judicial, la delegación de gobierno, el gobierno de España, la Comunidad de Madrid, el Ayuntamiento de Madrid? ¿Por qué nadie ha jugado a favor de obra? ¿Por qué importa más el negocio de un fondo buitre que la vida de una señora? Es que, de verdad, que nadie quiere vivir en un mundo así, que es que se te cae el alma a los pies, de verdad, que es que no lo podemos tolerar.",
+   "marks": [
+    [
+     0,
+     388.6
+    ],
+    [
+     53,
+     391.2
+    ],
+    [
+     127,
+     395.2
+    ],
+    [
+     192,
+     398.8
+    ],
+    [
+     255,
+     401.6
+    ],
+    [
+     342,
+     406.2
+    ],
+    [
+     425,
+     410.0
+    ],
+    [
+     469,
+     411.8
+    ],
+    [
+     490,
+     412.9
+    ],
+    [
+     554,
+     415.4
+    ],
+    [
+     613,
+     419.0
+    ],
+    [
+     684,
+     423.2
+    ],
+    [
+     744,
+     425.9
+    ],
+    [
+     814,
+     429.7
+    ],
+    [
+     881,
+     444.1
+    ],
+    [
+     886,
+     444.4
+    ],
+    [
+     950,
+     447.9
+    ],
+    [
+     1024,
+     451.6
+    ],
+    [
+     1048,
+     452.6
+    ],
+    [
+     1090,
+     454.3
+    ],
+    [
+     1148,
+     457.6
+    ],
+    [
+     1168,
+     458.8
+    ],
+    [
+     1210,
+     460.7
+    ],
+    [
+     1256,
+     462.3
+    ]
+   ]
+  },
+  {
+   "start": 464.86,
+   "end": 473.7,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pues ahí quedan todas esas preguntas que de momento no nos facilitan las respuestas. Irene Montero, muchas gracias por atender nuevamente a Malas Lenguas.",
+   "marks": [
+    [
+     0,
+     464.9
+    ],
+    [
+     69,
+     469.7
+    ],
+    [
+     85,
+     470.3
+    ]
+   ]
+  }
+ ]
+}

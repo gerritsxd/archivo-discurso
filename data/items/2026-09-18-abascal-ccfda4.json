@@ -1,0 +1,1397 @@
+{
+ "id": "2026-09-18-abascal-ccfda4",
+ "date": "2026-09-18",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "🔴 ABASCAL EN CATALUÑA: declaración a medios desde Tarragona",
+ "url": "https://www.youtube.com/watch?v=vWhbD9xvG-8",
+ "language": "es",
+ "duration_s": 1700.07,
+ "sha256": "35e00dc27d66714110cbf0fc2ab1b4ea34e5299723e9cd20bc2172e29f6e4164",
+ "fetched_at": "2026-10-26T16:36:18+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T13:38:40+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_04": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.84, next 0.33",
+   "talk_s": 558.2
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.36 < 0.65",
+   "talk_s": 40.2
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.20 < 0.65",
+   "talk_s": 50.8
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.14 < 0.65",
+   "talk_s": 30.6
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.12 < 0.65",
+   "talk_s": 59.9
+  }
+ },
+ "turns": [
+  {
+   "start": 816.4,
+   "end": 994.76,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Si quiere póngase aquí, pues a esta distancia va bien, ¿eh? Va a tapar ahí. ¿Usted le tapa el de seguridad? No. Bueno, muy buenos días, muchas gracias por su atención a todos los profesionales de los medios de comunicación. Llevamos recorriendo España hace mucho tiempo, ayer en Lérida, hoy en Tarragona, y en todas partes escuchamos exactamente los mismos problemas. La invasión migratoria que atenaza a nuestra sociedad, que trae colapso a los servicios públicos, que trae colapso al sistema sanitario, que trae inseguridad a las calles, que destruye el mercado de la vivienda que hoy es absolutamente inaccesible para los jóvenes. En todas partes escuchamos quejas por las ayudas sociales a los de fuera y el desprecio a los de dentro. En todas partes escuchamos la misma preocupación de que los salarios reales son cada vez más bajos y la cesta de la compra cada vez más alta. La misma queja y lamento por las infraestructuras cada vez más decadentes y degradadas en el momento en que los españoles pagan más impuestos. Y en medio de todo eso, Ceuta como el ejemplo y el destino del lugar al que nos lleva la traición de Pedro Sánchez. Avalanchas humanas, agresiones sexuales, asaltos y pillaje en comercios, violencia en los robos contra ancianos, Abandonos, ocupaciones y una situación que los ceutíes no pueden soportar más y que viven con miedo y con sensación de abandono. El señor Vivas haría bien en aceptar la propuesta de Vox de romper su acuerdo con los islamistas y con los tránsfugas socialistas en Ceuta y aceptar la conformación de un gobierno fuerte junto a Vox en la ciudad de Ceuta que responda a los intereses de los españoles y que señale la traición de Pedro Sánchez. Mientras no hace eso, nosotros seguiremos recorriendo España con nuestro mensaje de remigración para todos aquellos que están en España pero sin trabajar y viviendo del esfuerzo de los españoles y de las ayudas sociales que no llegan a los españoles. Seguiremos pidiendo también prioridad nacional de los españoles en el acceso a las viviendas sociales y en el acceso a las ayudas públicas y por supuesto un cambio legislativo en todo lo que tiene que ver con la sobreregulación y con la asfixia fiscal que está destruyendo los autónomos y la prosperidad. Muchísimas gracias por su atención y me pongo a su disposición para contestar a cualquier pregunta.",
+   "marks": [
+    [
+     0,
+     816.4
+    ],
+    [
+     60,
+     835.8
+    ],
+    [
+     63,
+     836.1
+    ],
+    [
+     76,
+     858.6
+    ],
+    [
+     108,
+     861.5
+    ],
+    [
+     112,
+     863.0
+    ],
+    [
+     123,
+     866.7
+    ],
+    [
+     196,
+     870.7
+    ],
+    [
+     224,
+     872.5
+    ],
+    [
+     279,
+     876.2
+    ],
+    [
+     357,
+     880.9
+    ],
+    [
+     368,
+     881.3
+    ],
+    [
+     440,
+     885.5
+    ],
+    [
+     514,
+     889.8
+    ],
+    [
+     583,
+     893.1
+    ],
+    [
+     634,
+     895.6
+    ],
+    [
+     668,
+     897.5
+    ],
+    [
+     724,
+     900.4
+    ],
+    [
+     739,
+     901.0
+    ],
+    [
+     795,
+     903.8
+    ],
+    [
+     852,
+     906.9
+    ],
+    [
+     881,
+     908.0
+    ],
+    [
+     910,
+     910.1
+    ],
+    [
+     985,
+     913.8
+    ],
+    [
+     1024,
+     916.5
+    ],
+    [
+     1048,
+     917.8
+    ],
+    [
+     1104,
+     922.2
+    ],
+    [
+     1140,
+     924.7
+    ],
+    [
+     1191,
+     929.5
+    ],
+    [
+     1278,
+     936.5
+    ],
+    [
+     1343,
+     939.5
+    ],
+    [
+     1382,
+     942.4
+    ],
+    [
+     1408,
+     943.8
+    ],
+    [
+     1468,
+     947.5
+    ],
+    [
+     1547,
+     951.8
+    ],
+    [
+     1603,
+     954.7
+    ],
+    [
+     1665,
+     958.5
+    ],
+    [
+     1692,
+     959.7
+    ],
+    [
+     1753,
+     962.9
+    ],
+    [
+     1828,
+     967.8
+    ],
+    [
+     1892,
+     970.7
+    ],
+    [
+     1943,
+     973.8
+    ],
+    [
+     1971,
+     974.9
+    ],
+    [
+     2045,
+     979.4
+    ],
+    [
+     2100,
+     982.4
+    ],
+    [
+     2171,
+     986.0
+    ],
+    [
+     2235,
+     990.3
+    ],
+    [
+     2248,
+     990.9
+    ],
+    [
+     2311,
+     993.3
+    ]
+   ]
+  },
+  {
+   "start": 994.76,
+   "end": 1011.45,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Vox pide rompa definitivamente con esa alianza con la oposición y que deje ya el Bordón. ¿Por qué cree que se resiste tanto a hacer ese gesto?",
+   "marks": [
+    [
+     0,
+     994.8
+    ],
+    [
+     70,
+     1004.0
+    ],
+    [
+     89,
+     1007.5
+    ],
+    [
+     126,
+     1010.2
+    ]
+   ]
+  },
+  {
+   "start": 1012.35,
+   "end": 1059.45,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "No lo sé, eso lo tendrá que explicar el Partido Popular de Ceuta y el Partido Popular Nacional, pero lo cierto es que en Ceuta hay una amplísima mayoría entre Partido Popular y Vox. El señor Vivas desde el principio eligió el acuerdo con los islamistas y con los enviados de Marruecos y con los socialistas, que después se han pegado. Pero esa es la elección que ha hecho. El señor Vivas eligió que al líder de Vox, que soy yo, se le declarara persona non grata en la ciudad en la que había ganado las elecciones. Esa es la realidad. Pero la realidad también es que los ceutíes están con nuestro mensaje y nosotros creemos que el gobierno de Ceuta debe responder a lo que dice la inmensa mayoría de los ceutíes en este momento. y eso solo es posible con un acuerdo con Vox y sobre la base de lo que Vox está pidiendo en materia de defensa de las fronteras, en materia de defensa de nuestra integridad territorial.",
+   "marks": [
+    [
+     0,
+     1012.4
+    ],
+    [
+     59,
+     1015.3
+    ],
+    [
+     121,
+     1018.8
+    ],
+    [
+     182,
+     1022.1
+    ],
+    [
+     191,
+     1022.6
+    ],
+    [
+     259,
+     1027.3
+    ],
+    [
+     327,
+     1031.6
+    ],
+    [
+     335,
+     1032.1
+    ],
+    [
+     373,
+     1033.5
+    ],
+    [
+     388,
+     1034.1
+    ],
+    [
+     444,
+     1037.7
+    ],
+    [
+     502,
+     1039.7
+    ],
+    [
+     514,
+     1040.5
+    ],
+    [
+     534,
+     1041.5
+    ],
+    [
+     570,
+     1042.7
+    ],
+    [
+     642,
+     1047.4
+    ],
+    [
+     703,
+     1050.4
+    ],
+    [
+     728,
+     1051.4
+    ],
+    [
+     765,
+     1053.2
+    ],
+    [
+     817,
+     1055.8
+    ],
+    [
+     882,
+     1058.5
+    ]
+   ]
+  },
+  {
+   "start": 1059.95,
+   "end": 1076.69,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Ok, Diario ha publicado en exclusiva el caso de Viruela de Mono, de uno de los invasores. ¿Considera que el gobierno de Sánchez está pretendiendo tal vez una alerta sanitaria? ¿Por qué no se reacciona ante esto, teniendo en cuenta nuestros antecedentes?",
+   "marks": [
+    [
+     0,
+     1060.0
+    ],
+    [
+     65,
+     1065.1
+    ],
+    [
+     90,
+     1067.9
+    ],
+    [
+     133,
+     1069.6
+    ],
+    [
+     176,
+     1072.8
+    ],
+    [
+     206,
+     1074.8
+    ]
+   ]
+  },
+  {
+   "start": 1077.01,
+   "end": 1150.21,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Yo no sé qué es lo que está pretendiendo Pedro Sánchez o de qué modo lo pretende hacer. Sí sé que pretende perpetuarse en el poder y sé que hasta ahora ha utilizado absolutamente cualquier tipo de catástrofe en donde siempre ha buscado culpables eludiendo su propia responsabilidad, desde Adamuz hasta las inundaciones de Valencia, pasando por la invasión migratoria. Sánchez es un experto en escurrir el bulto y señalar a los demás cuando es culpable de toda la ruina, de todas las traiciones que los españoles vienen padeciendo desde hace mucho tiempo. Y ahora lo que ha traído, pues también, junto a la inseguridad y el colapso de nuestro sistema público, enfermedades desconocidas en España. No solo es ese caso de viruela del mono, sino otro tipo de enfermedades infecciosas y muy contagiosas que están llegando también con esta invasión de Ceuta. Porque en este caso hablamos de una invasión, hablamos siempre de invasión migratoria porque es el modo en el que está llevando la inmigración masiva a España. En el caso de Ceuta estamos denunciando la guerra híbrida que promueve Marruecos y que ejerce contra nuestros territorios de Ceuta y Melilla de una manera que trata de confundir a la opinión pública española y que en parte lo está consiguiendo, pero cuenta con el apoyo del candidato marroquí en España, que es Pedro Sánchez.",
+   "marks": [
+    [
+     0,
+     1077.0
+    ],
+    [
+     57,
+     1080.0
+    ],
+    [
+     88,
+     1081.4
+    ],
+    [
+     122,
+     1083.1
+    ],
+    [
+     194,
+     1087.7
+    ],
+    [
+     283,
+     1092.5
+    ],
+    [
+     368,
+     1097.9
+    ],
+    [
+     427,
+     1100.9
+    ],
+    [
+     494,
+     1104.0
+    ],
+    [
+     555,
+     1106.1
+    ],
+    [
+     566,
+     1107.0
+    ],
+    [
+     631,
+     1111.0
+    ],
+    [
+     696,
+     1115.0
+    ],
+    [
+     711,
+     1115.8
+    ],
+    [
+     782,
+     1120.8
+    ],
+    [
+     853,
+     1125.1
+    ],
+    [
+     860,
+     1125.2
+    ],
+    [
+     939,
+     1127.9
+    ],
+    [
+     1003,
+     1131.2
+    ],
+    [
+     1013,
+     1131.8
+    ],
+    [
+     1071,
+     1135.4
+    ],
+    [
+     1146,
+     1140.0
+    ],
+    [
+     1212,
+     1144.7
+    ],
+    [
+     1277,
+     1147.6
+    ]
+   ]
+  },
+  {
+   "start": 1150.21,
+   "end": 1168.17,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hoy se ha iniciado el traslado de los migrantes hacia el puerto. ¿Cree que esto puede ser como una puerta abierta para que se inicien y se reactiven ya las devoluciones? ¿Cómo valora ese traslado? ¿Cómo se ha hecho? Y también las referencias al ministro Bolaños acerca del tema.",
+   "marks": [
+    [
+     0,
+     1150.2
+    ],
+    [
+     65,
+     1154.0
+    ],
+    [
+     126,
+     1158.8
+    ],
+    [
+     170,
+     1162.3
+    ],
+    [
+     197,
+     1164.1
+    ],
+    [
+     203,
+     1164.2
+    ],
+    [
+     216,
+     1164.9
+    ],
+    [
+     273,
+     1168.0
+    ]
+   ]
+  },
+  {
+   "start": 1168.49,
+   "end": 1168.95,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "¿Acerca de?",
+   "marks": [
+    [
+     0,
+     1168.5
+    ]
+   ]
+  },
+  {
+   "start": 1169.15,
+   "end": 1173.53,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Del ministro Bolaños ha dicho exactamente... Espera, ¿quiere exactamente que le diga?",
+   "marks": [
+    [
+     0,
+     1169.2
+    ],
+    [
+     45,
+     1172.1
+    ]
+   ]
+  },
+  {
+   "start": 1173.65,
+   "end": 1213.47,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Es que no lo suelo escuchar mucho a ese señor. Pero no pasa nada, luego me lo pregunta. Mientras tanto, contesto lo otro. Yo lo que he visto en lo que han llamado traslados son avalanchas humanas corriendo por la ciudad de Ceuta, generando miedo en las calles y me han parecido unas imágenes absolutamente dantescas que dan verdadero miedo a los ceutíes. Yo espero que salgan así, que salgan corriendo y que salgan cuanto antes. Eso es lo único que voy a valorar, eso es lo único que voy a aplaudir, junto con la defensa activa de nuestras fronteras que han de ser militarizadas, Comunidades que tienen que perfeccionarse, que tienen que levantarse muros más grandes, espigones más fuertes para defender nuestro territorio y para defender la tranquilidad, la libertad y la prosperidad de la gente que vive en Ceuta.",
+   "marks": [
+    [
+     0,
+     1173.7
+    ],
+    [
+     47,
+     1175.2
+    ],
+    [
+     55,
+     1175.7
+    ],
+    [
+     88,
+     1177.2
+    ],
+    [
+     122,
+     1179.7
+    ],
+    [
+     125,
+     1180.0
+    ],
+    [
+     188,
+     1182.9
+    ],
+    [
+     260,
+     1187.7
+    ],
+    [
+     340,
+     1193.5
+    ],
+    [
+     355,
+     1194.2
+    ],
+    [
+     404,
+     1196.3
+    ],
+    [
+     429,
+     1197.5
+    ],
+    [
+     464,
+     1199.0
+    ],
+    [
+     521,
+     1201.5
+    ],
+    [
+     603,
+     1204.9
+    ],
+    [
+     690,
+     1209.0
+    ],
+    [
+     770,
+     1212.1
+    ]
+   ]
+  },
+  {
+   "start": 1214.03,
+   "end": 1221.35,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Señora Abascal, al hilo de Ceuta, ustedes hasta ahora han defendido la devolución en caliente de los migrantes, ¿aún así con la ley en la mano la siguen defendiendo?",
+   "marks": [
+    [
+     0,
+     1214.0
+    ],
+    [
+     71,
+     1217.8
+    ],
+    [
+     135,
+     1220.4
+    ]
+   ]
+  },
+  {
+   "start": 1222.25,
+   "end": 1250.37,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Nosotros defendemos siempre la devolución en caliente, no vamos a entrar en los debates tramposos de Pedro Sánchez, pero sobre todo defendemos que las fronteras se defiendan, se protejan, Y no que un traidor que hoy obedece a Mohamed VI y que es su candidato en España nos diga que decidió no defender las fronteras. Primero dice que lo decidieron los policías, cuando le reprochamos que echaba la responsabilidad y la culpa a los policías, dijo que no, que era una decisión que él asumía. Pues eso es lo único que vamos a denunciar y no vamos a entrar en ninguno de los debates tramposos de Pedro Sánchez.",
+   "marks": [
+    [
+     0,
+     1222.2
+    ],
+    [
+     76,
+     1225.0
+    ],
+    [
+     151,
+     1228.2
+    ],
+    [
+     216,
+     1232.3
+    ],
+    [
+     273,
+     1235.5
+    ],
+    [
+     317,
+     1238.0
+    ],
+    [
+     348,
+     1239.5
+    ],
+    [
+     425,
+     1242.3
+    ],
+    [
+     482,
+     1244.5
+    ],
+    [
+     490,
+     1246.0
+    ],
+    [
+     538,
+     1247.7
+    ]
+   ]
+  },
+  {
+   "start": 1250.61,
+   "end": 1255.73,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Se siguen defendiendo ahora mismo que se devuelvan a todas las personas, también menores, que se encuentran en Ceuta, que llegan a la península?",
+   "marks": [
+    [
+     0,
+     1250.6
+    ],
+    [
+     74,
+     1253.1
+    ]
+   ]
+  },
+  {
+   "start": 1256.45,
+   "end": 1291.99,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "El único que no defiende la devolución de los ilegales en España y la devolución de los menores es Pedro Sánchez. Porque parece que incluso Marruecos, probablemente de forma tramposa, porque ya sabemos que somos víctimas de una guerra híbrida de Marruecos que cuenta con el auxilio de Sánchez, ha dicho que está dispuesto a acoger a todos los que han entrado ilegalmente y acoger también a los menores para que vuelvan con sus familias. ¿Por qué no ocurre? Porque Pedro Sánchez lo retiene, porque Pedro Sánchez no quiere devolverlos, Pedro Sánchez quiere sustituir al pueblo español tanto con las regularizaciones masivas como con las nacionalizaciones masivas. Y no lo decimos nosotros, lo han dicho aquellos que hasta ahora han estado sosteniendo el gobierno de Pedro Sánchez.",
+   "marks": [
+    [
+     0,
+     1256.5
+    ],
+    [
+     65,
+     1260.5
+    ],
+    [
+     114,
+     1262.8
+    ],
+    [
+     132,
+     1263.6
+    ],
+    [
+     221,
+     1268.6
+    ],
+    [
+     285,
+     1270.8
+    ],
+    [
+     347,
+     1273.8
+    ],
+    [
+     419,
+     1276.8
+    ],
+    [
+     437,
+     1277.5
+    ],
+    [
+     457,
+     1278.2
+    ],
+    [
+     490,
+     1279.8
+    ],
+    [
+     575,
+     1283.5
+    ],
+    [
+     662,
+     1287.7
+    ],
+    [
+     664,
+     1287.9
+    ],
+    [
+     730,
+     1290.5
+    ]
+   ]
+  },
+  {
+   "start": 1292.37,
+   "end": 1302.99,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Hablaba este jueves de apartar el debate en Cataluña del independentismo. ¿Considera que es un proyecto fallido teniendo en cuenta la islamización cada vez más creciente en este territorio?",
+   "marks": [
+    [
+     0,
+     1292.4
+    ],
+    [
+     74,
+     1296.9
+    ],
+    [
+     85,
+     1297.4
+    ],
+    [
+     156,
+     1301.7
+    ]
+   ]
+  },
+  {
+   "start": 1302.99,
+   "end": 1359.39,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, yo no he hablado nunca de aparcar el debate sobre la integridad territorial de España. Es un debate que nosotros nunca vamos a aparcar, pero no es una propuesta de Vox, es que ese debate ha sido aparcado por la fuerza de los hechos, ha sido aparcado por el fracaso del golpe, a pesar de que los golpistas han sido indultados, y ha sido aparcado por la propia sociedad catalana que hoy tiene otros problemas. Vemos el respaldo a Vox y a otras fuerzas políticas que están cuestionando la inmigración masiva, que quieren defender unas fronteras fuertes, que quieren defender la propia identidad de los catalanes y del conjunto de los españoles, que quieren defender nuestra manera de vivir, nuestra libertad, la seguridad de las mujeres para andar por las calles y esas son las fuerzas políticas que van a crecer en Cataluña. No es Vox el que pide que se aparque un debate, es que ese debate ha sido aparcado por la sociedad porque hoy la gran preocupación de los catalanes y muy especialmente en algunas regiones, fundamentalmente en Lérida, en Gerona y en algunos barrios, es la inmigración masiva y sus consecuencias sobre todo tipo de servicios públicos y sobre la seguridad.",
+   "marks": [
+    [
+     0,
+     1303.0
+    ],
+    [
+     60,
+     1307.0
+    ],
+    [
+     94,
+     1308.2
+    ],
+    [
+     134,
+     1309.6
+    ],
+    [
+     194,
+     1312.3
+    ],
+    [
+     257,
+     1316.3
+    ],
+    [
+     316,
+     1319.2
+    ],
+    [
+     388,
+     1322.6
+    ],
+    [
+     415,
+     1323.7
+    ],
+    [
+     449,
+     1325.0
+    ],
+    [
+     539,
+     1329.5
+    ],
+    [
+     618,
+     1333.1
+    ],
+    [
+     695,
+     1336.0
+    ],
+    [
+     767,
+     1338.8
+    ],
+    [
+     830,
+     1341.5
+    ],
+    [
+     881,
+     1344.0
+    ],
+    [
+     943,
+     1346.5
+    ],
+    [
+     1036,
+     1351.6
+    ],
+    [
+     1104,
+     1356.0
+    ],
+    [
+     1173,
+     1359.1
+    ]
+   ]
+  },
+  {
+   "start": 1360.93,
+   "end": 1375.81,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sobre Bolaños, ya está, concretamente. ¿Qué ha dicho el señor ese? Ha vuelto a defender la labor del Gobierno y ha dicho textualmente frente a aquellos que ponen palos a las ruedas y que esperan que en lugar de una resolución tranquila y pacífica, literalmente, que el odio se esparza.",
+   "marks": [
+    [
+     0,
+     1360.9
+    ],
+    [
+     39,
+     1362.7
+    ],
+    [
+     67,
+     1363.6
+    ],
+    [
+     70,
+     1363.6
+    ],
+    [
+     141,
+     1366.8
+    ],
+    [
+     199,
+     1369.4
+    ],
+    [
+     274,
+     1375.1
+    ]
+   ]
+  },
+  {
+   "start": 1375.99,
+   "end": 1479.3,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Es un rollo lo del señor este con el odio a vueltas. Es que no entro en su categoría lingüística, ni en sus discursos, ni en sus reflexiones. Este señor es culpable, junto con Pedro Sánchez, de la violencia contra los ceutíes, del asalto de nuestra frontera. Y este señor tendría que ser juzgado, junto con Sánchez y con todo su gobierno, después de una votación en el Parlamento Nacional para aplicar el artículo 102 de la Constitución y poner tanto a Sánchez como a su gobierno a disposición de los tribunales para que juzguen a este gobierno por traición. Porque se dan los supuestos, el conocimiento de lo que se iba a producir, la relación con Marruecos en esos mismos momentos Y las consecuencias que ha habido sobre Ceuta y que no terminan. Por lo tanto, eso es lo único que tengo que decir de los traidores. Bueno, cuando hablamos del Partido Popular nunca se puede hablar con sencillez de un único partido. Lo he dicho muchas veces. El Partido Popular son 17 partidos regionales y cada uno hace una cosa distinta. Hay cuatro o seis partidos populares regionales que han entendido que tenían que llegar a acuerdos con Vox y que han modificado sus políticas. La dirección nacional del Partido Popular también ha entendido algunos mensajes necesarios para la sociedad española en estos momentos, pero en otros lugares el Partido Popular hace exactamente lo contrario. Pero bueno, aunque es un problema que padecen los españoles, tengo que decir que no es un problema mío, es un problema que tiene que resolver el Partido Popular, que cambia de discurso según cambia de territorio. Eso no lo hace Vox, que dice lo mismo todos los días y en todas partes.",
+   "marks": [
+    [
+     0,
+     1376.0
+    ],
+    [
+     53,
+     1380.2
+    ],
+    [
+     119,
+     1385.4
+    ],
+    [
+     142,
+     1386.2
+    ],
+    [
+     191,
+     1388.6
+    ],
+    [
+     259,
+     1392.3
+    ],
+    [
+     261,
+     1392.6
+    ],
+    [
+     326,
+     1395.5
+    ],
+    [
+     402,
+     1399.9
+    ],
+    [
+     466,
+     1402.8
+    ],
+    [
+     531,
+     1406.6
+    ],
+    [
+     559,
+     1407.5
+    ],
+    [
+     607,
+     1410.2
+    ],
+    [
+     667,
+     1413.0
+    ],
+    [
+     735,
+     1415.8
+    ],
+    [
+     748,
+     1416.4
+    ],
+    [
+     792,
+     1417.9
+    ],
+    [
+     816,
+     1435.6
+    ],
+    [
+     868,
+     1437.6
+    ],
+    [
+     916,
+     1441.0
+    ],
+    [
+     935,
+     1441.7
+    ],
+    [
+     942,
+     1442.2
+    ],
+    [
+     1004,
+     1446.0
+    ],
+    [
+     1023,
+     1446.9
+    ],
+    [
+     1079,
+     1452.3
+    ],
+    [
+     1140,
+     1454.5
+    ],
+    [
+     1166,
+     1455.5
+    ],
+    [
+     1229,
+     1459.9
+    ],
+    [
+     1310,
+     1462.8
+    ],
+    [
+     1374,
+     1466.7
+    ],
+    [
+     1393,
+     1467.5
+    ],
+    [
+     1458,
+     1470.9
+    ],
+    [
+     1519,
+     1473.2
+    ],
+    [
+     1587,
+     1476.6
+    ],
+    [
+     1594,
+     1476.9
+    ],
+    [
+     1645,
+     1478.9
+    ]
+   ]
+  },
+  {
+   "start": 1479.74,
+   "end": 1497.16,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Señora Abascal, al hilo también del Partido Popular, se está hablando mucho esta semana del ático de Ayuso en la Comunidad de Madrid. Ayer parece ser que salió una información que apunta a que en este ático podría estar destinado al uso ocasional de la presidenta. No sé qué valoración hace al respecto. Un ático que ha costado más de 6 millones de euros a los madrileños.",
+   "marks": [
+    [
+     0,
+     1479.7
+    ],
+    [
+     76,
+     1482.6
+    ],
+    [
+     134,
+     1485.5
+    ],
+    [
+     139,
+     1485.9
+    ],
+    [
+     201,
+     1489.4
+    ],
+    [
+     265,
+     1493.8
+    ],
+    [
+     271,
+     1494.0
+    ],
+    [
+     304,
+     1495.1
+    ],
+    [
+     335,
+     1496.0
+    ]
+   ]
+  },
+  {
+   "start": 1497.64,
+   "end": 1526.44,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, se está hablando mucho, no. Está hablando Televisión Española, está hablando Pedro Sánchez para que no se hable de otras cosas. Si hay algún tipo de ilegalidad en esta cuestión, que se denuncie, que se lleve a los tribunales. Yo no voy a perder un solo segundo en hablar de ese ático. Los áticos colapsados en Ceuta, donde se hacinan los invasores, donde entran por las noches subiendo a la parte alta de los pisos y en las terrazas se meten allí 15, 20, 30 o 40 personas. Esos son los áticos que preocupan a los españoles y esos son los áticos responsabilidad de Pedro Sánchez.",
+   "marks": [
+    [
+     0,
+     1497.6
+    ],
+    [
+     35,
+     1499.0
+    ],
+    [
+     84,
+     1500.5
+    ],
+    [
+     135,
+     1502.5
+    ],
+    [
+     142,
+     1503.0
+    ],
+    [
+     209,
+     1505.7
+    ],
+    [
+     233,
+     1507.2
+    ],
+    [
+     268,
+     1508.3
+    ],
+    [
+     292,
+     1509.7
+    ],
+    [
+     333,
+     1512.6
+    ],
+    [
+     404,
+     1517.0
+    ],
+    [
+     458,
+     1520.6
+    ],
+    [
+     480,
+     1522.3
+    ],
+    [
+     516,
+     1523.7
+    ]
+   ]
+  },
+  {
+   "start": 1526.72,
+   "end": 1532.52,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Pero es que en cualquier caso se demostrase, como junta que este ático fuese comprado para el uso de la presidenta de la Comunidad de Madrid, pero ustedes...",
+   "marks": [
+    [
+     0,
+     1526.7
+    ],
+    [
+     65,
+     1529.0
+    ],
+    [
+     131,
+     1531.8
+    ]
+   ]
+  },
+  {
+   "start": 1533.12,
+   "end": 1538.04,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Pero de verdad, no me he entendido, no voy a perder un segundo en eso. Si hay algo que hay que denunciar, algo ilegal, que se denuncie.",
+   "marks": [
+    [
+     0,
+     1533.1
+    ],
+    [
+     55,
+     1534.9
+    ],
+    [
+     71,
+     1535.4
+    ],
+    [
+     119,
+     1537.3
+    ]
+   ]
+  },
+  {
+   "start": 1538.04,
+   "end": 1551.36,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Este fin de semana han sido agredidos en Oviedo dos hombres al grito de rojos y maricones. ¿Quiere condenar esto? ¿Alguna valoración al respecto?",
+   "marks": [
+    [
+     0,
+     1538.0
+    ],
+    [
+     63,
+     1547.2
+    ],
+    [
+     91,
+     1549.1
+    ],
+    [
+     114,
+     1550.5
+    ]
+   ]
+  },
+  {
+   "start": 1551.36,
+   "end": 1579.98,
+   "label": "SPEAKER_04",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Creo que habla de algunos cargos de izquierda, ¿no? ¿Sabe usted que alguno de esos hombres precisamente apelaba a la violencia? ¿Sabe usted de eso? ¿Sabe usted que ha recorrido las calles de Oviedo con pancartas pidiendo que nos echen a patadas y utilizando un lenguaje violento? Digo, porque a la gente que hace eso, pues luego le pasan estas cosas. Nosotros no somos partidarios de la violencia, pero me parece que precisamente los supuestamente agredidos, en este caso, no tienen mucho que decir. Muchas gracias.",
+   "marks": [
+    [
+     0,
+     1551.4
+    ],
+    [
+     52,
+     1555.9
+    ],
+    [
+     68,
+     1556.7
+    ],
+    [
+     128,
+     1560.1
+    ],
+    [
+     143,
+     1560.7
+    ],
+    [
+     148,
+     1561.1
+    ],
+    [
+     212,
+     1563.7
+    ],
+    [
+     280,
+     1568.4
+    ],
+    [
+     286,
+     1568.7
+    ],
+    [
+     344,
+     1570.3
+    ],
+    [
+     351,
+     1571.2
+    ],
+    [
+     417,
+     1573.5
+    ],
+    [
+     500,
+     1579.4
+    ]
+   ]
+  }
+ ]
+}

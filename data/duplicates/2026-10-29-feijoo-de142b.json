@@ -1,0 +1,192 @@
+{
+ "id": "2026-10-29-feijoo-de142b",
+ "date": "2026-10-29",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "Diario ABC YouTube",
+ "title": "Feijóo carga contra Puente: «Lo que hizo fue echarle la culpa a un operario de Atocha»",
+ "url": "https://www.youtube.com/watch?v=nrlsrlUnu6I",
+ "language": "es",
+ "duration_s": 142.85,
+ "sha256": "9c9500cf44b895a6ae761d42f6f6e18233f14218d416a891e31a23b538434a74",
+ "fetched_at": "2026-10-29T15:19:36+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-29T15:45:30+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.32",
+   "talk_s": 129.3
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 0s of speech",
+   "talk_s": 0
+  }
+ },
+ "turns": [
+  {
+   "start": 0.18,
+   "end": 137.9,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Ayer el gobierno lo que vino es echarle la culpa a alguien. Lo que hizo el ministro de Fomento o el ministro de Transportes es echarle la culpa a un operador de Atocha. Eso es todo. Creo que lo que ha pasado ayer no podemos concluir simplemente con esa frivolidad, en mi opinión, impropia de un ministro y de un gobierno ante la catástrofe en ocho meses, segunda, del corredor ferroviario que une Madrid con Andalucía. Yo he dicho que las responsabilidades políticas no se pueden esperar a una investigación, ya sea administrativa o judicial. Las responsabilidades políticas no son opcionables, son exigibles, ética y moralmente. Ahora bien, eso le corresponde al gobierno actual y los antecedentes del gobierno actual Pues acreditan que todavía no sabemos qué ha pasado en Adamuz, todavía no sabemos lo que ha pasado con el apagón como para esperar mucho del gobierno. Pero le vuelvo a insistir, en mi opinión, la responsabilidad política en este momento, conociendo el talante del gobierno, es perfectamente previsible. Lo que sí le digo es que, si da igual, si la gente ya ha exigido responsabilidades políticas, se le dé o no se le dé a la gente, la gente ya las da por descontadas. ¿Pero deben ser entonces en forma de dimisión? Yo no voy a entrar en esto, yo sé lo que haría. Yo sé lo que haría si fuese presidente de gobierno. El gobierno, primero en el nombramiento, segundo durante la ejecución y el mandato de ese ministro y tercero con los accidentes y los incidentes de aves reiterados que hemos vivido en nuestro país. Pero insisto, yo no tengo nada que ver con el presidente del gobierno, ni comparto su forma de nombramientos, ni comparto sus principios de no exigir trazabilidad, experiencia, gestión y rigor.",
+   "marks": [
+    [
+     0,
+     0.2
+    ],
+    [
+     60,
+     6.5
+    ],
+    [
+     124,
+     11.7
+    ],
+    [
+     169,
+     14.5
+    ],
+    [
+     182,
+     16.2
+    ],
+    [
+     249,
+     24.7
+    ],
+    [
+     312,
+     30.8
+    ],
+    [
+     393,
+     37.4
+    ],
+    [
+     419,
+     38.8
+    ],
+    [
+     470,
+     42.2
+    ],
+    [
+     543,
+     47.2
+    ],
+    [
+     547,
+     47.6
+    ],
+    [
+     630,
+     54.9
+    ],
+    [
+     642,
+     55.7
+    ],
+    [
+     719,
+     62.8
+    ],
+    [
+     790,
+     67.6
+    ],
+    [
+     850,
+     71.9
+    ],
+    [
+     870,
+     73.7
+    ],
+    [
+     915,
+     76.9
+    ],
+    [
+     1010,
+     84.3
+    ],
+    [
+     1022,
+     84.8
+    ],
+    [
+     1064,
+     88.5
+    ],
+    [
+     1130,
+     94.4
+    ],
+    [
+     1174,
+     97.1
+    ],
+    [
+     1187,
+     97.6
+    ],
+    [
+     1234,
+     99.6
+    ],
+    [
+     1244,
+     100.3
+    ],
+    [
+     1282,
+     103.5
+    ],
+    [
+     1291,
+     104.2
+    ],
+    [
+     1334,
+     106.1
+    ],
+    [
+     1361,
+     108.7
+    ],
+    [
+     1435,
+     117.7
+    ],
+    [
+     1508,
+     122.2
+    ],
+    [
+     1532,
+     123.1
+    ],
+    [
+     1571,
+     126.0
+    ],
+    [
+     1645,
+     130.6
+    ]
+   ]
+  }
+ ]
+}

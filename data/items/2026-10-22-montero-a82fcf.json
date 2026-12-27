@@ -1,0 +1,122 @@
+{
+ "id": "2026-10-22-montero-a82fcf",
+ "date": "2026-10-22",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "Podemos YouTube",
+ "title": "Mensaje de Irene Montero para Feijóo: Ni la pizza ni el alquiler se puede pagar ya la gente.",
+ "url": "https://www.youtube.com/shorts/2sT0GVC_Fac",
+ "language": "es",
+ "duration_s": 35.6,
+ "sha256": "2890c73115c9c992fd5e05ad1ea2a1f3a8ebc2f9d6568f877326cc32455b0a1c",
+ "fetched_at": "2026-10-26T14:35:23+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:38:17+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "short (20s) but clear: sim 0.91, next 0.39",
+   "talk_s": 19.8
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 10s of speech",
+   "talk_s": 9.5
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 11.6,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hay propietarios con miedo. ¿Por qué? Porque si un ocupa entra en tu casa con un papel de haber pedido una pizza, ya nadie le puede sacar hasta dentro de varios años.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     28,
+     2.0
+    ],
+    [
+     38,
+     2.8
+    ],
+    [
+     66,
+     4.0
+    ],
+    [
+     123,
+     9.4
+    ]
+   ]
+  },
+  {
+   "start": 11.88,
+   "end": 35.12,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "A ver, tengo que decir que esto no es exactamente así como lo dice Feijóo. Alberto, no basta con una pizza. Hacen falta al menos cuatro pizzas y no puede ser Margarita. Te tienes que dejar un poco más la pasta para que te convalide ocupación. Ya fuera de bromas, que lo que tú estás diciendo se llama allanamiento y que el problema de verdad es que la gente no se puede pagar ni el alquiler ni la pizza.",
+   "marks": [
+    [
+     0,
+     11.9
+    ],
+    [
+     59,
+     14.4
+    ],
+    [
+     75,
+     16.0
+    ],
+    [
+     108,
+     19.3
+    ],
+    [
+     123,
+     20.1
+    ],
+    [
+     169,
+     22.8
+    ],
+    [
+     189,
+     23.6
+    ],
+    [
+     243,
+     26.1
+    ],
+    [
+     252,
+     26.7
+    ],
+    [
+     316,
+     30.3
+    ],
+    [
+     370,
+     32.7
+    ]
+   ]
+  }
+ ]
+}

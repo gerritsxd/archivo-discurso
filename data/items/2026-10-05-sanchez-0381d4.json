@@ -1,0 +1,1551 @@
+{
+ "id": "2026-10-05-sanchez-0381d4",
+ "date": "2026-10-05",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "El Mundo YouTube",
+ "title": "Sánchez, la vivienda y las elecciones",
+ "url": "https://www.youtube.com/watch?v=oLCwYwb9nKw",
+ "language": "es",
+ "duration_s": 950.38,
+ "sha256": "0d42d8ac55d05fbfaa8751e8edb29afa617d90069dfa0ce2f66bef4b1d1a1aa7",
+ "fetched_at": "2026-10-26T16:48:48+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T17:15:08+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_03": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "short (14s) but clear: sim 0.86, next 0.37",
+   "talk_s": 13.6
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 6.6
+  },
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 7.0
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.51 < 0.65",
+   "talk_s": 311.5
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 7.0
+  },
+  "SPEAKER_06": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "unknown",
+   "reason": "best sim 0.42 < 0.65",
+   "talk_s": 508.8
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "decision": "too_short",
+   "reason": "only 6s of speech",
+   "talk_s": 5.6
+  }
+ },
+ "turns": [
+  {
+   "start": 2.22,
+   "end": 11.28,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Nazario Oliva Begoña, sí, Nogueras y Camero Miriam, no, Núñez Feijóo Alberto, no, Núñez Dijarro José Enrique Esta",
+   "marks": [
+    [
+     0,
+     2.2
+    ],
+    [
+     78,
+     8.5
+    ]
+   ]
+  },
+  {
+   "start": 11.28,
+   "end": 41.26,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "legislatura empezó con la amnistía para que Sánchez tuviera los votos de Junts y los votos de Junts han provocado el fracaso de los decretos de la vivienda Lo que ha pasado es que esto ha dinamitado definitivamente la legislatura, si es que esto ha sido alguna vez una legislatura Al final, la maniobra política después del desahucio de Mari Carmen ha terminado en otro periodo de reflexión y en unas elecciones. Lo que está claro es que este es el final. Soy Javier Atard y hoy es lunes, es 5 de octubre.",
+   "marks": [
+    [
+     0,
+     11.3
+    ],
+    [
+     73,
+     15.2
+    ],
+    [
+     132,
+     18.9
+    ],
+    [
+     188,
+     21.9
+    ],
+    [
+     265,
+     25.6
+    ],
+    [
+     342,
+     30.2
+    ],
+    [
+     413,
+     35.4
+    ],
+    [
+     456,
+     37.8
+    ],
+    [
+     467,
+     38.6
+    ]
+   ]
+  },
+  {
+   "start": 42.02,
+   "end": 45.5,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "El Mundo al Día, un podcast del mundo.",
+   "marks": [
+    [
+     0,
+     42.0
+    ]
+   ]
+  },
+  {
+   "start": 52.41,
+   "end": 61.41,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Como hay tanto por analizar, he invitado a Roberto Benito, que es subdirector y es el jefe de información del mundo. Hola Roberto, bienvenido. ¿Qué tal Javier? Encantado de estar aquí un día más.",
+   "marks": [
+    [
+     0,
+     52.4
+    ],
+    [
+     66,
+     55.8
+    ],
+    [
+     117,
+     57.9
+    ],
+    [
+     143,
+     59.2
+    ],
+    [
+     160,
+     60.1
+    ]
+   ]
+  },
+  {
+   "start": 63.78,
+   "end": 70.04,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Votos en contra 184, ninguna abstención. En consecuencia queda derogado el Real Decreto Ley.",
+   "marks": [
+    [
+     0,
+     63.8
+    ],
+    [
+     41,
+     67.5
+    ],
+    [
+     80,
+     69.6
+    ]
+   ]
+  },
+  {
+   "start": 70.18,
+   "end": 111.66,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Este era el momento exacto en el que la presidenta del Congreso anunciaba ese resultado de la votación sobre los controvertidos decretos de la vivienda. Por cierto, los analizamos aquí en un episodio el pasado jueves, por si quieres un poco más de contexto tú que nos estás escuchando. Roberto, estamos ante un gobierno que no tiene respaldo parlamentario, bueno, que casi no lo ha tenido en ningún momento realmente durante esta legislatura, que no puede aprobar, como hemos visto, como estamos viendo, ninguna ley clave en el Congreso. ¿Esto de la vivienda, lo que ha pasado con los decretos de la vivienda, es de alguna forma el último clavo en su ataúd político, en el ataúd político del gobierno? ¿Me refiero, es el fracaso, digamos, final de esta legislatura?",
+   "marks": [
+    [
+     0,
+     70.2
+    ],
+    [
+     64,
+     72.9
+    ],
+    [
+     143,
+     79.2
+    ],
+    [
+     153,
+     79.8
+    ],
+    [
+     218,
+     83.7
+    ],
+    [
+     274,
+     85.8
+    ],
+    [
+     286,
+     87.0
+    ],
+    [
+     364,
+     91.2
+    ],
+    [
+     430,
+     94.2
+    ],
+    [
+     512,
+     98.0
+    ],
+    [
+     538,
+     100.2
+    ],
+    [
+     570,
+     101.5
+    ],
+    [
+     632,
+     104.5
+    ],
+    [
+     702,
+     108.4
+    ]
+   ]
+  },
+  {
+   "start": 111.66,
+   "end": 192.66,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Para mí, sin lugar a dudas, el propio gobierno planteó esta votación, una votación que había esquivado hasta ahora, había retirado el decreto en varias ocasiones y, por ejemplo, ha evitado siempre tener una votación de presupuestos generales del Estado en el Congreso para evitar que se produjera una derrota como la que sufrió el pasado viernes en el Congreso. Y como digo, el propio gobierno había alimentado que esto era una ley fundamental al situar el problema de la vivienda como el principal problema que tienen los españoles, prácticamente como un drama diario que sufren miles y miles de personas, que efectivamente es así. Ese diagnóstico estaba bien hecho, pero al presentar la votación de un decreto, digamos como lo más importante que tiene que hacer ahora un gobierno, claro, la derrota le deja sin argumentos. Era un gobierno que ya estaba muy debilitado por la minoría parlamentaria evidente en la que se encontraba y que ni siquiera es capaz de aprobar un decreto en el tema que él mismo ha identificado como el más importante que tienen los españoles. Si no puedes ni aprobar ni un decreto, ¿qué tienes que ofrecer ya lo que queda de legislatura, que son 10 meses, a los españoles? Y el bucle que tú mismo has señalado es muy interesante, una legislatura que comenzó con un voto de Puigdemont a tu investidura y que puede acabar con otro voto de Puigdemont, en este caso en contra.",
+   "marks": [
+    [
+     0,
+     111.7
+    ],
+    [
+     70,
+     117.3
+    ],
+    [
+     145,
+     120.9
+    ],
+    [
+     219,
+     124.3
+    ],
+    [
+     297,
+     128.7
+    ],
+    [
+     362,
+     133.3
+    ],
+    [
+     428,
+     137.8
+    ],
+    [
+     499,
+     141.7
+    ],
+    [
+     580,
+     145.8
+    ],
+    [
+     633,
+     148.7
+    ],
+    [
+     656,
+     150.2
+    ],
+    [
+     726,
+     154.0
+    ],
+    [
+     793,
+     157.4
+    ],
+    [
+     825,
+     160.5
+    ],
+    [
+     859,
+     162.4
+    ],
+    [
+     934,
+     167.5
+    ],
+    [
+     992,
+     171.2
+    ],
+    [
+     1059,
+     174.2
+    ],
+    [
+     1070,
+     174.6
+    ],
+    [
+     1125,
+     177.7
+    ],
+    [
+     1185,
+     181.6
+    ],
+    [
+     1200,
+     182.4
+    ],
+    [
+     1244,
+     184.4
+    ],
+    [
+     1316,
+     188.3
+    ],
+    [
+     1384,
+     192.1
+    ]
+   ]
+  },
+  {
+   "start": 200.52,
+   "end": 252.3,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Este fin de semana han seguido las movilizaciones por este asunto, unas movilizaciones, manifestaciones lideradas por el sindicato de inquilinas No sé si han sido lo que esperaba el presidente, pero él, por lo menos lo que decía su entorno era que quería esperar a ver lo que pasaba con ellas. Déjame que hablemos, Roberto. Quiero detenerme en cómo ha gestionado el presidente todo este asunto de la cuestión de la vivienda y todo lo que ha pasado en las últimas semanas. No sé si alguien podía llegar a pensar que con los decretos, con estos dos decretos, a corre prisa, en una semana, después de ocho años de gobierno, al calor del desahucio de Mari Carmen, Maricarmen legislando además en caliente. Si alguien podía pensar que se iba a solucionar el problemón, que es lo que tenemos, el problemón en España que tenemos con la vivienda. Pero en todo caso, ¿cómo lo ha gestionado el gobierno? ¿Esto ha sido para Sánchez de alguna forma una especie de maniobra electoral o una maniobra, mejor dicho, política?",
+   "marks": [
+    [
+     0,
+     200.5
+    ],
+    [
+     72,
+     204.4
+    ],
+    [
+     158,
+     209.2
+    ],
+    [
+     219,
+     211.9
+    ],
+    [
+     276,
+     214.0
+    ],
+    [
+     294,
+     215.3
+    ],
+    [
+     324,
+     216.4
+    ],
+    [
+     352,
+     218.0
+    ],
+    [
+     424,
+     221.2
+    ],
+    [
+     472,
+     224.3
+    ],
+    [
+     478,
+     224.9
+    ],
+    [
+     543,
+     227.7
+    ],
+    [
+     608,
+     231.5
+    ],
+    [
+     689,
+     235.1
+    ],
+    [
+     702,
+     236.3
+    ],
+    [
+     753,
+     239.4
+    ],
+    [
+     822,
+     242.4
+    ],
+    [
+     839,
+     243.8
+    ],
+    [
+     884,
+     245.9
+    ],
+    [
+     894,
+     246.2
+    ],
+    [
+     952,
+     249.2
+    ]
+   ]
+  },
+  {
+   "start": 252.62,
+   "end": 349.76,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Con el desahucio de Maricarmen se generó una emoción. Vivimos en la época de la política emocional. Los políticos se mueven por emociones y por momentos más que por políticas a largo plazo. Este gobierno es un grandísimo ejemplo, es decir, carece de todas lo que antes se consideraba las grandes virtudes de los gobiernos, planificar a largo plazo, hacer presupuestos, no caer en la demagogia, no dejarse arrastrar por casos particulares o por emociones. Los casos concretos tradicionalmente han sido siempre ejemplo de lo que no hay que hacer, no legisle usted con un ejemplo concreto o con un caso concreto, sino por el interés general. Pero en la política actual, y este gobierno, y Pedro Sánchez es un maestro en eso, vio que se había generado una emoción con el desahucio de Mari Carmen y se ha intentado agarrar a ello. Un gobierno con tanta necesidad de enarbolar banderas políticas que la izquierda pueda identificar de forma clara, sin mensajes confusos, sino esta, esta es nuestra bandera, pues se lanzaron a ello con cierto riesgo porque efectivamente el gobierno lleva ocho años en el poder. Pedro Sánchez llegó al poder en junio del año 2018, hace ya mucho tiempo, entonces la vivienda no estaba entre los problemas principales de los españoles, como señalan todas las encuestas, entre ellas el CIS, y lleva ya muchos meses en el primer lugar. Entonces tenía cierto riesgo, pero ellos han decidido correr ese riesgo, correr mucho para aprovechar esa moción, la velocidad de hacer los decretos y de votarlo este mismo viernes en el Congreso, la razón era aprovechar el momento emocional del desahucio de Mari Carmen. Todo eso está por ver cómo le sale. De momento la votación le ha salido mal, pero el intento político de ponerse a la cabeza de esa manifestación es muy evidente.",
+   "marks": [
+    [
+     0,
+     252.6
+    ],
+    [
+     54,
+     256.0
+    ],
+    [
+     68,
+     256.6
+    ],
+    [
+     100,
+     258.4
+    ],
+    [
+     140,
+     261.6
+    ],
+    [
+     190,
+     264.3
+    ],
+    [
+     207,
+     265.3
+    ],
+    [
+     272,
+     269.1
+    ],
+    [
+     355,
+     273.0
+    ],
+    [
+     438,
+     277.4
+    ],
+    [
+     455,
+     278.9
+    ],
+    [
+     520,
+     282.4
+    ],
+    [
+     577,
+     285.2
+    ],
+    [
+     639,
+     288.0
+    ],
+    [
+     644,
+     288.7
+    ],
+    [
+     706,
+     291.5
+    ],
+    [
+     767,
+     295.0
+    ],
+    [
+     826,
+     297.0
+    ],
+    [
+     829,
+     297.1
+    ],
+    [
+     913,
+     301.5
+    ],
+    [
+     991,
+     306.2
+    ],
+    [
+     1066,
+     311.0
+    ],
+    [
+     1104,
+     312.3
+    ],
+    [
+     1133,
+     313.4
+    ],
+    [
+     1199,
+     317.5
+    ],
+    [
+     1278,
+     320.7
+    ],
+    [
+     1340,
+     325.1
+    ],
+    [
+     1357,
+     325.8
+    ],
+    [
+     1418,
+     329.6
+    ],
+    [
+     1493,
+     333.1
+    ],
+    [
+     1557,
+     336.7
+    ],
+    [
+     1629,
+     340.8
+    ],
+    [
+     1634,
+     341.2
+    ],
+    [
+     1665,
+     343.0
+    ],
+    [
+     1691,
+     344.0
+    ],
+    [
+     1754,
+     347.9
+    ]
+   ]
+  },
+  {
+   "start": 353.52,
+   "end": 360.96,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hagan lo correcto porque creo que si no la historia les juzgará antes de lo que creen y con más contundencia de la que imaginan.",
+   "marks": [
+    [
+     0,
+     353.5
+    ],
+    [
+     64,
+     357.0
+    ],
+    [
+     119,
+     360.4
+    ]
+   ]
+  },
+  {
+   "start": 361.04,
+   "end": 415.8,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "La cuestión es, ¿vamos a elecciones? ¿Tenemos elecciones a la vista? Porque hay mucho ruido con esto. Además, desde la votación el pasado viernes ya se deslizaba antes de la votación desde el entorno del gobierno. Gobierno, entiendo que en parte también para presionar a Junts por el sentido de su voto, para presionar al partido de Puigdemont y por si podía cambiar un poco el sentido de su voto, siguió con esa frase de Sánchez, la historia les juzgará antes de lo que creen, un Sánchez que intervino por sorpresa en el Congreso, luego con la derrota corrió cada vez más el rumor de las elecciones hasta que supimos que el propio presidente se iba a tomar, se tomaba un periodo de reflexión durante el fin de semana, durante este fin de semana sin agenda, El propio Sánchez es quien ha alimentado esa idea y claro, si alimentas esa idea, pues algo tienes que decir, ¿no? Este lunes. ¿Vamos a elecciones, Roberto?",
+   "marks": [
+    [
+     0,
+     361.0
+    ],
+    [
+     37,
+     363.1
+    ],
+    [
+     69,
+     364.5
+    ],
+    [
+     76,
+     364.9
+    ],
+    [
+     102,
+     366.1
+    ],
+    [
+     146,
+     368.4
+    ],
+    [
+     214,
+     372.3
+    ],
+    [
+     284,
+     375.5
+    ],
+    [
+     350,
+     378.4
+    ],
+    [
+     409,
+     382.0
+    ],
+    [
+     471,
+     385.2
+    ],
+    [
+     542,
+     389.0
+    ],
+    [
+     606,
+     393.4
+    ],
+    [
+     669,
+     396.6
+    ],
+    [
+     736,
+     400.2
+    ],
+    [
+     803,
+     410.4
+    ],
+    [
+     868,
+     413.6
+    ],
+    [
+     873,
+     413.8
+    ],
+    [
+     885,
+     414.8
+    ]
+   ]
+  },
+  {
+   "start": 415.8,
+   "end": 528.74,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Yo creo que Pedro Sánchez averiguar o intuir lo que va a hacer es imposible. Solo él lo sabe y además acostumbra a no hacer lo que se espera. Es decir, si algo es Pedro Sánchez es que no es un político ortodoxo que se rija por las normas que conducen a la política ordinaria. Pero es cierto que en esta ocasión se ha generado un ambiente electoral. Y voy a utilizar como ejemplo la comparación con los anteriores días de reflexión en abril del año 24, cuando se tomó aquellos famosos cinco días después de la imputación de su mujer, de Begoña Gómez. Entonces, también se alimentó la posibilidad de unas elecciones, pero muy en negativo, es decir, el PSOE entró en pánico, se generaron manifestaciones para pedirle que no se fuera, Pedro, quédate, y se organizó, de hecho, una estrategia que ahora conocemos y que incluye la cloaca del PSOE que se está investigando, precisamente para todo lo contrario, Para no convocar elecciones y para mantenerse en el poder. Ahora no parece que haya nada parecido. Los propios dirigentes del PSOE, los ministros que hablaban el pasado viernes entre los pasillos del Congreso, casi que respiraban aliviados ante la posibilidad de que hubiera unas elecciones en un contexto que unos pueden ver más favorable, otros menos, pero que en cualquier caso parece más cómodo que un contexto en el que solo se habla de Ceuta o en el que solo se habla de la corrupción o incluso que solo se habla del desgobierno y de los problemas que arrastra el gobierno desde hace ya tanto tiempo. Se les veían más cómodos con esta posibilidad. No parece que esté nadie diciéndole a Pedro Sánchez, Pedro, no convoques elecciones, tenemos que aguantar 10 meses más. Parece más bien lo contrario. Y además, las filtraciones de esa posibilidad de elecciones parece que venían del propio entorno del presidente, de ministros, de dirigentes del partido, incluso de un entorno más cercano al Palacio de la Moncloa. Con lo cual, se ha generado un ambiente, yo creo que de forma bastante intencionada, y queda por saber cuál es la decisión final de Pedro Sánchez, Hay una",
+   "marks": [
+    [
+     0,
+     415.8
+    ],
+    [
+     57,
+     420.2
+    ],
+    [
+     77,
+     421.3
+    ],
+    [
+     118,
+     424.4
+    ],
+    [
+     142,
+     425.5
+    ],
+    [
+     177,
+     427.0
+    ],
+    [
+     231,
+     430.3
+    ],
+    [
+     276,
+     434.0
+    ],
+    [
+     298,
+     435.6
+    ],
+    [
+     349,
+     438.3
+    ],
+    [
+     366,
+     439.2
+    ],
+    [
+     440,
+     442.8
+    ],
+    [
+     506,
+     446.4
+    ],
+    [
+     550,
+     449.8
+    ],
+    [
+     580,
+     451.3
+    ],
+    [
+     650,
+     454.1
+    ],
+    [
+     724,
+     458.3
+    ],
+    [
+     797,
+     461.9
+    ],
+    [
+     866,
+     465.5
+    ],
+    [
+     949,
+     469.5
+    ],
+    [
+     962,
+     470.3
+    ],
+    [
+     1002,
+     472.9
+    ],
+    [
+     1014,
+     473.7
+    ],
+    [
+     1090,
+     477.4
+    ],
+    [
+     1170,
+     481.9
+    ],
+    [
+     1244,
+     484.9
+    ],
+    [
+     1309,
+     487.9
+    ],
+    [
+     1359,
+     489.9
+    ],
+    [
+     1416,
+     492.3
+    ],
+    [
+     1488,
+     495.8
+    ],
+    [
+     1510,
+     497.5
+    ],
+    [
+     1557,
+     500.5
+    ],
+    [
+     1630,
+     504.0
+    ],
+    [
+     1677,
+     506.1
+    ],
+    [
+     1707,
+     508.1
+    ],
+    [
+     1785,
+     512.2
+    ],
+    [
+     1869,
+     515.9
+    ],
+    [
+     1921,
+     519.1
+    ],
+    [
+     1928,
+     519.7
+    ],
+    [
+     1992,
+     523.0
+    ],
+    [
+     2059,
+     526.3
+    ]
+   ]
+  },
+  {
+   "start": 528.74,
+   "end": 600.26,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "pregunta que creo que es muy importante en este caso, que es si realmente este es un buen momento para Sánchez, es un buen momento para Sánchez para ir a unas elecciones, porque es verdad que se habla de ventana de oportunidad, se repite mucho en los últimos días, una ventana de oportunidad teóricamente para el presidente, casi como si este fuera el clavo ardiendo al que estaba esperando poder agarrarse todo este tiempo. Es verdad que siempre ha estado ahí esa posibilidad de que alargara al máximo su estancia en Moncloa para poder atravesar allí ese horizonte judicial que tiene por delante el juicio a su mujer, por ejemplo, pero puede que estemos ante el momento menos malo, por decirlo de alguna forma, con Ceuta que ha quedado un poco opacada por el asunto de la vivienda, en un momento en el que la corrupción que le rodea a Sánchez y al gobierno no está marcando en este momento la agenda. No sé si la presión de la calle le viene exactamente bien o le beneficia al propio Sánchez o al PSOE, pero es verdad que hay quien abona la hipótesis de que esto puede realmente movilizar a su izquierda, a lo que hay a la izquierda del PSOE, a esa izquierda que por otra parte tanto necesita Sánchez para tener siquiera alguna opción de seguir en Moncloa si es que la tiene. ¿Esta es una oportunidad política para Sánchez, Roberto?",
+   "marks": [
+    [
+     0,
+     528.7
+    ],
+    [
+     61,
+     531.3
+    ],
+    [
+     123,
+     534.9
+    ],
+    [
+     192,
+     538.2
+    ],
+    [
+     259,
+     541.2
+    ],
+    [
+     338,
+     545.5
+    ],
+    [
+     412,
+     549.1
+    ],
+    [
+     425,
+     549.6
+    ],
+    [
+     480,
+     552.1
+    ],
+    [
+     552,
+     556.9
+    ],
+    [
+     619,
+     559.7
+    ],
+    [
+     687,
+     564.7
+    ],
+    [
+     753,
+     568.2
+    ],
+    [
+     807,
+     570.7
+    ],
+    [
+     866,
+     573.5
+    ],
+    [
+     902,
+     575.4
+    ],
+    [
+     925,
+     576.7
+    ],
+    [
+     993,
+     580.6
+    ],
+    [
+     1052,
+     583.9
+    ],
+    [
+     1115,
+     588.5
+    ],
+    [
+     1173,
+     592.0
+    ],
+    [
+     1249,
+     596.4
+    ],
+    [
+     1277,
+     597.7
+    ],
+    [
+     1316,
+     599.5
+    ]
+   ]
+  },
+  {
+   "start": 600.26,
+   "end": 736.88,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "¿Qué opinas, Alberto? O podía ser algo como lo que ha ocurrido. Se produce un desahucio con una dimensión humanitaria innegable, la izquierda consigue movilizarse, además consigue movilizarse la izquierda que estaba más desmovilizada, que era la que representa Sumar y Podemos, que es muy importante para la coalición de gobierno, y puede ser que interpreten que es el momento adecuado. Yo no lo tengo tan claro. A mí me cuesta creer que haya muchísima gente que piense que la solución a la vivienda es la misma persona que lleva ocho años gestionándola. Es decir, que después de ocho años de gestión de Sánchez, la persona ideal para arreglarlo sean otros ocho años de Sánchez. A mí me cuesta creer eso. Es cierto que hay una bolsa de votantes de izquierdas confundido, que en las encuestas se manifiesta indeciso, dice directamente que no va a votar o que se va a ir a votar a otros partidos, incluso a Vox y partidos que en principio están en la parte antagónica del espectro político. Son electores que se activan con cosas muy atractivas a la izquierda. La izquierda es un voto muy sentimental muchas veces y es posible que lean que este momento, si consiguen ponerse a la cabeza de la manifestación y la lanzan contra los partidos de la derecha, los tres partidos que el viernes votaron en contra de los decretos, PP, Vox y Junts, pues que vean que tienen una oportunidad. ¿Una oportunidad para qué? Yo no creo que piensen que van a poder revalidar el gobierno, obviamente ese es su objetivo, pero bueno, hay una diferencia muy importante entre, por ejemplo, ser primero, si el PP bajara y Vox subiera mucho, o ser segundo, hay una diferencia importante entre sacar 120 escaños o sacar 100, hay una diferencia importante para lo que era sumar, sacar 2 millones de votos o sacar 1 millón de votos, hay una diferencia importante para Podemos sacar escaños o quedarse fuera del Congreso, en fin, hay en juego cosas importantes que ellos estarán valorando, Y que no",
+   "marks": [
+    [
+     0,
+     600.3
+    ],
+    [
+     22,
+     630.3
+    ],
+    [
+     64,
+     632.8
+    ],
+    [
+     151,
+     638.8
+    ],
+    [
+     243,
+     643.5
+    ],
+    [
+     308,
+     647.3
+    ],
+    [
+     377,
+     650.8
+    ],
+    [
+     387,
+     651.3
+    ],
+    [
+     413,
+     652.7
+    ],
+    [
+     434,
+     653.7
+    ],
+    [
+     500,
+     656.7
+    ],
+    [
+     555,
+     659.6
+    ],
+    [
+     569,
+     660.1
+    ],
+    [
+     635,
+     663.5
+    ],
+    [
+     679,
+     665.6
+    ],
+    [
+     700,
+     666.5
+    ],
+    [
+     705,
+     666.7
+    ],
+    [
+     771,
+     670.7
+    ],
+    [
+     844,
+     673.9
+    ],
+    [
+     885,
+     675.6
+    ],
+    [
+     949,
+     680.0
+    ],
+    [
+     989,
+     681.5
+    ],
+    [
+     1028,
+     684.5
+    ],
+    [
+     1059,
+     686.5
+    ],
+    [
+     1099,
+     687.9
+    ],
+    [
+     1165,
+     693.2
+    ],
+    [
+     1228,
+     696.7
+    ],
+    [
+     1296,
+     699.2
+    ],
+    [
+     1355,
+     702.6
+    ],
+    [
+     1379,
+     703.2
+    ],
+    [
+     1406,
+     705.2
+    ],
+    [
+     1429,
+     706.4
+    ],
+    [
+     1499,
+     709.9
+    ],
+    [
+     1578,
+     713.7
+    ],
+    [
+     1634,
+     718.5
+    ],
+    [
+     1705,
+     721.6
+    ],
+    [
+     1776,
+     725.3
+    ],
+    [
+     1846,
+     727.9
+    ],
+    [
+     1912,
+     731.2
+    ]
+   ]
+  },
+  {
+   "start": 739.89,
+   "end": 755.37,
+   "label": "SPEAKER_03",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "se guarde mucho más la fecha ante la eventualidad de pillar a la oposición desprevenida. Estoy listo. Estamos preparados. Por mí, que convoque cuando quiera. Por España, que convoque cuando haya.",
+   "marks": [
+    [
+     0,
+     739.9
+    ],
+    [
+     62,
+     746.4
+    ],
+    [
+     89,
+     748.0
+    ],
+    [
+     102,
+     749.2
+    ],
+    [
+     122,
+     750.7
+    ],
+    [
+     150,
+     752.4
+    ],
+    [
+     158,
+     752.8
+    ]
+   ]
+  },
+  {
+   "start": 755.37,
+   "end": 783.67,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Vamos a colocarnos en este escenario electoral. La derecha lleva años pidiendo elecciones, ahora vemos a Sumar corriendo para elegir candidato. Hablemos, Roberto, de cómo llegan los partidos a este momento, precisamente por lo que decías hace un momento. ¿Sigue, por ejemplo, la suma de PP y Vox de lo que es la derecha por encima de los 200 escaños? ¿Cómo debajo está el PSOE, el Partido Socialista? ¿Resucita todo lo que hay a su izquierda? ¿Qué dice exactamente nuestra última encuesta?",
+   "marks": [
+    [
+     0,
+     755.4
+    ],
+    [
+     48,
+     758.0
+    ],
+    [
+     79,
+     759.8
+    ],
+    [
+     144,
+     764.4
+    ],
+    [
+     166,
+     765.3
+    ],
+    [
+     238,
+     769.5
+    ],
+    [
+     255,
+     770.2
+    ],
+    [
+     296,
+     772.9
+    ],
+    [
+     351,
+     776.5
+    ],
+    [
+     401,
+     779.4
+    ],
+    [
+     423,
+     780.7
+    ],
+    [
+     443,
+     781.5
+    ]
+   ]
+  },
+  {
+   "start": 784.51,
+   "end": 907.67,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "La encuesta que Sigma 2 elabora para El Mundo todos los meses, que llamamos el Panel del Mundo, lleva mucho tiempo señalando una supermayoría de los dos partidos de la derecha, que se basa en que el PP mantiene más o menos el apoyo que ya sacó en las últimas elecciones generales, que ya ganó en julio del año 2023, en torno a los 140 escaños, Y detecta o pronostica una subida muy grande de Vox, de los 33 escaños que tiene ahora a en torno a los 60 o incluso 70, depende si se me ha subido o ha bajado. Eso efectivamente te lleva a una cuenta de más de 200 escaños y lo sumo porque al final PP y Vox han firmado una serie de acuerdos en las comunidades autónomas y ya ninguno esconde que si no se logra una mayoría suficiente por parte del PP, pues el futuro será una colaboración. Ya veremos en qué formato, si un gobierno de coalición, un apoyo desde el Parlamento, en fin, eso se negociará después de las elecciones, pero que su proyecto es fundamentalmente un relevo político, es decir, echar a Sánchez, lo que ellos llaman echar a Sánchez, ¿no? Y en el otro lado, Sánchez sufre bastante desgaste, las caídas son en torno a 5 puntos en las encuestas, pasa de los 121 escaños que tiene ahora en torno a un poquito más de 100, y el drama está en la izquierda a la izquierda del PSOE. Sumar y Podemos no es que tengan un gran desgaste de votos, que lo tienen, que tienen un poco, pero están entre los dos, suman en torno al 10%, pero la sangría de escaños es enorme. Y realmente las encuestas lo que se ve es que Sumar ha dejado de ser, es un poco técnico, pero es importante, ha dejado de ser tercera en muchas provincias y es Vox la que ocupa esa plaza. E incluso Vox ocupa la segunda plaza en algunos lugares como Murcia o Almería. Eso, claro, descompensa muchísimo la distribución de escaños y hace que la derecha tenga esa supermayoría. Pero no deja de ser una encuesta de, digamos, punto de partida si fuéramos a elecciones. Ahora vienen las campañas, se activan los electorados, se empiezan los mensajes y todo esto tenderá a equilibrarse. Yo creo que la diferencia no es tan amplia como la que señalan la gente en las encuestas ahora mismo.",
+   "marks": [
+    [
+     0,
+     784.5
+    ],
+    [
+     63,
+     788.0
+    ],
+    [
+     142,
+     793.5
+    ],
+    [
+     196,
+     796.9
+    ],
+    [
+     247,
+     800.7
+    ],
+    [
+     316,
+     804.1
+    ],
+    [
+     378,
+     809.4
+    ],
+    [
+     433,
+     813.9
+    ],
+    [
+     482,
+     818.0
+    ],
+    [
+     505,
+     819.3
+    ],
+    [
+     545,
+     820.8
+    ],
+    [
+     596,
+     824.6
+    ],
+    [
+     665,
+     827.1
+    ],
+    [
+     728,
+     830.9
+    ],
+    [
+     784,
+     834.8
+    ],
+    [
+     795,
+     835.4
+    ],
+    [
+     858,
+     837.6
+    ],
+    [
+     931,
+     840.2
+    ],
+    [
+     1010,
+     844.8
+    ],
+    [
+     1052,
+     846.7
+    ],
+    [
+     1065,
+     847.4
+    ],
+    [
+     1132,
+     851.0
+    ],
+    [
+     1197,
+     854.7
+    ],
+    [
+     1247,
+     857.4
+    ],
+    [
+     1288,
+     859.5
+    ],
+    [
+     1307,
+     860.8
+    ],
+    [
+     1367,
+     864.3
+    ],
+    [
+     1427,
+     866.9
+    ],
+    [
+     1470,
+     870.1
+    ],
+    [
+     1496,
+     871.7
+    ],
+    [
+     1543,
+     874.2
+    ],
+    [
+     1608,
+     877.0
+    ],
+    [
+     1659,
+     880.5
+    ],
+    [
+     1669,
+     880.9
+    ],
+    [
+     1738,
+     885.0
+    ],
+    [
+     1813,
+     888.8
+    ],
+    [
+     1845,
+     890.6
+    ],
+    [
+     1882,
+     892.9
+    ],
+    [
+     1934,
+     896.3
+    ],
+    [
+     1961,
+     897.4
+    ],
+    [
+     2034,
+     901.9
+    ],
+    [
+     2050,
+     902.6
+    ],
+    [
+     2098,
+     904.9
+    ]
+   ]
+  },
+  {
+   "start": 908.63,
+   "end": 919.01,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pues, en cualquier caso, lo veremos, eso seguro, como vamos a ver también qué pasa definitivamente con las elecciones y cuándo son. Roberto, gracias. Gracias por la explicación y gracias por tu análisis.",
+   "marks": [
+    [
+     0,
+     908.6
+    ],
+    [
+     66,
+     912.2
+    ],
+    [
+     132,
+     916.1
+    ],
+    [
+     150,
+     917.1
+    ]
+   ]
+  },
+  {
+   "start": 919.51,
+   "end": 920.43,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Gracias a ti, Javier.",
+   "marks": [
+    [
+     0,
+     919.5
+    ]
+   ]
+  },
+  {
+   "start": 921.37,
+   "end": 935.47,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Roberto Benito ha hecho posible este episodio del Mundo al Día. Es un podcast que está todos los días en elmundo.es, en la radio digital y en las principales plataformas de audio. Allí sabes que puedes seguirnos y puedes comentar. Gracias por escucharnos.",
+   "marks": [
+    [
+     0,
+     921.4
+    ],
+    [
+     64,
+     924.9
+    ],
+    [
+     67,
+     925.4
+    ],
+    [
+     123,
+     928.8
+    ],
+    [
+     180,
+     931.8
+    ],
+    [
+     195,
+     932.4
+    ],
+    [
+     231,
+     934.5
+    ]
+   ]
+  },
+  {
+   "start": 935.47,
+   "end": 940.57,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Has escuchado El Mundo al Día, un podcast del mundo.",
+   "marks": [
+    [
+     0,
+     935.5
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "2026-10-27-feijoo-82a061",
+ "date": "2026-10-27",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "El Mundo YouTube",
+ "title": "Feijóo: \"Yo no bailo en los mítines, pero tampoco me voy de vacaciones cuando invaden mi país\"",
+ "url": "https://www.youtube.com/watch?v=utxxVT-Hh_Y",
+ "language": "es",
+ "duration_s": 41.96,
+ "sha256": "507fdc6c68c1285080916f91eab6bca0359c4553cda6704c5c7144b74d797f15",
+ "fetched_at": "2026-10-28T07:38:57+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T08:36:21+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.40",
+   "talk_s": 22.7
+  }
+ },
+ "turns": [
+  {
+   "start": 0.3,
+   "end": 33.65,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Yo soy presidente del gobierno para hacerme cargo de los problemas de la gente, no para ignorarlos. Efectivamente, no soy Sánchez. Sí, yo no bailo en los mítines, yo no canto en los mítines, ni beso a mi pareja en los mítines. Pero lo más importante, lo que más me diferencia de Sánchez es que yo no robo, yo no miento y no me largo de vacaciones cuando invaden mi país.",
+   "marks": [
+    [
+     0,
+     0.3
+    ],
+    [
+     70,
+     3.4
+    ],
+    [
+     100,
+     5.7
+    ],
+    [
+     131,
+     8.1
+    ],
+    [
+     141,
+     9.6
+    ],
+    [
+     199,
+     15.4
+    ],
+    [
+     227,
+     16.5
+    ],
+    [
+     258,
+     25.6
+    ],
+    [
+     312,
+     29.9
+    ]
+   ]
+  }
+ ]
+}

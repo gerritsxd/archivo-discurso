@@ -1,0 +1,79 @@
+{
+ "id": "2026-10-26-abascal-f02589",
+ "date": "2026-10-26",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "MALLORCA se vuelca con SANTIAGO ABASCAL: \"Vamos a devolver a los ESPAÑOLES su LIBERTAD\"",
+ "url": "https://www.youtube.com/watch?v=WUGQS4JRLUA",
+ "language": "es",
+ "duration_s": 72.21,
+ "sha256": "b5746fe0d74c3f33882e94f42be960b12f8b53dc6ce0d00c039c8f8f52ecadde",
+ "fetched_at": "2026-10-26T14:33:43+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:38:27+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.75, next 0.34",
+   "talk_s": 38.2
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 3s of speech",
+   "talk_s": 3.4
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 3s of speech",
+   "talk_s": 3.1
+  }
+ },
+ "turns": [
+  {
+   "start": 43.19,
+   "end": 68.03,
+   "label": "SPEAKER_02",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "¡Gracias! que luego tenía Sánchez y a todos ellos en igualdad. Pues bien, nosotros si llegamos tenemos intención de terminar con el saqueo de las propinas a los camareros porque es una injusticia absoluta que no tenía que estar grabada como no lo estuvo nunca.",
+   "marks": [
+    [
+     0,
+     43.2
+    ],
+    [
+     10,
+     52.3
+    ],
+    [
+     63,
+     55.4
+    ],
+    [
+     68,
+     55.9
+    ],
+    [
+     142,
+     61.0
+    ],
+    [
+     212,
+     65.7
+    ]
+   ]
+  }
+ ]
+}

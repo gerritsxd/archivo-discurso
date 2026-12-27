@@ -1,0 +1,233 @@
+{
+ "id": "2026-10-17-colau-98935e",
+ "date": "2026-10-17",
+ "expected_person": "Ada Colau",
+ "kind": "other",
+ "outlet": "EL PAÍS YouTube",
+ "title": "Ada Colau, tras la negociación de Frente Amplio con Podemos: \"Sé que habrá gente decepcionada\"",
+ "url": "https://www.youtube.com/watch?v=6hoDTQrjCc4",
+ "language": "es",
+ "duration_s": 164.42,
+ "sha256": "f2a00ee6f1c8a5e104d4e747ba61594987a6f81353be1ce9c5cebe3f48f18e05",
+ "fetched_at": "2026-10-26T16:46:09+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T17:02:55+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.37",
+   "talk_s": 134.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 153.89,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Pudimos registrar con muchísima ilusión y muchísimo esfuerzo este Frente Amplio, que es un gran pacto, como decía, de 15 organizaciones políticas. Pero también sé, y no lo quiero obviar y no lo quiero dejar de mencionar, que hay muchísima gente, yo incluida, que esperábamos que estuviéramos aún más, que estuviéramos todas, Todas. Que en lugar de 15 organizaciones pudiéramos ser al menos 16 organizaciones. Así que hoy, hoy yo sé que habrá gente decepcionada y de verdad que lo siento. Sé que habrá gente decepcionada y lo siento. Pero yo también os puedo decir, porque estaba ahí, que toda la gente que estuvo trabajando para poder impulsar este Frente Amplio, Hasta el último minuto lo ha dado todo. Hasta el último minuto no bajamos los brazos. Hasta el último minuto se ofreció todo, con extrema generosidad. Se tendió la mano. Pero si alguien no se quiere sentar a una mesa, no se le puede obligar. Eso es así. Gracias. Si alguien no se quiere sentar a una mesa no se le puede obligar, pero lo que sí os puedo garantizar es que las 15 organizaciones políticas que hoy impulsan este Frente Amplio, que quiere seguir siendo cada vez más amplio y sumar a toda la unidad popular que se expresa en la calle, estas organizaciones hoy estamos aquí porque no nos resignamos, porque vamos a seguir pactando y dialogando y construyendo consensos como método de trabajo desde el respeto mutuo y por encima de cualquier diferencia que tengamos, sabemos quiénes somos, sabemos a quién representamos, a una mayoría social trabajadora y sabemos quiénes son nuestros adversarios y sabemos que la historia nos ha puesto en un momento crucial para dar una batalla en la que no podemos fallar, una batalla que no podemos perder. En las próximas elecciones generales del 29 de noviembre vamos a derrotar al fascismo Y lo vamos a hacer con alegría y defendiendo la esperanza. Estas organizaciones políticas que hoy están presentando aquí el Frente Amplio estamos para decir que no nos rendimos y que trabajaremos hasta el último aliento para derrotar al fascismo y defender la esperanza. Y lo daremos todo, como se ha hecho estos días. Lo daremos todo y más. No fallaremos, seguiremos construyendo unidad popular en las calles y también en las instituciones.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     85,
+     5.3
+    ],
+    [
+     147,
+     10.1
+    ],
+    [
+     160,
+     10.9
+    ],
+    [
+     210,
+     13.1
+    ],
+    [
+     296,
+     18.3
+    ],
+    [
+     332,
+     20.2
+    ],
+    [
+     377,
+     22.8
+    ],
+    [
+     409,
+     26.4
+    ],
+    [
+     436,
+     28.8
+    ],
+    [
+     488,
+     32.0
+    ],
+    [
+     501,
+     32.8
+    ],
+    [
+     533,
+     35.1
+    ],
+    [
+     572,
+     36.8
+    ],
+    [
+     644,
+     41.9
+    ],
+    [
+     704,
+     45.9
+    ],
+    [
+     710,
+     46.4
+    ],
+    [
+     750,
+     48.8
+    ],
+    [
+     776,
+     50.6
+    ],
+    [
+     815,
+     54.4
+    ],
+    [
+     834,
+     56.7
+    ],
+    [
+     850,
+     57.8
+    ],
+    [
+     906,
+     60.7
+    ],
+    [
+     918,
+     61.6
+    ],
+    [
+     927,
+     66.6
+    ],
+    [
+     964,
+     73.0
+    ],
+    [
+     1017,
+     75.2
+    ],
+    [
+     1096,
+     79.5
+    ],
+    [
+     1159,
+     82.8
+    ],
+    [
+     1231,
+     86.8
+    ],
+    [
+     1305,
+     91.7
+    ],
+    [
+     1383,
+     96.5
+    ],
+    [
+     1463,
+     103.1
+    ],
+    [
+     1545,
+     108.4
+    ],
+    [
+     1613,
+     112.1
+    ],
+    [
+     1674,
+     115.5
+    ],
+    [
+     1717,
+     118.7
+    ],
+    [
+     1754,
+     120.7
+    ],
+    [
+     1814,
+     125.5
+    ],
+    [
+     1862,
+     131.0
+    ],
+    [
+     1897,
+     133.0
+    ],
+    [
+     1967,
+     136.8
+    ],
+    [
+     2040,
+     140.8
+    ],
+    [
+     2074,
+     142.8
+    ],
+    [
+     2104,
+     144.9
+    ],
+    [
+     2122,
+     145.7
+    ],
+    [
+     2145,
+     147.5
+    ],
+    [
+     2184,
+     150.4
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "id": "2026-10-27-montero-f98b72",
+ "date": "2026-10-27",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "RTVE Play - La Revuelta",
+ "title": "La Revuelta | Rufián e Irene Montero: \"Preocupa que la maldad esté de moda\"",
+ "url": "https://www.rtve.es/play/videos/la-revuelta/rufian-irene-montero-preocupa-maldad-este-moda/17286357/",
+ "language": "es",
+ "duration_s": 205.03,
+ "sha256": "6574f2a923ad282de56627d589b12dc6e9be76f56fd0fc7ac5b4bb398318ffa8",
+ "fetched_at": "2026-10-28T07:41:32+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T08:24:24+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.78, next 0.45",
+   "talk_s": 22.3
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.52 < 0.65",
+   "talk_s": 108.2
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 6s of speech",
+   "talk_s": 5.8
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.26 < 0.65",
+   "talk_s": 54.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.34,
+   "end": 11.0,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Qué es lo que más os preocupa de España dentro de 10 años sin nombrar a la extrema derecha? Aparte de la extrema derecha, digamos que sé que os preocupa.",
+   "marks": [
+    [
+     0,
+     0.3
+    ],
+    [
+     54,
+     4.5
+    ],
+    [
+     93,
+     9.0
+    ],
+    [
+     123,
+     10.0
+    ]
+   ]
+  },
+  {
+   "start": 11.06,
+   "end": 12.82,
+   "label": "SPEAKER_02",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "El precio de la vivienda, el precio de las cosas.",
+   "marks": [
+    [
+     0,
+     11.1
+    ]
+   ]
+  },
+  {
+   "start": 13.26,
+   "end": 15.34,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero que esté España como dentro de 10 años.",
+   "marks": [
+    [
+     0,
+     13.3
+    ]
+   ]
+  },
+  {
+   "start": 15.86,
+   "end": 31.86,
+   "label": "SPEAKER_02",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Que esté España con un supermercado público, con los precios de la vivienda ajustados, que no pagues más del 30% de lo que ganas y que no se pueda especular ni con la vivienda, ni con los precios de los alimentos, ni de la energía. Solo eso ya...",
+   "marks": [
+    [
+     0,
+     15.9
+    ],
+    [
+     67,
+     20.0
+    ],
+    [
+     123,
+     24.0
+    ],
+    [
+     180,
+     27.5
+    ],
+    [
+     232,
+     30.7
+    ],
+    [
+     241,
+     31.3
+    ]
+   ]
+  },
+  {
+   "start": 31.86,
+   "end": 53.98,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "A mí que los hijos de puta ganen a los buenos. O sea, que la maldad siga estando de moda. Porque yo creo que no es una cuestión de que el fascismo... O sea, está de moda la maldad, el chunguismo, el bullying, el aplaudir al chungo, el Trump, el Ayuso, el Milley, el Abascal, la Nogueras, la Urriol de turno, ¿no?",
+   "marks": [
+    [
+     0,
+     31.9
+    ],
+    [
+     47,
+     35.9
+    ],
+    [
+     49,
+     36.3
+    ],
+    [
+     90,
+     38.3
+    ],
+    [
+     109,
+     39.6
+    ],
+    [
+     150,
+     42.0
+    ],
+    [
+     165,
+     42.8
+    ],
+    [
+     235,
+     47.9
+    ],
+    [
+     301,
+     53.4
+    ]
+   ]
+  },
+  {
+   "start": 54.14,
+   "end": 55.38,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Vaya lista tienes, ¿eh?",
+   "marks": [
+    [
+     0,
+     54.1
+    ]
+   ]
+  },
+  {
+   "start": 56.6,
+   "end": 86.96,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Imagínate. A mí me preocupa mucho eso, que esté de moda ser un cabronazo y después que llegue un gobierno, en este caso ya sé que has dicho que no, pero bueno, un gobierno muy determinado, que llegue con más de 210 diputados y que cambie la constitución para ilegalizar y para, por ejemplo, putear a la gente en cuanto a sanidad, educación pública, sanidad pública y eso es lo que puede hacer un gobierno de PP y de Vox. Llegan al límite, ¿no?, este constitucional.",
+   "marks": [
+    [
+     0,
+     56.6
+    ],
+    [
+     11,
+     57.0
+    ],
+    [
+     60,
+     60.6
+    ],
+    [
+     123,
+     66.8
+    ],
+    [
+     189,
+     69.1
+    ],
+    [
+     254,
+     73.9
+    ],
+    [
+     319,
+     77.7
+    ],
+    [
+     387,
+     81.9
+    ],
+    [
+     421,
+     83.7
+    ],
+    [
+     445,
+     86.1
+    ]
+   ]
+  },
+  {
+   "start": 87.16,
+   "end": 87.72,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Qué cuál es?",
+   "marks": [
+    [
+     0,
+     87.2
+    ]
+   ]
+  },
+  {
+   "start": 88.26,
+   "end": 88.68,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "210.",
+   "marks": [
+    [
+     0,
+     88.3
+    ]
+   ]
+  },
+  {
+   "start": 89.12,
+   "end": 90.48,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Que es como cuatro quintos o algo así.",
+   "marks": [
+    [
+     0,
+     89.1
+    ]
+   ]
+  },
+  {
+   "start": 90.82,
+   "end": 93.36,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Entonces ahí pueden invocar y pueden...",
+   "marks": [
+    [
+     0,
+     90.8
+    ]
+   ]
+  },
+  {
+   "start": 93.36,
+   "end": 96.98,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Veis factible cuatro quintos del Congreso por parte de PP y Vox?",
+   "marks": [
+    [
+     0,
+     93.4
+    ]
+   ]
+  },
+  {
+   "start": 97.1,
+   "end": 151.46,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pueden llegar a alcanzarlo si la izquierda no somos capaces de... Por eso digo que, es decir, lo que ha pasado, ha pasado. O sea, lo de seguir, es mi culpa, es mi culpa, es por mi maldita culpa, y joder, y qué mal este, y qué mal lo otro, y mira este que lleva... O sea, al final tenemos que intentar sumar. Lo de putearnos entre nosotros, o sea, a Podemos le tiene que ir bien, a Esquerra Republicana le tiene que ir bien, a Frente Amplio le tiene que ir bien, al Benegal le tiene que ir bien, a Vildo le tiene que ir bien, a Comprimir le tiene que ir bien, a Adelante Andalucía le tiene que ir bien, porque si no, no da. Y todo el mundo no va a votar al PSOE. O sea, hay gente que no quiere votar al PSOE en este país. Y es progresista, y es consciente de lo que viene, pero por lo que sea, no quieren votar al PSOE. Entonces, vamos a intentar sumar, porque si no sumamos, PP y Vox con 210 se carga el sistema público de pensiones, se carga el sistema de sanidad público, se carga el sistema educativo público, legaliza Podemos, legaliza Esquerra Republicana, legaliza Bildu, legaliza la CUP.",
+   "marks": [
+    [
+     0,
+     97.1
+    ],
+    [
+     66,
+     100.7
+    ],
+    [
+     70,
+     101.0
+    ],
+    [
+     123,
+     104.3
+    ],
+    [
+     125,
+     104.7
+    ],
+    [
+     177,
+     107.4
+    ],
+    [
+     230,
+     110.3
+    ],
+    [
+     264,
+     111.8
+    ],
+    [
+     288,
+     113.3
+    ],
+    [
+     308,
+     114.5
+    ],
+    [
+     357,
+     117.2
+    ],
+    [
+     418,
+     119.2
+    ],
+    [
+     476,
+     121.9
+    ],
+    [
+     527,
+     123.6
+    ],
+    [
+     593,
+     125.4
+    ],
+    [
+     623,
+     127.2
+    ],
+    [
+     642,
+     128.3
+    ],
+    [
+     662,
+     129.6
+    ],
+    [
+     693,
+     130.7
+    ],
+    [
+     721,
+     132.2
+    ],
+    [
+     755,
+     134.4
+    ],
+    [
+     810,
+     136.6
+    ],
+    [
+     819,
+     137.6
+    ],
+    [
+     878,
+     140.6
+    ],
+    [
+     937,
+     144.3
+    ],
+    [
+     1013,
+     147.8
+    ]
+   ]
+  },
+  {
+   "start": 151.5,
+   "end": 153.3,
+   "label": "SPEAKER_02",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Vamos pa'lante, tú, tú, yo.",
+   "marks": [
+    [
+     0,
+     151.5
+    ]
+   ]
+  },
+  {
+   "start": 153.48,
+   "end": 159.1,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y tú, y tú, diputado del PSOE, o sea, quiero decir. ¿Por qué me señaláis a mí? Yo estoy...",
+   "marks": [
+    [
+     0,
+     153.5
+    ],
+    [
+     52,
+     157.4
+    ],
+    [
+     57,
+     157.5
+    ],
+    [
+     79,
+     158.4
+    ]
+   ]
+  },
+  {
+   "start": 159.1,
+   "end": 163.68,
+   "label": "SPEAKER_02",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Porque vas pa'lante como nosotros. Te ponen a Bertín Osborne aquí.",
+   "marks": [
+    [
+     0,
+     159.1
+    ],
+    [
+     35,
+     161.8
+    ]
+   ]
+  },
+  {
+   "start": 166.54,
+   "end": 193.1,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Qué creéis? Hoy no ibas a tocar este tema, pero ¿qué creéis que pasa? El otro día cuando hablé con Sánchez, él no quería ni siquiera mencionar la posibilidad de que gane la derecha, pero evidentemente es una posibilidad. A día de hoy es lo más probable, según las encuestas, sigue siéndolo. Opinión ya, sé que a vosotros os dará igual, porque es una cosa, diréis, bueno, lo de menos el programa y tal, pero a nosotros ya nos gusta, sabéis que nos gusta hablar del tema. Opinión vuestra, ¿creéis que dirán, si gana el PP y Vox, creéis que la revuelta... ¿Cuánto tiempo le dais, digamos?",
+   "marks": [
+    [
+     0,
+     166.5
+    ],
+    [
+     13,
+     167.2
+    ],
+    [
+     61,
+     168.5
+    ],
+    [
+     71,
+     168.8
+    ],
+    [
+     122,
+     171.2
+    ],
+    [
+     202,
+     173.6
+    ],
+    [
+     222,
+     174.8
+    ],
+    [
+     261,
+     177.5
+    ],
+    [
+     292,
+     180.3
+    ],
+    [
+     330,
+     181.4
+    ],
+    [
+     396,
+     183.3
+    ],
+    [
+     454,
+     184.9
+    ],
+    [
+     471,
+     185.8
+    ],
+    [
+     521,
+     188.6
+    ],
+    [
+     554,
+     192.1
+    ]
+   ]
+  },
+  {
+   "start": 193.1,
+   "end": 198.88,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Qué más lo tenemos? Si gana la derecha, nos expropian el programa. Y si gana la izquierda, nos expropian los bienes.",
+   "marks": [
+    [
+     0,
+     193.1
+    ],
+    [
+     21,
+     194.1
+    ],
+    [
+     68,
+     197.2
+    ]
+   ]
+  },
+  {
+   "start": 201.45,
+   "end": 204.61,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Es verdad que sí. Nos expropian por todos lados, tío.",
+   "marks": [
+    [
+     0,
+     201.4
+    ],
+    [
+     18,
+     202.7
+    ]
+   ]
+  }
+ ]
+}

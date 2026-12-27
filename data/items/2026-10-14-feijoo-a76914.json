@@ -14,20 +14,20 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T22:17:02+00:00",
+  "processed_at": "2026-10-26T14:38:06+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_00": {
-   "person": null,
-   "name": "Hablante sin identificar 1",
-   "decision": "too_short",
-   "reason": "only 14s of speech",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "short (14s) but clear: sim 0.90, next 0.36",
    "talk_s": 13.8
   },
   "SPEAKER_01": {
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "decision": "too_short",
    "reason": "only 10s of speech",
    "talk_s": 9.8
@@ -39,7 +39,7 @@
    "end": 8.86,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Gracias, Marc. Bueno, pues aquí Núñez Feijóo exige hoy a Pedro Sánchez que comparezca por este motivo en el Congreso, que dé explicaciones por la incursión de esos dos barcos de guerra marroquíes.",
    "marks": [
     [
@@ -64,8 +64,8 @@
    "start": 10.3,
    "end": 24.26,
    "label": "SPEAKER_00",
-   "person": null,
-   "name": "Hablante sin identificar 1",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
    "text": "El gobierno lo sabía y el presidente se fue de vacaciones y además se lo ocultó a las Cortes Generales, a los ceutíes y al resto de los españoles. Y ya está puesto en conocimiento de la Audiencia Nacional donde estamos personados.",
    "marks": [
     [

@@ -14,13 +14,13 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T20:59:11+00:00",
+  "processed_at": "2026-10-26T14:38:02+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_01": {
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "decision": "match",
    "reason": "sim 0.70, next 0.39",
    "talk_s": 177.2
@@ -57,7 +57,7 @@
    "end": 9.16,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "bueno",
    "marks": [
     [
@@ -121,7 +121,7 @@
    "end": 55.68,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "No hay ningún tipo de climatización en las aulas.",
    "marks": [
     [
@@ -149,7 +149,7 @@
    "end": 58.52,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Ni ventiladores, nada.",
    "marks": [
     [
@@ -221,7 +221,7 @@
    "end": 131.67,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "por atendernos en unas semanas tan importantes para la comunidad educativa de la Comunidad de Madrid. Julio, tú eres profe, tú eres Julio Vara, profe en un instituto público de la Comunidad de Madrid, pero no empezaste aquí, tú has sido también profe del medio rural.",
    "marks": [
     [
@@ -337,7 +337,7 @@
    "end": 208.35,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿Cuáles dirías tú que son esos problemas que asolan la educación pública en el medio rural? ¿Qué es lo que tú veías?",
    "marks": [
     [
@@ -505,7 +505,7 @@
    "end": 371.57,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿Cómo fue para ti ese cambio a dar clase aquí en Madrid, en el centro de Madrid, en un barrio popular?",
    "marks": [
     [
@@ -545,7 +545,7 @@
    "end": 386.09,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Yo también.",
    "marks": [
     [
@@ -593,7 +593,7 @@
    "end": 402.97,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Sí, sí, sí.",
    "marks": [
     [
@@ -645,7 +645,7 @@
    "end": 417.69,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Estás vendido, sí.",
    "marks": [
     [
@@ -745,7 +745,7 @@
    "end": 501.47,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿Y tú consideras que tenéis el equipo suficiente para poder enfrentar todas las situaciones que...?",
    "marks": [
     [
@@ -873,7 +873,7 @@
    "end": 640.37,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "de trabajo.",
    "marks": [
     [
@@ -901,7 +901,7 @@
    "end": 645.25,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿Tú todos esos controles que preparas, cuándo los corriges?",
    "marks": [
     [
@@ -977,7 +977,7 @@
    "end": 689.19,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "¿A cuántos grupos le das tu clase?",
    "marks": [
     [
@@ -1057,7 +1057,7 @@
    "end": 760.11,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Que luego nadie se lo lea.",
    "marks": [
     [
@@ -1121,7 +1121,7 @@
    "end": 799.03,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Nueve grupos.",
    "marks": [
     [
@@ -1173,7 +1173,7 @@
    "end": 834.13,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Sí, lo que no está bien es la sobrecarga total",
    "marks": [
     [
@@ -1205,7 +1205,7 @@
    "end": 839.07,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "eso mismo con la mitad de alumnado asignado...",
    "marks": [
     [
@@ -1305,7 +1305,7 @@
    "end": 935.25,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "de orientador, es",
    "marks": [
     [
@@ -1401,7 +1401,7 @@
    "end": 1015.15,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "no iniciados, audición y",
    "marks": [
     [
@@ -1541,7 +1541,7 @@
    "end": 1162.79,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "En estos 17 años de ejercicio, cuéntanos alguna cosa que te haya pasado con los alumnos y las alumnas que hayas dicho, por esto merece la pena",
    "marks": [
     [
@@ -1681,7 +1681,7 @@
    "end": 1262.99,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Y ahora que... bueno, creo que una de las cosas más importantes de esta entrevista es recordarle a todo el mundo El próximo 14 de octubre, los profes y las profes de la Comunidad de Madrid de la Educación Pública vais a la huelga indefinida con estas reivindicaciones, con que bajen las horas lectivas, con que aumenten los salarios. ¿Qué tal se cobra en la pública?",
    "marks": [
     [
@@ -1769,7 +1769,7 @@
    "end": 1364.81,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Sobre todo, yo creo que al final te obligan a perder el foco de los alumnos y las alumnas,",
    "marks": [
     [
@@ -1801,7 +1801,7 @@
    "end": 1368.13,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "en las que te tendrías que concentrar.",
    "marks": [
     [
@@ -1833,7 +1833,7 @@
    "end": 1385.71,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Sí, y luego que la adolescencia es un momento muy delicado de la vida de las personas, donde me imagino que tú como profe, el acompañamiento emocional, la presencia, es",
    "marks": [
     [
@@ -1909,7 +1909,7 @@
    "end": 1426.45,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Porque, claro, los salarios, lo que hablamos siempre, que los salarios, igual hace unos años podían estar razonablemente bien, pero con los alquileres disparados, con lo caro que es vivir en Madrid, que al final es una ciudad carísima.",
    "marks": [
     [
@@ -2021,7 +2021,7 @@
    "end": 1516.25,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "entonces, lo normal, vamos, al",
    "marks": [
     [
@@ -2057,7 +2057,7 @@
    "end": 1538.15,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Algunas compañeras me decían que si los alumnos y las alumnas supieran en qué condiciones viven algunos de sus profes, fliparían.",
    "marks": [
     [
@@ -2089,7 +2089,7 @@
    "end": 1540.71,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Compartiendo piso, ¿no?",
    "marks": [
     [
@@ -2221,7 +2221,7 @@
    "end": 1643.79,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Bueno, yo para terminar esta entrevista te quería hacer una pregunta que les suelo hacer a menudo a los invitados. Si tú fueras la presidenta o el presidente de la Comunidad de Madrid, ¿cuál sería la primera medida que tomarías?",
    "marks": [
     [
@@ -2413,7 +2413,7 @@
    "end": 1807.73,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Bolaños con la mosca.",
    "marks": [
     [
@@ -2445,7 +2445,7 @@
    "end": 1817.33,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Tú llevas el plan Refuerza, ¿no? Además por las tardes...",
    "marks": [
     [
@@ -2545,7 +2545,7 @@
    "end": 1891.35,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "pero que hay",
    "marks": [
     [
@@ -2577,7 +2577,7 @@
    "end": 1897.95,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "gente?",
    "marks": [
     [
@@ -2641,7 +2641,7 @@
    "end": 1951.09,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Esto es salud de nuestras",
    "marks": [
     [
@@ -2729,7 +2729,7 @@
    "end": 2003.79,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Pero que hace más de 25",
    "marks": [
     [
@@ -2757,7 +2757,7 @@
    "end": 2006.87,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "En mi pueblo",
    "marks": [
     [
@@ -2829,7 +2829,7 @@
    "end": 2082.09,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Entonces, no hay ningún tipo de climatización en las aulas, ni ventiladores, nada.",
    "marks": [
     [
@@ -2933,7 +2933,7 @@
    "end": 2178.75,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Total, pues muchísimas gracias por atendernos.",
    "marks": [
     [
@@ -2961,7 +2961,7 @@
    "end": 2185.11,
    "label": "SPEAKER_01",
    "person": "belarra",
-   "name": "Ione Belarra (Podemos)",
+   "name": "Ione Belarra (secretaria general de Podemos)",
    "text": "Muchas gracias y fuerza con esa huelga indefinida que...",
    "marks": [
     [

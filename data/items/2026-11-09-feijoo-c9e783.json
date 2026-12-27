@@ -1,0 +1,209 @@
+{
+ "id": "2026-11-09-feijoo-c9e783",
+ "date": "2026-11-09",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "Antena 3 Noticias (clip)",
+ "title": "Feijóo se compromete a garantizar las pensiones actualizadas con el IPC y a construir un millón de viviendas",
+ "url": "https://dpvclip.antena3.com/assets13/2026/11/09/1B801ADF-0721-4EBC-9168-3A71B95D11EF/video_480p_es.mp4",
+ "language": "es",
+ "duration_s": 153.66,
+ "sha256": "071c6e3e8e437678a5da41462e898a83cc7c985ceb3d5b1a4892da542197f81f",
+ "fetched_at": "2026-11-10T08:09:02+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T09:27:27+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.72, next 0.40",
+   "talk_s": 122.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.56,
+   "end": 148.11,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Me comprometo a defender la soberanía nacional y la integridad territorial, en Ceuta, en Melilla y donde fuese necesario. Me comprometo a regenerar la democracia, para que las reglas se apliquen a todos, también a mí. Me comprometo a auditar las cuentas del Estado y reducir gasto superfluo. Quien tolere la corrupción tendrá que responder por ello. Me comprometo a revisar todas las infraestructuras, especialmente las del tren, para que sean seguras. Me comprometo a aprobar un plan de vivienda que aumente de verdad la oferta. Un billón de nuevas viviendas y mayor seguridad para propietarios e inquilinos. En 48 horas ocupas fuera. Me comprometo a ordenar la inmigración, porque España tiene derecho a elegir quién entra, cómo y para qué. Me comprometo a garantizar las pensiones, las de hoy actualizadas con el IPC y las de los jóvenes con un sistema que las blinde. Me comprometo a mejorar la sanidad pública, con más médicos y mejores condiciones, para que los profesionales sanitarios puedan dedicar más tiempo a cada paciente y ofrecerles la mejor atención posible. Me comprometo a elevar el nivel de la educación, premiar el esfuerzo, reforzar la autoridad del profesor y lograr que el futuro de un niño no dependa de su origen social o territorial. Me comprometo a que haya más seguridad en las calles. Nuestras fuerzas y cuerpos de seguridad tendrán los recursos y el reconocimiento debido. Me comprometo a bajar los impuestos, revisando las más de 100 subidas aprobadas en estos 8 años. Me comprometo a subir el salario medio, porque trabajar tiene que compensar más que no hacerlo. Me comprometo a que España sea un país serio y fiable, respetado en Europa y en el mundo. Me comprometo a una nación de ciudadanos libres, iguales y con futuro, no a gestionar, para que España funcione. Me comprometo con el cambio que España necesita. ¡Vamos!",
+   "marks": [
+    [
+     0,
+     0.6
+    ],
+    [
+     79,
+     10.3
+    ],
+    [
+     122,
+     13.8
+    ],
+    [
+     151,
+     15.4
+    ],
+    [
+     218,
+     19.9
+    ],
+    [
+     292,
+     25.2
+    ],
+    [
+     350,
+     29.9
+    ],
+    [
+     366,
+     31.2
+    ],
+    [
+     453,
+     37.2
+    ],
+    [
+     519,
+     40.8
+    ],
+    [
+     530,
+     42.4
+    ],
+    [
+     596,
+     46.0
+    ],
+    [
+     610,
+     47.6
+    ],
+    [
+     636,
+     50.4
+    ],
+    [
+     663,
+     52.9
+    ],
+    [
+     738,
+     58.7
+    ],
+    [
+     743,
+     59.9
+    ],
+    [
+     813,
+     65.8
+    ],
+    [
+     864,
+     70.0
+    ],
+    [
+     872,
+     70.6
+    ],
+    [
+     934,
+     75.1
+    ],
+    [
+     1021,
+     81.0
+    ],
+    [
+     1075,
+     85.3
+    ],
+    [
+     1098,
+     86.7
+    ],
+    [
+     1171,
+     91.3
+    ],
+    [
+     1228,
+     95.5
+    ],
+    [
+     1260,
+     98.5
+    ],
+    [
+     1299,
+     101.0
+    ],
+    [
+     1314,
+     102.0
+    ],
+    [
+     1375,
+     106.0
+    ],
+    [
+     1403,
+     108.4
+    ],
+    [
+     1454,
+     111.8
+    ],
+    [
+     1500,
+     116.1
+    ],
+    [
+     1516,
+     117.5
+    ],
+    [
+     1587,
+     122.3
+    ],
+    [
+     1596,
+     123.8
+    ],
+    [
+     1651,
+     127.4
+    ],
+    [
+     1686,
+     131.6
+    ],
+    [
+     1713,
+     133.4
+    ],
+    [
+     1782,
+     142.4
+    ],
+    [
+     1799,
+     144.4
+    ],
+    [
+     1848,
+     147.5
+    ]
+   ]
+  }
+ ]
+}

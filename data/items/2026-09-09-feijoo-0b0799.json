@@ -1,0 +1,545 @@
+{
+ "id": "2026-09-09-feijoo-0b0799",
+ "date": "2026-09-09",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "Diario ABC YouTube",
+ "title": "Feijóo, a Sánchez: «La degradación de este Gobierno afecta ya a los niños de este país»",
+ "url": "https://www.youtube.com/watch?v=1IEUo9zZPjk",
+ "language": "es",
+ "duration_s": 358.85,
+ "sha256": "418d5a1ddfa0a529295cda9d874bfdffb0d8b78f71bb6c148b6b21ae8f18ab9e",
+ "fetched_at": "2026-10-26T16:53:51+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T14:13:01+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.19",
+   "talk_s": 138.9
+  },
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.81, next 0.37",
+   "talk_s": 135.8
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 10s of speech",
+   "talk_s": 10.3
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 111.52,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Gracias Presidenta. Señor Sánchez, en España, en la que usted todavía gobierna, las aulas de todo el país se vacían de conocimiento y las mochilas de los alumnos de Ceuta se llenan de sprays de pimienta. La degradación de su proyecto afecta ya a los niños de este país, lo cual es intolerable. El problema es que usted no está pendiente. No está pendiente de la vivienda, no está pendiente de la calidad educativa, No está pendiente de la huelga sanitaria, no está pendiente del funcionamiento de la alta velocidad, ni de que las familias no lleguen a fin de mes. Usted solo está pendiente de manipular el censo con la ley de nietos y parece que esto tampoco le va a salir bien. Su preocupación en el día de hoy, señorías del Partido Socialista, son las preguntas que en la Audiencia Nacional se le hacen a la gerente del Partido Socialista y lo que la gerente del Partido Socialista responde ante el juzgado sobre la financiación de su partido. Su problema es que el futuro político y procesal del presidente del Gobierno depende del silencio de demasiadas personas. Si la gerente canta, usted se va. Si Ábalos canta, usted se va. Si Zapatero canta, usted se va. Si Julio Martínez, si Gertrudis, si la directora general de la Guardia Civil canta, usted se va. Y si Marruecos canta, usted se va. Su libertad está condicionada a que muchas personas sigan callando sobre lo que saben de usted. Por eso, usted no es un presidente libre. ¿Un presidente que no vale para proteger la cuarta economía del euro de una agresión consentida o impulsada por Marruecos? ¿O un presidente, eso sí, que hace listas de periodistas a modo de ficha policial? Respóndame, señor Sánchez. Si mañana volvieran a entrar 80.000 personas en Ceuta, ¿usted qué haría? Muchas gracias, señoría.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     20,
+     0.8
+    ],
+    [
+     80,
+     4.5
+    ],
+    [
+     138,
+     9.0
+    ],
+    [
+     204,
+     14.2
+    ],
+    [
+     264,
+     17.2
+    ],
+    [
+     294,
+     19.8
+    ],
+    [
+     327,
+     21.6
+    ],
+    [
+     338,
+     22.4
+    ],
+    [
+     396,
+     25.8
+    ],
+    [
+     475,
+     30.2
+    ],
+    [
+     542,
+     33.2
+    ],
+    [
+     564,
+     35.1
+    ],
+    [
+     606,
+     38.5
+    ],
+    [
+     662,
+     42.0
+    ],
+    [
+     679,
+     43.3
+    ],
+    [
+     722,
+     45.9
+    ],
+    [
+     796,
+     51.7
+    ],
+    [
+     853,
+     56.3
+    ],
+    [
+     934,
+     60.9
+    ],
+    [
+     946,
+     62.0
+    ],
+    [
+     999,
+     65.0
+    ],
+    [
+     1068,
+     69.7
+    ],
+    [
+     1082,
+     70.6
+    ],
+    [
+     1102,
+     72.5
+    ],
+    [
+     1132,
+     74.2
+    ],
+    [
+     1144,
+     74.8
+    ],
+    [
+     1164,
+     75.8
+    ],
+    [
+     1213,
+     78.5
+    ],
+    [
+     1261,
+     80.4
+    ],
+    [
+     1276,
+     81.2
+    ],
+    [
+     1296,
+     82.1
+    ],
+    [
+     1348,
+     85.8
+    ],
+    [
+     1392,
+     88.9
+    ],
+    [
+     1410,
+     90.2
+    ],
+    [
+     1434,
+     91.7
+    ],
+    [
+     1478,
+     94.1
+    ],
+    [
+     1557,
+     98.6
+    ],
+    [
+     1621,
+     103.9
+    ],
+    [
+     1640,
+     105.6
+    ],
+    [
+     1667,
+     107.1
+    ],
+    [
+     1698,
+     108.6
+    ],
+    [
+     1740,
+     110.7
+    ]
+   ]
+  },
+  {
+   "start": 127.54,
+   "end": 133.03,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muchas gracias, señor Núñez Feijóo. Señor presidente del Gobierno, cuando quiera.",
+   "marks": [
+    [
+     0,
+     127.5
+    ],
+    [
+     36,
+     131.3
+    ]
+   ]
+  },
+  {
+   "start": 133.11,
+   "end": 226.25,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Muchas gracias, señora presidenta. Bueno, señor Feijóo, usted mezcla unas cosas con otras de manera interesada. Sobre la educación y los resultados de PISA de la OCDE, efectivamente son de una extraordinaria preocupación en todos los países occidentales y también en España. Mire, este Gobierno multiplicó por dos la inversión en el Ministerio de Educación respecto a la anterior administración del Partido Popular. De 3.200 millones de euros a más de 6.000. Las becas ocurrieron otro tanto de lo mismo. Más de 1.000 millones de euros para garantizar la igualdad de oportunidades y más de 400 millones de euros en cooperación interterritorial con las comunidades autónomas competentes en la materia educativa para reforzar la comprensión lectora y para reforzar también las matemáticas. ¿Cuál es el problema? Que hay comunidades autónomas del Partido Popular que no ejecutan esos recursos económicos. Esta es la cuestión, señoría, que ustedes no gobiernan. Le diré más. En este periodo de sesiones hay dos proyectos de ley que son fundamentales si queremos reforzar esa comprensión lectora que es el origen de este cambio en la comunicación y en el consumo y también en la comprensión de nuestros jóvenes. Y, por cierto, no solamente los jóvenes, también las personas mayores. Uno, la ley de docentes y de ratios de alumno por aula. Y dos, la prohibición de que los jóvenes menores de 16 años puedan acceder a las redes sociales. Estos son dos proyectos de ley, señoría, que sin duda alguna mejorarían la comprensión lectora de nuestros jóvenes. Espero contar con el voto afirmativo del Partido Popular.",
+   "marks": [
+    [
+     0,
+     133.1
+    ],
+    [
+     35,
+     134.2
+    ],
+    [
+     84,
+     136.4
+    ],
+    [
+     112,
+     137.9
+    ],
+    [
+     156,
+     139.9
+    ],
+    [
+     234,
+     143.9
+    ],
+    [
+     275,
+     146.1
+    ],
+    [
+     314,
+     148.0
+    ],
+    [
+     395,
+     151.1
+    ],
+    [
+     416,
+     152.4
+    ],
+    [
+     452,
+     154.9
+    ],
+    [
+     459,
+     155.6
+    ],
+    [
+     504,
+     158.1
+    ],
+    [
+     511,
+     158.3
+    ],
+    [
+     582,
+     161.7
+    ],
+    [
+     663,
+     166.2
+    ],
+    [
+     748,
+     171.0
+    ],
+    [
+     787,
+     173.0
+    ],
+    [
+     809,
+     174.2
+    ],
+    [
+     829,
+     174.9
+    ],
+    [
+     901,
+     179.3
+    ],
+    [
+     909,
+     179.9
+    ],
+    [
+     957,
+     183.2
+    ],
+    [
+     970,
+     186.1
+    ],
+    [
+     978,
+     187.2
+    ],
+    [
+     1048,
+     191.6
+    ],
+    [
+     1122,
+     195.5
+    ],
+    [
+     1185,
+     199.7
+    ],
+    [
+     1206,
+     200.8
+    ],
+    [
+     1259,
+     203.0
+    ],
+    [
+     1277,
+     204.3
+    ],
+    [
+     1323,
+     208.7
+    ],
+    [
+     1333,
+     209.3
+    ],
+    [
+     1385,
+     213.1
+    ],
+    [
+     1430,
+     216.5
+    ],
+    [
+     1454,
+     217.6
+    ],
+    [
+     1528,
+     222.5
+    ],
+    [
+     1546,
+     223.4
+    ]
+   ]
+  },
+  {
+   "start": 240.54,
+   "end": 243.2,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muchas gracias, señor presidente. Señor Núñez Feijóo.",
+   "marks": [
+    [
+     0,
+     240.5
+    ],
+    [
+     34,
+     242.1
+    ]
+   ]
+  },
+  {
+   "start": 244.56,
+   "end": 279.3,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Señor Sánchez, el primer examen a su ley educativa, al socialismo educativo que usted plantea, ha sido el mayor de los fracasos de la historia democrática de nuestro país. Y no se olvide, las mejores comunidades autónomas son las del Partido Popular y los dos territorios peores son en los que gestiona usted, Ceuta y Melilla, señoría. Pero su lealtad al gobierno, su lealtad está comprometida, señor Sánchez. No me responde sobre Marruecos, no me responde sobre analistas negras, ha desprotegido a su país. Y su país se lo hará pagar. Señoría, ponga fecha y nos vemos en las urnas. Muchas gracias.",
+   "marks": [
+    [
+     0,
+     244.6
+    ],
+    [
+     76,
+     248.9
+    ],
+    [
+     134,
+     251.4
+    ],
+    [
+     172,
+     253.0
+    ],
+    [
+     212,
+     255.3
+    ],
+    [
+     283,
+     258.8
+    ],
+    [
+     336,
+     261.9
+    ],
+    [
+     352,
+     263.6
+    ],
+    [
+     410,
+     267.9
+    ],
+    [
+     431,
+     269.1
+    ],
+    [
+     508,
+     272.9
+    ],
+    [
+     536,
+     276.1
+    ],
+    [
+     563,
+     278.0
+    ],
+    [
+     583,
+     278.9
+    ]
+   ]
+  },
+  {
+   "start": 317.56,
+   "end": 354.78,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "La ley de memoria democrática aprobada y entrada en vigor en el año 2022, mediante la cual se celebraron las elecciones del año 2023, por cierto, ganando el Partido Popular el voto exterior, ahora resulta que el Partido Popular y la ultraderecha cercenan el derecho al voto de miles y miles de ciudadanos españoles. Claro que sí. Aquellos a los que a sus padres y madres les obligaron sus antepasados al exilio, ustedes quieren robarles el principal derecho de ciudadanía que es el derecho al voto. Los veremos en las urnas y les volveremos a ganar.",
+   "marks": [
+    [
+     0,
+     317.6
+    ],
+    [
+     64,
+     324.0
+    ],
+    [
+     134,
+     328.8
+    ],
+    [
+     209,
+     332.6
+    ],
+    [
+     277,
+     336.7
+    ],
+    [
+     316,
+     339.2
+    ],
+    [
+     330,
+     341.1
+    ],
+    [
+     345,
+     342.5
+    ],
+    [
+     412,
+     347.2
+    ],
+    [
+     490,
+     351.7
+    ],
+    [
+     499,
+     352.2
+    ]
+   ]
+  }
+ ]
+}

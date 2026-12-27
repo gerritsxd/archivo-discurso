@@ -1,0 +1,290 @@
+{
+ "id": "2026-10-06-feijoo-875efd",
+ "date": "2026-10-06",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "Antena 3 Noticias (clip)",
+ "title": "Feijóo pide \"castigar en las urnas\" a Pedro Sánchez tras el aval a la amnistía de Puigdemont: \"Es otro engaño más\"",
+ "url": "https://dpvclip.antena3.com/assets1/2026/10/06/2F1F275A-6F41-4B45-8AB0-9308B0B060E9/640x360.mp4",
+ "language": "es",
+ "duration_s": 94.02,
+ "sha256": "3dbd5e078bea205d38036cb4869d525e3b5d525011b8dbdf977920d42e710419",
+ "fetched_at": "2026-10-26T08:04:06+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:37:59+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 4s of speech",
+   "talk_s": 3.7
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.48 < 0.65",
+   "talk_s": 39.1
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.46 < 0.65",
+   "talk_s": 30.1
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.4
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.1
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "decision": "too_short",
+   "reason": "only 6s of speech",
+   "talk_s": 5.9
+  }
+ },
+ "turns": [
+  {
+   "start": 1.2,
+   "end": 29.24,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Primero fue el indulto a los líderes independentistas condenados por el Tribunal Supremo. Después, Pedro Sánchez eliminó del Código Penal el delito de sedición y redujo las penas por malversación, que eran los delitos por los que fueron condenados. Y finalmente llegó la amnistía para todos. Moncloa pretende que con estas dádivas los independentistas se den por satisfechos, pero eso no ha ocurrido. De hecho, nunca ocurre. Ya están en la siguiente pantalla. El próximo objetivo es la autodeterminación.",
+   "marks": [
+    [
+     0,
+     1.2
+    ],
+    [
+     81,
+     5.4
+    ],
+    [
+     90,
+     5.9
+    ],
+    [
+     160,
+     9.5
+    ],
+    [
+     226,
+     13.2
+    ],
+    [
+     249,
+     14.2
+    ],
+    [
+     292,
+     16.7
+    ],
+    [
+     309,
+     17.6
+    ],
+    [
+     385,
+     21.6
+    ],
+    [
+     401,
+     22.8
+    ],
+    [
+     425,
+     24.3
+    ],
+    [
+     450,
+     26.0
+    ],
+    [
+     460,
+     26.6
+    ]
+   ]
+  },
+  {
+   "start": 31.2,
+   "end": 68.26,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "El gobierno no se arrepiente, no cambia la convocatoria electoral su posición e insiste Sánchez, esta decisión se tomó para volver a la normalidad en Cataluña. Pero hoy el independentismo Lejos de quedarse en una celebración, vuelven a decir, este no es el fin, el objetivo es votar sobre una Cataluña independiente. También los socios aplauden la decisión. Se ve como una victoria.",
+   "marks": [
+    [
+     0,
+     31.2
+    ],
+    [
+     78,
+     36.1
+    ],
+    [
+     147,
+     40.4
+    ],
+    [
+     160,
+     43.0
+    ],
+    [
+     226,
+     50.8
+    ],
+    [
+     283,
+     55.1
+    ],
+    [
+     317,
+     64.1
+    ],
+    [
+     358,
+     66.4
+    ],
+    [
+     364,
+     66.8
+    ]
+   ]
+  },
+  {
+   "start": 68.42,
+   "end": 72.0,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Gracias a un gobierno progresista que ha empujado para que eso pueda ser así.",
+   "marks": [
+    [
+     0,
+     68.4
+    ],
+    [
+     69,
+     71.6
+    ]
+   ]
+  },
+  {
+   "start": 72.2,
+   "end": 76.98,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Una buena noticia. Y piden la aplicación inmediata. Amnistía total. Tiene que aplicarse y tiene",
+   "marks": [
+    [
+     0,
+     72.2
+    ],
+    [
+     19,
+     73.3
+    ],
+    [
+     52,
+     75.1
+    ],
+    [
+     68,
+     76.0
+    ],
+    [
+     78,
+     76.3
+    ]
+   ]
+  },
+  {
+   "start": 76.98,
+   "end": 79.0,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "que ser una realidad ya.",
+   "marks": [
+    [
+     0,
+     77.0
+    ]
+   ]
+  },
+  {
+   "start": 79.2,
+   "end": 84.8,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "El PP cree que es un fin de ciclo. Una investidura a cambio de una amnistía, termina la legislatura",
+   "marks": [
+    [
+     0,
+     79.2
+    ],
+    [
+     35,
+     81.3
+    ],
+    [
+     53,
+     82.5
+    ]
+   ]
+  },
+  {
+   "start": 84.8,
+   "end": 86.54,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "y Puigdemont ya tiene la amnistía.",
+   "marks": [
+    [
+     0,
+     84.8
+    ]
+   ]
+  },
+  {
+   "start": 86.54,
+   "end": 92.64,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Y aunque dicen respetan la sentencia, también insisten, es otro engaño más de Pedro Sánchez.",
+   "marks": [
+    [
+     0,
+     86.5
+    ],
+    [
+     75,
+     91.5
+    ]
+   ]
+  }
+ ]
+}

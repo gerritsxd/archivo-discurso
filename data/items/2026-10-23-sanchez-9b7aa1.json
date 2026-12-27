@@ -4,7 +4,7 @@
  "expected_person": "Pedro Sánchez",
  "kind": "other",
  "outlet": "RTVE Noticias YouTube",
- "title": "Sánchez addresses corruption, housing, and the Ceuta crisis on 'La Revuelta' | RTVE News",
+ "title": "Sánchez aborda en 'La Revuelta' la corrupción, la vivienda y la crisis de Ceuta | RTVE Noticias",
  "url": "https://www.youtube.com/watch?v=ussQBnAryiU",
  "language": "es",
  "duration_s": 122.4,
@@ -14,7 +14,7 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T20:59:39+00:00",
+  "processed_at": "2026-10-26T14:38:22+00:00",
   "reviewed": false
  },
  "speakers": {

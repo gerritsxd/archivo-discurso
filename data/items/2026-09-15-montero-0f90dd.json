@@ -1,0 +1,1090 @@
+{
+ "id": "2026-09-15-montero-0f90dd",
+ "date": "2026-09-15",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "Podemos YouTube",
+ "title": "Una izquierda fuerte para tener paz, casa y trabajo - Intervención de Irene Montero en Malas Lenguas",
+ "url": "https://www.youtube.com/watch?v=_vx4DdYZLww",
+ "language": "es",
+ "duration_s": 616.16,
+ "sha256": "c2a471681f471a33a3d4be12ed54d490f73b116d30d7b62e43447b7a3cbd72ff",
+ "fetched_at": "2026-10-26T16:41:12+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T13:59:20+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_03": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.95, next 0.41",
+   "talk_s": 482.9
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.38 < 0.65",
+   "talk_s": 28.5
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 9s of speech",
+   "talk_s": 8.9
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.29 < 0.65",
+   "talk_s": 49.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.75,
+   "end": 2.33,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Irene Montero, buenas tardes.",
+   "marks": [
+    [
+     0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "start": 4.25,
+   "end": 5.43,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "¿Qué tal? Buenas tardes.",
+   "marks": [
+    [
+     0,
+     4.2
+    ],
+    [
+     10,
+     4.9
+    ]
+   ]
+  },
+  {
+   "start": 7.19,
+   "end": 10.19,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Qué va a ofrecer usted como cabeza de lista?",
+   "marks": [
+    [
+     0,
+     7.2
+    ]
+   ]
+  },
+  {
+   "start": 13.81,
+   "end": 98.93,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo creo que lo más importante es salir del bucle en el que estamos y tener unas primarias en las que se pueda presentar quien quiera y que pueda votar todo el mundo. Y que con eso seamos capaces de volver a lo básico, de volver a lo importante, que es que ser de izquierdas consiste en que la política, las instituciones, Ángeles Los gobiernos europeos en detrimento de las escuelas y los hospitales y para que trabajar no sea lo más importante que hacemos en el día, para que no te pases más tiempo en el trabajo que en tu casa, con tu familia o yendo al cine y viviendo, que al final vida solo hay una y planeta solo hay uno. Eso es lo más importante y para lo que la política tiene que servir. Estos años yo creo que hay mucha gente que, bueno, pues que ve, pues que sí, que ahí puede haber algo que es lo menos malo, pero que realmente nadie está peleando desde las instituciones por conseguir que esas cosas pasen, pues tienen que pasar porque son urgentes.",
+   "marks": [
+    [
+     0,
+     13.8
+    ],
+    [
+     55,
+     17.0
+    ],
+    [
+     120,
+     20.8
+    ],
+    [
+     166,
+     22.9
+    ],
+    [
+     176,
+     23.4
+    ],
+    [
+     233,
+     27.3
+    ],
+    [
+     303,
+     31.3
+    ],
+    [
+     385,
+     65.1
+    ],
+    [
+     449,
+     69.7
+    ],
+    [
+     503,
+     72.3
+    ],
+    [
+     556,
+     75.4
+    ],
+    [
+     614,
+     79.1
+    ],
+    [
+     628,
+     79.9
+    ],
+    [
+     667,
+     82.6
+    ],
+    [
+     697,
+     83.9
+    ],
+    [
+     730,
+     85.1
+    ],
+    [
+     788,
+     89.2
+    ],
+    [
+     851,
+     93.0
+    ],
+    [
+     932,
+     97.6
+    ]
+   ]
+  },
+  {
+   "start": 99.43,
+   "end": 112.75,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Señora Montero, ha mencionado otra vez lo del bucle, que le iba a preguntar ahora por ello. ¿Cuál es el bucle del que habla y cuál ha sido el error de la izquierda para que, digamos, en las encuestas, con la fiabilidad que puedan tener o la que le quiera dar cada uno, no estén respondiendo?",
+   "marks": [
+    [
+     0,
+     99.4
+    ],
+    [
+     64,
+     102.3
+    ],
+    [
+     92,
+     103.2
+    ],
+    [
+     124,
+     104.4
+    ],
+    [
+     183,
+     107.4
+    ],
+    [
+     245,
+     109.9
+    ]
+   ]
+  },
+  {
+   "start": 116.66,
+   "end": 186.62,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Fíjate que yo creo que el mayor error es que no hemos hecho lo suficiente, sobre todo en las cosas más básicas, en las cosas más importantes para la vida de la gente. Por eso decimos paz, casa, trabajo, porque tenemos que volver a lo básico. Hemos hecho cosas en estos años, algunas que parecían imposibles, pero no son suficientes. Y como te decía, hay mucha gente que yo creo que ve la política institucional pensando que tiene que elegir lo menos malo. Y eso al final es una renuncia a la política como herramienta para cambiar las cosas. Y sin embargo yo creo que hay muchísima gente que se da cuenta de que el sistema no funciona, de que no puede ser que tú cumplas con las normas y trabajes, pagues impuestos, cuides a tu gente Y aún así no tengas dinero para irte una semana de vacaciones. Por tanto, ¿qué es el sistema el que tiene que cambiar? Y para eso tenemos que hacer que sirva la política, aunque sea muy difícil. En estos años hemos aprendido mucho de las barreras y las dificultades que hay y vamos quizá con un poco más de conocimiento y de menos ingenuidad para ser conscientes de que hay dificultades, pero también de que se puede y que tenemos la obligación de intentarlo.",
+   "marks": [
+    [
+     0,
+     116.7
+    ],
+    [
+     54,
+     120.1
+    ],
+    [
+     119,
+     124.1
+    ],
+    [
+     167,
+     127.2
+    ],
+    [
+     183,
+     128.2
+    ],
+    [
+     242,
+     131.5
+    ],
+    [
+     254,
+     132.2
+    ],
+    [
+     333,
+     137.2
+    ],
+    [
+     385,
+     139.4
+    ],
+    [
+     456,
+     143.6
+    ],
+    [
+     458,
+     144.0
+    ],
+    [
+     523,
+     147.8
+    ],
+    [
+     542,
+     148.9
+    ],
+    [
+     588,
+     152.2
+    ],
+    [
+     643,
+     154.7
+    ],
+    [
+     705,
+     157.5
+    ],
+    [
+     766,
+     160.8
+    ],
+    [
+     797,
+     162.3
+    ],
+    [
+     830,
+     164.2
+    ],
+    [
+     853,
+     165.1
+    ],
+    [
+     892,
+     166.9
+    ],
+    [
+     929,
+     169.2
+    ],
+    [
+     965,
+     171.0
+    ],
+    [
+     1026,
+     174.7
+    ],
+    [
+     1097,
+     180.6
+    ],
+    [
+     1157,
+     184.9
+    ]
+   ]
+  },
+  {
+   "start": 187.54,
+   "end": 199.04,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Bueno, lo que no se puede negar con esta decisión es que usted ha sido muy rápida. De hecho, el anuncio de su candidatura con primarias abiertas se ha adelantado a los de Sumar. Vamos a escuchar lo que acaban de decir desde esta formación.",
+   "marks": [
+    [
+     0,
+     187.5
+    ],
+    [
+     57,
+     189.6
+    ],
+    [
+     83,
+     190.8
+    ],
+    [
+     122,
+     193.0
+    ],
+    [
+     178,
+     196.3
+    ],
+    [
+     186,
+     196.8
+    ]
+   ]
+  },
+  {
+   "start": 202.22,
+   "end": 210.0,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Valoramos positivamente que Podemos considere una necesidad avanzar en una candidatura unitaria. Creo que es lo que la ciudadanía nos está demandando.",
+   "marks": [
+    [
+     0,
+     202.2
+    ],
+    [
+     97,
+     207.5
+    ]
+   ]
+  },
+  {
+   "start": 213.13,
+   "end": 219.63,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Señora Montero, ¿ha escuchado a Sumar? ¿Es compatible lo que dice Sumar con la propuesta suya de las primarias abiertas?",
+   "marks": [
+    [
+     0,
+     213.1
+    ],
+    [
+     39,
+     216.0
+    ],
+    [
+     72,
+     217.6
+    ]
+   ]
+  },
+  {
+   "start": 222.29,
+   "end": 354.33,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "¿Qué tal, Esther? Buenas tardes. A ver, yo de verdad creo que hay que salir de ese bucle, que hay que hacer reset. Cuando yo digo que creo que debe haber unas primarias abiertas a todo el mundo y que tiene que haber unas primarias en la izquierda, me refiero a que las elecciones y la candidatura, que al menos yo aspiro a liderar, tiene que ser parte de un proceso político que ya se está dando en la calle. Las educadoras infantiles en Madrid llevan cinco meses en huelga. En Valencia se han pasado semanas los profes en huelga y las profes para defender la educación pública. En Madrid van a huelga a partir del 14. Los trabajadores de Airbus están en huelga. Estamos viendo como cada vez hay más gente que utiliza las herramientas democráticas para defender lo más básico y lo más justo, paz, casa, trabajo. Bueno, pues las elecciones y la candidatura que presentemos tiene que ser parte de ese proceso político de ir a lo básico y de utilizar la política para transformar. Por tanto, de verdad, salgamos del bucle y tratemos de armar una candidatura en la que toda esa gente pueda participar, por supuesto que los partidos, la gente que ha acumulado experiencia en estos años, pero que cambiemos el foco de dónde está lo trascendente de las decisiones, que podamos abrir de nuevo a una participación de todo el mundo para que estas elecciones signifiquen una representación más justa de lo que realmente está pasando en la calle, La extrema derecha y determinados poderes en este país, con muchísimo poder mediático, judicial, político, económico, están tratando de que todo sea odio. Pero también hay mucha buena gente, hay muchísima buena gente que quiere que de una vez se limiten los precios de los alquileres y se bajen por ley. Que quiere que se prohíba la especulación, que quiere una jornada laboral de 30 horas o 1.800 euros de salario. Que quiere que no nos gastemos un euro más en armas, que lo gastemos en sanidad, que quiere en definitiva que cuidemos el planeta, que sabe que vida solo hay una, que la política se tiene que ocupar de proteger los servicios públicos. Pues vamos a por ello, que baje el precio de los alimentos, vamos a hacerlo, vamos al menos a intentarlo, ya sabemos que es difícil, pero es que la política es eso.",
+   "marks": [
+    [
+     0,
+     222.3
+    ],
+    [
+     18,
+     222.8
+    ],
+    [
+     33,
+     223.6
+    ],
+    [
+     62,
+     226.1
+    ],
+    [
+     115,
+     229.4
+    ],
+    [
+     122,
+     229.9
+    ],
+    [
+     185,
+     232.8
+    ],
+    [
+     248,
+     235.5
+    ],
+    [
+     311,
+     240.9
+    ],
+    [
+     375,
+     244.8
+    ],
+    [
+     409,
+     246.3
+    ],
+    [
+     438,
+     248.0
+    ],
+    [
+     475,
+     250.2
+    ],
+    [
+     509,
+     252.2
+    ],
+    [
+     579,
+     256.6
+    ],
+    [
+     619,
+     259.3
+    ],
+    [
+     639,
+     260.4
+    ],
+    [
+     663,
+     261.5
+    ],
+    [
+     706,
+     263.7
+    ],
+    [
+     781,
+     269.2
+    ],
+    [
+     812,
+     271.1
+    ],
+    [
+     856,
+     273.9
+    ],
+    [
+     922,
+     277.1
+    ],
+    [
+     978,
+     280.2
+    ],
+    [
+     989,
+     280.8
+    ],
+    [
+     1058,
+     285.3
+    ],
+    [
+     1129,
+     289.2
+    ],
+    [
+     1201,
+     293.7
+    ],
+    [
+     1270,
+     297.7
+    ],
+    [
+     1331,
+     301.9
+    ],
+    [
+     1414,
+     308.5
+    ],
+    [
+     1485,
+     312.4
+    ],
+    [
+     1575,
+     317.5
+    ],
+    [
+     1590,
+     318.5
+    ],
+    [
+     1646,
+     321.2
+    ],
+    [
+     1704,
+     324.1
+    ],
+    [
+     1739,
+     325.6
+    ],
+    [
+     1765,
+     326.8
+    ],
+    [
+     1828,
+     330.1
+    ],
+    [
+     1851,
+     331.4
+    ],
+    [
+     1890,
+     333.4
+    ],
+    [
+     1957,
+     338.3
+    ],
+    [
+     2018,
+     341.2
+    ],
+    [
+     2086,
+     345.1
+    ],
+    [
+     2091,
+     345.5
+    ],
+    [
+     2152,
+     348.7
+    ],
+    [
+     2219,
+     352.9
+    ]
+   ]
+  },
+  {
+   "start": 355.21,
+   "end": 362.55,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Yo no quiero seguir con el bucle, pero sí quiero preguntarle si ve a Gabriel Rufián compitiendo con usted en esas primarias.",
+   "marks": [
+    [
+     0,
+     355.2
+    ],
+    [
+     64,
+     358.6
+    ]
+   ]
+  },
+  {
+   "start": 365.66,
+   "end": 384.62,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Pues perfecto, sería perfecto. Yo ya he dicho muchas veces que me gustaría hacer equipo con Gabriel y la verdad es que creo que esto tiene que ser abierto a todo el mundo y que tiene que ser un movimiento, un proceso, un método que nos permita encontrar soluciones para salir de ese bucle. Así que bienvenidísimo, claro que sí.",
+   "marks": [
+    [
+     0,
+     365.7
+    ],
+    [
+     31,
+     367.3
+    ],
+    [
+     66,
+     368.5
+    ],
+    [
+     128,
+     372.7
+    ],
+    [
+     183,
+     375.3
+    ],
+    [
+     254,
+     380.3
+    ],
+    [
+     290,
+     382.6
+    ]
+   ]
+  },
+  {
+   "start": 385.08,
+   "end": 400.76,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Señora Montero, no queremos dejar de preguntarle por las últimas declaraciones del presidente del Partido Nacionalista Vasco, por Aitor Esteban, que se ha sumado a la tesis de que Marruecos está chantajeando al presidente del gobierno en el marco de esta crisis de Ceuta. ¿Está de acuerdo con ello?",
+   "marks": [
+    [
+     0,
+     385.1
+    ],
+    [
+     83,
+     388.6
+    ],
+    [
+     162,
+     392.8
+    ],
+    [
+     235,
+     396.3
+    ],
+    [
+     272,
+     399.7
+    ],
+    [
+     293,
+     400.6
+    ]
+   ]
+  },
+  {
+   "start": 403.92,
+   "end": 538.08,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Mira, yo no lo sé, Esther. No sé si eso es así o no. Lo que sí tengo claro es que si Marruecos ha hecho esto, y todo el mundo ve que Marruecos está metido hasta dentro en la crisis esta de Ceuta, Es porque puede, es porque España y Europa llevan años pagándole una millonada, no solo a Marruecos, a otros países, a Turquía, a Mauritania, para sacar de España y de Europa la gestión de las fronteras y poder decir, como decía Borrell, que España es un jardín de derechos humanos y que las cosas malas las hacen otros. Y para que la gestión de fronteras criminal y que asesina personas se haga fuera de las fronteras de Europa. Eso es lo que le ha dado poder a Marruecos. Entonces, ¿cuál es la solución? Dejar de darle poder a Marruecos. Europa y España tienen que abandonar esa política de externalización de fronteras y volver a hacerse cargo de nuestra soberanía. Porque si no le estamos entregando un poder que utilizan para lo que quiere Estados Unidos y para lo que quiere Israel, como decía el Partido Popular. Eso es lo que me parece a mí más relevante. Que tenga Marruecos algo o no, pues quien lo sepa que lo diga. Pero la clave es que tuviese o no tuviese algo, si Marruecos tiene poder, es porque le estamos pagando una millonada, España y Europa, para que gestione nuestras fronteras. A una dictadura criminal, pues yo creo que ya va siendo hora de que recuperemos esa soberanía y que de una vez rompamos las alianzas con Marruecos, con el Estado terrorista de Israel, con Estados Unidos, con los que son ahora mismo las mayores amenazas para la humanidad. ¿Qué está detrás de todo esto? El control del estrecho de Gibraltar y que no reconocen que Ceuta sea española y quieren tener el control de ese estrecho en un momento en el que en el mundo está habiendo guerras, como vemos en Irán, por el control de cada una de las rutas comerciales fundamentales y Gibraltar lo es particularmente para el envío de armas a Israel. ¿Qué pasa con Israel? Tantas veces que hemos hablado de esto y hemos dicho España sigue permitiendo que pasen armas para Israel. Pues a lo mejor ahora se entiende un poquito mejor por qué a Israel y a Estados Unidos les interesa tanto este estrecho y cómo nosotras tenemos que impedir que sigan haciendo lo que les dé la gana Estados Unidos, Israel y sus aliados, en este caso Marruecos.",
+   "marks": [
+    [
+     0,
+     403.9
+    ],
+    [
+     27,
+     405.6
+    ],
+    [
+     47,
+     406.9
+    ],
+    [
+     53,
+     407.3
+    ],
+    [
+     98,
+     410.8
+    ],
+    [
+     161,
+     413.7
+    ],
+    [
+     223,
+     418.7
+    ],
+    [
+     297,
+     424.1
+    ],
+    [
+     361,
+     430.9
+    ],
+    [
+     425,
+     434.2
+    ],
+    [
+     488,
+     437.4
+    ],
+    [
+     517,
+     438.6
+    ],
+    [
+     552,
+     441.3
+    ],
+    [
+     618,
+     445.6
+    ],
+    [
+     626,
+     446.1
+    ],
+    [
+     670,
+     448.1
+    ],
+    [
+     680,
+     448.6
+    ],
+    [
+     702,
+     450.6
+    ],
+    [
+     736,
+     452.3
+    ],
+    [
+     745,
+     452.8
+    ],
+    [
+     827,
+     456.8
+    ],
+    [
+     865,
+     458.6
+    ],
+    [
+     900,
+     460.1
+    ],
+    [
+     963,
+     463.3
+    ],
+    [
+     1016,
+     465.5
+    ],
+    [
+     1026,
+     465.9
+    ],
+    [
+     1060,
+     467.2
+    ],
+    [
+     1087,
+     468.7
+    ],
+    [
+     1123,
+     470.2
+    ],
+    [
+     1140,
+     471.9
+    ],
+    [
+     1207,
+     475.5
+    ],
+    [
+     1285,
+     479.1
+    ],
+    [
+     1296,
+     479.8
+    ],
+    [
+     1352,
+     482.8
+    ],
+    [
+     1416,
+     486.4
+    ],
+    [
+     1492,
+     490.3
+    ],
+    [
+     1557,
+     493.9
+    ],
+    [
+     1568,
+     494.3
+    ],
+    [
+     1599,
+     496.4
+    ],
+    [
+     1626,
+     499.1
+    ],
+    [
+     1694,
+     503.6
+    ],
+    [
+     1748,
+     507.1
+    ],
+    [
+     1815,
+     511.4
+    ],
+    [
+     1884,
+     515.5
+    ],
+    [
+     1933,
+     518.9
+    ],
+    [
+     1955,
+     519.1
+    ],
+    [
+     2021,
+     521.9
+    ],
+    [
+     2062,
+     524.5
+    ],
+    [
+     2087,
+     525.5
+    ],
+    [
+     2149,
+     527.9
+    ],
+    [
+     2222,
+     532.9
+    ],
+    [
+     2284,
+     536.1
+    ]
+   ]
+  },
+  {
+   "start": 538.46,
+   "end": 547.02,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Señora Montero, estábamos especulando en la mesa antes de hablar con usted sobre cuándo pueden ser las elecciones en este país, cuándo va a ser la convocatoria a elecciones generales. ¿Se le ocurre a ustedes alguna idea?",
+   "marks": [
+    [
+     0,
+     538.5
+    ],
+    [
+     75,
+     541.3
+    ],
+    [
+     140,
+     543.8
+    ],
+    [
+     184,
+     545.5
+    ],
+    [
+     215,
+     546.7
+    ]
+   ]
+  },
+  {
+   "start": 549.97,
+   "end": 557.03,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "¿Sabes qué os estaba escuchando y estaba comentando aquí? Que estabais diciendo el 14 de febrero y el 13 es mi cumpleaños, así que podría",
+   "marks": [
+    [
+     0,
+     550.0
+    ],
+    [
+     58,
+     552.4
+    ],
+    [
+     80,
+     553.3
+    ],
+    [
+     131,
+     556.3
+    ]
+   ]
+  },
+  {
+   "start": 557.03,
+   "end": 568.61,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "pasar mi cumpleaños. Pues le voy a decir una cosa, señora Montero, el mío también. O sea que cumplimos el mismo día. No te creo. Sí, sí, pero vamos, ¿para",
+   "marks": [
+    [
+     0,
+     557.0
+    ],
+    [
+     21,
+     558.8
+    ],
+    [
+     67,
+     561.0
+    ],
+    [
+     83,
+     564.8
+    ],
+    [
+     117,
+     566.0
+    ],
+    [
+     123,
+     566.8
+    ],
+    [
+     129,
+     567.2
+    ]
+   ]
+  },
+  {
+   "start": 568.61,
+   "end": 612.31,
+   "label": "SPEAKER_03",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "qué me voy a inventar algo así? Podemos tener una jornada de reflexión celebrando nuestros cumpleaños. Yo creo que eso es una decisión que solo le corresponde al presidente del gobierno, que por cierto también es de febrero, no es acuario, pero es de febrero, tú y yo sí somos acuario. Pero solo cumple cada cuatro años. Sí, es verdad, es de 29. Pero bueno, que esto le corresponde a él, yo lo que sé es que ya están en campaña y por tanto que si ellos están en campaña hay que estar preparadas y tenemos que estar para dar la talla y que la izquierda esté muy fuerte para que tengamos paz, techo y trabajo.",
+   "marks": [
+    [
+     0,
+     568.6
+    ],
+    [
+     32,
+     574.0
+    ],
+    [
+     61,
+     576.4
+    ],
+    [
+     103,
+     579.1
+    ],
+    [
+     139,
+     581.4
+    ],
+    [
+     213,
+     585.0
+    ],
+    [
+     268,
+     587.1
+    ],
+    [
+     286,
+     588.1
+    ],
+    [
+     321,
+     593.5
+    ],
+    [
+     336,
+     594.8
+    ],
+    [
+     346,
+     595.5
+    ],
+    [
+     391,
+     599.0
+    ],
+    [
+     440,
+     601.6
+    ],
+    [
+     505,
+     605.6
+    ],
+    [
+     561,
+     608.7
+    ]
+   ]
+  },
+  {
+   "start": 613.45,
+   "end": 616.05,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Muchas gracias, Irene Montero, gracias, buenas tardes.",
+   "marks": [
+    [
+     0,
+     613.5
+    ]
+   ]
+  }
+ ]
+}

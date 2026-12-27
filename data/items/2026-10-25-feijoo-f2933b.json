@@ -14,34 +14,34 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T22:40:37+00:00",
+  "processed_at": "2026-10-26T14:38:27+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_00": {
-   "person": null,
-   "name": "Hablante sin identificar 1",
-   "decision": "too_short",
-   "reason": "only 14s of speech",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "short (14s) but clear: sim 0.86, next 0.24",
    "talk_s": 14.3
   },
   "SPEAKER_03": {
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "decision": "too_short",
    "reason": "only 18s of speech",
    "talk_s": 18.2
   },
   "SPEAKER_02": {
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "decision": "too_short",
    "reason": "only 18s of speech",
    "talk_s": 17.8
   },
   "SPEAKER_01": {
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "decision": "unknown",
    "reason": "best sim 0.62 < 0.65",
    "talk_s": 37.5
@@ -53,7 +53,7 @@
    "end": 5.81,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "Retroceder 50 años de golpe es lo que Pedro Sánchez cree que pasará si el PP gobierna con Vox.",
    "marks": [
     [
@@ -70,8 +70,8 @@
    "start": 6.01,
    "end": 11.07,
    "label": "SPEAKER_00",
-   "person": null,
-   "name": "Hablante sin identificar 1",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
    "text": "Estamos viendo como Vox es quien pone las ideas y el Partido Popular pone la ambición de poder.",
    "marks": [
     [
@@ -89,7 +89,7 @@
    "end": 19.71,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "En una entrevista se muestra confiado para obtener una mayoría suficiente el 29 de noviembre y señala cuál ha sido su mayor error en esta legislatura.",
    "marks": [
     [
@@ -110,8 +110,8 @@
    "start": 20.07,
    "end": 29.95,
    "label": "SPEAKER_00",
-   "person": null,
-   "name": "Hablante sin identificar 1",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
    "text": "Ese doble error de no haberlo visto y por supuesto de que sucediera que fue la corrupción de Ábalos.",
    "marks": [
     [
@@ -129,7 +129,7 @@
    "end": 32.69,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "Una equivocación que no olvida el PP En",
    "marks": [
     [
@@ -143,7 +143,7 @@
    "end": 42.49,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "text": "la papeleta de Sánchez van Ábalos, los Zerdán, los Coldo y los Leire Hay otra papeleta que es la que España necesita Otra",
    "marks": [
     [
@@ -161,7 +161,7 @@
    "end": 48.09,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "papeleta con los nombres de los cabezadelistas que hoy la acompañaban y de los que ha presumido en su discurso Os",
    "marks": [
     [
@@ -179,7 +179,7 @@
    "end": 57.01,
    "label": "SPEAKER_02",
    "person": null,
-   "name": "Hablante sin identificar 3",
+   "name": "Hablante sin identificar 2",
    "text": "exijo lo que no tiene aún gobierno de España Os exijo respeto, decencia y servicio Mientras,",
    "marks": [
     [
@@ -197,7 +197,7 @@
    "end": 61.59,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "a la derecha del PP, Abascal le pide a Feijóo que no se olvide de quién es el enemigo.",
    "marks": [
     [
@@ -215,7 +215,7 @@
    "end": 71.79,
    "label": "SPEAKER_03",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Me preocupa que el Partido Popular entienda y actúe de tal manera que finalmente estas elecciones para ellos sean una competición con Vox.",
    "marks": [
     [
@@ -233,7 +233,7 @@
    "end": 75.99,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "Y a la izquierda del PSOE, Frente Amplio intenta atraer los votos de la izquierda.",
    "marks": [
     [
@@ -251,7 +251,7 @@
    "end": 84.65,
    "label": "SPEAKER_03",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Y es por ellos, y gobiernan solos, ya sabemos lo que hacen, que jamás combaten la desigualdad, jamás se enfrentan a los especuladores.",
    "marks": [
     [
@@ -269,7 +269,7 @@
    "end": 90.59,
    "label": "SPEAKER_01",
    "person": null,
-   "name": "Hablante sin identificar 4",
+   "name": "Hablante sin identificar 3",
    "text": "También hoy Gabriel Rufián ha insistido en la idea de que estas elecciones van de someter al Partido Socialista.",
    "marks": [
     [

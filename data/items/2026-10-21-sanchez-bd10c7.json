@@ -1,0 +1,569 @@
+{
+ "id": "2026-10-21-sanchez-bd10c7",
+ "date": "2026-10-21",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "elDiarioes YouTube",
+ "title": "De Telepasión a la acampada, con Inés Hernand | Las entrevistas de Un tema Al día con Juanlu Sánchez",
+ "url": "https://www.youtube.com/watch?v=KyFXVErX_Gs",
+ "language": "es",
+ "duration_s": 311.66,
+ "sha256": "a38657aecb35b30c873bb06af7bc740ab4db7d2735025f7c6f0222f07ce421bb",
+ "fetched_at": "2026-10-28T08:13:59+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T09:31:06+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.55 < 0.65",
+   "talk_s": 148.9
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.33 < 0.65",
+   "talk_s": 103.9
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.22 < 0.65",
+   "talk_s": 23.8
+  }
+ },
+ "turns": [
+  {
+   "start": 4.06,
+   "end": 21.06,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Televisión, podcast y acampada. Desahucio, sindicato y Benidorm. Fama, clase social y puertas cerradas. Hoy en las entrevistas de Un Tema al Día, Inés Hernán. Inés Hernán, hola.",
+   "marks": [
+    [
+     0,
+     4.1
+    ],
+    [
+     32,
+     6.1
+    ],
+    [
+     65,
+     8.4
+    ],
+    [
+     86,
+     10.1
+    ],
+    [
+     104,
+     11.3
+    ],
+    [
+     151,
+     14.3
+    ],
+    [
+     159,
+     19.9
+    ]
+   ]
+  },
+  {
+   "start": 21.48,
+   "end": 23.46,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Jo, Juanlo, qué ilusión, la verdad.",
+   "marks": [
+    [
+     0,
+     21.5
+    ]
+   ]
+  },
+  {
+   "start": 23.6,
+   "end": 24.34,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "A mí también me apetece hablar contigo.",
+   "marks": [
+    [
+     0,
+     23.6
+    ]
+   ]
+  },
+  {
+   "start": 25.22,
+   "end": 29.06,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y ya tengo que escucharte un poco con los ojos cerrados, tengo que decir.",
+   "marks": [
+    [
+     0,
+     25.2
+    ],
+    [
+     63,
+     28.7
+    ]
+   ]
+  },
+  {
+   "start": 29.18,
+   "end": 29.82,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Porque te hace...",
+   "marks": [
+    [
+     0,
+     29.2
+    ]
+   ]
+  },
+  {
+   "start": 29.82,
+   "end": 51.28,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Siempre lo hago en el coche. Voy con los ojos cerrados y digo, ay, me estrellé, claro. ¿Cómo estás? Bueno, pues estamos yo creo que muy beligerantes últimamente, estamos muy eléctricas, estamos contentas también con ciertos horizontes comunes y estamos normal, que también es una respuesta que nos gusta, ni por arriba ni por abajo.",
+   "marks": [
+    [
+     0,
+     29.8
+    ],
+    [
+     29,
+     31.1
+    ],
+    [
+     57,
+     32.3
+    ],
+    [
+     87,
+     34.1
+    ],
+    [
+     100,
+     34.6
+    ],
+    [
+     128,
+     36.9
+    ],
+    [
+     224,
+     44.8
+    ],
+    [
+     298,
+     49.8
+    ]
+   ]
+  },
+  {
+   "start": 51.82,
+   "end": 69.5,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Notas que cada vez más gente te dice, se te acerca, oye Inés, tenemos que hablar de esto? ¿Encarnas de alguna manera la posibilidad de alguna gente, de algunos discursos sociales, de tener un impacto que a lo mejor los medios en el día a día no somos capaces de dar? ¿Tienes esa presión?",
+   "marks": [
+    [
+     0,
+     51.8
+    ],
+    [
+     57,
+     56.9
+    ],
+    [
+     91,
+     59.4
+    ],
+    [
+     133,
+     61.1
+    ],
+    [
+     205,
+     64.8
+    ],
+    [
+     252,
+     67.3
+    ],
+    [
+     268,
+     68.6
+    ]
+   ]
+  },
+  {
+   "start": 69.5,
+   "end": 107.18,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "No tengo ninguna presión. Yo creo que hay cierta esperanza en la gente y eso sí que lo hemos vivido ahora con los movimientos asociativos y de pronto esas primeras formas de sindicarse de la gente más joven con las acampadas en los diversos puntos de España y una forma de encontrarnos también. Muchas gracias, vengo con mi madre, y al contrario, vengo con mi hijo, con mi hija, y nos gusta mucho escucharte. Y bueno, desvirtualizar todo eso, evidentemente te da la esperanza de que hay personas al otro lado, o sea que no son solo bots de Pablo Iglesias.",
+   "marks": [
+    [
+     0,
+     69.5
+    ],
+    [
+     26,
+     71.4
+    ],
+    [
+     65,
+     74.5
+    ],
+    [
+     126,
+     77.1
+    ],
+    [
+     197,
+     83.0
+    ],
+    [
+     260,
+     87.8
+    ],
+    [
+     295,
+     89.1
+    ],
+    [
+     333,
+     92.3
+    ],
+    [
+     391,
+     95.6
+    ],
+    [
+     409,
+     97.0
+    ],
+    [
+     476,
+     102.9
+    ],
+    [
+     527,
+     105.0
+    ]
+   ]
+  },
+  {
+   "start": 107.3,
+   "end": 139.38,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Claro, no es lo mismo la experiencia digital que la experiencia física. Estamos mucho tiempo en redes sociales, tú también, yo en el podcast, los periodistas en sus medios y la gente en sus trabajos, puedes hacer más o menos política, periodismo, lo que sea, activamente en la sociedad participando, pero la experiencia física de una plaza es como, no sé si es un poco de fetiche, activista y mediático, que parece que si no hay gente en la calle hay un discurso que no existe, no es verdad, pero cuando la gente está en la calle sí que se produce un subidón, es difícil de explicar.",
+   "marks": [
+    [
+     0,
+     107.3
+    ],
+    [
+     72,
+     113.3
+    ],
+    [
+     142,
+     116.7
+    ],
+    [
+     207,
+     120.2
+    ],
+    [
+     277,
+     123.5
+    ],
+    [
+     352,
+     128.0
+    ],
+    [
+     415,
+     131.9
+    ],
+    [
+     467,
+     133.6
+    ],
+    [
+     524,
+     136.8
+    ]
+   ]
+  },
+  {
+   "start": 139.38,
+   "end": 235.86,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Se produce una cosa que llevaba mucho sin producirse, que es un encuentro, algo tan sencillo como un encuentro de perspectivas comunes. Entonces, claro, cuando de pronto dices, seremos cuatro frikis que estaremos simplemente defendiendo los derechos humanos, o el derecho a una vivienda digna, o el derecho a una educación pública de calidad, Ah, no, hay muchísima gente como nosotros y como nosotras y el poder personalizarlo, verbalizarlo, compartir problemas distintos, entonces ese clic de conciencia de que esto no puede ser está ocurriendo de forma colectiva y además yo el otro día leía un tuit que me decía, jo, España, ¿verdad? España es ese lugar que te puede decepcionar profundamente y que con un golpe en la mesa de pronto te puede volver a ilustrar. Yo, ahora mismo, aún con todo el ruido que tenemos, estoy muy ilusionada y muy en las pasiones transformadoras porque, en definitiva, aparte de que tenemos las llaves de vuestras casas, tenemos la fuerza de trabajo y tenemos todo lo que realmente hace funcionar el discurso de unos pocos. Entonces, aunque haya muchos adeptos hacia ese discurso y sean los que están haciéndoles el trabajo sucio, por así decir, al capital, hay otras muchas personas que dicen, oye tío, que yo no voy a currar más horas que esto, o oye, yo no puedo pagarte más que 1.200 euros de alquiler, que ya es una pasta cobrando 1.800. Es que estamos en esas.",
+   "marks": [
+    [
+     0,
+     139.4
+    ],
+    [
+     64,
+     144.2
+    ],
+    [
+     136,
+     149.9
+    ],
+    [
+     153,
+     151.0
+    ],
+    [
+     241,
+     156.5
+    ],
+    [
+     307,
+     160.1
+    ],
+    [
+     376,
+     165.4
+    ],
+    [
+     473,
+     174.1
+    ],
+    [
+     535,
+     180.2
+    ],
+    [
+     597,
+     183.7
+    ],
+    [
+     637,
+     185.4
+    ],
+    [
+     661,
+     186.7
+    ],
+    [
+     726,
+     191.6
+    ],
+    [
+     764,
+     192.8
+    ],
+    [
+     789,
+     195.2
+    ],
+    [
+     850,
+     201.8
+    ],
+    [
+     934,
+     207.3
+    ],
+    [
+     1001,
+     211.0
+    ],
+    [
+     1053,
+     214.7
+    ],
+    [
+     1082,
+     216.7
+    ],
+    [
+     1153,
+     220.4
+    ],
+    [
+     1224,
+     224.5
+    ],
+    [
+     1276,
+     227.7
+    ],
+    [
+     1326,
+     231.6
+    ],
+    [
+     1372,
+     234.3
+    ],
+    [
+     1387,
+     235.4
+    ]
+   ]
+  },
+  {
+   "start": 235.86,
+   "end": 286.86,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Ahora te pregunto por lo del ruido, que ya me has soltado un par de perlas y luego las recuperamos, pero déjame que nos quedemos al menos para empezar con esas pasiones transformadoras y con ese poquito de esperanza que se ha ido sembrando. ¿Cómo fue ese momento de estar en la puerta de Mari Carmen? ¿Cómo lo vives tú? El momento del desahucio, cuando llega la policía y os va arrancando una a una, a ti, lo vimos en imágenes y a muchas personas más que estaban allí. Y no sé si era la primera vez que te veías en una de esas, desde luego no en la calle, desde luego no en una manifestación, pero en una de esas, ¿no? Y no sé si esa experiencia es transformadora, lo vives de una manera personal o te hizo sentir especial de alguna manera porque desde fuera es desagradable, te están arrancando y parece una derrota, pero no sé si deja ahí un pozo como que aporta mucho más.",
+   "marks": [
+    [
+     0,
+     235.9
+    ],
+    [
+     58,
+     238.9
+    ],
+    [
+     120,
+     242.7
+    ],
+    [
+     195,
+     247.0
+    ],
+    [
+     241,
+     250.2
+    ],
+    [
+     263,
+     251.2
+    ],
+    [
+     301,
+     253.7
+    ],
+    [
+     320,
+     255.5
+    ],
+    [
+     389,
+     261.1
+    ],
+    [
+     438,
+     264.4
+    ],
+    [
+     469,
+     266.2
+    ],
+    [
+     495,
+     267.2
+    ],
+    [
+     546,
+     270.0
+    ],
+    [
+     608,
+     272.1
+    ],
+    [
+     619,
+     273.0
+    ],
+    [
+     674,
+     276.1
+    ],
+    [
+     740,
+     279.9
+    ],
+    [
+     818,
+     284.0
+    ],
+    [
+     871,
+     286.6
+    ]
+   ]
+  },
+  {
+   "start": 286.86,
+   "end": 310.88,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Hola hola, te cuento que ya puedes escuchar la entrevista que Juanlu le ha hecho a Inés Hernán en la que han hablado de vivienda, de cómo se vive entre la fama mediática y el activismo, o de las sensaciones que han dejado las negociaciones electorales en la izquierda. Te dejo en la descripción del episodio el enlace al canal habitual de Un Tema al Día en Amazon Music, donde puedes escuchar la entrevista íntegra, en exclusiva y gratis.",
+   "marks": [
+    [
+     0,
+     286.9
+    ],
+    [
+     69,
+     290.9
+    ],
+    [
+     120,
+     293.4
+    ],
+    [
+     186,
+     296.8
+    ],
+    [
+     258,
+     300.7
+    ],
+    [
+     269,
+     301.1
+    ],
+    [
+     327,
+     304.0
+    ],
+    [
+     393,
+     307.8
+    ]
+   ]
+  }
+ ]
+}

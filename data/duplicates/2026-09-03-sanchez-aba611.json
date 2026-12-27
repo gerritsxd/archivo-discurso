@@ -1,0 +1,169 @@
+{
+ "id": "2026-09-03-sanchez-aba611",
+ "date": "2026-09-03",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "Diario ABC YouTube",
+ "title": "SÁNCHEZ: «No se puede coger a un ser humano del brazo y arrojarlo como si fuera un saco de tierra»",
+ "url": "https://www.youtube.com/watch?v=lPxHMRaNar4",
+ "language": "es",
+ "duration_s": 120.94,
+ "sha256": "662594a6e95d6cf642e87ed4586aa5e21fd5e6900367e3ae511f42a4ddd16e1e",
+ "fetched_at": "2026-10-26T16:55:04+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T15:23:11+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.86, next 0.23",
+   "talk_s": 107.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 120.05,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Y aquí conviene, señorías, hacer un poco para entenderlo desde el punto de vista de la opinión pública un inciso y explicar algo con claridad. Porque no se puede coger a un ser humano del brazo y arrojarlo sin más al otro lado de la frontera como si fuera un saco de tierra, que es lo que parece que en algunas ocasiones se infiere de las declaraciones que hemos escuchado, No solamente a sesudos expertos o tertulianos, sino también, por desgracia, a responsables políticos y estoy convencido que hoy volveremos a escucharlo desde esta tribuna. Pero yo quiero sostener y además reafirmo con convicción y con toda la determinación que España es una gran democracia, que somos un Estado social y democrático de derecho, plenamente integrado en la Unión Europea, también en la comunidad internacional. Y eso si significa algo es que hay una serie de leyes de derecho, de tratados internacionales, de derecho comunitario, de la legislación que nosotros mismos nos damos desde estas Cortes Generales y que aprobamos, que nos obligan a cumplir y también a fielmente preservar. Y lo hacemos evidentemente por obligación, pero también lo hacemos por convicción, por empatía, por dignidad, porque pensamos que sirven para construir un mundo mejor. Y porque además también queremos que nuestros propios ciudadanos, cuando salen fuera, se vean protegidos por esos mismos derechos cuando se encuentren en otros países. Por tanto, proceder con arreglo a estas garantías no hace de nuestra democracia un sistema más débil, como insinúan desde luego desde esas poltronas los reaccionarios. Es todo lo contrario. Una democracia es, o mejor dicho, no es más fuerte por saltarse la ley para resolver un problema, lo es cuando resuelve un problema sin saltarse la ley y cumpliéndola fielmente.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     72,
+     4.6
+    ],
+    [
+     133,
+     8.5
+    ],
+    [
+     143,
+     9.5
+    ],
+    [
+     194,
+     12.4
+    ],
+    [
+     250,
+     16.0
+    ],
+    [
+     303,
+     18.5
+    ],
+    [
+     387,
+     24.0
+    ],
+    [
+     475,
+     29.7
+    ],
+    [
+     546,
+     34.4
+    ],
+    [
+     551,
+     34.7
+    ],
+    [
+     617,
+     38.8
+    ],
+    [
+     693,
+     42.5
+    ],
+    [
+     772,
+     47.0
+    ],
+    [
+     800,
+     47.9
+    ],
+    [
+     839,
+     51.1
+    ],
+    [
+     922,
+     56.5
+    ],
+    [
+     998,
+     61.0
+    ],
+    [
+     1072,
+     67.7
+    ],
+    [
+     1155,
+     72.9
+    ],
+    [
+     1233,
+     79.1
+    ],
+    [
+     1240,
+     82.1
+    ],
+    [
+     1319,
+     90.8
+    ],
+    [
+     1394,
+     95.0
+    ],
+    [
+     1408,
+     95.8
+    ],
+    [
+     1466,
+     100.3
+    ],
+    [
+     1542,
+     105.3
+    ],
+    [
+     1576,
+     107.6
+    ],
+    [
+     1598,
+     109.0
+    ],
+    [
+     1619,
+     111.2
+    ],
+    [
+     1683,
+     113.9
+    ],
+    [
+     1750,
+     118.3
+    ]
+   ]
+  }
+ ]
+}

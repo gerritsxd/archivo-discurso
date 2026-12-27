@@ -1,0 +1,392 @@
+{
+ "id": "2026-10-28-sanchez-c52ba3",
+ "date": "2026-10-28",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "Diario ABC YouTube",
+ "title": "Sánchez «No es asumible para un país como España sufrir dos accidentes ferroviarios en un mismo año»",
+ "url": "https://www.youtube.com/watch?v=VBIPcCHqO2g",
+ "language": "es",
+ "duration_s": 315.61,
+ "sha256": "f96cc5aca65cd912f9b4b9468d5d1a13c5195a87f49f3f574b02ba3fe9111189",
+ "fetched_at": "2026-10-29T09:42:32+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-29T09:45:41+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.89, next 0.24",
+   "talk_s": 298.0
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 0s of speech",
+   "talk_s": 0
+  }
+ },
+ "turns": [
+  {
+   "start": 0.24,
+   "end": 311.56,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Muchas gracias presidente y gracias también a los alcaldes por su solidaridad y por extensión a los vecinos tanto de Llévenes como de Urda que desde el primer minuto se han volcado para atender a las víctimas de esta terrible tragedia. Hoy España está de luto, toda España está de luto y expresamos toda nuestra solidaridad y toda nuestra empatía con los familiares de las víctimas y también los heridos que aún permanecen hospitalizados a los que esperamos que tengan una pronta recuperación. Porque detrás de cada una de las personas que hoy ha fallecido hay vidas rotas, hay familias quebradas, hay angustia también de aquellas familias que todavía no saben cuál es el paradero de su familiar Y por supuesto hay mucho dolor, mucho dolor que lógicamente el conjunto de la sociedad española comparte. Desde el Gobierno de España sí quisiera decir lo siguiente. En primer lugar, que nuestra principal prioridad, como bien han comentado antes los alcaldes y el presidente de la Junta de Comunidades de Castilla-La Mancha, son las víctimas, son sus familiares. Es el encontrar, ojalá, al mayor número de personas vivas y el atender desde el punto de vista material y desde el punto de vista psicológico a los heridos y a los familiares de las víctimas de esta terrible tragedia. En segundo lugar, como bien ha dicho antes el presidente y los alcaldes, creo que es muy importante subrayar el servicio público, la extraordinaria profesionalidad de todo el servicio de emergencias, de protección civil. Y, por supuesto, también la extraordinaria cooperación y coordinación que ha habido entre todas las instituciones. Desde la Protección Civil, por supuesto, pero también al Gobierno Autonómico de Castilla-La Mancha, a la Diputación de Toledo, al Ayuntamiento de Urda, por supuesto, de Llévenes, y, como ha dicho antes el presidente, a todas las comunidades autónomas, también otras diputaciones que, me consta, se han volcado para poder dar una respuesta pronta a esta tragedia. El segundo de nuestros objetivos, por supuesto, es el de esclarecer qué es lo que ha sucedido, por qué ha sucedido esta tragedia. Hoy el ministro de Transportes, en coordinación también con el ministro del Interior que me acompaña y yo mismo, hemos tratado de conocer cuál es el origen de esta tragedia, de este terrible accidente. Me consta que la Comisión Independiente de Accidentes Ferroviarios y, como bien antes comentaba el presidente Page, las autoridades judiciales están haciendo su labor, pero también, lógicamente, el propio Ministerio está tratando de conocer cuáles son las causas, el origen, el porqué de esta terrible tragedia. Y vamos a llegar hasta el final. Y si ha habido negligencias, se sabrá. Y si ha habido fallos en el sistema de seguridad, se responderán con total contundencia. Porque es evidente que hemos sufrido dos terribles tragedias en un mismo año, en la alta velocidad. Muy probablemente todo indica a que el origen de los dos accidentes nada tiene que ver, pero eso no me corresponde a mí decirlo, Sino a la Comisión Independiente de Accidentes Ferroviarios, por supuesto a la labor de la justicia y la investigación y el examen que haga en este caso ADIF y RENFE y todo el sistema ferroviario Pero lo que está claro es que si tenemos, como debemos, reforzar aún más la seguridad para volver a reconstruir la confianza en nuestro sistema ferroviario de alta velocidad, se hará Porque lo que no es asumible para un país como España es sufrir dos accidentes ferroviarios de alta velocidad en un mismo año como hemos sufrido. Por tanto, se tomarán todas las medidas que se consideren oportuno y con total contundencia para reconstruir esa confianza en nuestro sistema de alta velocidad y por supuesto para garantizar aún más la seguridad de nuestros conciudadanos que utilicen este servicio. Y finalmente, si quisiera también trasladar, lo he hablado con el presidente de la Junta de Comunidades de Castilla-La Mancha, esta tarde, por supuesto, procederemos a la declaración de tres días de luto oficial, como hicimos también con el accidente ferroviario de Adamuz. El día 29, el día 30 y el día 31. Como he dicho antes, al principio de esta breve intervención, España está de luto, abraza a sus víctimas y desde luego el Gobierno de España y todo el Estado está con las víctimas y también con los familiares de las mismas. Y por supuesto agradecer a los medios de comunicación toda la información que han estado trasladando a los ciudadanos y especialmente a las víctimas y a los familiares de esas víctimas para poder conocer el estado de sus seres queridos. Nada más y muchas gracias.",
+   "marks": [
+    [
+     0,
+     0.2
+    ],
+    [
+     78,
+     5.0
+    ],
+    [
+     139,
+     7.9
+    ],
+    [
+     200,
+     11.8
+    ],
+    [
+     236,
+     14.2
+    ],
+    [
+     273,
+     17.4
+    ],
+    [
+     347,
+     23.7
+    ],
+    [
+     412,
+     28.4
+    ],
+    [
+     494,
+     34.4
+    ],
+    [
+     501,
+     34.8
+    ],
+    [
+     561,
+     40.2
+    ],
+    [
+     644,
+     46.5
+    ],
+    [
+     702,
+     52.4
+    ],
+    [
+     774,
+     56.4
+    ],
+    [
+     802,
+     59.6
+    ],
+    [
+     851,
+     62.3
+    ],
+    [
+     862,
+     62.6
+    ],
+    [
+     936,
+     66.4
+    ],
+    [
+     1001,
+     69.8
+    ],
+    [
+     1059,
+     73.9
+    ],
+    [
+     1076,
+     76.3
+    ],
+    [
+     1139,
+     82.3
+    ],
+    [
+     1203,
+     85.9
+    ],
+    [
+     1267,
+     89.9
+    ],
+    [
+     1277,
+     90.4
+    ],
+    [
+     1336,
+     94.3
+    ],
+    [
+     1410,
+     101.0
+    ],
+    [
+     1498,
+     105.7
+    ],
+    [
+     1501,
+     106.5
+    ],
+    [
+     1588,
+     110.5
+    ],
+    [
+     1613,
+     111.9
+    ],
+    [
+     1670,
+     115.1
+    ],
+    [
+     1743,
+     120.3
+    ],
+    [
+     1815,
+     124.1
+    ],
+    [
+     1900,
+     127.9
+    ],
+    [
+     1966,
+     132.1
+    ],
+    [
+     1976,
+     134.4
+    ],
+    [
+     2044,
+     139.2
+    ],
+    [
+     2106,
+     144.6
+    ],
+    [
+     2182,
+     148.7
+    ],
+    [
+     2249,
+     153.0
+    ],
+    [
+     2308,
+     157.3
+    ],
+    [
+     2318,
+     158.3
+    ],
+    [
+     2404,
+     162.4
+    ],
+    [
+     2490,
+     167.9
+    ],
+    [
+     2572,
+     173.5
+    ],
+    [
+     2620,
+     178.7
+    ],
+    [
+     2637,
+     179.6
+    ],
+    [
+     2653,
+     180.9
+    ],
+    [
+     2692,
+     184.0
+    ],
+    [
+     2697,
+     184.6
+    ],
+    [
+     2767,
+     188.9
+    ],
+    [
+     2781,
+     190.5
+    ],
+    [
+     2848,
+     196.5
+    ],
+    [
+     2881,
+     198.9
+    ],
+    [
+     2917,
+     201.6
+    ],
+    [
+     2978,
+     204.9
+    ],
+    [
+     3046,
+     209.4
+    ],
+    [
+     3115,
+     214.1
+    ],
+    [
+     3176,
+     218.7
+    ],
+    [
+     3236,
+     223.6
+    ],
+    [
+     3306,
+     229.8
+    ],
+    [
+     3389,
+     233.7
+    ],
+    [
+     3446,
+     237.6
+    ],
+    [
+     3520,
+     241.8
+    ],
+    [
+     3535,
+     243.4
+    ],
+    [
+     3593,
+     247.8
+    ],
+    [
+     3677,
+     253.2
+    ],
+    [
+     3747,
+     257.1
+    ],
+    [
+     3801,
+     259.9
+    ],
+    [
+     3835,
+     263.0
+    ],
+    [
+     3905,
+     267.5
+    ],
+    [
+     3984,
+     273.4
+    ],
+    [
+     4052,
+     277.5
+    ],
+    [
+     4075,
+     278.6
+    ],
+    [
+     4105,
+     281.2
+    ],
+    [
+     4109,
+     282.6
+    ],
+    [
+     4178,
+     286.4
+    ],
+    [
+     4240,
+     290.5
+    ],
+    [
+     4299,
+     293.7
+    ],
+    [
+     4333,
+     295.0
+    ],
+    [
+     4364,
+     297.3
+    ],
+    [
+     4440,
+     300.7
+    ],
+    [
+     4509,
+     305.7
+    ],
+    [
+     4570,
+     310.6
+    ],
+    [
+     4579,
+     311.1
+    ]
+   ]
+  }
+ ]
+}

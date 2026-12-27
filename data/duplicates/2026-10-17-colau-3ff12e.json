@@ -1,0 +1,209 @@
+{
+ "id": "2026-10-17-colau-3ff12e",
+ "date": "2026-10-17",
+ "expected_person": "Ada Colau",
+ "kind": "other",
+ "outlet": "Diario ABC YouTube",
+ "title": "Ada Colau sobre Podemos: «Si alguien no se quiere sentar a una mesa, no se le puede obligar»",
+ "url": "https://www.youtube.com/watch?v=lpMA_6l3NiM",
+ "language": "es",
+ "duration_s": 121.41,
+ "sha256": "07939cadfb11c8491eb0e463d204e73672c85478e4f77016800aaf7b1558762e",
+ "fetched_at": "2026-10-26T16:50:11+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T17:03:30+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.39",
+   "talk_s": 107.0
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 118.59,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Porque hoy es solo el inicio, esto es solo un principio, un hermoso principio, y vamos a tener muchos días para explicarnos. Un agradecimiento muy especial, porque sabéis que los últimos días han sido complicados, han sido ilusionantes también, han sido un reto enorme y han sido también momentos difíciles. Así que quiero dar un agradecimiento infinito a todas y cada una de las formaciones políticas que están hoy aquí. 15 formaciones políticas para impulsar este Frente Amplio. Formaciones políticas que debo decir que en estos días que hemos tenido un contacto muy estrecho con sus dirigentes, pero también con sus equipos técnicos, con todos y todas las compañeras de estas formaciones, se ha hecho un trabajo increíble, un trabajo muy difícil en tan pocos días. Gracias. Y gracias de verdad por no fallarle a la gente, gracias por no bajar los brazos, gracias por dialogar, por tejer y por encontrar la manera de formar este Frente Amplio que era un clamor en la calle. Gracias de todo corazón a todas las formaciones políticas. 15 formaciones políticas. No lo quiero dejar de mencionar que hay muchísima gente, yo incluida, que esperábamos que estuviéramos aún más, que estuviéramos todas, Que en lugar de 15 organizaciones pudiéramos ser al menos 16 organizaciones. Así que hoy yo sé que habrá gente decepcionada y de verdad que lo siento. Sé que habrá gente decepcionada y lo siento. Pero yo también os puedo decir, porque estaba ahí, que toda la gente que estuvo trabajando para poder impulsar este Frente Amplio, Hasta el último minuto lo ha dado todo. Hasta el último minuto no bajamos los brazos. Hasta el último minuto se ofreció todo, con extrema generosidad. Se tendió la mano. Pero si alguien no se quiere sentar a una mesa, no se le puede obligar. Eso es así.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     60,
+     3.1
+    ],
+    [
+     125,
+     7.0
+    ],
+    [
+     143,
+     7.8
+    ],
+    [
+     218,
+     13.7
+    ],
+    [
+     288,
+     17.3
+    ],
+    [
+     308,
+     18.8
+    ],
+    [
+     364,
+     22.4
+    ],
+    [
+     422,
+     25.4
+    ],
+    [
+     437,
+     26.7
+    ],
+    [
+     481,
+     31.4
+    ],
+    [
+     522,
+     34.7
+    ],
+    [
+     586,
+     39.2
+    ],
+    [
+     659,
+     43.4
+    ],
+    [
+     737,
+     47.4
+    ],
+    [
+     768,
+     50.1
+    ],
+    [
+     777,
+     50.8
+    ],
+    [
+     801,
+     52.4
+    ],
+    [
+     866,
+     56.7
+    ],
+    [
+     931,
+     61.2
+    ],
+    [
+     976,
+     63.7
+    ],
+    [
+     992,
+     64.6
+    ],
+    [
+     1035,
+     66.8
+    ],
+    [
+     1061,
+     69.0
+    ],
+    [
+     1074,
+     69.7
+    ],
+    [
+     1151,
+     74.5
+    ],
+    [
+     1231,
+     79.3
+    ],
+    [
+     1274,
+     83.5
+    ],
+    [
+     1296,
+     85.8
+    ],
+    [
+     1348,
+     89.0
+    ],
+    [
+     1361,
+     89.8
+    ],
+    [
+     1393,
+     92.1
+    ],
+    [
+     1432,
+     93.8
+    ],
+    [
+     1504,
+     99.0
+    ],
+    [
+     1564,
+     102.9
+    ],
+    [
+     1570,
+     103.4
+    ],
+    [
+     1610,
+     105.7
+    ],
+    [
+     1636,
+     107.6
+    ],
+    [
+     1675,
+     111.4
+    ],
+    [
+     1694,
+     113.7
+    ],
+    [
+     1710,
+     114.8
+    ],
+    [
+     1766,
+     117.7
+    ]
+   ]
+  }
+ ]
+}

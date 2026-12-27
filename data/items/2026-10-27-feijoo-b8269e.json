@@ -1,0 +1,409 @@
+{
+ "id": "2026-10-27-feijoo-b8269e",
+ "date": "2026-10-27",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "RTVE Play - Telediario 1",
+ "title": "Feijóo defiende su pacto con Vox en el Senado y califica la alianza de izquierdas de \"coalición de desesperados\"",
+ "url": "https://www.rtve.es/play/videos/telediario-1/feijoo-defiende-pacto-vox-senado/17285982/",
+ "language": "es",
+ "duration_s": 100.76,
+ "sha256": "353bdc5edf859c61e7d50192ac63cbdb2c9792715fbdbe67583d919b1be3a4a6",
+ "fetched_at": "2026-10-28T07:40:29+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T08:35:56+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_03": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "short (18s) but clear: sim 0.94, next 0.39",
+   "talk_s": 17.6
+  },
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 14s of speech",
+   "talk_s": 13.5
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.49 < 0.65",
+   "talk_s": 58.5
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.0
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 4.14,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "El pacto con Vox, reconoce Feijóo, fue un movimiento obligado.",
+   "marks": [
+    [
+     0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "start": 4.22,
+   "end": 7.26,
+   "label": "SPEAKER_03",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Una reacción a una coalición de desesperados.",
+   "marks": [
+    [
+     0,
+     4.2
+    ]
+   ]
+  },
+  {
+   "start": 7.36,
+   "end": 10.76,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "El acuerdo de las izquierdas para el Senado les empujó a negociar.",
+   "marks": [
+    [
+     0,
+     7.4
+    ]
+   ]
+  },
+  {
+   "start": 10.82,
+   "end": 17.8,
+   "label": "SPEAKER_03",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Un punto de acuerdo táctico para intentar mantener la mayoría absoluta en la Cámara.",
+   "marks": [
+    [
+     0,
+     10.8
+    ],
+    [
+     74,
+     17.4
+    ]
+   ]
+  },
+  {
+   "start": 18.04,
+   "end": 30.94,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Y hasta ve posible superarla y lograr, por ejemplo, nombrar a miembros del Tribunal Constitucional sin necesidad de negociar con otros partidos. Para maximizar resultados, el PP renuncia a presentar senadores en Tarragona, Girona y Guipúzcoa.",
+   "marks": [
+    [
+     0,
+     18.0
+    ],
+    [
+     71,
+     21.8
+    ],
+    [
+     145,
+     25.5
+    ],
+    [
+     160,
+     26.6
+    ]
+   ]
+  },
+  {
+   "start": 31.02,
+   "end": 31.74,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y en este último territorio hay malestar.",
+   "marks": [
+    [
+     0,
+     31.0
+    ]
+   ]
+  },
+  {
+   "start": 33.42,
+   "end": 37.94,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Les ocultaron la decisión y Feijóo le pasa la pelota al presidente del PP vasco.",
+   "marks": [
+    [
+     0,
+     33.4
+    ],
+    [
+     67,
+     36.9
+    ]
+   ]
+  },
+  {
+   "start": 38.2,
+   "end": 45.7,
+   "label": "SPEAKER_03",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Esta es una decisión de ayer, que el señor Javier de Andrés conocía desde hace días y que, como en criterio, no transmitió al partido.",
+   "marks": [
+    [
+     0,
+     38.2
+    ],
+    [
+     60,
+     41.1
+    ],
+    [
+     126,
+     45.4
+    ]
+   ]
+  },
+  {
+   "start": 46.0,
+   "end": 47.32,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Y él mismo lo asume.",
+   "marks": [
+    [
+     0,
+     46.0
+    ]
+   ]
+  },
+  {
+   "start": 47.52,
+   "end": 52.48,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Pues sí, efectivamente. Es así. No lo saben cómo es natural. Es que es natural una negociación confidencial.",
+   "marks": [
+    [
+     0,
+     47.5
+    ],
+    [
+     24,
+     48.6
+    ],
+    [
+     32,
+     49.4
+    ],
+    [
+     61,
+     50.8
+    ],
+    [
+     64,
+     50.9
+    ]
+   ]
+  },
+  {
+   "start": 52.48,
+   "end": 56.36,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Rema a favor también el resto de territorios que aplauden el pacto Esto",
+   "marks": [
+    [
+     0,
+     52.5
+    ],
+    [
+     67,
+     56.3
+    ]
+   ]
+  },
+  {
+   "start": 56.36,
+   "end": 58.0,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "es un contraataque Pero",
+   "marks": [
+    [
+     0,
+     56.4
+    ]
+   ]
+  },
+  {
+   "start": 58.0,
+   "end": 59.76,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "insisten en separar siglas",
+   "marks": [
+    [
+     0,
+     58.0
+    ]
+   ]
+  },
+  {
+   "start": 59.76,
+   "end": 66.18,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vox es Vox y el PP es el PP Mismo objetivo el de Abascal Vox es un partido muy distinto al Partido Popular Que",
+   "marks": [
+    [
+     0,
+     59.8
+    ],
+    [
+     46,
+     63.3
+    ]
+   ]
+  },
+  {
+   "start": 66.18,
+   "end": 71.0,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "ha respondido así cuando le han preguntado sobre los candidatos al Senado por Extremadura Bastante",
+   "marks": [
+    [
+     0,
+     66.2
+    ],
+    [
+     74,
+     69.5
+    ]
+   ]
+  },
+  {
+   "start": 71.0,
+   "end": 75.68,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "tengo con saber el programa político de Vox como para decir de memoria a todos los candidatos La",
+   "marks": [
+    [
+     0,
+     71.0
+    ],
+    [
+     63,
+     74.2
+    ]
+   ]
+  },
+  {
+   "start": 75.68,
+   "end": 77.34,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "conclusión de la izquierda PP",
+   "marks": [
+    [
+     0,
+     75.7
+    ]
+   ]
+  },
+  {
+   "start": 77.34,
+   "end": 82.08,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "y Vox son exactamente lo mismo Lo vista Feijóo como lo vista.",
+   "marks": [
+    [
+     0,
+     77.3
+    ]
+   ]
+  },
+  {
+   "start": 82.42,
+   "end": 100.26,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Repiten mensaje en bloque y denuncian su movimiento en el Senado. Tiene que estar al servicio de la gente y de los territorios y no al servicio de una minoría de élites representadas por el Partido Popular y Vox. Y en Cataluña Comunza ha acordado con el PSC retirar sus candidaturas al Senado en Girona, Lleida y Tarragona.",
+   "marks": [
+    [
+     0,
+     82.4
+    ],
+    [
+     66,
+     86.4
+    ],
+    [
+     72,
+     86.7
+    ],
+    [
+     129,
+     89.1
+    ],
+    [
+     198,
+     92.4
+    ],
+    [
+     213,
+     93.3
+    ],
+    [
+     258,
+     96.0
+    ]
+   ]
+  }
+ ]
+}

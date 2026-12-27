@@ -1,0 +1,376 @@
+{
+ "id": "2026-10-28-feijoo-abeef2",
+ "date": "2026-10-28",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "RTVE Play - Telediario 1",
+ "title": "Feijoo dice que los españoles tienen derecho a saber el estado de sus infraestructura: \"El dolor no nos obliga a callar\"",
+ "url": "https://www.rtve.es/play/videos/telediario-1/feijoo-dicen-espanoles-tenemos-derecho-saber-estado-infraestructura-dolor-obliga-callar/17287397/",
+ "language": "es",
+ "duration_s": 288.32,
+ "sha256": "78386ece7d3e1c77aefd08b67f9d887a81761cfce6d3a3919faaf8f57567fb73",
+ "fetched_at": "2026-10-28T19:22:21+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T19:25:58+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.91, next 0.41",
+   "talk_s": 237.4
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 0s of speech",
+   "talk_s": 0
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 285.38,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "El líder del Partido Popular, Núñez Feijóo, le escuchamos. En Toledo he estado. Y en estos momentos de luto por la tragedia quiero compartir con los españoles tres sentimientos. Dolor, solidaridad y exigencia. Acompaño en el dolor a las familias de los fallecidos. Lo siento en lo más profundo de mi corazón. Deseo la pronta recuperación a los heridos y envío todo el apoyo a quienes aún esperan noticias de los suyos. No hay angustia comparable a esa espera. La sentimos en carne propia porque también la hemos sufrido y sufrimos con gente muy querida para nosotros. Saben que me refiero a la exministra Fátima Báñez, de quien todavía no tenemos noticias confirmadas. En segundo lugar, quiero poner de relieve la respuesta del pueblo español. Gracias, señor. Pienso por encima de todo en los profesionales de emergencias, en los sanitarios, en el conjunto de los vecinos que están asistiendo a las víctimas en primera línea. Sé lo que significa encontrarse pérdidas irreparables, vidas truncadas, heridas graves. Todo nuestro agradecimiento para ellos. Y también pienso en los trabajadores de Renfe, de Adif y de las operadoras ferroviarias. Ante dramas como este, España reacciona como siempre lo ha hecho, como una nación unida en lo bueno y en lo malo, como una comunidad de afectos que ningún muro puede separar. Agradezco la colaboración de todas las administraciones y de todos los ciudadanos. Aprovecho este altavoz para pedir que quien pueda acuda a donar sangre siguiendo el llamamiento de los hospitales. En tercer lugar, el dolor no nos obliga a callar. La serenidad no es silencio, pero este es el momento del respeto a los muertos, a los heridos y a sus familiares. Eso no significa ignorar que los españoles se hacen preguntas con exigencia y que merecen respuestas. Y ante esto, la posición del Partido Popular es muy clara. El dolor que están sufriendo demasiadas familias de los fallecidos y heridos exige, en primer lugar, insisto, respeto. Por supuesto, hemos anulado los actos de campaña. En segundo lugar, es imprescindible una investigación gubernamental inmediata y otra judicial en los tiempos que procedan, con todos los medios y sin interferencias. Y en tercer lugar, una nación herida debe obtener la confianza de que este país puede volver a funcionar. Yo no voy a entrar ahora a discutir sobre las responsabilidades políticas. No es el día. Gracias, señor presidente. El derecho a que se rinda cuentas de cada euro, lo que se anunció y lo que de verdad se ejecutó, lo que se recibió y en qué se gastó. Garantizo que todo esto lo tendrá. Y ahora, en lo que es lo que quieren los españoles, y tiene razón, los ciudadanos cumplen con sus obligaciones y esperan que las instituciones respondan con eficacia, que los servicios esenciales funcionen y que las infraestructuras estén a la altura de sus necesidades. Esa es una exigencia legítima y es una responsabilidad que las administraciones deben de asumir. Con este compromiso y con el recuerdo presente de las víctimas, les comunico que a las 8 estaremos ante todos los ayuntamientos de nuestro país, apoyando el minuto de silencio convocado por la Asociación Española de Municipios y Provincias, Con dolor, con solidaridad y con exigencia. Y yo el primero. Deseo que los heridos evolucionen favorablemente y que las víctimas descansen en paz. Muchísimas gracias por su comparecencia y por su presencia.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     59,
+     3.6
+    ],
+    [
+     72,
+     4.4
+    ],
+    [
+     80,
+     5.1
+    ],
+    [
+     141,
+     8.4
+    ],
+    [
+     178,
+     10.8
+    ],
+    [
+     210,
+     16.7
+    ],
+    [
+     225,
+     17.5
+    ],
+    [
+     265,
+     19.7
+    ],
+    [
+     285,
+     21.8
+    ],
+    [
+     309,
+     24.1
+    ],
+    [
+     354,
+     27.1
+    ],
+    [
+     419,
+     32.2
+    ],
+    [
+     460,
+     36.0
+    ],
+    [
+     488,
+     37.7
+    ],
+    [
+     558,
+     42.1
+    ],
+    [
+     568,
+     43.5
+    ],
+    [
+     628,
+     47.1
+    ],
+    [
+     669,
+     51.8
+    ],
+    [
+     711,
+     53.9
+    ],
+    [
+     744,
+     55.8
+    ],
+    [
+     760,
+     57.0
+    ],
+    [
+     786,
+     58.3
+    ],
+    [
+     860,
+     62.1
+    ],
+    [
+     926,
+     66.7
+    ],
+    [
+     929,
+     67.2
+    ],
+    [
+     1014,
+     73.6
+    ],
+    [
+     1027,
+     74.8
+    ],
+    [
+     1054,
+     76.5
+    ],
+    [
+     1104,
+     79.8
+    ],
+    [
+     1143,
+     84.1
+    ],
+    [
+     1183,
+     87.6
+    ],
+    [
+     1243,
+     90.7
+    ],
+    [
+     1303,
+     94.6
+    ],
+    [
+     1318,
+     96.1
+    ],
+    [
+     1385,
+     100.4
+    ],
+    [
+     1401,
+     101.1
+    ],
+    [
+     1459,
+     105.5
+    ],
+    [
+     1516,
+     110.4
+    ],
+    [
+     1536,
+     112.9
+    ],
+    [
+     1566,
+     115.2
+    ],
+    [
+     1600,
+     119.0
+    ],
+    [
+     1660,
+     123.6
+    ],
+    [
+     1680,
+     125.3
+    ],
+    [
+     1726,
+     128.5
+    ],
+    [
+     1782,
+     131.9
+    ],
+    [
+     1798,
+     133.9
+    ],
+    [
+     1841,
+     137.4
+    ],
+    [
+     1870,
+     139.1
+    ],
+    [
+     1951,
+     144.8
+    ],
+    [
+     1960,
+     145.7
+    ],
+    [
+     2010,
+     149.6
+    ],
+    [
+     2028,
+     151.3
+    ],
+    [
+     2119,
+     158.2
+    ],
+    [
+     2176,
+     162.8
+    ],
+    [
+     2188,
+     163.8
+    ],
+    [
+     2256,
+     168.8
+    ],
+    [
+     2282,
+     170.7
+    ],
+    [
+     2318,
+     173.8
+    ],
+    [
+     2357,
+     176.2
+    ],
+    [
+     2371,
+     180.3
+    ],
+    [
+     2398,
+     207.7
+    ],
+    [
+     2401,
+     207.8
+    ],
+    [
+     2456,
+     210.7
+    ],
+    [
+     2513,
+     214.9
+    ],
+    [
+     2532,
+     217.4
+    ],
+    [
+     2567,
+     220.0
+    ],
+    [
+     2569,
+     220.0
+    ],
+    [
+     2627,
+     228.0
+    ],
+    [
+     2710,
+     233.2
+    ],
+    [
+     2800,
+     239.2
+    ],
+    [
+     2838,
+     241.8
+    ],
+    [
+     2868,
+     244.4
+    ],
+    [
+     2935,
+     249.9
+    ],
+    [
+     2944,
+     250.8
+    ],
+    [
+     3016,
+     257.3
+    ],
+    [
+     3089,
+     262.5
+    ],
+    [
+     3164,
+     266.6
+    ],
+    [
+     3220,
+     271.7
+    ],
+    [
+     3237,
+     275.0
+    ],
+    [
+     3318,
+     281.6
+    ],
+    [
+     3323,
+     282.3
+    ]
+   ]
+  }
+ ]
+}

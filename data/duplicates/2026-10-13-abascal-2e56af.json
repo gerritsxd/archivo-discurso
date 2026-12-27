@@ -1,0 +1,177 @@
+{
+ "id": "2026-10-13-abascal-2e56af",
+ "date": "2026-10-13",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "Europa Press (vídeo)",
+ "title": "Abascal dice que las regularizaciones masivas de Sánchez son un asunto europeo",
+ "url": "https://video4.europapress.net/ep/H264/20261013/20261013114636.mp4",
+ "language": "es",
+ "duration_s": 99.74,
+ "sha256": "dfe50e636409488763d411c246daa2ec394942921bd644052dbf0c70edbef3a5",
+ "fetched_at": "2026-10-26T08:04:03+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T08:35:04+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.86, next 0.44",
+   "talk_s": 93.1
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 99.16,
+   "label": "SPEAKER_00",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Ayer estuvimos juntos en Ceuta. Ayer, como todos ustedes saben, 12 de octubre, era el día de la fiesta nacional de España y Jordan Bardella tuvo el detalle de pasarla junto a nosotros en nuestra frontera sur. Y es algo por lo que yo quiero darle las gracias de nuevo a Jordan Bardella por acompañarnos ayer en Ceuta. He de decir que, por segundo año consecutivo, yo de ahí me ausenté de la tribuna de autoridades porque no puedo compartir esa tribuna con quienes han traicionado a España y, muy especialmente, con quienes este año han traicionado a España en Ceuta. Jordan pudo comprobar en Ceuta, de primera mano, lo que muchos europeos conocen solo por la televisión. Pudo ver una ciudad española que, desde el 30 de julio, sigue esperando a que su gobierno la defienda. Su presencia ayer en Ceuta dice algo muy sencillo a todos los españoles y a todos los europeos y lo que afirma es que la frontera sur de España es también la frontera sur de Francia, es la frontera sur de Europa. Lo que dice es que lo que ocurre en la frontera del Tarajal no es solo un asunto español, es clarísimamente un asunto europeo. Como es también un asunto europeo, las regularizaciones masivas del Gobierno de Sánchez, las que ha llevado a cabo y que han traído, además del colapso a la vivienda y a la sanidad, un terrible efecto llamada que todavía hoy persiste y que daña también los intereses de todos los ciudadanos europeos, no solo de los españoles. Y por eso hoy podemos decir que los españoles y los franceses, junto a millones de europeos, compartimos una misma amenaza y cada vez más apostamos por las mismas soluciones.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     32,
+     3.4
+    ],
+    [
+     70,
+     5.4
+    ],
+    [
+     131,
+     9.0
+    ],
+    [
+     204,
+     13.7
+    ],
+    [
+     209,
+     14.2
+    ],
+    [
+     258,
+     17.1
+    ],
+    [
+     317,
+     20.2
+    ],
+    [
+     323,
+     21.0
+    ],
+    [
+     387,
+     23.9
+    ],
+    [
+     463,
+     28.5
+    ],
+    [
+     535,
+     31.9
+    ],
+    [
+     566,
+     35.6
+    ],
+    [
+     609,
+     37.8
+    ],
+    [
+     670,
+     42.0
+    ],
+    [
+     679,
+     42.6
+    ],
+    [
+     744,
+     46.4
+    ],
+    [
+     773,
+     48.9
+    ],
+    [
+     810,
+     51.0
+    ],
+    [
+     870,
+     54.9
+    ],
+    [
+     928,
+     58.5
+    ],
+    [
+     986,
+     61.3
+    ],
+    [
+     989,
+     61.5
+    ],
+    [
+     1046,
+     64.3
+    ],
+    [
+     1113,
+     68.7
+    ],
+    [
+     1118,
+     69.3
+    ],
+    [
+     1202,
+     74.3
+    ],
+    [
+     1257,
+     77.7
+    ],
+    [
+     1322,
+     81.8
+    ],
+    [
+     1389,
+     85.3
+    ],
+    [
+     1440,
+     87.3
+    ],
+    [
+     1454,
+     88.4
+    ],
+    [
+     1523,
+     92.9
+    ],
+    [
+     1596,
+     98.4
+    ]
+   ]
+  }
+ ]
+}

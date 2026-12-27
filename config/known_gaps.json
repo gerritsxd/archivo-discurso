@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2026-10-05",
+    "person": "colau",
+    "what": "Declaraciones a la prensa en Barcelona",
+    "why": "solo existe como texto de agencia; no hay grabación publicada"
+  },
+  {
+    "date": "2026-10-06",
+    "person": "feijoo",
+    "what": "Declaraciones sobre la amnistía",
+    "why": "el único vídeo encontrado es una pieza de informativo en la que no se oye su voz"
+  },
+  {
+    "date": "2026-10-12",
+    "person": "feijoo",
+    "what": "Declaraciones a la prensa tras la recepción del 12 de octubre",
+    "why": "solo existe como texto en prensa; no hay grabación publicada"
+  },
+  {
+    "date": "2026-10-17",
+    "person": "abascal",
+    "what": "Declaraciones sobre el pacto en el Senado",
+    "why": "solo se emitió en directo; no hay grabación publicada"
+  },
+  {
+    "date": "2026-10-19",
+    "person": "colau",
+    "what": "Declaraciones a la prensa",
+    "why": "solo existe como texto en prensa; no hay grabación publicada"
+  },
+  {
+    "date": "2026-10-25",
+    "person": "sanchez",
+    "what": "Vídeo de campaña del PSOE con Carlos Cuerpo",
+    "why": "la prensa lo menciona, pero no hemos encontrado el vídeo"
+  }
+]

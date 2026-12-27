@@ -1,0 +1,477 @@
+{
+ "id": "2026-09-09-abascal-90dc5c",
+ "date": "2026-09-09",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "Diario ABC YouTube",
+ "title": "Abascal: «España no puede ser un protectorado de Marruecos»",
+ "url": "https://www.youtube.com/watch?v=eEBZZ7Cd63A",
+ "language": "es",
+ "duration_s": 319.94,
+ "sha256": "d31505ec9c121b2adac5f7f0346cdfe760b1a216eb9a70e312201a8bfe9c58d3",
+ "fetched_at": "2026-10-26T16:54:23+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T14:13:56+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.86, next 0.19",
+   "talk_s": 99.5
+  },
+  "SPEAKER_00": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.84, next 0.36",
+   "talk_s": 141.5
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 11s of speech",
+   "talk_s": 10.6
+  }
+ },
+ "turns": [
+  {
+   "start": 0.08,
+   "end": 142.82,
+   "label": "SPEAKER_00",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "¿Está usted siendo chantajeado por Marruecos por la información que tienen de su corrupción, la de su familia y la de su gobierno? No se preocupe, que es una pregunta retórica, no la conteste, que además le veo muy tenso. Toda España sabe que sí, toda España sabe que nuestro gobierno está en rabat, toda España sabe que la presidencia de nuestro país se le ha entregado a Marruecos. Toda España sabe que incluso el señor Sánchez estaría dispuesto a entregarles Ceuta y Melilla y las Islas Canarias si fuera necesario. El señor Sánchez no se ha entregado solo, se ha entregado con toda la izquierda española a la que ha llevado a la sumisión, a la que ha convertido en una simple embajadora del islamismo, igual que lo es la extrema izquierda en todo el continente europeo. Por eso les irrita tanto cuando allí donde gobierna Vox sacamos a los agentes de otros países extranjeros, a los agentes marroquíes de nuestras aulas, donde andaban enseñando cultura marroquí. Ese es su sistema educativo, cultura marroquí, lengua árabe y menús halal en los comedores escolares. Y esos son sus resultados, los del informe PISA, que son una auténtica vergüenza para España. ¿Y por qué es esto? Porque ustedes tienen siempre las mismas banderas. La del señor Sánchez ya sabemos que es la de Marruecos, la de otros por aquí la de Cuba, la de China, la de Palestina o la de cualquier grupo terrorista que amenace a Occidente. La de España no, esa les da asco, no aparece ni en sus mítines y tienen socios que asesinaban para que no fuera izada. Señorías, España no puede seguir siendo un protectorado marroquí ni puede estar en manos de traidores. El próximo gobierno de España no puede estar en Rabat, ni puede estar en Bruselas, ni puede estar en Washington, ni en Tel Aviv, ni en Teherán, ni puede estar en ningún otro sitio, ni puede estar en Pekín. Tiene que estar en España y en manos de los españoles y lo vamos a conseguir, señor Sánchez, porque vamos a derrotar sus intentos de manipulación electoral como el de la ley de nietos. Sí, señor Sánchez, lo vamos a hacer como lo hemos logrado en el Tribunal Supremo y el Gobierno de España va a servir a los intereses de los españoles, a esos que usted ha traicionado durante los últimos ocho años. Les ha mentido, les ha arruinado, les ha traicionado. Y si ha podido hacerlo, señor Sánchez, ha sido únicamente porque durante mucho tiempo traicionar a España tenía recompensa. Pero eso se acabó. A partir de ahora, traicionar a España no tendrá recompensa. Pueden estar seguros. Por eso hay que activar urgentemente el artículo 102, para llevarle al señor Sánchez ante el Supremo y para saber exactamente cuántos diputados tiene Marruecos en esta Cámara.",
+   "marks": [
+    [
+     0,
+     0.1
+    ],
+    [
+     78,
+     3.7
+    ],
+    [
+     131,
+     5.8
+    ],
+    [
+     134,
+     6.3
+    ],
+    [
+     204,
+     8.5
+    ],
+    [
+     222,
+     9.4
+    ],
+    [
+     264,
+     11.4
+    ],
+    [
+     336,
+     14.8
+    ],
+    [
+     384,
+     17.4
+    ],
+    [
+     401,
+     18.4
+    ],
+    [
+     478,
+     22.4
+    ],
+    [
+     519,
+     24.3
+    ],
+    [
+     542,
+     25.4
+    ],
+    [
+     610,
+     29.7
+    ],
+    [
+     666,
+     32.7
+    ],
+    [
+     733,
+     36.9
+    ],
+    [
+     774,
+     39.1
+    ],
+    [
+     806,
+     40.2
+    ],
+    [
+     881,
+     44.7
+    ],
+    [
+     967,
+     49.0
+    ],
+    [
+     1041,
+     53.5
+    ],
+    [
+     1069,
+     55.0
+    ],
+    [
+     1112,
+     57.8
+    ],
+    [
+     1163,
+     60.2
+    ],
+    [
+     1177,
+     60.5
+    ],
+    [
+     1183,
+     60.9
+    ],
+    [
+     1234,
+     63.6
+    ],
+    [
+     1255,
+     64.4
+    ],
+    [
+     1311,
+     67.1
+    ],
+    [
+     1360,
+     71.2
+    ],
+    [
+     1412,
+     73.3
+    ],
+    [
+     1433,
+     74.3
+    ],
+    [
+     1491,
+     77.9
+    ],
+    [
+     1531,
+     80.0
+    ],
+    [
+     1564,
+     81.9
+    ],
+    [
+     1634,
+     86.1
+    ],
+    [
+     1637,
+     86.3
+    ],
+    [
+     1704,
+     89.5
+    ],
+    [
+     1766,
+     93.1
+    ],
+    [
+     1830,
+     96.5
+    ],
+    [
+     1840,
+     97.1
+    ],
+    [
+     1884,
+     99.8
+    ],
+    [
+     1957,
+     103.5
+    ],
+    [
+     2025,
+     107.7
+    ],
+    [
+     2086,
+     110.7
+    ],
+    [
+     2144,
+     113.9
+    ],
+    [
+     2216,
+     118.0
+    ],
+    [
+     2239,
+     119.6
+    ],
+    [
+     2280,
+     121.8
+    ],
+    [
+     2293,
+     122.4
+    ],
+    [
+     2358,
+     125.6
+    ],
+    [
+     2417,
+     129.8
+    ],
+    [
+     2436,
+     130.8
+    ],
+    [
+     2497,
+     133.5
+    ],
+    [
+     2510,
+     133.9
+    ],
+    [
+     2519,
+     134.4
+    ],
+    [
+     2587,
+     137.6
+    ],
+    [
+     2663,
+     141.5
+    ]
+   ]
+  },
+  {
+   "start": 157.23,
+   "end": 161.55,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muchas gracias, señora Abascal. Señor presidente del Gobierno, cuando quiera.",
+   "marks": [
+    [
+     0,
+     157.2
+    ],
+    [
+     32,
+     159.8
+    ]
+   ]
+  },
+  {
+   "start": 162.21,
+   "end": 276.18,
+   "label": "SPEAKER_02",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Muchas gracias, señora presidenta. Gracias, señora Abascal, siempre por su tono constructivo y siempre por tener puentes con todos los grupos parlamentarios y con el resto de países. No solamente demuestra un desconocimiento, sino además un regodeo en la desinformación, los bulos y los insultos y esparcir odio y esa xenofobia que usted traslada en todas sus intervenciones, que la verdad es que es muy preocupante. Yo entiendo que usted, para algunos, sea un socio, pero es evidente que usted y su partido es una amenaza para la democracia en España y en el conjunto negro. De todas formas, realmente, señora Abascal, tiene guasa que usted, aparte de estos bulos y desinformación, me haga a mí esa acusación cuando si alguien va con una correa al cuello es precisamente usted. Claro, por eso usted aplaude los aranceles de unos y los genocidios de otros. Se ha intentado poner una venta antes de la herida cuando ha hablado de Tel Aviv y de Washington. Este Gobierno, señoría, no acepta el chantaje de ningún partido, ningún país, ni por supuesto tampoco de ningún poder. Y no lo hacemos, señoría, porque no lo aceptaríamos en ninguna ocasión y, por supuesto, no tenemos nada que esconder. Hoy mismo, señoría, se van a publicar todos los informes desde el 1 de julio hasta el 1 de agosto de la crisis de Ceuta Para que todos los españoles y españolas puedan saber exactamente qué es lo que sucedió. Mire, en todos estos años su aportación a la política solamente ha sido el odio, los insultos y la xenofobia. Respecto a los insultos, señoría, usted me ha llamado autócrata, dictador, incluso me llaman perro. Me llaman perro, sí, sí, me llaman perro. Mire, le digo una cosa, señora Abascal, a diferencia de usted, yo seré un perro, pero no tengo amo.",
+   "marks": [
+    [
+     0,
+     162.2
+    ],
+    [
+     35,
+     163.6
+    ],
+    [
+     93,
+     166.3
+    ],
+    [
+     163,
+     169.6
+    ],
+    [
+     183,
+     171.3
+    ],
+    [
+     241,
+     174.1
+    ],
+    [
+     312,
+     177.9
+    ],
+    [
+     383,
+     181.3
+    ],
+    [
+     417,
+     182.7
+    ],
+    [
+     454,
+     184.8
+    ],
+    [
+     511,
+     187.4
+    ],
+    [
+     576,
+     193.7
+    ],
+    [
+     653,
+     201.2
+    ],
+    [
+     720,
+     205.7
+    ],
+    [
+     779,
+     210.7
+    ],
+    [
+     790,
+     211.4
+    ],
+    [
+     857,
+     215.5
+    ],
+    [
+     918,
+     218.6
+    ],
+    [
+     955,
+     221.1
+    ],
+    [
+     989,
+     224.0
+    ],
+    [
+     1060,
+     231.8
+    ],
+    [
+     1074,
+     232.9
+    ],
+    [
+     1129,
+     236.6
+    ],
+    [
+     1192,
+     239.1
+    ],
+    [
+     1203,
+     239.6
+    ],
+    [
+     1263,
+     244.8
+    ],
+    [
+     1317,
+     248.5
+    ],
+    [
+     1388,
+     252.5
+    ],
+    [
+     1401,
+     254.0
+    ],
+    [
+     1455,
+     257.7
+    ],
+    [
+     1511,
+     261.2
+    ],
+    [
+     1522,
+     261.7
+    ],
+    [
+     1604,
+     267.7
+    ],
+    [
+     1611,
+     268.4
+    ],
+    [
+     1653,
+     271.0
+    ],
+    [
+     1667,
+     271.8
+    ],
+    [
+     1734,
+     275.2
+    ]
+   ]
+  },
+  {
+   "start": 276.18,
+   "end": 308.62,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muchas gracias, señor presidente.",
+   "marks": [
+    [
+     0,
+     276.2
+    ]
+   ]
+  }
+ ]
+}

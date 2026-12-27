@@ -1,0 +1,73 @@
+{
+ "id": "2026-10-29-feijoo-a88784",
+ "date": "2026-10-29",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "El Mundo YouTube",
+ "title": "Feijóo: las responsabilidades políticas no son \"opcionales\" sino \"imprescindibles\"",
+ "url": "https://www.youtube.com/watch?v=mYHBB_l6tD8",
+ "language": "es",
+ "duration_s": 36.2,
+ "sha256": "7d21b040d767fc2a38e87c635e9c69b856d118d35e6d8c1c32f9c130b5826632",
+ "fetched_at": "2026-10-29T17:19:43+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-29T17:23:32+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.85, next 0.36",
+   "talk_s": 33.0
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 33.28,
+   "label": "SPEAKER_00",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Yo he dicho que las responsabilidades políticas no se pueden esperar a una investigación, ya sea administrativa o judicial. Las responsabilidades políticas no son opcionables, son exigibles, ética y moralmente. Ahora bien, eso le corresponde al gobierno actual y los antecedentes del gobierno actual acreditan que todavía no sabemos qué ha pasado en Adamuz, Todavía no sabemos lo que ha pasado con el apagón como para esperar mucho del gobierno.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     71,
+     4.0
+    ],
+    [
+     124,
+     7.1
+    ],
+    [
+     163,
+     10.2
+    ],
+    [
+     211,
+     14.8
+    ],
+    [
+     245,
+     18.4
+    ],
+    [
+     325,
+     25.0
+    ],
+    [
+     387,
+     28.5
+    ]
+   ]
+  }
+ ]
+}

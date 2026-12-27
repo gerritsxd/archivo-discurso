@@ -1,0 +1,6777 @@
+{
+ "id": "2026-11-08-sanchez-fe2b4c",
+ "date": "2026-11-08",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "Memorias de Pez (podcast)",
+ "title": "Charlando de geopolítica con PEDRO SÁNCHEZ | Crisis de CEUTA, Oriente Medio, vivienda y PENSIONES",
+ "url": "https://traffic.megaphone.fm/APO2539127043.mp3",
+ "language": "es",
+ "duration_s": 4670.43,
+ "sha256": "341ce8b4845640977bc52924a610c63f8d67bf4ddb87041d0563a21f092493a1",
+ "fetched_at": "2026-11-10T08:05:34+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:21:18+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.88, next 0.21",
+   "talk_s": 3305.4
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.22 < 0.65",
+   "talk_s": 1119.8
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.14 < 0.65",
+   "talk_s": 26.9
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 5.7,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo no me puedo basar en suposiciones para redefinir una relación bilateral.",
+   "marks": [
+    [
+     0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "start": 6.02,
+   "end": 10.72,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hay ministros que han hecho declaraciones reclamando la soberanía de Ceuta y Melilla.",
+   "marks": [
+    [
+     0,
+     6.0
+    ],
+    [
+     77,
+     10.5
+    ]
+   ]
+  },
+  {
+   "start": 10.94,
+   "end": 16.68,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Una solución de autonomía del Sáhara Occidental dentro de Marruecos. No creo que el pueblo saharauí esté muy contento.",
+   "marks": [
+    [
+     0,
+     10.9
+    ],
+    [
+     69,
+     15.2
+    ],
+    [
+     77,
+     15.5
+    ]
+   ]
+  },
+  {
+   "start": 17.26,
+   "end": 27.52,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Se evitaba desde Europa y desde el propio gobierno de España el señalar a Marruecos como responsable o como facilitador de la crisis de Ceuta.",
+   "marks": [
+    [
+     0,
+     17.3
+    ],
+    [
+     64,
+     21.9
+    ],
+    [
+     136,
+     27.2
+    ]
+   ]
+  },
+  {
+   "start": 28.76,
+   "end": 36.2,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Hay mucha especulación, mucha elucubración. Está judicializado ahora mismo la investigación de las causas.",
+   "marks": [
+    [
+     0,
+     28.8
+    ],
+    [
+     44,
+     31.3
+    ],
+    [
+     95,
+     35.6
+    ]
+   ]
+  },
+  {
+   "start": 36.3,
+   "end": 39.24,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Marruecos se siente más fuerte cuando hay un gobierno progresista en la Moncloa.",
+   "marks": [
+    [
+     0,
+     36.3
+    ],
+    [
+     72,
+     39.0
+    ]
+   ]
+  },
+  {
+   "start": 39.64,
+   "end": 47.3,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "A ver si me permites, yo desde luego no creo que haya una correlación positiva entre que haya un gobierno y haya una posición más débil o más fuerte.",
+   "marks": [
+    [
+     0,
+     39.6
+    ],
+    [
+     54,
+     41.9
+    ],
+    [
+     126,
+     46.3
+    ]
+   ]
+  },
+  {
+   "start": 47.52,
+   "end": 63.04,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Que no sabemos hasta qué punto llega la responsabilidad marroquí. Al final lo que tenemos es una situación de indefensión. Al principio, también desde el gobierno, se evitaba utilizar la palabra genocidio, luego se empezó a utilizar. ¿Qué fue a vosotros lo que os hizo la mayor",
+   "marks": [
+    [
+     0,
+     47.5
+    ],
+    [
+     66,
+     51.0
+    ],
+    [
+     75,
+     51.8
+    ],
+    [
+     123,
+     54.8
+    ],
+    [
+     151,
+     56.1
+    ],
+    [
+     224,
+     60.0
+    ],
+    [
+     234,
+     60.6
+    ]
+   ]
+  },
+  {
+   "start": 63.04,
+   "end": 80.7,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "partida en los presupuestos generales? Digamos normalización, la regularización, reconocimiento de derechos a personas migrantes que están en nuestro país, que está reduciendo la deuda pública. La hemos reducido desde la pandemia en 18 puntos del Producto Interior Bruto. En comparación con el PIB, en términos absolutos, formatizarlo",
+   "marks": [
+    [
+     0,
+     63.0
+    ],
+    [
+     39,
+     66.9
+    ],
+    [
+     108,
+     70.1
+    ],
+    [
+     179,
+     73.0
+    ],
+    [
+     194,
+     73.6
+    ],
+    [
+     247,
+     76.7
+    ],
+    [
+     272,
+     77.6
+    ]
+   ]
+  },
+  {
+   "start": 80.7,
+   "end": 81.46,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "también que la gente...",
+   "marks": [
+    [
+     0,
+     80.7
+    ]
+   ]
+  },
+  {
+   "start": 81.46,
+   "end": 83.4,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, pero claro, porque somos más ricos.",
+   "marks": [
+    [
+     0,
+     81.5
+    ]
+   ]
+  },
+  {
+   "start": 84.82,
+   "end": 95.7,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Que no se implementan en todo esto por cuestiones meramente electorales, ¿no? Porque nadie se atreve a hacerlo, no vaya a ser que me vayan mal las próximas elecciones. ¿Por qué no funciona desde la oferta y la demanda?",
+   "marks": [
+    [
+     0,
+     84.8
+    ],
+    [
+     78,
+     89.7
+    ],
+    [
+     133,
+     91.6
+    ],
+    [
+     168,
+     94.2
+    ],
+    [
+     205,
+     95.2
+    ]
+   ]
+  },
+  {
+   "start": 95.88,
+   "end": 100.52,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Esa vivienda lo que hizo fue aumentar en su precio de manera exponencial.",
+   "marks": [
+    [
+     0,
+     95.9
+    ],
+    [
+     61,
+     99.9
+    ]
+   ]
+  },
+  {
+   "start": 100.66,
+   "end": 143.04,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero en ese caso podemos decir que si no hubiera habido esa explosión en la oferta, la situación habría sido aún peor. Bueno, bienvenidos un día más al canal. Hoy un día extremadamente especial porque vamos a estar charlando de geopolítica con alguien muy especial y es que tenemos al presidente del gobierno de España, tenemos a Pedro Sánchez, hoy en la pecera, ¿qué tal? ¿Qué tal? Bueno, pues encantado de estar aquí. Un placer. Primero, muchas gracias porque no es un formato que sea muy habitual, el de tener a un presidente hablando durante una hora sobre cómo está el mundo y sobre, bueno, los distintos conflictos y temas que hay. Y lo primero, pues eso, gracias por prestarse a este formato completamente diferente.",
+   "marks": [
+    [
+     0,
+     100.7
+    ],
+    [
+     60,
+     104.3
+    ],
+    [
+     119,
+     108.9
+    ],
+    [
+     138,
+     109.7
+    ],
+    [
+     159,
+     111.4
+    ],
+    [
+     207,
+     114.8
+    ],
+    [
+     274,
+     119.5
+    ],
+    [
+     349,
+     122.8
+    ],
+    [
+     373,
+     123.6
+    ],
+    [
+     383,
+     124.7
+    ],
+    [
+     414,
+     126.5
+    ],
+    [
+     420,
+     126.6
+    ],
+    [
+     431,
+     126.8
+    ],
+    [
+     483,
+     129.2
+    ],
+    [
+     550,
+     132.3
+    ],
+    [
+     621,
+     136.5
+    ],
+    [
+     638,
+     137.9
+    ],
+    [
+     684,
+     140.3
+    ]
+   ]
+  },
+  {
+   "start": 143.4,
+   "end": 162.74,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, gracias a vosotros y gracias a ti, Borja, porque creo que también es una forma de hablar de temas de manera mucho más sosegada, pero que también son muy importantes para los ciudadanos y llegar a un público que a lo mejor, a través de los medios de comunicación más tradicionales, pues estos debates permanecen más ajenos. Así que muchas gracias por la invitación.",
+   "marks": [
+    [
+     0,
+     143.4
+    ],
+    [
+     65,
+     147.3
+    ],
+    [
+     125,
+     150.1
+    ],
+    [
+     201,
+     153.8
+    ],
+    [
+     253,
+     156.7
+    ],
+    [
+     330,
+     161.2
+    ],
+    [
+     338,
+     161.5
+    ]
+   ]
+  },
+  {
+   "start": 162.74,
+   "end": 185.34,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Porque también es verdad que muchas veces nos vamos perdiendo en la última declaración del día a día, en los temas de política interna que son muy importantes, pero a menudo creo que se habla poco del foco más estratégico de cómo se ve el mundo, de hacia dónde vamos como sociedad, hacia dónde vamos incluso como especie. Y creo que es algo también muy importante.",
+   "marks": [
+    [
+     0,
+     162.7
+    ],
+    [
+     68,
+     166.8
+    ],
+    [
+     135,
+     170.6
+    ],
+    [
+     197,
+     173.7
+    ],
+    [
+     255,
+     178.0
+    ],
+    [
+     322,
+     182.9
+    ],
+    [
+     329,
+     184.3
+    ]
+   ]
+  },
+  {
+   "start": 185.34,
+   "end": 199.32,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Sin duda. Fíjate que ahora con el conflicto de Irán, la subida del precio de la gasolina, ¿cómo ha impactado en el día a día de nuestros ciudadanos y por supuesto también en el día a día de los estadounidenses con el resultado electoral que se ha visto?",
+   "marks": [
+    [
+     0,
+     185.3
+    ],
+    [
+     10,
+     186.9
+    ],
+    [
+     63,
+     191.2
+    ],
+    [
+     121,
+     194.7
+    ],
+    [
+     183,
+     196.5
+    ]
+   ]
+  },
+  {
+   "start": 199.32,
+   "end": 215.5,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vaya semana que tenemos, por cierto, tenemos ahí las midterm, que ya conocemos más o menos el resultado, pequeñitos detalles, pero tenemos una aplastante victoria demócrata y también tenemos la cumbre iberoamericana que se celebra precisamente en Madrid, dos hechos de",
+   "marks": [
+    [
+     0,
+     199.3
+    ],
+    [
+     69,
+     204.0
+    ],
+    [
+     154,
+     209.3
+    ],
+    [
+     244,
+     214.0
+    ]
+   ]
+  },
+  {
+   "start": 215.5,
+   "end": 269.6,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "política exterior súper importantes. Así es, y además coincidiendo con el 30 aniversario de la celebración de cumbres del sistema agroamericano, que yo creo que además en este momento cobra una especial relevancia precisamente por ser un espacio multilateral de encuentro, a diferencia de ese escudo de la defensa y la seguridad, esa aproximación más securitaria que desde el plano de la administración estadounidense se tiene con la región iberoamericana. Este es un espacio muy interesante, muy importante y donde vamos a llevar temas de calado como es, por ejemplo, una alianza de inteligencia artificial de toda la comunidad ciberamericana, es decir, debates relevantes para el día a día de los ciudadanos, además, por ejemplo, de una cooperación mayor ante las emergencias de protección civil que tienen mucho que ver con la emergencia climática que particularmente ahora con el niño está sufriendo la región sudamericana.",
+   "marks": [
+    [
+     0,
+     215.5
+    ],
+    [
+     37,
+     217.7
+    ],
+    [
+     77,
+     220.3
+    ],
+    [
+     157,
+     224.0
+    ],
+    [
+     235,
+     228.6
+    ],
+    [
+     306,
+     233.3
+    ],
+    [
+     382,
+     237.6
+    ],
+    [
+     457,
+     242.1
+    ],
+    [
+     465,
+     243.8
+    ],
+    [
+     537,
+     249.5
+    ],
+    [
+     611,
+     253.0
+    ],
+    [
+     688,
+     256.7
+    ],
+    [
+     762,
+     263.1
+    ],
+    [
+     830,
+     266.1
+    ]
+   ]
+  },
+  {
+   "start": 270.18,
+   "end": 320.3,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hablaremos de todo eso, hablaremos de Estados Unidos, hablaremos de Oriente Medio, de Ucrania, del norte de África, de Marruecos, hablaremos de Latinoamérica, pero antes, desde un plano un poquito más general, vivimos en un mundo cada vez más multilateral, más multipolar, vamos a decir, veníamos de una situación con la caída del muro de Berlín en la que, bueno, Estados Unidos se había quedado un poco solo a los mandos del mundo con sus aliados de la OTAN y nos estamos encaminando a un mundo en el que China tiene mucha más presencia, Y en el que distintos líderes regionales, vease Irán, vease Rusia, vease Corea del Norte, países así, están ejerciendo cada vez más poder en su área de influencia y nos estamos dando cuenta de una cosa, que es que cada vez el derecho internacional parece más papel mojado.",
+   "marks": [
+    [
+     0,
+     270.2
+    ],
+    [
+     83,
+     273.9
+    ],
+    [
+     164,
+     278.7
+    ],
+    [
+     230,
+     283.1
+    ],
+    [
+     304,
+     287.7
+    ],
+    [
+     364,
+     290.8
+    ],
+    [
+     426,
+     293.3
+    ],
+    [
+     487,
+     297.4
+    ],
+    [
+     544,
+     299.8
+    ],
+    [
+     622,
+     307.2
+    ],
+    [
+     688,
+     312.4
+    ],
+    [
+     749,
+     316.0
+    ]
+   ]
+  },
+  {
+   "start": 321.04,
+   "end": 399.28,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Sí, yo creo que además esa es una de las posiciones que España ha tenido siempre en mente, la necesidad de preservar la legalidad internacional, la exigencia de que la impunidad no campe a sus anchas y que por tanto aquellos que cometen crímenes de guerra o genocidios puedan rendir cuentas ante la Corte Internacional de Justicia o la Corte Penal Internacional, que precisamente ahora está siendo atacada por la administración estadounidense. Es decir, hay algunos elementos donde se ve un deterioro, una erosión del sistema multilateral y es precisamente desde Europa que es y lleva en su ADN un proyecto multilateral y de paz y de defensa de los derechos y las libertades vinculados con la democracia quien tiene que erigirse ahora mismo en ese faro, en ese liderazgo moral que necesita el mundo Para no perder el pie en conquistas y en avances que nos han garantizado décadas de paz y de estabilidad en el mundo, con independencia de que efectivamente había conflictos bélicos a nivel regional que lógicamente hay que evitar y solventar más por la vía diplomática que por la vía de la fuerza como hemos visto recientemente, ya sea en Irán o hace 20 años en Irak.",
+   "marks": [
+    [
+     0,
+     321.0
+    ],
+    [
+     56,
+     323.8
+    ],
+    [
+     130,
+     329.6
+    ],
+    [
+     200,
+     335.0
+    ],
+    [
+     269,
+     339.5
+    ],
+    [
+     342,
+     347.0
+    ],
+    [
+     444,
+     352.3
+    ],
+    [
+     514,
+     356.3
+    ],
+    [
+     585,
+     360.6
+    ],
+    [
+     642,
+     364.5
+    ],
+    [
+     716,
+     367.9
+    ],
+    [
+     781,
+     372.9
+    ],
+    [
+     840,
+     378.2
+    ],
+    [
+     907,
+     382.6
+    ],
+    [
+     989,
+     387.4
+    ],
+    [
+     1056,
+     393.8
+    ],
+    [
+     1128,
+     397.3
+    ]
+   ]
+  },
+  {
+   "start": 399.28,
+   "end": 431.86,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero un organismo como es la ONU que se debería encargar de mediar en los conflictos y de dar esa capa de seguridad y de fuerza a las decisiones de los países mundiales, Lo que estamos viendo es que el Consejo de Seguridad está permanentemente bloqueado por el derecho a veto, porque al final tenemos cada vez una política más de bloques y es muy raro que estos bloques lleguen a ponerse de acuerdo. ¿Qué se puede hacer para arreglar esto?",
+   "marks": [
+    [
+     0,
+     399.3
+    ],
+    [
+     60,
+     404.7
+    ],
+    [
+     118,
+     410.0
+    ],
+    [
+     185,
+     416.0
+    ],
+    [
+     261,
+     420.4
+    ],
+    [
+     327,
+     425.8
+    ],
+    [
+     388,
+     428.9
+    ],
+    [
+     400,
+     429.9
+    ]
+   ]
+  },
+  {
+   "start": 432.64,
+   "end": 530.08,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que hay como varias dimensiones. La primera de ellas es la representatividad del Consejo de Seguridad de Naciones Unidas, donde claramente no se corresponde con la realidad del mundo de hoy. China está, pero no está, por ejemplo, India. No está la región sudamericana, a la cual antes hacíamos referencia. África tampoco está, como miembros permanentes me refiero. Entonces, yo creo que desde ese punto de vista, Europa, de nuevo, si aspira a consolidar ese orden multilateral, debería ser generosa, ceder espacios de representación dentro del Consejo de Seguridad de Naciones Unidas A esas nuevas realidades geopolíticas y, posteriormente, reforzar todo lo que tiene que ver con la Asamblea General de Naciones Unidas, donde es verdad que, mientras hemos asistido a un bloqueo del Consejo de Seguridad de Naciones Unidas, sí hemos asistido también a un refuerzo desde el punto de vista político, aunque sea declarativo, de la Asamblea General de Naciones Unidas. Por lo tanto, es verdad que los países medianos, si nos podemos denominar así, o los bloques regionales como la Unión Europea u otros, seguimos teniendo el foco puesto en eliminar el derecho al veto, a lo mejor podemos encontrar vías alternativas para ir avanzando en esa reforma del sistema multilateral. Porque al fin y al cabo, no sé qué pensarás tú, Borja, pero aquellos que se benefician de esa no reforma del sistema multilateral son aquellos que se quieren encargar del sistema multilateral. Porque al final, al ser ineficiente, no encontrar las respuestas a los problemas de hoy, pues acaba perdiendo legitimidad.",
+   "marks": [
+    [
+     0,
+     432.6
+    ],
+    [
+     41,
+     435.6
+    ],
+    [
+     64,
+     436.7
+    ],
+    [
+     150,
+     441.2
+    ],
+    [
+     199,
+     445.2
+    ],
+    [
+     216,
+     447.0
+    ],
+    [
+     245,
+     448.5
+    ],
+    [
+     282,
+     450.4
+    ],
+    [
+     314,
+     452.3
+    ],
+    [
+     373,
+     457.1
+    ],
+    [
+     439,
+     459.9
+    ],
+    [
+     523,
+     467.9
+    ],
+    [
+     599,
+     472.0
+    ],
+    [
+     684,
+     478.6
+    ],
+    [
+     758,
+     481.8
+    ],
+    [
+     831,
+     485.2
+    ],
+    [
+     895,
+     488.5
+    ],
+    [
+     972,
+     491.5
+    ],
+    [
+     976,
+     492.5
+    ],
+    [
+     1046,
+     496.0
+    ],
+    [
+     1116,
+     501.4
+    ],
+    [
+     1177,
+     506.9
+    ],
+    [
+     1256,
+     510.7
+    ],
+    [
+     1278,
+     511.5
+    ],
+    [
+     1322,
+     513.9
+    ],
+    [
+     1387,
+     519.6
+    ],
+    [
+     1471,
+     522.8
+    ],
+    [
+     1478,
+     523.3
+    ],
+    [
+     1552,
+     528.0
+    ]
+   ]
+  },
+  {
+   "start": 530.3,
+   "end": 545.24,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "A mí lo que me parece es que es muy complicado convencer a las potencias para que suelten poder. Y aparte luego también tenemos con la ONU otro problema que a mí me parece bastante preocupante que es que muchas veces las misiones a las que se llega de acuerdo sobre el terreno",
+   "marks": [
+    [
+     0,
+     530.3
+    ],
+    [
+     57,
+     533.7
+    ],
+    [
+     97,
+     536.7
+    ],
+    [
+     128,
+     538.5
+    ],
+    [
+     193,
+     541.7
+    ],
+    [
+     249,
+     544.1
+    ]
+   ]
+  },
+  {
+   "start": 545.24,
+   "end": 545.92,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "tienen poco poder.",
+   "marks": [
+    [
+     0,
+     545.2
+    ]
+   ]
+  },
+  {
+   "start": 547.12,
+   "end": 570.84,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Por ejemplo, tenemos el caso de Finul en el Líbano que vemos como bueno, si hay una fuerza de la ONU que debería ser un amortiguador entre los problemas entre Hezbollah e Israel, pero luego si nos vamos al terreno pues prácticamente oye, es un queso gruyere, sigue habiendo combate, ¿Qué pasa con el debate? ¿Sigue pasando cuando se quiere y poco hace esa fuerza? Porque tampoco se le dan herramientas para hacer cosas.",
+   "marks": [
+    [
+     0,
+     547.1
+    ],
+    [
+     61,
+     550.4
+    ],
+    [
+     117,
+     554.1
+    ],
+    [
+     193,
+     559.7
+    ],
+    [
+     265,
+     564.6
+    ],
+    [
+     308,
+     565.8
+    ],
+    [
+     340,
+     567.1
+    ],
+    [
+     364,
+     568.6
+    ],
+    [
+     407,
+     570.4
+    ]
+   ]
+  },
+  {
+   "start": 571.58,
+   "end": 680.12,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Sí, sí y no. Es decir, yo creo que también podemos mirarlo en el plano positivo de que durante toda la presencia de la FINUL en el sur del Líbano se ha garantizado una cierta estabilidad, una cierta paz. Al final Naciones Unidas, Borja, entiendo yo que son lo que queramos también los Estados miembros de esas Naciones Unidas que sea. Y por tanto, de nuevo, la legalidad internacional, el compromiso con las misiones de paz, el refuerzo de las mediaciones, que no se tienen que privatizar, lo estamos viendo por ejemplo en Gaza, en la cuestión palestina por parte de la administración estadounidense junto con el gobierno de Netanyahu. Bueno, pues yo creo que, al fin y al cabo, lo que tenemos que hacer es reforzar esas misiones de paz, esa mediación. Luego, también, en el aspecto del Líbano, lo que tenemos que hacer es reforzar, como estamos haciendo desde España y otros países, las fuerzas armadas libanesas, en detrimento de Hezbollah. Y de así, de alguna forma, pues también estaremos contribuyendo a la estabilidad y a restar la ansiedad que tienen legítima, también lógicamente del gobierno y la sociedad israelí, respecto a los ataques que sistemáticamente se están haciendo desde ese lugar. Pero por contra, pues evidentemente, como hemos siempre defendido desde España, la integridad territorial del Líbano es fundamental, es primordial y por tanto, pues se tiene que respetar por parte de Israel. En todo caso, como bien sabes, ahora tenemos estos meses hasta el final de la misión. Es verdad que Naciones Unidas quiere, hay otros países que queremos prolongar esta misión, pero Estados Unidos ha manifestado su posición contraria. Bueno, esperemos, ya sea desde Europa o también en coordinación con Naciones Unidas, que podamos mantener esa misión porque me parece fundamental.",
+   "marks": [
+    [
+     0,
+     571.6
+    ],
+    [
+     13,
+     572.9
+    ],
+    [
+     59,
+     574.7
+    ],
+    [
+     119,
+     578.1
+    ],
+    [
+     188,
+     583.5
+    ],
+    [
+     204,
+     584.5
+    ],
+    [
+     257,
+     587.5
+    ],
+    [
+     330,
+     591.1
+    ],
+    [
+     335,
+     591.8
+    ],
+    [
+     404,
+     596.2
+    ],
+    [
+     467,
+     600.7
+    ],
+    [
+     535,
+     604.8
+    ],
+    [
+     622,
+     609.0
+    ],
+    [
+     636,
+     610.1
+    ],
+    [
+     679,
+     612.4
+    ],
+    [
+     742,
+     615.7
+    ],
+    [
+     753,
+     616.5
+    ],
+    [
+     814,
+     620.1
+    ],
+    [
+     888,
+     624.5
+    ],
+    [
+     943,
+     628.0
+    ],
+    [
+     963,
+     629.3
+    ],
+    [
+     1038,
+     634.8
+    ],
+    [
+     1124,
+     639.5
+    ],
+    [
+     1203,
+     643.2
+    ],
+    [
+     1286,
+     647.5
+    ],
+    [
+     1368,
+     652.2
+    ],
+    [
+     1411,
+     654.2
+    ],
+    [
+     1430,
+     656.1
+    ],
+    [
+     1497,
+     662.2
+    ],
+    [
+     1575,
+     667.6
+    ],
+    [
+     1646,
+     672.2
+    ],
+    [
+     1664,
+     672.9
+    ],
+    [
+     1735,
+     677.3
+    ]
+   ]
+  },
+  {
+   "start": 681.08,
+   "end": 732.96,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vale, vamos a seguir un poco de lo más general, lo más concreto y vamos a hablar de las dos grandes potencias. Vamos a comenzar por China que estamos viendo a nivel económico, de hecho en PIB en paridad de poder adquisitivo ya ha superado a Estados Unidos en términos absolutos, obviamente no per cápita. Pero bueno, que ya podemos decir que es un formidable rival para la hegemonía de Estados Unidos Y por un lado parece que es uno de los grandes rivales que podría tener la OTAN a nivel militar Pero por otro lado también las relaciones que se ha tejido a nivel comercial entre Europa y China son muy profundas Y entonces me lleva la pregunta de, ¿tú cómo ves a China? ¿Como un socio? ¿Como un rival? ¿Cómo ves esta parte?",
+   "marks": [
+    [
+     0,
+     681.1
+    ],
+    [
+     55,
+     683.7
+    ],
+    [
+     111,
+     687.2
+    ],
+    [
+     119,
+     687.5
+    ],
+    [
+     188,
+     692.2
+    ],
+    [
+     256,
+     696.1
+    ],
+    [
+     305,
+     699.1
+    ],
+    [
+     332,
+     700.2
+    ],
+    [
+     401,
+     705.3
+    ],
+    [
+     456,
+     712.5
+    ],
+    [
+     516,
+     715.9
+    ],
+    [
+     587,
+     722.3
+    ],
+    [
+     649,
+     726.5
+    ],
+    [
+     671,
+     728.8
+    ],
+    [
+     687,
+     730.0
+    ],
+    [
+     703,
+     731.8
+    ],
+    [
+     709,
+     732.3
+    ]
+   ]
+  },
+  {
+   "start": 733.22,
+   "end": 908.16,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que son varias, ¿no? Por supuesto es, digamos, rival en cuanto a lo que significan los sistemas políticos, claramente el nuestro alineado con los valores democráticos, me refiero al conjunto de la Unión Europea. Luego, dos, yo creo que es un cooperador necesario para resolver algunos de los desafíos globales que tenemos, ya sea la regulación de la inteligencia artificial o también la mitigación y la adaptación al cambio climático, donde China, es verdad, a diferencia de otras naciones, está haciendo sus deberes en todo lo que tiene que ver con la transformación energética. Y tres, yo creo que es un socio con el que tenemos que hablar de manera leal, pero también clara. No tiene ninguna razón de ser y no es asumible para Europa el sufrir un déficit comercial como el que tenemos ahora mismo con China, donde estamos por encima de los 230.000 millones de euros. Por tanto, ese sistema económico chino muy basado en el neomercantilismo, es decir, en la exportación en un superávit por cuenta corriente, donde al final prácticamente no hay demanda interna, está haciendo que corran en riesgo lo que es la presencia industrial o la fortaleza industrial de grandes economías como es por ejemplo la europea. Eso no significa que, por ejemplo, nosotros a escala bilateral, cuando hablamos con China, tenemos también que aprender de ellos en cosas que han hecho muy bien, por ejemplo, en todo lo que es la transformación y la electrificación del vehículo y de la movilidad. Por tanto, yo creo que ahí el atraer inversiones chinas, pero fomentando la integración en el ecosistema industrial del país, como es el caso de España, también transfiriendo inteligencia y conocimiento, como también hicimos nosotros hace 20-30 años en el desarrollo económico de China, me parece fundamental. Fundamental, ¿no? Por tanto, creo que hay que ser claros, pero también constructivos y pragmáticos, porque luego hay una dimensión que tú has incorporado, que a mí me parece clave, y es la dimensión de Ucrania, de Rusia y de China, ¿no? Creo que es también un error por parte de Occidente y particularmente de Europa, ahora que tenemos esta guerra en Ucrania que va por su quinto año, el que de alguna manera reforcemos esa cooperación entre China y Rusia. Rusia. Lo que tenemos que hacer es aislar más a Rusia en el escenario internacional y para eso conviene ser claro, pero también constructivos en nuestra relación con China, para de alguna manera priorizar cuáles son los objetivos que nosotros tenemos como europeos y fundamentalmente es ponerle freno a esta pulsión neoimperialista que tiene Rusia en todo el este y el oriente de Europa.",
+   "marks": [
+    [
+     0,
+     733.2
+    ],
+    [
+     29,
+     734.8
+    ],
+    [
+     64,
+     739.2
+    ],
+    [
+     146,
+     744.8
+    ],
+    [
+     220,
+     748.3
+    ],
+    [
+     293,
+     753.5
+    ],
+    [
+     358,
+     756.0
+    ],
+    [
+     443,
+     760.9
+    ],
+    [
+     517,
+     764.9
+    ],
+    [
+     588,
+     767.9
+    ],
+    [
+     639,
+     772.1
+    ],
+    [
+     686,
+     775.5
+    ],
+    [
+     709,
+     778.1
+    ],
+    [
+     766,
+     781.2
+    ],
+    [
+     837,
+     785.5
+    ],
+    [
+     878,
+     788.4
+    ],
+    [
+     901,
+     791.5
+    ],
+    [
+     980,
+     796.8
+    ],
+    [
+     1054,
+     801.6
+    ],
+    [
+     1119,
+     809.5
+    ],
+    [
+     1199,
+     812.9
+    ],
+    [
+     1219,
+     813.8
+    ],
+    [
+     1272,
+     817.1
+    ],
+    [
+     1351,
+     823.4
+    ],
+    [
+     1409,
+     826.1
+    ],
+    [
+     1483,
+     831.4
+    ],
+    [
+     1556,
+     837.0
+    ],
+    [
+     1625,
+     842.0
+    ],
+    [
+     1722,
+     847.6
+    ],
+    [
+     1793,
+     851.0
+    ],
+    [
+     1811,
+     851.7
+    ],
+    [
+     1864,
+     855.3
+    ],
+    [
+     1948,
+     859.5
+    ],
+    [
+     2004,
+     863.3
+    ],
+    [
+     2030,
+     866.6
+    ],
+    [
+     2059,
+     868.7
+    ],
+    [
+     2134,
+     874.8
+    ],
+    [
+     2188,
+     880.2
+    ],
+    [
+     2250,
+     883.0
+    ],
+    [
+     2257,
+     883.3
+    ],
+    [
+     2264,
+     884.5
+    ],
+    [
+     2334,
+     887.8
+    ],
+    [
+     2412,
+     892.5
+    ],
+    [
+     2484,
+     899.2
+    ],
+    [
+     2566,
+     904.0
+    ],
+    [
+     2630,
+     908.0
+    ]
+   ]
+  },
+  {
+   "start": 908.16,
+   "end": 963.18,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Al final China ha sido un poco el flotador en el que se ha sostenido Rusia durante estos cinco años, pero de China me interesa mucho una parte y es que ahora se pone mucho como ejemplo por aquellos escépticos de nuestro sistema, incluso los escépticos de la democracia, porque se habla mucho de que gracias a que ellos planifican a décadas vista, eso les ha permitido posicionarse en la transición energética, en sectores clave, las baterías, etc. Los paneles solares, el coche eléctrico, etc. Y claro, siempre el argumento es que en España o en Europa o en Occidente se gobierna siempre mirando a cuatro años vista y no más. Entonces, ¿hay miedo de que este mensaje pueda calar y de que el sistema democrático cada vez esté más en entredicho?",
+   "marks": [
+    [
+     0,
+     908.2
+    ],
+    [
+     53,
+     911.3
+    ],
+    [
+     118,
+     915.7
+    ],
+    [
+     177,
+     920.4
+    ],
+    [
+     258,
+     924.7
+    ],
+    [
+     330,
+     929.0
+    ],
+    [
+     410,
+     936.5
+    ],
+    [
+     448,
+     938.2
+    ],
+    [
+     489,
+     940.5
+    ],
+    [
+     494,
+     941.9
+    ],
+    [
+     546,
+     949.0
+    ],
+    [
+     616,
+     953.0
+    ],
+    [
+     626,
+     956.2
+    ],
+    [
+     679,
+     959.0
+    ]
+   ]
+  },
+  {
+   "start": 963.58,
+   "end": 1225.04,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que los sistemas democráticos a lo largo de la historia La historia ha demostrado ser mucho más eficientes, entre otras cuestiones, porque favorecen la innovación, la creatividad, incorporan la diversidad como un activo en su desarrollo económico y en su desarrollo social. Y también la atracción del talento. Eso es lo que significó Estados Unidos hace mucho tiempo. La receta del éxito estadounidense fue precisamente la atracción de ese talento, La capacidad desde la diversidad integrar en un proyecto común al conjunto de la sociedad. Bueno, yo creo que eso sigue siendo verdad. Eso no significa que como consecuencia de muchas cuestiones, pero de la polarización política, de repente nos encontremos con que una administración en Estados Unidos, la primera decisión que toma es salirse de los acuerdos de París vinculados con el clima y la siguiente administración es volver a los acuerdos de París. O, por ejemplo, salir o volver a pertenecer a la Organización Mundial de la Salud. Por tanto, yo creo que estamos ante extremos que tampoco reflejan la realidad. En España, por ejemplo, durante estos últimos ocho años se ha hecho una apuesta muy consistente por la ciencia, la evidencia empírica, respecto a las bondades de la transformación energética y la transición ecológica, O también respecto a las bondades de la diversidad, de las políticas de género vinculadas también con el aumento de la tasa de actividad de las mujeres y su aportación económica, social y política. En definitiva, toda una cosmovisión de lo que es la sociedad muy diferente a la que puedan tener las autocracias. Dicho esto, creo que Europa, también Estados Unidos, necesita hacer un ejercicio honesto de ver cuáles son las reformas que tenemos que implementar en Europa para lograr un mayor crecimiento. España está creciendo, pero Europa en su conjunto no está creciendo. Y eso significa también aprender cosas que se han hecho en China. Por ejemplo, ha habido inversiones masivas desde el punto de vista público, pero también privado en esas transformaciones. Ha habido una colaboración público-privada. En Europa ahora mismo el debate que estamos teniendo sobre los presupuestos es absolutamente tacaño. En lugar de aspirar al 2% de la renta nacional disponible en términos presupuestarios, estamos yendo hacia el 1%. Esto no lo digo yo como socialdemócrata, como uno de los pocos líderes progresistas que hay en Europa, es que hasta incluso un exgobernador del Banco Central Europeo, nada sospechoso de socialdemócrata ni progresista como es Mario Draghi, está defendiendo esas inversiones públicas masivas. Por tanto, creo que hay elementos que sí que tenemos que aprender e incorporar porque han demostrado sus virtudes. Por ejemplo, cuando hablamos de sectores estratégicos que exigen de inversión pública y también necesitan de inversión privada. Ciencia, transformación energética, escalabilidad en cuanto al desarrollo tecnológico, la culminación del mercado único. En definitiva, integrar ese proyecto europeo. ¿Dónde yo veo la paradoja? La paradoja es que, esperemos que con los resultados de Estados Unidos, esa onda también expansiva de cambio de ciclo vuelva a Europa, la paradoja es que en el momento en el que Europa necesita un impulso a esa integración y por tanto a ese compartir soberanía en múltiples ámbitos, también el de la defensa y la seguridad, pues tenemos gobiernos ultranacionalistas que venden el Make America Great Again. Cuando realmente para hacer a América de nuevo grande o hacer a Europa de nuevo grande lo que hay que hacer es caminar en ese proyecto federalista que es la Unión Europea. Esto es lo que yo defiendo. Es verdad que ahora mismo estamos muy solos dentro de Europa, pero también es cierto, Borja, que España ha sido un faro. Que además, no solamente desde el punto de vista discursivo, sino desde el punto de vista de los hechos, está demostrando que esa vía alternativa funciona. Y que comparativamente lo hace mejor que otros países que están anclados en una ideologización de la ciencia, en un negacionismo del cambio climático o en una mayor dependencia de la tecnología de Estados Unidos.",
+   "marks": [
+    [
+     0,
+     963.6
+    ],
+    [
+     64,
+     966.5
+    ],
+    [
+     147,
+     970.1
+    ],
+    [
+     231,
+     976.2
+    ],
+    [
+     282,
+     978.7
+    ],
+    [
+     305,
+     980.2
+    ],
+    [
+     318,
+     980.9
+    ],
+    [
+     376,
+     984.8
+    ],
+    [
+     457,
+     990.3
+    ],
+    [
+     532,
+     997.1
+    ],
+    [
+     548,
+     998.6
+    ],
+    [
+     592,
+     1001.8
+    ],
+    [
+     596,
+     1002.4
+    ],
+    [
+     677,
+     1007.2
+    ],
+    [
+     760,
+     1012.6
+    ],
+    [
+     825,
+     1015.7
+    ],
+    [
+     895,
+     1019.3
+    ],
+    [
+     914,
+     1020.7
+    ],
+    [
+     960,
+     1024.3
+    ],
+    [
+     997,
+     1025.7
+    ],
+    [
+     1028,
+     1027.3
+    ],
+    [
+     1076,
+     1032.3
+    ],
+    [
+     1108,
+     1033.5
+    ],
+    [
+     1176,
+     1037.6
+    ],
+    [
+     1256,
+     1042.8
+    ],
+    [
+     1331,
+     1046.8
+    ],
+    [
+     1407,
+     1051.3
+    ],
+    [
+     1473,
+     1055.5
+    ],
+    [
+     1492,
+     1056.4
+    ],
+    [
+     1541,
+     1059.7
+    ],
+    [
+     1606,
+     1062.8
+    ],
+    [
+     1612,
+     1063.8
+    ],
+    [
+     1695,
+     1071.9
+    ],
+    [
+     1764,
+     1077.3
+    ],
+    [
+     1798,
+     1079.3
+    ],
+    [
+     1839,
+     1080.6
+    ],
+    [
+     1867,
+     1081.6
+    ],
+    [
+     1913,
+     1085.1
+    ],
+    [
+     1933,
+     1085.9
+    ],
+    [
+     1985,
+     1089.7
+    ],
+    [
+     2056,
+     1093.7
+    ],
+    [
+     2066,
+     1094.3
+    ],
+    [
+     2100,
+     1095.8
+    ],
+    [
+     2144,
+     1098.0
+    ],
+    [
+     2201,
+     1102.2
+    ],
+    [
+     2224,
+     1103.9
+    ],
+    [
+     2302,
+     1109.5
+    ],
+    [
+     2315,
+     1110.5
+    ],
+    [
+     2365,
+     1114.5
+    ],
+    [
+     2431,
+     1117.4
+    ],
+    [
+     2520,
+     1121.6
+    ],
+    [
+     2606,
+     1126.4
+    ],
+    [
+     2610,
+     1126.7
+    ],
+    [
+     2674,
+     1130.2
+    ],
+    [
+     2721,
+     1133.5
+    ],
+    [
+     2762,
+     1135.4
+    ],
+    [
+     2849,
+     1141.5
+    ],
+    [
+     2955,
+     1149.5
+    ],
+    [
+     2970,
+     1150.4
+    ],
+    [
+     3016,
+     1153.5
+    ],
+    [
+     3033,
+     1154.2
+    ],
+    [
+     3043,
+     1154.8
+    ],
+    [
+     3107,
+     1159.0
+    ],
+    [
+     3178,
+     1164.6
+    ],
+    [
+     3237,
+     1167.2
+    ],
+    [
+     3304,
+     1172.5
+    ],
+    [
+     3372,
+     1177.0
+    ],
+    [
+     3449,
+     1183.5
+    ],
+    [
+     3466,
+     1184.3
+    ],
+    [
+     3523,
+     1188.3
+    ],
+    [
+     3584,
+     1190.8
+    ],
+    [
+     3621,
+     1193.0
+    ],
+    [
+     3649,
+     1194.3
+    ],
+    [
+     3716,
+     1197.7
+    ],
+    [
+     3770,
+     1200.9
+    ],
+    [
+     3782,
+     1201.7
+    ],
+    [
+     3851,
+     1204.8
+    ],
+    [
+     3926,
+     1208.6
+    ],
+    [
+     3999,
+     1214.8
+    ],
+    [
+     4076,
+     1221.6
+    ]
+   ]
+  },
+  {
+   "start": 1225.32,
+   "end": 1238.44,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Eso me lleva a una pregunta clave, que de la misma manera que estamos hablando de China en términos de que es una potencia al alza, que cada vez está ganando más terreno, ¿es Estados Unidos una superpotencia en declive?",
+   "marks": [
+    [
+     0,
+     1225.3
+    ],
+    [
+     58,
+     1229.3
+    ],
+    [
+     123,
+     1232.5
+    ],
+    [
+     190,
+     1237.2
+    ]
+   ]
+  },
+  {
+   "start": 1238.64,
+   "end": 1358.9,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que Estados Unidos, es evidente que Trump ha acelerado algunos de sus elementos de declive, pero yo creo que Estados Unidos, si somos objetivos, hoy por hoy sigue siendo el gran hegemónico del escenario internacional y lo va a seguir siendo durante unas cuantas décadas. Pero, de nuevo, como enseña la historia, los grandes imperios también caen precisamente por los errores que cometen. Y hay un elemento que a mí me parece clave en la sociedad estadounidense, que se está plasmando, por ejemplo, en este debate. No sé si lo habéis seguido desde ese ángulo, pero a mí me parece muy interesante cómo en un país capitalista, desde el punto de vista ideológico, se ha ido ganando un mayor peso, sobre todo entre la población joven, las tesis socialistas, que eran un anatema en Estados Unidos hace muy pocas décadas. ¿Y por qué es eso? Bueno, pues porque evidentemente hay una concentración de poder político, económico y consecuencia una desigualdad social que ya no afecta solamente a los excluidos, sino también a una clase media y trabajadora cada vez más castigada, que claramente están demostrando que el capitalismo tiene sus errores, que necesitan de una intervención pública y que necesitan focalizar recursos económicos en el principal problema que tiene Estados Unidos. El principal problema que tiene Estados Unidos se llama desigualdad. Y esa desigualdad se traduce en pérdida de poder adquisitivo de las capas medias, un cuestionamiento de la representatividad política que tienen los partidos tradicionales en Estados Unidos. Y de ahí la gran responsabilidad que tienen los demócratas después del resultado de la Smith-Term, demostrar que efectivamente en las políticas vinculadas con lo social hay un cambio sustantivo, porque ese es el verdadero problema de Estados Unidos, la desigualdad, y probablemente sea el que cuestione su hegemonía de aquí a 20 o 30 años.",
+   "marks": [
+    [
+     0,
+     1238.6
+    ],
+    [
+     71,
+     1242.6
+    ],
+    [
+     136,
+     1246.7
+    ],
+    [
+     211,
+     1252.4
+    ],
+    [
+     279,
+     1255.0
+    ],
+    [
+     285,
+     1256.0
+    ],
+    [
+     367,
+     1262.5
+    ],
+    [
+     396,
+     1264.5
+    ],
+    [
+     423,
+     1266.9
+    ],
+    [
+     497,
+     1271.1
+    ],
+    [
+     522,
+     1271.8
+    ],
+    [
+     559,
+     1275.1
+    ],
+    [
+     619,
+     1277.5
+    ],
+    [
+     689,
+     1283.2
+    ],
+    [
+     765,
+     1287.6
+    ],
+    [
+     823,
+     1291.2
+    ],
+    [
+     830,
+     1291.7
+    ],
+    [
+     842,
+     1292.5
+    ],
+    [
+     906,
+     1295.1
+    ],
+    [
+     991,
+     1300.9
+    ],
+    [
+     1058,
+     1304.2
+    ],
+    [
+     1139,
+     1310.5
+    ],
+    [
+     1225,
+     1315.0
+    ],
+    [
+     1287,
+     1317.3
+    ],
+    [
+     1309,
+     1318.1
+    ],
+    [
+     1356,
+     1320.7
+    ],
+    [
+     1385,
+     1323.0
+    ],
+    [
+     1460,
+     1329.4
+    ],
+    [
+     1547,
+     1334.3
+    ],
+    [
+     1549,
+     1334.6
+    ],
+    [
+     1628,
+     1339.2
+    ],
+    [
+     1706,
+     1344.7
+    ],
+    [
+     1778,
+     1349.5
+    ],
+    [
+     1853,
+     1355.3
+    ]
+   ]
+  },
+  {
+   "start": 1358.9,
+   "end": 1412.26,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "El gran problema de Estados Unidos es la desigualdad Lleva a una pregunta, ¿cómo están ahora mismo las relaciones con Estados Unidos, ya no solo de España sino también de la Unión Europea? Y sobre todo, dentro de estas relaciones que seguramente me dirás que no pasan por su mejor momento, ¿hasta qué punto esto es una oportunidad para Europa para independizarse un poco de la influencia o de la dependencia de Estados Unidos?",
+   "marks": [
+    [
+     0,
+     1358.9
+    ],
+    [
+     65,
+     1389.9
+    ],
+    [
+     140,
+     1394.6
+    ],
+    [
+     189,
+     1396.7
+    ],
+    [
+     203,
+     1398.0
+    ],
+    [
+     272,
+     1403.4
+    ],
+    [
+     343,
+     1406.7
+    ],
+    [
+     411,
+     1411.8
+    ]
+   ]
+  },
+  {
+   "start": 1412.74,
+   "end": 1638.94,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, son muchas preguntas. Yo diría que desde el plano bilateral, los datos económicos de atracción de inversión estadounidense, por ejemplo, en este último año de inversión bruta estadounidense en España, son espectaculares. Estamos hablando de un aumento de un 84%, es decir, que hay mucho fondo de inversión, mucho inversor que confía en las potencialidades que tiene España, presentes y futuras, con lo cual, desde ese punto de vista, realmente las relaciones son muy, muy buenas. Desde el punto de vista político es verdad que tanto desde España como desde la Unión Europea tratamos de tener unas relaciones constructivas pese a lo impredecible de quien ahora mismo gobierna la Casa Blanca, pero yo diría que realmente la pregunta sería, y creo que además eso vosotros también lo habéis planteado, ¿cuánto hay de estructural en el malestar que Trump manifiesta? ¿Y cuánto hay de lo personal, de su figura, de su personalidad, de su forma de entender la política? Yo si tuviera que poner un porcentaje, y tampoco con esto es nada científico, pero yo diría que hay un 70% de la explicación de por qué están las cosas ahora mismo frías entre Europa y Estados Unidos, muy vinculada a la personalidad del presidente Trump, y un 30% de cuestiones estructurales que tenemos que abordar a los dos lados del altante. Y eso me lleva a una reflexión más interesante, al menos para mí en términos políticos, y es el cómo renovar el Pacto Atlántico. El Pacto Atlántico se originó después de la Segunda Guerra Mundial, hubo un gesto de generosidad por parte de Estados Unidos vinculado con el Plan Marshall, Es decir, recursos económicos para una Europa destruida después de la Segunda Guerra Mundial volver a renacer. Y en segundo lugar, garantizar la defensa y la seguridad del continente europeo respecto a la Unión Soviética. Bueno, yo creo que esos dos pilares, el económico y el de la defensa, tienen que ser revisados. Tienen que ser revisados y ahí creo que Europa, no como ente abstracto, sino como Unión Europea, debería ganar mucho más peso. A mí me llama mucho la atención, por ejemplo, que en las cumbres OTAN la Unión Europea no participe como uno más. Sí está invitado, por ejemplo, a las cenas de líderes, pero no está invitado a la toma de decisiones. Hay, digamos, una conceptualización de la Unión Europea como si fuera un ente asociado, como lo es Naciones Unidas a la OTAN, por ejemplo. Por tanto, y en el ámbito económico, pues es bastante evidente que también tenemos que hacer lo propio. Y recuerdo que el presidente Obama en su momento planteó en mediados de la década de 2010 la necesidad de tener un acuerdo comercial entre Estados Unidos y la Unión Europea. No existe. Lo tenemos con el Mercosur, lo tenemos con Australia, lo tenemos con Canadá, pero en cambio no lo tenemos como Europa, como Unión con Estados Unidos. Tampoco lo tenemos con China. Argentina, probablemente es un debate polémico, lo fue en esa década de 2015, creo recordar, cuando se abrió este debate, pero probablemente en esa línea de renovar ese pacto atlántico en los dos pilares, el de la defensa y el comercial o económico, dando una importancia mayor al papel de la Unión Europea, pues será necesario que abordemos para ese 30% de estructural de malestar ¿Qué te pareció",
+   "marks": [
+    [
+     0,
+     1412.7
+    ],
+    [
+     29,
+     1414.0
+    ],
+    [
+     72,
+     1416.2
+    ],
+    [
+     159,
+     1419.9
+    ],
+    [
+     228,
+     1426.2
+    ],
+    [
+     248,
+     1427.0
+    ],
+    [
+     303,
+     1431.4
+    ],
+    [
+     391,
+     1436.8
+    ],
+    [
+     455,
+     1439.8
+    ],
+    [
+     487,
+     1441.5
+    ],
+    [
+     523,
+     1443.2
+    ],
+    [
+     593,
+     1447.7
+    ],
+    [
+     673,
+     1452.4
+    ],
+    [
+     745,
+     1459.6
+    ],
+    [
+     817,
+     1464.1
+    ],
+    [
+     869,
+     1468.8
+    ],
+    [
+     886,
+     1470.0
+    ],
+    [
+     948,
+     1475.9
+    ],
+    [
+     970,
+     1477.1
+    ],
+    [
+     1019,
+     1479.7
+    ],
+    [
+     1075,
+     1483.3
+    ],
+    [
+     1134,
+     1488.4
+    ],
+    [
+     1207,
+     1492.5
+    ],
+    [
+     1278,
+     1496.7
+    ],
+    [
+     1315,
+     1498.8
+    ],
+    [
+     1332,
+     1500.6
+    ],
+    [
+     1405,
+     1507.2
+    ],
+    [
+     1444,
+     1509.9
+    ],
+    [
+     1474,
+     1513.1
+    ],
+    [
+     1545,
+     1516.1
+    ],
+    [
+     1620,
+     1520.5
+    ],
+    [
+     1701,
+     1524.9
+    ],
+    [
+     1712,
+     1525.5
+    ],
+    [
+     1769,
+     1528.8
+    ],
+    [
+     1823,
+     1531.5
+    ],
+    [
+     1842,
+     1532.5
+    ],
+    [
+     1904,
+     1538.2
+    ],
+    [
+     1919,
+     1539.0
+    ],
+    [
+     1970,
+     1544.1
+    ],
+    [
+     2046,
+     1549.0
+    ],
+    [
+     2103,
+     1551.2
+    ],
+    [
+     2160,
+     1555.6
+    ],
+    [
+     2168,
+     1556.1
+    ],
+    [
+     2237,
+     1558.9
+    ],
+    [
+     2262,
+     1560.9
+    ],
+    [
+     2310,
+     1564.5
+    ],
+    [
+     2377,
+     1567.6
+    ],
+    [
+     2401,
+     1570.0
+    ],
+    [
+     2438,
+     1572.0
+    ],
+    [
+     2505,
+     1575.3
+    ],
+    [
+     2507,
+     1576.3
+    ],
+    [
+     2577,
+     1581.2
+    ],
+    [
+     2644,
+     1586.2
+    ],
+    [
+     2679,
+     1587.5
+    ],
+    [
+     2690,
+     1589.4
+    ],
+    [
+     2708,
+     1590.8
+    ],
+    [
+     2782,
+     1594.4
+    ],
+    [
+     2840,
+     1599.2
+    ],
+    [
+     2851,
+     1599.8
+    ],
+    [
+     2870,
+     1600.5
+    ],
+    [
+     2928,
+     1605.5
+    ],
+    [
+     2997,
+     1609.7
+    ],
+    [
+     3066,
+     1615.3
+    ],
+    [
+     3130,
+     1621.2
+    ],
+    [
+     3202,
+     1626.4
+    ]
+   ]
+  },
+  {
+   "start": 1638.94,
+   "end": 1655.82,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "el acuerdo que anunció Ursula von der Leyen entre la Unión Europea y Estados Unidos? Porque a mí me sonó un poco a claudicación europea. Vamos a ser buenos, no nos pongáis aranceles y me parecieron unas condiciones un tanto ventajosas para Estados Unidos.",
+   "marks": [
+    [
+     0,
+     1638.9
+    ],
+    [
+     67,
+     1643.9
+    ],
+    [
+     85,
+     1645.1
+    ],
+    [
+     128,
+     1647.3
+    ],
+    [
+     137,
+     1649.0
+    ],
+    [
+     198,
+     1652.8
+    ]
+   ]
+  },
+  {
+   "start": 1655.82,
+   "end": 1746.76,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Sí, lo que pasa es que al final, como todo, Borja, al final yo también empatizo con la presidenta de la comisión porque realmente esta crisis no fue provocada por Europa, fue impuesta no solamente a Europa sino al resto del mundo por parte de Estados Unidos en ese famoso día de la liberación que llamó Trump. Yo creo que todos tenemos en mente a Trump con los aranceles que estaba poniendo país por país, también al bloque comercial europeo. Y siempre cuando llegas a un acuerdo hay detractores. Esto no se ha contemplado, esto ha sido no suficientemente contundente. Bueno, a mí me hubiera gustado que fuera mejor, sin duda alguna, pero también empatizo con la presidenta de la comisión y creo que es relevante el haber llegado a un entendimiento. Pero insisto, ahora mismo las relaciones en ese ámbito están más en una tregua que en un entendimiento. Y de hecho, si te fijas, cada vez que puede se reabre por parte de la administración estadounidense. No solamente en relación con las relaciones comerciales, sino también desde el punto de vista de lo que es la regulación en el ámbito de las grandes plataformas digitales o lo que es la imposición a las grandes corporaciones o a los grandes tecnoligarcas. Por tanto, yo creo que es verdad que hay mucha incertidumbre y que la presidenta de la comisión en este caso hizo lo que podía hacer. Que no es suficiente, sin duda alguna, pero que menos es nada, pues también.",
+   "marks": [
+    [
+     0,
+     1655.8
+    ],
+    [
+     54,
+     1659.1
+    ],
+    [
+     130,
+     1663.0
+    ],
+    [
+     199,
+     1669.1
+    ],
+    [
+     261,
+     1671.6
+    ],
+    [
+     310,
+     1673.9
+    ],
+    [
+     322,
+     1674.6
+    ],
+    [
+     391,
+     1680.7
+    ],
+    [
+     443,
+     1684.3
+    ],
+    [
+     467,
+     1685.6
+    ],
+    [
+     497,
+     1688.5
+    ],
+    [
+     532,
+     1690.6
+    ],
+    [
+     569,
+     1694.2
+    ],
+    [
+     610,
+     1695.9
+    ],
+    [
+     680,
+     1698.8
+    ],
+    [
+     750,
+     1702.5
+    ],
+    [
+     818,
+     1707.1
+    ],
+    [
+     854,
+     1709.8
+    ],
+    [
+     879,
+     1711.3
+    ],
+    [
+     955,
+     1715.4
+    ],
+    [
+     1034,
+     1721.3
+    ],
+    [
+     1089,
+     1724.4
+    ],
+    [
+     1154,
+     1728.5
+    ],
+    [
+     1211,
+     1732.5
+    ],
+    [
+     1230,
+     1733.8
+    ],
+    [
+     1295,
+     1738.8
+    ],
+    [
+     1345,
+     1741.9
+    ],
+    [
+     1352,
+     1742.6
+    ]
+   ]
+  },
+  {
+   "start": 1746.76,
+   "end": 1855.2,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Bien. Hablando de Unión Europea, yo identifico como tres problemas que son comunes a todos los países de la Unión Europea o a casi todos los países de la Unión Europea. El primero es el auge de los extremismos. Generalmente son fuerzas euroescépticas que pueden atacar directamente a lo que es el corazón de la Unión Europea. Una Unión Europea que yo considero que es el proyecto político más ambicioso y exitoso de la historia de la humanidad porque hemos visto como países que llevaban siglos entre ellos enfrentándose, Decidieron no solo aparcar sus diferencias sino encima cooperar y creo que gracias a eso además se ha creado una serie de países en los que lideran los rankings de prácticamente todo, de seguridad, igualdad, PIB per cápita, índice de desarrollo humano, esperanza de vida. Es un proyecto que merece la pena defender. Tenemos unas fuerzas euroscépticas cercanas a los enemigos de la Unión Europea que van avanzando y luego tenemos otros dos problemas de corte económico que también son transversales, que por un lado está la transición demográfica, el envejecimiento de la población, y por otro lado tenemos la crisis de vivienda que afecta prácticamente también a todos los países de la Unión Europea. El problema que veo yo con todas estas cuestiones es que nadie niega el problema pero no hay un consenso sobre la solución. Y generalmente, aquí es donde creo que somos un poco presos del sistema democrático que hablábamos antes, parece que hay soluciones que no se implementan en todo esto por cuestiones meramente electorales. Porque nadie se atreve a hacerlo, no vaya a ser que me vayan mal las próximas elecciones. ¿Cómo se puede salir de este asunto?",
+   "marks": [
+    [
+     0,
+     1746.8
+    ],
+    [
+     6,
+     1747.7
+    ],
+    [
+     75,
+     1751.9
+    ],
+    [
+     131,
+     1754.8
+    ],
+    [
+     169,
+     1756.2
+    ],
+    [
+     191,
+     1758.3
+    ],
+    [
+     211,
+     1759.8
+    ],
+    [
+     284,
+     1763.9
+    ],
+    [
+     326,
+     1766.2
+    ],
+    [
+     344,
+     1766.9
+    ],
+    [
+     413,
+     1770.7
+    ],
+    [
+     479,
+     1773.7
+    ],
+    [
+     570,
+     1779.4
+    ],
+    [
+     631,
+     1783.0
+    ],
+    [
+     700,
+     1788.4
+    ],
+    [
+     785,
+     1794.8
+    ],
+    [
+     794,
+     1795.2
+    ],
+    [
+     838,
+     1798.5
+    ],
+    [
+     851,
+     1799.6
+    ],
+    [
+     925,
+     1804.3
+    ],
+    [
+     1002,
+     1808.4
+    ],
+    [
+     1087,
+     1813.7
+    ],
+    [
+     1150,
+     1817.0
+    ],
+    [
+     1223,
+     1819.7
+    ],
+    [
+     1286,
+     1829.5
+    ],
+    [
+     1347,
+     1833.2
+    ],
+    [
+     1349,
+     1833.3
+    ],
+    [
+     1419,
+     1838.7
+    ],
+    [
+     1501,
+     1844.4
+    ],
+    [
+     1552,
+     1847.1
+    ],
+    [
+     1577,
+     1848.2
+    ],
+    [
+     1642,
+     1852.8
+    ]
+   ]
+  },
+  {
+   "start": 1877.06,
+   "end": 1880.88,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Eso es vivir en Shopify. Comienza gratis en Shopify.com",
+   "marks": [
+    [
+     0,
+     1877.1
+    ],
+    [
+     25,
+     1878.5
+    ]
+   ]
+  },
+  {
+   "start": 1910.94,
+   "end": 1927.74,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "¿Qué es una ciencia ficción? Porque, por ejemplo, hoy no nos imaginaríamos, y creo que podemos estar todos de acuerdo, en que si tuviéramos la peseta, la peseta íbamos a tener una autonomía económica y monetaria mayor que la que hoy tenemos, por ejemplo, con el euro. Eso no significa que el euro... Casi mejor. Claro, claro.",
+   "marks": [
+    [
+     0,
+     1910.9
+    ],
+    [
+     29,
+     1913.0
+    ],
+    [
+     76,
+     1916.1
+    ],
+    [
+     140,
+     1918.7
+    ],
+    [
+     212,
+     1922.4
+    ],
+    [
+     268,
+     1925.3
+    ],
+    [
+     272,
+     1925.6
+    ],
+    [
+     300,
+     1926.7
+    ],
+    [
+     312,
+     1927.2
+    ]
+   ]
+  },
+  {
+   "start": 1928.5,
+   "end": 1935.54,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "A mí la parte del Banco Central Europeo me gusta como institución para que se vayan de madre algunos gobiernos nacionales.",
+   "marks": [
+    [
+     0,
+     1928.5
+    ],
+    [
+     66,
+     1931.9
+    ]
+   ]
+  },
+  {
+   "start": 1935.54,
+   "end": 2036.64,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Pero fíjate, y aparte de eso, Borja, pero también complementado con otros aspectos. Desde luego lo que sí que se demostró con la crisis del euro, con la crisis financiera, fue la necesidad de tener mecanismos de estabilización presupuestaria, la necesidad también de culminar otros pilares en los que está todavía inmersa Europa. Y probablemente esa sea la paradoja 1, la de la contradicción entre esa pulsión ultranacionalista frente a una necesidad federalista y, en segundo lugar, el que evidentemente necesitamos voluntad política. Porque la hoja de ruta la tenemos. Tenemos un informe del ex primer ministro italiano Draghi, tenemos otro informe del ex primer ministro italiano Letta, que claramente nos señalan lo que tenemos que hacer si queremos volver a crecer y tener capacidad económica y presupuestaria para hacer frente a todos los desafíos que tenemos por delante. El de la transformación energética, el del invierno demográfico al cual antes hacías tu referencia o el de la transformación digital. Esto es lo que nosotros estamos defendiendo en Europa, la necesidad de tener más Europa. Cuando hablamos de más Europa nos estamos refiriendo a eso. Y luego elementos importantes que ha contribuido la socialdemocracia a plantear a nivel europeo como es por ejemplo la crisis de la vivienda. La crisis de la vivienda no deja de ser una manifestación de la desigualdad social que existe en nuestro continente y también en España y la necesidad de articular políticas públicas de respuesta que regulen este mercado que claramente no funciona desde el punto de vista de la oferta y la demanda. Y no deja de ser curioso como los posicionamientos de la Comisión Europea y del propio comisario de vivienda al respecto…",
+   "marks": [
+    [
+     0,
+     1935.5
+    ],
+    [
+     74,
+     1939.7
+    ],
+    [
+     84,
+     1940.7
+    ],
+    [
+     136,
+     1942.9
+    ],
+    [
+     209,
+     1947.7
+    ],
+    [
+     297,
+     1953.2
+    ],
+    [
+     330,
+     1954.9
+    ],
+    [
+     369,
+     1957.2
+    ],
+    [
+     451,
+     1962.3
+    ],
+    [
+     536,
+     1966.9
+    ],
+    [
+     543,
+     1967.7
+    ],
+    [
+     571,
+     1969.2
+    ],
+    [
+     604,
+     1971.4
+    ],
+    [
+     690,
+     1976.0
+    ],
+    [
+     761,
+     1980.2
+    ],
+    [
+     835,
+     1984.6
+    ],
+    [
+     879,
+     1986.6
+    ],
+    [
+     915,
+     1989.4
+    ],
+    [
+     983,
+     1992.9
+    ],
+    [
+     1013,
+     1994.9
+    ],
+    [
+     1060,
+     1996.8
+    ],
+    [
+     1102,
+     1999.2
+    ],
+    [
+     1132,
+     2000.0
+    ],
+    [
+     1162,
+     2001.2
+    ],
+    [
+     1211,
+     2005.2
+    ],
+    [
+     1281,
+     2008.7
+    ],
+    [
+     1304,
+     2009.7
+    ],
+    [
+     1340,
+     2011.3
+    ],
+    [
+     1420,
+     2015.8
+    ],
+    [
+     1490,
+     2021.7
+    ],
+    [
+     1567,
+     2027.5
+    ],
+    [
+     1603,
+     2028.9
+    ],
+    [
+     1616,
+     2029.7
+    ],
+    [
+     1690,
+     2033.6
+    ]
+   ]
+  },
+  {
+   "start": 2036.64,
+   "end": 2039.5,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Perdón, que te interrumpa, ¿pero por qué no funciona desde la oferta y la demanda?",
+   "marks": [
+    [
+     0,
+     2036.6
+    ],
+    [
+     69,
+     2039.0
+    ]
+   ]
+  },
+  {
+   "start": 2040.04,
+   "end": 2067.14,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, pues porque solamente la construcción de viviendas, si nos atendemos a lo que pasó, por ejemplo, a principios de la década de los 2000, antes de la crisis financiera, se construyeron muchas viviendas, por tanto aumentó la oferta. Esa vivienda lo que hizo fue aumentar en su precio de manera exponencial y por tanto se agravó la crisis de la vivienda porque no había gente capaz de poder pagar esa compra o ese alquiler de la vivienda.",
+   "marks": [
+    [
+     0,
+     2040.0
+    ],
+    [
+     78,
+     2045.1
+    ],
+    [
+     137,
+     2048.5
+    ],
+    [
+     218,
+     2052.2
+    ],
+    [
+     237,
+     2053.1
+    ],
+    [
+     281,
+     2057.1
+    ],
+    [
+     345,
+     2061.2
+    ],
+    [
+     411,
+     2065.9
+    ]
+   ]
+  },
+  {
+   "start": 2067.32,
+   "end": 2073.66,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero en ese caso podemos decir que si no hubiera habido esa explosión en la oferta la situación habría sido aún peor.",
+   "marks": [
+    [
+     0,
+     2067.3
+    ],
+    [
+     60,
+     2071.1
+    ]
+   ]
+  },
+  {
+   "start": 2073.66,
+   "end": 2217.92,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que hay un matiz y es importante incorporarlo y es la necesidad de que haya una vivienda protegida que sea mucho mayor en términos relativos en relación con la oferta. Si solamente construimos vivienda libre, pues evidentemente, y está en pocas manos, por ejemplo en fondos de inversión, lo que se llama coloquialmente los fondos buitre, pues muy probablemente estemos hablando de un bien con el que se especula, no de un bien barra derecho como reconoce nuestra constitución. Por tanto, al igual que ocurrió, por ejemplo, en el mercado de la energía cuando sufrimos el shock de la crisis de Ucrania, nos dimos cuenta de que el precio se fijaba en torno a la evolución del precio del gas y no de las renovables, que claramente era mucho más competitivo. Desde España ideamos esto que llamamos la solución ibérica, logramos ese permiso por parte de la Unión Europea porque es verdad que España y Portugal somos una isla energética, tenemos muy pocas interconexiones con el resto del continente, gracias a nuestros amigos franceses. En todo caso, bromas aparte, con los que tenemos muy buena relación en casi todos los aspectos, creo que es evidente que la intervención pública, la necesidad de regulación, es algo claro también en el mercado de la vivienda. Primero porque falta transparencia. El precio muchas veces, cuando tú quieres saber cuál es el precio de alquiler o de compra, te acercas a una plataforma digital. Todos más o menos tenemos en mente la que hay. Bueno, nosotros hemos incorporado estos índices de referencia. También la calificación de zonas tensionadas, para luchar contra la gentrificación, el incentivo a los propietarios, a los pequeños propietarios para que puedan poner esas viviendas en alquiler. Incentivos fiscales. Yo creo que hay una serie de políticas vinculadas con la regulación que, volviendo un poco a la reflexión que hacías a nivel europeo, es curioso porque Europa también las ha incorporado en su planteamiento. Dice, tienen que ser políticas nacionales, pero hay una mirada de políticas que a nivel europeo podemos compartir con todos los países. Por ejemplo, todo lo que tiene que ver con los alojamientos turísticos o el IVA turístico a esos alojamientos turísticos. En definitiva, hay muchas cosas que hacer y ojalá podamos hacerlas en la próxima legislatura.",
+   "marks": [
+    [
+     0,
+     2073.7
+    ],
+    [
+     59,
+     2077.5
+    ],
+    [
+     127,
+     2083.0
+    ],
+    [
+     176,
+     2085.2
+    ],
+    [
+     210,
+     2087.4
+    ],
+    [
+     282,
+     2092.2
+    ],
+    [
+     355,
+     2096.1
+    ],
+    [
+     424,
+     2098.9
+    ],
+    [
+     485,
+     2101.9
+    ],
+    [
+     499,
+     2103.0
+    ],
+    [
+     566,
+     2105.4
+    ],
+    [
+     629,
+     2111.2
+    ],
+    [
+     688,
+     2114.7
+    ],
+    [
+     749,
+     2118.9
+    ],
+    [
+     762,
+     2119.6
+    ],
+    [
+     835,
+     2123.9
+    ],
+    [
+     901,
+     2126.8
+    ],
+    [
+     980,
+     2130.8
+    ],
+    [
+     1039,
+     2136.3
+    ],
+    [
+     1060,
+     2138.2
+    ],
+    [
+     1125,
+     2142.0
+    ],
+    [
+     1201,
+     2147.5
+    ],
+    [
+     1265,
+     2151.1
+    ],
+    [
+     1273,
+     2151.6
+    ],
+    [
+     1301,
+     2154.2
+    ],
+    [
+     1354,
+     2157.1
+    ],
+    [
+     1409,
+     2159.2
+    ],
+    [
+     1429,
+     2160.3
+    ],
+    [
+     1476,
+     2162.2
+    ],
+    [
+     1539,
+     2166.9
+    ],
+    [
+     1566,
+     2168.4
+    ],
+    [
+     1656,
+     2174.0
+    ],
+    [
+     1734,
+     2177.8
+    ],
+    [
+     1755,
+     2178.9
+    ],
+    [
+     1809,
+     2184.3
+    ],
+    [
+     1874,
+     2187.6
+    ],
+    [
+     1947,
+     2193.7
+    ],
+    [
+     1962,
+     2194.4
+    ],
+    [
+     2028,
+     2200.0
+    ],
+    [
+     2098,
+     2203.6
+    ],
+    [
+     2102,
+     2204.2
+    ],
+    [
+     2171,
+     2207.6
+    ],
+    [
+     2220,
+     2212.8
+    ],
+    [
+     2252,
+     2213.7
+    ]
+   ]
+  },
+  {
+   "start": 2217.92,
+   "end": 2249.96,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, pero hay una realidad innegable que es que se crean muchos más hogares de las viviendas que se crean y eso al final por muchos topes que pongas al precio y por muchos que regules el mercado se necesita también esa iniciativa pública por un lado pero también una iniciativa privada que cualquiera que pueda estar viendo esto lo habrá sufrido en sus carnes que muchas veces los trámites burocráticos para crear vivienda nueva o para incluso reformar la que ya existe Son un infierno.",
+   "marks": [
+    [
+     0,
+     2217.9
+    ],
+    [
+     63,
+     2222.6
+    ],
+    [
+     120,
+     2225.9
+    ],
+    [
+     183,
+     2228.3
+    ],
+    [
+     254,
+     2234.3
+    ],
+    [
+     331,
+     2239.1
+    ],
+    [
+     407,
+     2242.7
+    ],
+    [
+     473,
+     2248.4
+    ]
+   ]
+  },
+  {
+   "start": 2250.04,
+   "end": 2360.88,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Pero fíjate que, por ejemplo, en lo que es la renovación y la rehabilitación, este gobierno ha hecho mucho. Hemos rehabilitado con fondos europeos más de medio millón de viviendas, sobre todo en cascos antiguos. Por ejemplo, la rehabilitación, por supuesto, son los ascensores, pero es también la eficiencia energética. Por tanto, bueno, desde ese punto de vista sí, pero también coincido contigo en que efectivamente hay que modificar la ley del suelo para agilizar los trámites. Pero también, fíjate, cuando yo he hablado con el sector de la construcción en España, es verdad que el pinchazo de la burbuja inmobiliaria, la crisis financiera, hizo varias cosas, provocó varias cosas. Una suerte de estigmatización del sector de la construcción que necesita claramente su modernización. De ahí nosotros, por ejemplo, Borja, que estemos hablando, al igual que ocurre con otros países escandinavos, de la industrialización del sector de la construcción, es decir, vayamos a fórmulas más sostenibles, más rápidas y también más baratas de construcción de esa vivienda. Y, en segundo lugar, también formación del capital humano. Claro, me hace mucha gracia aquellos que se oponen a la regularización de migrantes porque dicen que tenemos que construir más viviendas, pero no queremos más migrantes. Bueno, necesitamos mano de obra, porque si no tenemos mano de obra será muy difícil que podamos aumentar la oferta en la construcción de vivienda residencial. Por tanto, bueno, creo que hay una serie de políticas que tenemos que incorporar desde la regularización de migrantes y la atracción de migrantes por vías regulares para construir o ser mano de obra en la construcción, como en otros sectores en los que necesitamos talento, y en segundo lugar, pues una mayor modernización del sector de la construcción que se necesita desde el propio tejido empresarial, desde la propia patronal, te lo reconocen.",
+   "marks": [
+    [
+     0,
+     2250.0
+    ],
+    [
+     59,
+     2253.0
+    ],
+    [
+     108,
+     2257.0
+    ],
+    [
+     147,
+     2259.5
+    ],
+    [
+     212,
+     2264.2
+    ],
+    [
+     216,
+     2264.7
+    ],
+    [
+     297,
+     2268.8
+    ],
+    [
+     320,
+     2270.2
+    ],
+    [
+     372,
+     2273.0
+    ],
+    [
+     447,
+     2276.2
+    ],
+    [
+     481,
+     2280.7
+    ],
+    [
+     524,
+     2283.4
+    ],
+    [
+     585,
+     2286.8
+    ],
+    [
+     671,
+     2291.4
+    ],
+    [
+     685,
+     2292.0
+    ],
+    [
+     749,
+     2296.3
+    ],
+    [
+     787,
+     2298.2
+    ],
+    [
+     836,
+     2300.2
+    ],
+    [
+     921,
+     2303.9
+    ],
+    [
+     998,
+     2307.4
+    ],
+    [
+     1065,
+     2310.7
+    ],
+    [
+     1068,
+     2311.7
+    ],
+    [
+     1124,
+     2314.9
+    ],
+    [
+     1145,
+     2316.3
+    ],
+    [
+     1221,
+     2324.0
+    ],
+    [
+     1294,
+     2327.9
+    ],
+    [
+     1301,
+     2328.1
+    ],
+    [
+     1366,
+     2331.6
+    ],
+    [
+     1440,
+     2335.8
+    ],
+    [
+     1453,
+     2336.5
+    ],
+    [
+     1511,
+     2339.9
+    ],
+    [
+     1589,
+     2344.5
+    ],
+    [
+     1655,
+     2349.6
+    ],
+    [
+     1729,
+     2352.9
+    ],
+    [
+     1806,
+     2356.9
+    ],
+    [
+     1884,
+     2360.2
+    ]
+   ]
+  },
+  {
+   "start": 2361.5,
+   "end": 2440.26,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y bueno, estamos ya a mitad de entrevista, un poquito ya pasados Última cuestión económica, antes de volver a la geopolítica más pura La parte que hablábamos del envejecimiento de la población Obviamente conlleva una presión muy grande en el sistema de pensiones Y obviamente todos los gastos, esto es común a todos los países europeos De hecho el único país desarrollado que no tiene una pirámide de población invertida ahora mismo es Israel Es un caso bastante curioso de estudiar, pero más allá de eso, tengo a mí, mi preocupación es que, por un lado, cada vez se cargue a las generaciones más jóvenes con impuestos para sostener un sistema que no estaba pensado para una realidad demográfica como la actual, Y también me preocupa mucho que el dedicar muchos recursos a pensiones, se dice que son sostenibles porque siempre se puede pedir deuda, siempre se puede dedicar más recursos, pero que eso lleve a desatender otros servicios públicos o otras inversiones públicas que pueden ser utilizadas para mejorar la productividad. Entonces, al final, todo eso también, en última instancia, a quien menos beneficia es a los jóvenes. ¿Qué se puede hacer por ahí?",
+   "marks": [
+    [
+     0,
+     2361.5
+    ],
+    [
+     65,
+     2365.6
+    ],
+    [
+     137,
+     2371.2
+    ],
+    [
+     225,
+     2375.6
+    ],
+    [
+     294,
+     2381.9
+    ],
+    [
+     354,
+     2384.3
+    ],
+    [
+     433,
+     2388.6
+    ],
+    [
+     498,
+     2393.3
+    ],
+    [
+     555,
+     2397.8
+    ],
+    [
+     624,
+     2404.7
+    ],
+    [
+     701,
+     2408.4
+    ],
+    [
+     771,
+     2414.8
+    ],
+    [
+     842,
+     2419.2
+    ],
+    [
+     909,
+     2423.6
+    ],
+    [
+     1000,
+     2431.0
+    ],
+    [
+     1031,
+     2432.2
+    ],
+    [
+     1079,
+     2435.7
+    ],
+    [
+     1132,
+     2439.5
+    ],
+    [
+     1146,
+     2439.8
+    ]
+   ]
+  },
+  {
+   "start": 2440.5,
+   "end": 2513.0,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Pero fíjate que, o sea, yo creo que lo importante también es que sepamos de qué hablamos cuando hablamos del sistema público de pensiones. Sí. Estamos hablando de un sistema de reparto. Es decir, tú cotizas, yo cotizo, y con nuestras cotizaciones, con nuestras aportaciones a la Seguridad Social, lo que estamos haciendo es pagar las pensiones de los jubilados de hoy. Entonces, de alguna manera, el que hoy España sea un país de 50 millones de habitantes, gracias también y fundamentalmente a la aportación de la migración, es una parte muy relevante para garantizar esa sostenibilidad de las pensiones presentes y futuras. Hay que luchar contra el invierno demográfico de dos formas. Una, con políticas de familias. Por ejemplo, el permiso de paternidad y maternidad que hemos equiparado y hemos extendido es una política de familia que incentiva la natalidad en nuestro país. En segundo lugar, la captación de talento vía migración regular y también la regularización y reconocimiento de derechos a personas migrantes que están en nuestro país contribuyendo es otra forma también de garantizar la sostenibilidad de las pensiones. Dos, lo que tenemos que hacer es mejorar la productividad. Ese es el santo grial, pero",
+   "marks": [
+    [
+     0,
+     2440.5
+    ],
+    [
+     61,
+     2443.6
+    ],
+    [
+     139,
+     2447.6
+    ],
+    [
+     143,
+     2448.5
+    ],
+    [
+     186,
+     2450.6
+    ],
+    [
+     208,
+     2452.9
+    ],
+    [
+     289,
+     2457.6
+    ],
+    [
+     361,
+     2460.4
+    ],
+    [
+     369,
+     2460.7
+    ],
+    [
+     422,
+     2465.6
+    ],
+    [
+     497,
+     2470.1
+    ],
+    [
+     572,
+     2475.0
+    ],
+    [
+     625,
+     2477.3
+    ],
+    [
+     650,
+     2479.8
+    ],
+    [
+     686,
+     2481.4
+    ],
+    [
+     718,
+     2482.9
+    ],
+    [
+     731,
+     2483.8
+    ],
+    [
+     808,
+     2487.8
+    ],
+    [
+     879,
+     2491.8
+    ],
+    [
+     953,
+     2497.2
+    ],
+    [
+     1034,
+     2502.3
+    ],
+    [
+     1118,
+     2506.7
+    ],
+    [
+     1133,
+     2507.6
+    ],
+    [
+     1192,
+     2511.5
+    ]
+   ]
+  },
+  {
+   "start": 2513.0,
+   "end": 2513.2,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "no es fácil.",
+   "marks": [
+    [
+     0,
+     2513.0
+    ]
+   ]
+  },
+  {
+   "start": 2513.48,
+   "end": 2575.64,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No es fácil, pero lo estamos haciendo. Fíjate que la evolución de la productividad durante este tiempo tendría que ser superior, sí, pero ha aumentado y tiene particularidad, digamos, interés porque lo hace además de aumentar la población activa, como hemos aumentado durante este tiempo. Y luego tres, y a mí también me parece muy relevante, aparte de la productividad, el aumento de la población activa, tres, yo creo que todo lo que estamos haciendo en términos salariales, es decir, la subida del salario mínimo interprofesional, la mejora de las rentas de los trabajadores y trabajadoras, también contribuye a un aumento de los ingresos públicos y, por tanto, de la seguridad social. Por tanto, yo creo que hay elementos muy sólidos para que ese coste de oportunidad que tú antes hacías referencia no exista o sea el mínimo posible. Estamos hablando al final del sistema público de pensiones como la clave de bóveda del estado del bienestar. Es decir, no se entendería el estado del bienestar sin el sistema de reparto que tenemos ahora mismo en el sistema público de pensiones.",
+   "marks": [
+    [
+     0,
+     2513.5
+    ],
+    [
+     39,
+     2515.1
+    ],
+    [
+     66,
+     2517.3
+    ],
+    [
+     141,
+     2520.8
+    ],
+    [
+     226,
+     2527.1
+    ],
+    [
+     289,
+     2530.2
+    ],
+    [
+     303,
+     2531.6
+    ],
+    [
+     371,
+     2534.1
+    ],
+    [
+     432,
+     2537.9
+    ],
+    [
+     509,
+     2542.4
+    ],
+    [
+     594,
+     2548.3
+    ],
+    [
+     665,
+     2552.3
+    ],
+    [
+     689,
+     2554.4
+    ],
+    [
+     730,
+     2559.8
+    ],
+    [
+     803,
+     2563.1
+    ],
+    [
+     838,
+     2566.8
+    ],
+    [
+     868,
+     2568.0
+    ],
+    [
+     936,
+     2570.5
+    ],
+    [
+     947,
+     2571.0
+    ],
+    [
+     1005,
+     2573.3
+    ],
+    [
+     1073,
+     2575.6
+    ]
+   ]
+  },
+  {
+   "start": 2575.64,
+   "end": 2576.42,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "La mayor partida en",
+   "marks": [
+    [
+     0,
+     2575.6
+    ]
+   ]
+  },
+  {
+   "start": 2576.42,
+   "end": 2701.9,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "los presupuestos generales. Bueno, pero estamos hablando de un 11, un 12% del PIB, pero insisto, este es un acuerdo, esta reforma que logramos con la Comisión Europea, que además logró el acuerdo de los grupos parlamentarios y que cuenta con un amplio consenso social y político. Por tanto, yo creo que todos aquellos que hablan de su privatización, del sistema de capitalización, que es por cierto lo que hacen en Latinoamérica, en muchos países, y tienes a personas de más de 75 años trabajando en jornada, aparte de cobrar la pensión para poder llegar a fin de mes. Bueno, pues yo creo que el sistema de reparto es un sistema sólido, es un sistema sostenible y hemos incorporado elementos de mejora, Borja, porque, por ejemplo, si hay personas hoy que quieren seguir trabajando y cobrar, digamos, de manera complementaria al sistema público de pensiones, lo van a poder hacer. Es decir, hay incentivos positivos, no negativos, para poder garantizar la sostenibilidad del sistema público de pensiones. Al final, volviendo a la migración y volviendo a lo que tú comentabas, ¿cuál es el debate de verdad que necesitamos abrir en España? Bueno, pues si tú quieres una sociedad abierta y por tanto próspera, o quieres una sociedad cerrada y por tanto en decadencia. Nosotros hemos echado las cuentas. Claro, estas políticas migratorias que defiende la derecha y la ultraderecha nos llevarían, Si nos lleváramos a un ceteris paribus sin la regularización de migrantes y demás, a que dentro de unas décadas tendríamos una fuerza laboral en España semejante a la de 1980. Con eso estamos condenando la sostenibilidad del estado del bienestar, reduciendo la dimensión de la tarta y por tanto empobreciendo no solamente a los mayores del mañana, sino también a los jóvenes del mañana. No van a tener la capacidad de tener una educación pública de calidad ni tampoco tener un acceso a la sanidad de calidad.",
+   "marks": [
+    [
+     0,
+     2576.4
+    ],
+    [
+     28,
+     2577.4
+    ],
+    [
+     72,
+     2582.6
+    ],
+    [
+     134,
+     2587.9
+    ],
+    [
+     203,
+     2594.6
+    ],
+    [
+     280,
+     2599.7
+    ],
+    [
+     350,
+     2604.2
+    ],
+    [
+     415,
+     2607.4
+    ],
+    [
+     481,
+     2610.5
+    ],
+    [
+     555,
+     2617.8
+    ],
+    [
+     569,
+     2618.7
+    ],
+    [
+     607,
+     2620.9
+    ],
+    [
+     682,
+     2624.9
+    ],
+    [
+     755,
+     2629.7
+    ],
+    [
+     844,
+     2638.7
+    ],
+    [
+     880,
+     2640.2
+    ],
+    [
+     916,
+     2642.1
+    ],
+    [
+     1004,
+     2647.7
+    ],
+    [
+     1063,
+     2651.0
+    ],
+    [
+     1137,
+     2655.4
+    ],
+    [
+     1206,
+     2658.0
+    ],
+    [
+     1264,
+     2662.3
+    ],
+    [
+     1279,
+     2662.9
+    ],
+    [
+     1299,
+     2664.7
+    ],
+    [
+     1360,
+     2668.0
+    ],
+    [
+     1434,
+     2672.1
+    ],
+    [
+     1503,
+     2676.3
+    ],
+    [
+     1567,
+     2681.6
+    ],
+    [
+     1571,
+     2682.1
+    ],
+    [
+     1662,
+     2687.9
+    ],
+    [
+     1727,
+     2692.3
+    ],
+    [
+     1778,
+     2695.2
+    ],
+    [
+     1787,
+     2696.0
+    ],
+    [
+     1859,
+     2699.5
+    ]
+   ]
+  },
+  {
+   "start": 2702.18,
+   "end": 2717.34,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Creo que uno de los deberes que hay que ponerle al próximo gobierno, sea quien sea, es mejorar la comunicación de esas cuentas que habéis hecho, esa pedagogía. Creo que se puede hacer un poquito más en ese aspecto.",
+   "marks": [
+    [
+     0,
+     2702.2
+    ],
+    [
+     59,
+     2705.8
+    ],
+    [
+     131,
+     2712.4
+    ],
+    [
+     160,
+     2714.8
+    ],
+    [
+     199,
+     2717.1
+    ]
+   ]
+  },
+  {
+   "start": 2717.64,
+   "end": 2750.86,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Fíjate que si tú miras en términos comparativos la evolución de las cuentas públicas en España respecto a Occidente, o según el FMI, un mundo que cada vez se está endeudando más, Estados Unidos el primero, pero no solo, mira Francia, por ejemplo, o Alemania que ha reformado su constitución para poder endeudarse y sobrepasar ese 60% del PIB en deuda, bueno, estamos hablando de que España es el único país que está reduciendo la deuda pública. y que la hemos reducido desde la pandemia en 18 puntos del Producto Interior Bruto. En comparación con el PIB, en términos absolutos, sí que sirve.",
+   "marks": [
+    [
+     0,
+     2717.6
+    ],
+    [
+     68,
+     2721.3
+    ],
+    [
+     136,
+     2726.3
+    ],
+    [
+     206,
+     2729.8
+    ],
+    [
+     275,
+     2734.0
+    ],
+    [
+     342,
+     2738.2
+    ],
+    [
+     407,
+     2742.2
+    ],
+    [
+     445,
+     2744.1
+    ],
+    [
+     475,
+     2745.4
+    ],
+    [
+     529,
+     2748.2
+    ],
+    [
+     548,
+     2748.8
+    ]
+   ]
+  },
+  {
+   "start": 2751.6,
+   "end": 2754.98,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Hay que hacerlo, pero bueno, formatizarlo también que la gente...",
+   "marks": [
+    [
+     0,
+     2751.6
+    ]
+   ]
+  },
+  {
+   "start": 2754.98,
+   "end": 2789.32,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, pero claro, porque somos más ricos, porque tenemos una mayor capacidad de generación de riqueza. Pero ahí es donde está el kit de la cuestión, porque además hemos ya sufrido la otra forma de reducir la deuda pública que no funcionó Y es pues recortando gasto público, deprimiendo la economía y en consecuencia, bueno, pues teniendo unas cuentas cada vez más insostenibles. Bueno, pues yo creo que creciendo, redistribuyendo y bueno, pues impulsando transformaciones como las que hemos hecho, pues se puede también consolidar las cuentas públicas como lo estamos haciendo. Muy bien.",
+   "marks": [
+    [
+     0,
+     2755.0
+    ],
+    [
+     78,
+     2758.3
+    ],
+    [
+     104,
+     2759.5
+    ],
+    [
+     137,
+     2762.4
+    ],
+    [
+     206,
+     2767.3
+    ],
+    [
+     275,
+     2771.8
+    ],
+    [
+     357,
+     2776.3
+    ],
+    [
+     380,
+     2777.5
+    ],
+    [
+     440,
+     2781.4
+    ],
+    [
+     521,
+     2786.2
+    ],
+    [
+     579,
+     2788.4
+    ]
+   ]
+  },
+  {
+   "start": 2789.54,
+   "end": 2849.78,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pues vamos a dejar ya este bloque económico. Vamos a volver un poco a hablar un poco de los distintos conflictos que hay en el mundo. Hablaremos de Ucrania, hablaremos de Oriente Medio, de la guerra de Irán, de Palestina. Pero vamos a empezar, por lo que más cerca tenemos, vamos a empezar por la crisis de Ceuta. A parte, te comentaba fuera de cámaras que yo estoy muy cerquita porque estoy en Melilla, ciudad preciosa y ciudad que también, oye, con muchas ventajas y que están afortunadamente apostando por una cosa que yo creo que es muy inteligente Que es que las ciudades autónomas sean lo más ricas posibles para que su soberanía no esté en juego Pero aún así hay elementos del gobierno marroquí, hay ministros que han hecho declaraciones reclamando la soberanía de Ceuta y Melilla ¿Cómo se come esto? Tener un socio que a la vez está reclamando parte de tu territorio",
+   "marks": [
+    [
+     0,
+     2789.5
+    ],
+    [
+     45,
+     2791.7
+    ],
+    [
+     63,
+     2792.5
+    ],
+    [
+     124,
+     2796.4
+    ],
+    [
+     134,
+     2797.0
+    ],
+    [
+     199,
+     2799.6
+    ],
+    [
+     222,
+     2801.0
+    ],
+    [
+     259,
+     2802.4
+    ],
+    [
+     314,
+     2806.7
+    ],
+    [
+     323,
+     2807.5
+    ],
+    [
+     392,
+     2814.3
+    ],
+    [
+     467,
+     2821.2
+    ],
+    [
+     534,
+     2825.7
+    ],
+    [
+     599,
+     2829.9
+    ],
+    [
+     662,
+     2834.4
+    ],
+    [
+     745,
+     2838.6
+    ],
+    [
+     808,
+     2845.3
+    ],
+    [
+     814,
+     2845.5
+    ]
+   ]
+  },
+  {
+   "start": 2850.34,
+   "end": 2924.12,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo creo que nosotros hemos sido muy claros siempre sobre la soberanía nacional de Ceuta y de Melilla. Eso no ha sido nunca objeto de debate en nuestras relaciones bilaterales con Marruecos, que claramente tienen que ser fundamentadas en el respeto, por supuesto, en la prosperidad compartida y también en la cooperación leal y constructiva. Porque es verdad que con Marruecos tenemos una relación muy trabada desde el punto de vista social, desde el punto de vista cultural, desde el punto de vista económico, Desde el punto de vista de la inversión y, por supuesto, también desde el punto de vista de la seguridad o el control de los flujos migratorios irregulares. Dicho lo cual, desde luego, este es un gobierno, yo diría, que el gobierno que ha hecho en la historia de la democracia más en términos económicos y de inversión por las dos ciudades autónomas de Ceuta y Melilla. Y creo que la crisis de Ceuta también nos arroja una reflexión que probablemente no se ha hecho durante estos últimos 45 años. Y es la siguiente, ¿no? Y es, bueno, pues cómo podemos europeizar aún más Ceuta y Melilla para que de alguna manera también los europeos comprendan que Ceuta y Melilla son frontera terrestre en África, no solamente de España, sino también de Europa.",
+   "marks": [
+    [
+     0,
+     2850.3
+    ],
+    [
+     70,
+     2854.7
+    ],
+    [
+     102,
+     2856.6
+    ],
+    [
+     130,
+     2858.7
+    ],
+    [
+     216,
+     2863.1
+    ],
+    [
+     294,
+     2868.3
+    ],
+    [
+     341,
+     2871.1
+    ],
+    [
+     366,
+     2872.1
+    ],
+    [
+     441,
+     2876.9
+    ],
+    [
+     510,
+     2879.3
+    ],
+    [
+     575,
+     2882.0
+    ],
+    [
+     631,
+     2884.5
+    ],
+    [
+     667,
+     2887.2
+    ],
+    [
+     706,
+     2889.7
+    ],
+    [
+     770,
+     2892.6
+    ],
+    [
+     837,
+     2898.4
+    ],
+    [
+     880,
+     2900.4
+    ],
+    [
+     901,
+     2902.0
+    ],
+    [
+     970,
+     2906.0
+    ],
+    [
+     1007,
+     2909.2
+    ],
+    [
+     1031,
+     2911.0
+    ],
+    [
+     1033,
+     2911.0
+    ],
+    [
+     1102,
+     2914.7
+    ],
+    [
+     1175,
+     2919.1
+    ],
+    [
+     1249,
+     2924.0
+    ]
+   ]
+  },
+  {
+   "start": 2925.88,
+   "end": 2961.6,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Efectivamente. Aparte es muy curioso lo que ocurre, yo no conozco Ciudad, conozco Melilla, pero es muy curiosa la mezcla que hay de culturas, es una riqueza cultural tremenda. Hablabas de cooperación leal de Marruecos, pero si nos vamos a lo acontecido en 2021 y sobre todo acontecido este año, este verano, no parece que la cooperación sea precisamente leal. Se evitaba desde Europa y desde el propio gobierno de España el señalar a Marruecos como responsable o como facilitador de la crisis de Ceuta. ¿Se sigue manteniendo esa tesis?",
+   "marks": [
+    [
+     0,
+     2925.9
+    ],
+    [
+     15,
+     2926.4
+    ],
+    [
+     74,
+     2929.9
+    ],
+    [
+     142,
+     2933.1
+    ],
+    [
+     176,
+     2937.8
+    ],
+    [
+     224,
+     2940.5
+    ],
+    [
+     285,
+     2943.5
+    ],
+    [
+     360,
+     2949.2
+    ],
+    [
+     424,
+     2953.5
+    ],
+    [
+     496,
+     2958.9
+    ],
+    [
+     503,
+     2959.3
+    ]
+   ]
+  },
+  {
+   "start": 2961.6,
+   "end": 2969.74,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "A ver, yo creo que por ser objetivos, desde el punto de vista de las crisis, 2021 nada tiene que ver con 2026.",
+   "marks": [
+    [
+     0,
+     2961.6
+    ],
+    [
+     56,
+     2966.8
+    ]
+   ]
+  },
+  {
+   "start": 2970.42,
+   "end": 2971.02,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "En",
+   "marks": [
+    [
+     0,
+     2970.4
+    ]
+   ]
+  },
+  {
+   "start": 2971.02,
+   "end": 3089.14,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "2026 hay mucha especulación, mucha elucubración, está judicializado ahora mismo la investigación de las causas de esta crisis, Pero desde el punto de vista de lo que es el gobierno de España, de lo que es la seguridad nacional, nosotros continuamos con la investigación de saber exactamente cuáles son las causas que propiciaron este evento. Desde luego también te diré, Borja, creo que sin la necesaria cooperación al otro lado de la frontera, particularmente en Ceuta de Marruecos, es complejo, es mucho más complejo el poder controlar ese paso fronterizo, esa frontera. En términos objetivos, nosotros hemos aumentado durante estos últimos ocho años la inversión en el control de las fronteras tanto de Ceuta como de Melilla. En segundo lugar, nada más surgir esta crisis, empezamos a poner y aumentar las capacidades de alojamiento y de acogida en la ciudad autónoma de Ceuta. Y para que te hagas una idea, desde principios del mes de agosto, es decir, una vez pasado la crisis, el pico de la crisis y haber salido 9 de cada 10 migrantes que entraron el 30 y el 31 de julio, han sido ya 15.000 los migrantes que han retornado de manera voluntaria. Para que te hagas una idea, desde que nosotros pusimos en marcha ese sistema de acogida, lo aumentamos, es decir, a partir del 20 de agosto han sido 13.000 los migrantes irregulares que de manera voluntaria han vuelto de esos 15.000. Por tanto, si hablamos de la acción del gobierno en lo que es la respuesta y el retorno voluntario de estos migrantes, creo que las cifras también respaldan la gestión que está haciendo el gobierno de España, siendo muy conscientes de que tenemos que mejorar esa seguridad y de que tenemos que recuperar la normalidad plena de intenta.",
+   "marks": [
+    [
+     0,
+     2971.0
+    ],
+    [
+     97,
+     2979.6
+    ],
+    [
+     156,
+     2984.3
+    ],
+    [
+     205,
+     2986.7
+    ],
+    [
+     298,
+     2991.3
+    ],
+    [
+     342,
+     2995.5
+    ],
+    [
+     371,
+     2996.8
+    ],
+    [
+     435,
+     3000.7
+    ],
+    [
+     519,
+     3006.1
+    ],
+    [
+     573,
+     3009.7
+    ],
+    [
+     605,
+     3011.0
+    ],
+    [
+     680,
+     3014.8
+    ],
+    [
+     729,
+     3017.4
+    ],
+    [
+     747,
+     3018.6
+    ],
+    [
+     821,
+     3026.0
+    ],
+    [
+     881,
+     3033.0
+    ],
+    [
+     883,
+     3033.6
+    ],
+    [
+     947,
+     3037.7
+    ],
+    [
+     1004,
+     3040.3
+    ],
+    [
+     1061,
+     3045.3
+    ],
+    [
+     1112,
+     3049.5
+    ],
+    [
+     1152,
+     3052.2
+    ],
+    [
+     1180,
+     3053.7
+    ],
+    [
+     1256,
+     3059.8
+    ],
+    [
+     1308,
+     3062.9
+    ],
+    [
+     1380,
+     3066.9
+    ],
+    [
+     1386,
+     3067.3
+    ],
+    [
+     1441,
+     3071.7
+    ],
+    [
+     1510,
+     3076.3
+    ],
+    [
+     1584,
+     3080.7
+    ],
+    [
+     1659,
+     3085.8
+    ]
+   ]
+  },
+  {
+   "start": 3089.14,
+   "end": 3167.0,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, pero tenemos un vecino que más allá de las polémicas de si ha espiado al gobierno español, más allá de los informes de la Policía Nacional que hablan de los agentes marroquíes guiando y permitiendo la llegada de todos esos migrantes a la valla y facilitándoles el paso, más allá de las declaraciones, etc. Claro, si en todo momento nosotros estamos diciendo que es una cosa que está judicializado, que no sabemos hasta qué punto llega la responsabilidad marroquí, a mí la sensación que me da es que precisamente las acciones de guerra híbrida se hacen para que nunca esté muy claro quién es el autor. El modus operandi de Rusia. Y si negamos un poco la autoría o siempre dejamos el beneficio de la duda y no nos preparamos para posibles futuras acciones similares, al final lo que tenemos es una situación de indefensión. Y la sensación que me da es que se está llevando a cabo una política de apaciguamiento con Marruecos, que generalmente lo que nos dice la historia es que las políticas de apaciguamiento con autócratas no suelen acabar bien.",
+   "marks": [
+    [
+     0,
+     3089.1
+    ],
+    [
+     60,
+     3096.1
+    ],
+    [
+     123,
+     3101.8
+    ],
+    [
+     202,
+     3109.7
+    ],
+    [
+     268,
+     3114.9
+    ],
+    [
+     310,
+     3118.0
+    ],
+    [
+     336,
+     3120.0
+    ],
+    [
+     409,
+     3126.5
+    ],
+    [
+     486,
+     3130.6
+    ],
+    [
+     550,
+     3135.1
+    ],
+    [
+     605,
+     3137.9
+    ],
+    [
+     608,
+     3138.2
+    ],
+    [
+     633,
+     3141.5
+    ],
+    [
+     667,
+     3144.5
+    ],
+    [
+     732,
+     3147.5
+    ],
+    [
+     810,
+     3153.6
+    ],
+    [
+     826,
+     3154.5
+    ],
+    [
+     866,
+     3157.5
+    ],
+    [
+     948,
+     3161.8
+    ],
+    [
+     1016,
+     3164.7
+    ]
+   ]
+  },
+  {
+   "start": 3167.0,
+   "end": 3209.54,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Es una política de buena vecindad, desde el punto de vista de tener una relación constructiva pero clara también en elementos que son líneas rojas para España, como es por ejemplo su soberanía nacional y la integridad territorial de nuestra nación, como es en este caso Ceuta y Melilla. Yo soy el presidente del gobierno en ejercicio que más veces ha ido a Ceuta y a Melilla. También hay que recordar que la visita del jefe del Estado, del rey y la reina, es la primera que se produce desde hace 20 años. Por tanto, yo creo que hay elementos claros también de trasladar un mensaje, sobre todo a la ciudadanía española, de que Ceuta y Melilla, evidentemente, son el ADN de la integridad y de la soberanía nacional.",
+   "marks": [
+    [
+     0,
+     3167.0
+    ],
+    [
+     62,
+     3171.5
+    ],
+    [
+     141,
+     3174.9
+    ],
+    [
+     207,
+     3177.5
+    ],
+    [
+     278,
+     3180.9
+    ],
+    [
+     287,
+     3181.2
+    ],
+    [
+     348,
+     3183.6
+    ],
+    [
+     376,
+     3186.3
+    ],
+    [
+     405,
+     3187.8
+    ],
+    [
+     459,
+     3191.6
+    ],
+    [
+     505,
+     3195.0
+    ],
+    [
+     519,
+     3196.2
+    ],
+    [
+     593,
+     3200.4
+    ],
+    [
+     665,
+     3206.2
+    ]
+   ]
+  },
+  {
+   "start": 3210.08,
+   "end": 3212.1,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Recordemos que van cinco siglos siendo españolas.",
+   "marks": [
+    [
+     0,
+     3210.1
+    ]
+   ]
+  },
+  {
+   "start": 3212.1,
+   "end": 3430.52,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Exactamente, y bueno, por tanto, lo que pasa es que desde mi posición como presidente del gobierno yo no me puedo basar en suposiciones para redefinir una relación bilateral con un país vecino como es Marruecos. No es que yo me escude detrás de la judicialización y de la investigación que pueda estar haciendo la Audiencia Nacional, al contrario, nosotros hemos pedido seis informes, hemos analizado también desde el punto de vista de la inteligencia con las limitaciones que tenemos ante el auge de estas nuevas tecnologías, la capacidad de conocer exactamente cuál es el origen de esta crisis, pero hay algunos elementos ciertos que creo que tenemos que poner encima de la mesa y que además no son menores. Entonces, uno, hay una desigualdad clara, muy evidente, a uno y otro lado de la frontera, y por tanto, eso implica que exista, no voy a decir un riesgo real o estructural, pero sí un desafío permanente para España y también para la propia Marruecos. En segundo lugar, me parece que es por ocho lo que se multiplica la renta per cápita entre un lado y otro de la frontera. Dos, una utilización espuria que se hizo, no sabemos por parte de quién, de una sentencia del Tribunal Supremo respecto a las repatriaciones en frontera, en las llegadas a Nado, que, bueno, pues alimentó esa llegada. Y en tercer lugar está saber exactamente si hubo algún fin político además de esa realidad estructural de desigualdad que existe entre un lado y otro lado de España y Marruecos. En todo caso, a los efectos que nos importan, yo lo que sí que te puedo decir es que en todas las conversaciones que hemos tenido con marruecos nunca se ha planteado por parte de nuestra ningún cuestionamiento de algo que es una línea roja como es la soberanía nacional. Es más, antes te daba el dato, no solamente los millones de euros que hemos puesto para recuperar la actividad económica en Ceuta, y ahí están por ejemplo los datos de la seguridad social, sino que yo hace muy poco estuve con el presidente Vivas y con la presidenta de Redella, la antigua red eléctrica, inaugurando esa conexión de infraestructura energética entre la península y Ceuta. Y eso al final no deja de ser un pilar más de la diversificación económica a la cual antes tú hacías referencia. Bueno, ahora estamos trabajando a nivel europeo para, uno, esa representatividad que necesita en el Comité de las Regiones Ceuta y Melilla, dos, creo también que hay que plantearse, y tenemos que hablarlo con las autoridades de Ceuta y Melilla, si tienen interés o no en incorporarse a la unión aduanera, que es algo que se quedó pendiente desde el principio de la democracia, Bueno, se habla mucho de la OTAN, es verdad que en el concepto estratégico de la OTAN de Madrid se hablaba de que vamos a defender hasta el último centímetro del territorio aliado, pero también es interesante porque tenemos que desarrollar a nivel europeo el artículo 42 que habla también precisamente de la integridad territorial de todos los estados, por supuesto también de España en consecuencia, y la solidaridad en la defensa por parte de los estados miembros de la Unión Europea. Es decir, tienes el artículo 5 de la OTAN, pero también tienes el artículo 42, no recuerdo ahora mismo el epígrafe, del Tratado de la Unión Europea, que son dos complementos también, que tanto para Ceuta como para Melilla, y el aspecto que tú antes comentabas de la soberanía nacional y la defensa de las fronteras comunes por parte de Europa, pues me parece muy importante. Y en ese trabajo también se está a nivel europeo, ¿no?",
+   "marks": [
+    [
+     0,
+     3212.1
+    ],
+    [
+     61,
+     3216.2
+    ],
+    [
+     136,
+     3220.8
+    ],
+    [
+     212,
+     3225.8
+    ],
+    [
+     269,
+     3230.1
+    ],
+    [
+     357,
+     3233.9
+    ],
+    [
+     433,
+     3237.9
+    ],
+    [
+     501,
+     3241.4
+    ],
+    [
+     581,
+     3247.7
+    ],
+    [
+     653,
+     3251.1
+    ],
+    [
+     710,
+     3254.2
+    ],
+    [
+     779,
+     3259.5
+    ],
+    [
+     840,
+     3263.4
+    ],
+    [
+     901,
+     3267.0
+    ],
+    [
+     960,
+     3270.3
+    ],
+    [
+     978,
+     3271.7
+    ],
+    [
+     1034,
+     3275.3
+    ],
+    [
+     1082,
+     3278.1
+    ],
+    [
+     1091,
+     3279.6
+    ],
+    [
+     1158,
+     3283.9
+    ],
+    [
+     1239,
+     3289.2
+    ],
+    [
+     1299,
+     3292.5
+    ],
+    [
+     1304,
+     3293.6
+    ],
+    [
+     1377,
+     3299.3
+    ],
+    [
+     1449,
+     3303.9
+    ],
+    [
+     1477,
+     3305.8
+    ],
+    [
+     1509,
+     3308.4
+    ],
+    [
+     1562,
+     3311.1
+    ],
+    [
+     1633,
+     3314.9
+    ],
+    [
+     1706,
+     3321.7
+    ],
+    [
+     1748,
+     3323.3
+    ],
+    [
+     1770,
+     3325.4
+    ],
+    [
+     1836,
+     3329.4
+    ],
+    [
+     1907,
+     3333.2
+    ],
+    [
+     1970,
+     3337.1
+    ],
+    [
+     2037,
+     3340.4
+    ],
+    [
+     2128,
+     3348.5
+    ],
+    [
+     2135,
+     3349.2
+    ],
+    [
+     2178,
+     3353.0
+    ],
+    [
+     2248,
+     3356.4
+    ],
+    [
+     2255,
+     3356.9
+    ],
+    [
+     2342,
+     3361.7
+    ],
+    [
+     2406,
+     3366.3
+    ],
+    [
+     2476,
+     3370.4
+    ],
+    [
+     2537,
+     3373.5
+    ],
+    [
+     2607,
+     3377.3
+    ],
+    [
+     2669,
+     3381.8
+    ],
+    [
+     2732,
+     3385.0
+    ],
+    [
+     2806,
+     3390.5
+    ],
+    [
+     2884,
+     3394.3
+    ],
+    [
+     2965,
+     3402.7
+    ],
+    [
+     3043,
+     3406.6
+    ],
+    [
+     3103,
+     3409.0
+    ],
+    [
+     3112,
+     3409.2
+    ],
+    [
+     3168,
+     3411.8
+    ],
+    [
+     3240,
+     3416.1
+    ],
+    [
+     3310,
+     3419.3
+    ],
+    [
+     3375,
+     3422.2
+    ],
+    [
+     3445,
+     3425.9
+    ],
+    [
+     3487,
+     3428.2
+    ],
+    [
+     3512,
+     3429.4
+    ]
+   ]
+  },
+  {
+   "start": 3430.52,
+   "end": 3439.46,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y bueno, hay un tema. Mira, yo tengo una ligera teoría sospecha de",
+   "marks": [
+    [
+     0,
+     3430.5
+    ],
+    [
+     22,
+     3434.6
+    ],
+    [
+     64,
+     3439.3
+    ]
+   ]
+  },
+  {
+   "start": 3439.46,
+   "end": 3440.28,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "que",
+   "marks": [
+    [
+     0,
+     3439.5
+    ]
+   ]
+  },
+  {
+   "start": 3440.28,
+   "end": 3512.66,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Marruecos se siente más fuerte cuando hay un gobierno progresista en la Moncloa. ¿Por qué? Porque al final la mayor presión que puede ejercer Marruecos contra España es precisamente lo que hemos visto en Ceuta. Es como relajar la defensa de la frontera española y por tanto obligar a las fuerzas de seguridad españolas a emplearse a fondo Cosa que a la derecha no le pasa tanto castigo electoral o no le pasa tanta factura y a la izquierda sí Entonces, ahí es donde digo que yo creo que Marruecos puede tener una baza negociadora mayor que si hubiera un gobierno de derechas En ese caso, esto me lleva a algo que se ha hecho durante vuestra legislatura, que es el cambio de posición con respecto al Sáhara Occidental, que es como una de las grandes reivindicaciones históricas, una de las mayores bazas que tenía España para negociar y que, bueno, al menos es verdad que se firmaron unos acuerdos de buen entendimiento, muchos que no se han llegado a poner en la ley, pero que se han hecho. En práctica, pero al final, bueno, España cedió como esa posición, esa baza negociadora a cambio de",
+   "marks": [
+    [
+     0,
+     3440.3
+    ],
+    [
+     72,
+     3443.3
+    ],
+    [
+     81,
+     3443.9
+    ],
+    [
+     91,
+     3444.7
+    ],
+    [
+     142,
+     3447.5
+    ],
+    [
+     211,
+     3451.4
+    ],
+    [
+     214,
+     3451.7
+    ],
+    [
+     282,
+     3457.1
+    ],
+    [
+     348,
+     3460.1
+    ],
+    [
+     404,
+     3462.7
+    ],
+    [
+     466,
+     3468.6
+    ],
+    [
+     536,
+     3472.2
+    ],
+    [
+     596,
+     3479.6
+    ],
+    [
+     661,
+     3488.1
+    ],
+    [
+     730,
+     3493.4
+    ],
+    [
+     807,
+     3497.4
+    ],
+    [
+     871,
+     3502.3
+    ],
+    [
+     941,
+     3504.7
+    ],
+    [
+     991,
+     3505.5
+    ],
+    [
+     994,
+     3505.7
+    ],
+    [
+     1067,
+     3511.4
+    ]
+   ]
+  },
+  {
+   "start": 3512.66,
+   "end": 3513.1,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "nada, vamos a decir.",
+   "marks": [
+    [
+     0,
+     3512.7
+    ]
+   ]
+  },
+  {
+   "start": 3514.3,
+   "end": 3519.42,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y me gustaría saber un poco que si podría explicar a qué vino ese cambio.",
+   "marks": [
+    [
+     0,
+     3514.3
+    ],
+    [
+     57,
+     3518.9
+    ]
+   ]
+  },
+  {
+   "start": 3519.74,
+   "end": 3670.86,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, yo, a ver si me permites, yo desde luego no creo que haya una correlación positiva entre que haya un gobierno y haya una posición más débil o más fuerte. Yo creo que es justo lo contrario. En este momento en el que Europa precisamente tiene una crisis muy importante en el este y el oriente de Europa, con esta guerra de Putin en Ucrania y el cuestionamiento de la identidad e integridad territorial de las naciones bálticas, va apuntando a todos los vecinos, a todos aquellos que pertenecieron a la órbita de la extinta Unión Soviética. Desde luego yo creo que podemos demostrar desde el sur que se puede tener una cooperación leal, clara, pero también constructiva y de prosperidad compartida con nuestros países vecinos del sur. Esa ha sido siempre mi ánimo, teniendo muy claro cuál es la defensa o cuál es mi objetivo como presidente del gobierno, que es la defensa del interés general. Y la defensa del interés general, por supuesto, tiene que ver con la soberanía, tiene que ver con el control de fronteras, tiene también que ver con la cooperación con los países de tránsito o de origen de esa migración irregular. Y yo creo que ahí, en términos globales, claramente las políticas públicas que hemos puesto en marcha desde el gobierno de España han sido positivas, con independencia de que efectivamente hemos sufrido esta crisis en Ceuta que estamos comentando. 2. Sobre el Sáhara Occidental. España continúa siendo el mayor proveedor de ayuda humanitaria en los campos de refugiados. 2. Ha habido, no solamente por parte de España, sino después de 50 años, una reflexión compartida por parte de muchos países que pertenecen al Consejo de Seguridad de Naciones Unidas y también de países europeos, de que quizá la posición de tener una solución de autonomía del Sáhara Occidental dentro de Marruecos pueda ser la solución más factible para resolver esta cuestión. Por tanto, yo no lo veo como que nosotros hayamos hecho una transacción de nada. Lo veo como un compromiso mayor por parte de España con un territorio que efectivamente Bueno, pues tenemos unos vínculos históricos que nadie niega y que, por tanto, nosotros no tenemos que quedarnos en un lamento, sino tenemos que abrir las puertas a una posición constructiva que pueda otorgar una salida y una solución a esta crisis que, insisto, dura más de cinco décadas.",
+   "marks": [
+    [
+     0,
+     3519.7
+    ],
+    [
+     56,
+     3522.7
+    ],
+    [
+     124,
+     3526.3
+    ],
+    [
+     161,
+     3528.4
+    ],
+    [
+     182,
+     3529.7
+    ],
+    [
+     196,
+     3530.3
+    ],
+    [
+     252,
+     3533.6
+    ],
+    [
+     313,
+     3537.6
+    ],
+    [
+     382,
+     3541.6
+    ],
+    [
+     458,
+     3546.0
+    ],
+    [
+     528,
+     3550.0
+    ],
+    [
+     545,
+     3550.7
+    ],
+    [
+     600,
+     3553.9
+    ],
+    [
+     676,
+     3559.2
+    ],
+    [
+     739,
+     3563.2
+    ],
+    [
+     751,
+     3563.8
+    ],
+    [
+     814,
+     3567.4
+    ],
+    [
+     881,
+     3570.1
+    ],
+    [
+     898,
+     3570.8
+    ],
+    [
+     956,
+     3573.8
+    ],
+    [
+     1021,
+     3576.4
+    ],
+    [
+     1089,
+     3579.9
+    ],
+    [
+     1129,
+     3581.8
+    ],
+    [
+     1148,
+     3583.9
+    ],
+    [
+     1231,
+     3588.1
+    ],
+    [
+     1304,
+     3592.2
+    ],
+    [
+     1377,
+     3596.4
+    ],
+    [
+     1380,
+     3597.4
+    ],
+    [
+     1386,
+     3597.7
+    ],
+    [
+     1408,
+     3598.9
+    ],
+    [
+     1471,
+     3605.1
+    ],
+    [
+     1500,
+     3607.3
+    ],
+    [
+     1503,
+     3608.9
+    ],
+    [
+     1537,
+     3611.3
+    ],
+    [
+     1608,
+     3616.7
+    ],
+    [
+     1683,
+     3620.1
+    ],
+    [
+     1747,
+     3628.0
+    ],
+    [
+     1825,
+     3636.0
+    ],
+    [
+     1879,
+     3640.2
+    ],
+    [
+     1896,
+     3641.1
+    ],
+    [
+     1960,
+     3644.3
+    ],
+    [
+     1963,
+     3644.8
+    ],
+    [
+     2030,
+     3649.8
+    ],
+    [
+     2111,
+     3653.8
+    ],
+    [
+     2181,
+     3659.6
+    ],
+    [
+     2257,
+     3664.5
+    ],
+    [
+     2320,
+     3669.3
+    ]
+   ]
+  },
+  {
+   "start": 3671.04,
+   "end": 3673.16,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "No creo que el pueblo saharaui esté muy contento.",
+   "marks": [
+    [
+     0,
+     3671.0
+    ]
+   ]
+  },
+  {
+   "start": 3673.16,
+   "end": 3741.36,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, insisto, creo que tenemos que desde luego fijarnos en lo que propone Naciones Unidas, en la resolución del Consejo de Seguridad de Naciones Unidas, en la apuesta que se ha hecho por parte no solamente de Estados Unidos, sino principalmente de todos los países europeos, la mayor parte de países europeos. Muchas veces se dice, no, es que España, Sáhara Occidental cambió la posición. No, no, ha habido una reconsideración también por parte de muchos países después de cinco décadas de estancamiento para ver qué otras opciones pueden ser positivas para lograr una solución que yo creo que a todos nos debería importar, desde luego primordialmente a España. España. Por tanto, ahí no ha habido una transacción, ha habido una convicción de que España debe jugar y puede jugar un papel importante en la resolución de este conflicto. Insisto, también hemos incorporado el debate sobre la nacionalidad del pueblo de los saharauis, de la nacionalidad española. En definitiva, herramientas, palancas, que en coordinación con Naciones Unidas estamos ofreciendo para ser parte activa en la solución.",
+   "marks": [
+    [
+     0,
+     3673.2
+    ],
+    [
+     68,
+     3680.3
+    ],
+    [
+     147,
+     3684.2
+    ],
+    [
+     208,
+     3687.0
+    ],
+    [
+     286,
+     3691.1
+    ],
+    [
+     312,
+     3692.3
+    ],
+    [
+     353,
+     3694.3
+    ],
+    [
+     391,
+     3695.7
+    ],
+    [
+     437,
+     3703.0
+    ],
+    [
+     511,
+     3706.8
+    ],
+    [
+     584,
+     3712.6
+    ],
+    [
+     656,
+     3716.5
+    ],
+    [
+     664,
+     3716.8
+    ],
+    [
+     672,
+     3716.9
+    ],
+    [
+     727,
+     3718.7
+    ],
+    [
+     790,
+     3722.8
+    ],
+    [
+     837,
+     3725.1
+    ],
+    [
+     875,
+     3727.2
+    ],
+    [
+     952,
+     3731.8
+    ],
+    [
+     962,
+     3732.4
+    ],
+    [
+     1049,
+     3738.5
+    ]
+   ]
+  },
+  {
+   "start": 3741.9,
+   "end": 3763.06,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Nos quedan cinco minutillos. No me puedo ir sin preguntar por Oriente Medio. Por un lado, el conflicto de Irán. Bueno, lo que más me interesa aquí es tu evaluación o tu visión acerca de si fue o no un error de Estados Unidos meterse en una guerra de la que parece que no puede ganar y de la que parece que no quiere salirse.",
+   "marks": [
+    [
+     0,
+     3741.9
+    ],
+    [
+     29,
+     3743.4
+    ],
+    [
+     70,
+     3745.1
+    ],
+    [
+     77,
+     3745.7
+    ],
+    [
+     112,
+     3749.5
+    ],
+    [
+     130,
+     3751.3
+    ],
+    [
+     189,
+     3755.4
+    ],
+    [
+     247,
+     3758.4
+    ],
+    [
+     295,
+     3761.9
+    ]
+   ]
+  },
+  {
+   "start": 3763.4,
+   "end": 3876.24,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, yo creo que eso es una pregunta retórica. Un poco sí, la verdad. Es que yo creo que no hay nadie que defienda nada. de lo que se está haciendo allí. Además, fíjate, ya conocéis mi posición y estoy convencido de que en esto podemos estar todos muy de acuerdo. Al final, a Europa esto no le ayuda nada. No le ayuda en términos a los ciudadanos que, oye, ya después del shock energético y el aumento del coste de la vida con la guerra de Ucrania, de repente nos vuelve con el impacto de Irán. Pero desde el punto de vista de más, de nuevo, de Ucrania, es que legitima también el discurso indirectamente de Putin de cuestionamiento de la legalidad internacional y de la integridad territorial. Por tanto, yo creo que a todas luces, Europa ha tenido una posición que yo creo que es correcta, de no involucrarse en este conflicto, de marcar distancias, como se hizo hace 20 años en Irak. y esperar que se resuelva este conflicto que yo creo que en parte, en buena medida, pues también se ha llevado por delante las expectativas republicanas en las midterm. Yo fíjate que una anécdota que cuento en muchas ocasiones, un colaborador mío, antes de las elecciones presidenciales en Estados Unidos, cuando estábamos en la Asamblea General de Naciones Unidas, en el hotel en el que solemos alojarnos cuando vamos a la Asamblea, pues se encontró con dos mujeres en el restaurante Americanas que estaban hablando de política Y él se metió un poco en la conversación a ver a quién iban a votar o no. Y entonces estas dos mujeres dijeron, mira, en Nueva York, que es un estado muy demócrata, dijeron, mira, nosotros somos demócratas, pero vamos a votar por Trump porque necesitamos a alguien que resuelva los conflictos que tenemos encima de la mesa. Recordemos que Trump decía antes de las elecciones que iba a resolver la crisis de Ucrania, la guerra en Ucrania, antes incluso de tomar posesión como presidente.",
+   "marks": [
+    [
+     0,
+     3763.4
+    ],
+    [
+     49,
+     3765.3
+    ],
+    [
+     61,
+     3766.3
+    ],
+    [
+     72,
+     3767.8
+    ],
+    [
+     117,
+     3770.7
+    ],
+    [
+     123,
+     3771.4
+    ],
+    [
+     156,
+     3773.3
+    ],
+    [
+     184,
+     3775.7
+    ],
+    [
+     250,
+     3779.0
+    ],
+    [
+     266,
+     3781.1
+    ],
+    [
+     308,
+     3786.2
+    ],
+    [
+     370,
+     3789.3
+    ],
+    [
+     429,
+     3792.0
+    ],
+    [
+     491,
+     3796.5
+    ],
+    [
+     497,
+     3796.7
+    ],
+    [
+     547,
+     3799.5
+    ],
+    [
+     635,
+     3805.3
+    ],
+    [
+     697,
+     3808.4
+    ],
+    [
+     711,
+     3809.4
+    ],
+    [
+     772,
+     3815.6
+    ],
+    [
+     842,
+     3822.9
+    ],
+    [
+     889,
+     3826.3
+    ],
+    [
+     903,
+     3827.3
+    ],
+    [
+     965,
+     3830.9
+    ],
+    [
+     1045,
+     3834.6
+    ],
+    [
+     1058,
+     3835.6
+    ],
+    [
+     1117,
+     3838.3
+    ],
+    [
+     1202,
+     3842.3
+    ],
+    [
+     1270,
+     3845.1
+    ],
+    [
+     1340,
+     3849.2
+    ],
+    [
+     1418,
+     3852.9
+    ],
+    [
+     1467,
+     3855.3
+    ],
+    [
+     1492,
+     3856.5
+    ],
+    [
+     1530,
+     3858.4
+    ],
+    [
+     1598,
+     3861.2
+    ],
+    [
+     1675,
+     3864.7
+    ],
+    [
+     1742,
+     3867.5
+    ],
+    [
+     1753,
+     3867.9
+    ],
+    [
+     1815,
+     3872.6
+    ],
+    [
+     1888,
+     3875.7
+    ]
+   ]
+  },
+  {
+   "start": 3876.24,
+   "end": 3877.16,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "24 horas, hijo.",
+   "marks": [
+    [
+     0,
+     3876.2
+    ]
+   ]
+  },
+  {
+   "start": 3906.6,
+   "end": 3912.14,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Es una situación muy peligrosa del presente y el futuro de Palestina y de la estabilidad de la región.",
+   "marks": [
+    [
+     0,
+     3906.6
+    ],
+    [
+     69,
+     3910.8
+    ]
+   ]
+  },
+  {
+   "start": 3912.42,
+   "end": 3917.56,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, sobre el tema de Palestina, creo que hemos pasado por un proceso parecido, tú y yo, ahora",
+   "marks": [
+    [
+     0,
+     3912.4
+    ],
+    [
+     61,
+     3915.6
+    ]
+   ]
+  },
+  {
+   "start": 3917.56,
+   "end": 3918.3,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "te cuento por qué.",
+   "marks": [
+    [
+     0,
+     3917.6
+    ]
+   ]
+  },
+  {
+   "start": 3919.2,
+   "end": 3969.24,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Yo cuando fui al podcast de Jordi Wild, me preguntaron si, habían pasado muy pocos meses del 7 de octubre de 2023, del ataque de Hamas, Me preguntaron si aquello era un genocidio. Yo dije que con la definición de genocidio en la mano, creía que no lo era, porque había bombardeos indiscriminados, había crímenes de guerra, pero todavía no se podía, para mí, catalogar de genocidio. Una opinión que cambie cuando Israel toma el paso de Rafa y empieza a crear una hambruna planificada en Gaza. Creo que ya sí, era inequívoco. Al principio, también desde el gobierno, se evitaba utilizar la palabra genocidio, luego se empezó a utilizar. ¿Qué fue a vosotros lo que os hizo...?",
+   "marks": [
+    [
+     0,
+     3919.2
+    ],
+    [
+     66,
+     3925.6
+    ],
+    [
+     126,
+     3929.6
+    ],
+    [
+     180,
+     3932.0
+    ],
+    [
+     192,
+     3932.6
+    ],
+    [
+     251,
+     3937.4
+    ],
+    [
+     339,
+     3942.4
+    ],
+    [
+     382,
+     3947.0
+    ],
+    [
+     412,
+     3948.8
+    ],
+    [
+     471,
+     3953.8
+    ],
+    [
+     492,
+     3955.6
+    ],
+    [
+     524,
+     3961.5
+    ],
+    [
+     546,
+     3962.8
+    ],
+    [
+     623,
+     3966.8
+    ],
+    [
+     635,
+     3967.4
+    ]
+   ]
+  },
+  {
+   "start": 3969.24,
+   "end": 4273.04,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "La misma evolución que a ti, Borja. Creo que es de puro sentido común. No solamente lo estamos diciendo nosotros, sino que lo están diciendo los propios relatores de Naciones Unidas y expertos. Por ejemplo, la Premio Nobel de la Paz, nombrada hace escasas semanas, una muy relevante abogada sudafricana, ha defendido precisamente el fin de la impunidad y la denuncia del genocidio en Gaza. Por tanto, desde ese punto de vista, digamos que la evolución ha sido la que tú también has señalado. Y creo que la paradoja de todo esto es que yo, por ejemplo, fui también a visitar los kibbutz después del 7 de octubre. Me llamó particularmente la atención que jamás había atentado en kibbutz progresistas de gente judía que era pro de la cooperación y el entendimiento con los palestinos de la Franja de Gaza. Por ejemplo, me contaban que eran personas que cuando había algún tipo de enfermedad se llevaban a los palestinos a cruzar la frontera a hospitales israelíes. Es decir, que Hamas también perpetró un atentado con esa intencionalidad, con la de romper puentes, con la de atacar a aquella población judía que precisamente lo que abogaba era por una coexistencia pacífica con los palestinos. Por tanto, nosotros condenamos los atentados, exigimos la liberación de los secuestrados por jamás y también hay una reflexión que desde España yo creo que yo le he dicho en muchas ocasiones, sobre todo con el gobierno de Israel, nosotros hemos sufrido el terrorismo, sabemos lo que implica el terrorismo y por tanto no podemos sino solidarizarnos con aquellas sociedades que sufren el terrorismo, como es el caso de Israel. Pero dicho lo cual es un error considerar que el terrorismo solamente se responde desde un punto de vista securitario. Luego ya está la derivada del genocidio que antes tú planteabas, pero es evidente que hoy si miramos después de los atentados y la respuesta que ha dado Israel, hoy Israel es un país mucho más aislado desde el punto de vista de la comunidad internacional No hay más que ver el discurso de Netanyahu en la Asamblea General de Naciones Unidas el pasado septiembre, como el mundo le dio la espalda, se fue. Y en segundo lugar, ¿es hoy Israel una sociedad más segura? Yo creo que no. Yo creo que hoy esa inseguridad se palpa porque tiene una inestabilidad mayor. Es más, ¿hoy jamás es más fuerte desde el punto de vista de ese desafío securitario que antes de los atentados y la guerra? Probablemente desde el punto de vista operativo sí, pero desde el punto de vista de la semilla y la política, desde luego creo que podemos convenir en que no. Es hoy políticamente más fuerte porque se ha ahondado ese agravio y yo creo que es muy importante por eso poner encima de la mesa no solamente soluciones políticas en lo urgente sino también en lo importante. En lo urgente es lo que tú comentabas, la ayuda humanitaria, la reconstrucción de la Franja de Gaza, el fin de los asentamientos en Cisjordania, pero por otro lado también el reconocimiento del Estado de Palestina, porque también tenemos que dar un horizonte de viabilidad política a la gente de Palestina. Y creo que además eso sería en interés de la propia Israel. Fíjate que yo mis conversaciones, por ejemplo, con Mahmoud Abbas y con la autoridad palestina que necesita ser reformada, y ya con esto termino un poco la reflexión, ellos me han dicho, nosotros estamos dispuestos a que ese Estado de Palestina no cuente con una seguridad propia, con unas fuerzas armadas propias. Es decir, están negando y están, digamos, cediendo uno de los aspectos fundamentales de la soberanía de un Estado, como es, por ejemplo, la seguridad y la defensa a la cual antes hemos hecho referencia. Por tanto, creo que hay elementos políticos de fondo que claramente invitan a ser valientes y culminar este proceso con el reconocimiento del Estado de Palestina. Nosotros que hemos dicho, oye, mientras la comunidad internacional en su amplia mayoría ya reconoce el Estado de Palestina, hagámoslo también a nivel de Naciones Unidas. Sigamos dando esos pasos porque esa llama o esa bandera necesitamos mantenerlas y de verdad queremos que la sociedad palestina abrace fórmulas políticas y no la ira que efectivamente encuentra su superversión absoluta en la banda terrorista de jamás.",
+   "marks": [
+    [
+     0,
+     3969.2
+    ],
+    [
+     36,
+     3971.2
+    ],
+    [
+     56,
+     3972.4
+    ],
+    [
+     71,
+     3973.6
+    ],
+    [
+     132,
+     3977.8
+    ],
+    [
+     194,
+     3984.1
+    ],
+    [
+     210,
+     3985.3
+    ],
+    [
+     283,
+     3991.1
+    ],
+    [
+     358,
+     3996.2
+    ],
+    [
+     390,
+     3998.7
+    ],
+    [
+     427,
+     4001.0
+    ],
+    [
+     492,
+     4006.3
+    ],
+    [
+     543,
+     4011.2
+    ],
+    [
+     612,
+     4017.7
+    ],
+    [
+     698,
+     4024.3
+    ],
+    [
+     762,
+     4031.0
+    ],
+    [
+     803,
+     4034.2
+    ],
+    [
+     828,
+     4035.4
+    ],
+    [
+     900,
+     4039.4
+    ],
+    [
+     962,
+     4043.5
+    ],
+    [
+     972,
+     4043.8
+    ],
+    [
+     1046,
+     4049.6
+    ],
+    [
+     1122,
+     4054.0
+    ],
+    [
+     1191,
+     4061.1
+    ],
+    [
+     1195,
+     4061.5
+    ],
+    [
+     1284,
+     4069.4
+    ],
+    [
+     1347,
+     4073.9
+    ],
+    [
+     1410,
+     4077.1
+    ],
+    [
+     1485,
+     4082.7
+    ],
+    [
+     1567,
+     4087.3
+    ],
+    [
+     1616,
+     4090.4
+    ],
+    [
+     1630,
+     4091.4
+    ],
+    [
+     1704,
+     4097.2
+    ],
+    [
+     1735,
+     4100.2
+    ],
+    [
+     1775,
+     4104.2
+    ],
+    [
+     1844,
+     4109.1
+    ],
+    [
+     1907,
+     4112.2
+    ],
+    [
+     1963,
+     4114.8
+    ],
+    [
+     2034,
+     4117.7
+    ],
+    [
+     2106,
+     4121.0
+    ],
+    [
+     2139,
+     4124.4
+    ],
+    [
+     2163,
+     4126.2
+    ],
+    [
+     2199,
+     4129.1
+    ],
+    [
+     2215,
+     4130.3
+    ],
+    [
+     2223,
+     4130.9
+    ],
+    [
+     2294,
+     4135.9
+    ],
+    [
+     2297,
+     4136.5
+    ],
+    [
+     2354,
+     4142.0
+    ],
+    [
+     2418,
+     4148.9
+    ],
+    [
+     2432,
+     4149.4
+    ],
+    [
+     2493,
+     4152.2
+    ],
+    [
+     2557,
+     4159.7
+    ],
+    [
+     2577,
+     4160.5
+    ],
+    [
+     2622,
+     4165.7
+    ],
+    [
+     2683,
+     4171.7
+    ],
+    [
+     2755,
+     4175.3
+    ],
+    [
+     2786,
+     4177.3
+    ],
+    [
+     2813,
+     4178.6
+    ],
+    [
+     2890,
+     4183.6
+    ],
+    [
+     2961,
+     4187.4
+    ],
+    [
+     3045,
+     4192.5
+    ],
+    [
+     3093,
+     4195.9
+    ],
+    [
+     3111,
+     4196.7
+    ],
+    [
+     3153,
+     4201.5
+    ],
+    [
+     3171,
+     4202.2
+    ],
+    [
+     3251,
+     4206.0
+    ],
+    [
+     3319,
+     4209.3
+    ],
+    [
+     3387,
+     4212.9
+    ],
+    [
+     3467,
+     4217.6
+    ],
+    [
+     3538,
+     4224.6
+    ],
+    [
+     3607,
+     4227.1
+    ],
+    [
+     3670,
+     4230.3
+    ],
+    [
+     3674,
+     4230.5
+    ],
+    [
+     3748,
+     4236.7
+    ],
+    [
+     3822,
+     4242.0
+    ],
+    [
+     3833,
+     4242.4
+    ],
+    [
+     3906,
+     4247.7
+    ],
+    [
+     3983,
+     4251.6
+    ],
+    [
+     4003,
+     4253.3
+    ],
+    [
+     4051,
+     4257.2
+    ],
+    [
+     4137,
+     4262.2
+    ],
+    [
+     4221,
+     4271.6
+    ]
+   ]
+  },
+  {
+   "start": 4273.58,
+   "end": 4317.2,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pues sí, hay un tema que no nos va a dar tiempo a tocar, pero que, mira, como también digo lo malo y muchas veces somos críticos con el gobierno, hay un tema que me gustaría felicitarte personalmente y es por el tema de la transición energética en España. El otro día, un dato que, bueno, yo soy un firme convencido del tema de las energías renovables, y el otro día, por primera vez, si miramos las fuentes de generación de los últimos 12 meses, vimos que la solar, por primera vez, fue la energía principal, la fuente de energía eléctrica principal del país, y creo que se ha hecho un gran trabajo en ese aspecto desde 2018 que se empezó a instalar solar en España, creo que hay que darle todavía un toque al almacenamiento, a la red",
+   "marks": [
+    [
+     0,
+     4273.6
+    ],
+    [
+     48,
+     4275.8
+    ],
+    [
+     108,
+     4279.3
+    ],
+    [
+     174,
+     4281.9
+    ],
+    [
+     248,
+     4288.1
+    ],
+    [
+     256,
+     4288.7
+    ],
+    [
+     305,
+     4292.0
+    ],
+    [
+     372,
+     4295.9
+    ],
+    [
+     440,
+     4299.6
+    ],
+    [
+     510,
+     4304.0
+    ],
+    [
+     575,
+     4307.6
+    ],
+    [
+     633,
+     4311.4
+    ],
+    [
+     699,
+     4314.7
+    ]
+   ]
+  },
+  {
+   "start": 4317.2,
+   "end": 4318.14,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "eléctrica y tal, Pero",
+   "marks": [
+    [
+     0,
+     4317.2
+    ]
+   ]
+  },
+  {
+   "start": 4318.14,
+   "end": 4321.6,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "me parece que se ha hecho un muy buen trabajo y quería decirlo ya",
+   "marks": [
+    [
+     0,
+     4318.1
+    ],
+    [
+     55,
+     4320.6
+    ]
+   ]
+  },
+  {
+   "start": 4321.6,
+   "end": 4323.68,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "que también decimos lo",
+   "marks": [
+    [
+     0,
+     4321.6
+    ]
+   ]
+  },
+  {
+   "start": 4323.68,
+   "end": 4324.3,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "bueno y lo malo.",
+   "marks": [
+    [
+     0,
+     4323.7
+    ]
+   ]
+  },
+  {
+   "start": 4324.34,
+   "end": 4333.18,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Eso es soberanía, porque claro, al final importar combustibles fósiles que no tenemos, pues eso no es soberanía. Y luego yo creo que hay un elemento de",
+   "marks": [
+    [
+     0,
+     4324.3
+    ],
+    [
+     78,
+     4329.5
+    ],
+    [
+     113,
+     4331.4
+    ],
+    [
+     137,
+     4332.6
+    ]
+   ]
+  },
+  {
+   "start": 4333.18,
+   "end": 4344.92,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "riqueza, sobre todo para la reindustrialización, para que toda aquella industria que busque un lugar en el que encontrar energía barata, industria electrointensiva, pueda instalarse en España, crear empleo y mejorar la productividad de la que hablábamos antes.",
+   "marks": [
+    [
+     0,
+     4333.2
+    ],
+    [
+     85,
+     4336.9
+    ],
+    [
+     171,
+     4341.3
+    ],
+    [
+     243,
+     4344.4
+    ]
+   ]
+  },
+  {
+   "start": 4344.92,
+   "end": 4399.46,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Y en territorios donde, por ejemplo, Extremadura o Andalucía, el Valle del Hidrógeno que se está construyendo en Huelva, por ejemplo, donde claramente la reindustrialización basada en los combustibles fósiles no eran territorios interesantes para establecer esa industria. Bueno, yo creo que sí, que efectivamente una de las grandes transformaciones de España es la electrificación y la apuesta por las renovables. Y tenemos que continuarla. Los síntomas ahora mismo que está habiendo de frenazo a las renovables o de imposición al sol de nuevo, como se están planteando por parte de algunos gobiernos autonómicos, el de Castilla y León, más recientemente me parecen un inmenso error. Es que es como muy contraintuitivo poner en el país del sol un impuesto al sol, que encima además nos sale a cuenta cuando hablamos del bolsillo de los... Si",
+   "marks": [
+    [
+     0,
+     4344.9
+    ],
+    [
+     75,
+     4351.3
+    ],
+    [
+     154,
+     4356.1
+    ],
+    [
+     258,
+     4364.3
+    ],
+    [
+     273,
+     4364.8
+    ],
+    [
+     325,
+     4367.0
+    ],
+    [
+     403,
+     4371.1
+    ],
+    [
+     415,
+     4371.6
+    ],
+    [
+     442,
+     4373.6
+    ],
+    [
+     485,
+     4375.8
+    ],
+    [
+     546,
+     4382.6
+    ],
+    [
+     621,
+     4385.5
+    ],
+    [
+     685,
+     4388.8
+    ],
+    [
+     692,
+     4389.2
+    ],
+    [
+     757,
+     4395.0
+    ],
+    [
+     821,
+     4398.1
+    ],
+    [
+     840,
+     4399.0
+    ]
+   ]
+  },
+  {
+   "start": 4399.46,
+   "end": 4406.38,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Arabia Saudí cuando descubre petróleo decide no explotarlo y decide no, vamos a poner trabas a sacar el petróleo, pues no tiene ningún sentido,",
+   "marks": [
+    [
+     0,
+     4399.5
+    ],
+    [
+     78,
+     4403.1
+    ]
+   ]
+  },
+  {
+   "start": 4406.46,
+   "end": 4406.88,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "ya que algo que",
+   "marks": [
+    [
+     0,
+     4406.5
+    ]
+   ]
+  },
+  {
+   "start": 4406.88,
+   "end": 4407.4,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "tenemos...",
+   "marks": [
+    [
+     0,
+     4406.9
+    ]
+   ]
+  },
+  {
+   "start": 4407.4,
+   "end": 4447.72,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Es muy contraintuitivo, es poco racional y eso también te demuestra cómo también el debate muchas veces político se ideologiza de tal manera que cosas que claramente tienen sostén científico y evidencia empírica, como es el caso de las renovables, pues donde yo veo que tenemos todavía trabajo que hacer es, como tú bien comentabas antes en el tema del almacenamiento, donde creo que estamos haciendo muchas cosas, también el desarrollo de las eólicas y eso exige una interlocución con el territorio muy importante de generación de oportunidades y luego también el offshore, donde yo creo que hemos hecho una reglamentación interesante.",
+   "marks": [
+    [
+     0,
+     4407.4
+    ],
+    [
+     73,
+     4411.5
+    ],
+    [
+     145,
+     4417.6
+    ],
+    [
+     224,
+     4423.2
+    ],
+    [
+     294,
+     4427.7
+    ],
+    [
+     353,
+     4430.4
+    ],
+    [
+     440,
+     4435.4
+    ],
+    [
+     515,
+     4439.9
+    ],
+    [
+     589,
+     4444.9
+    ]
+   ]
+  },
+  {
+   "start": 4447.94,
+   "end": 4448.8,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, la he visto, la he visto.",
+   "marks": [
+    [
+     0,
+     4447.9
+    ]
+   ]
+  },
+  {
+   "start": 4448.82,
+   "end": 4450.28,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Estamos empezando ahora a ver",
+   "marks": [
+    [
+     0,
+     4448.8
+    ]
+   ]
+  },
+  {
+   "start": 4450.28,
+   "end": 4451.02,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "si hay el espera",
+   "marks": [
+    [
+     0,
+     4450.3
+    ]
+   ]
+  },
+  {
+   "start": 4451.02,
+   "end": 4497.62,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "en España de esa tecnología. Para que no suceda como ha sucedido en la superficie terrestre, que se construya donde uno quiera. Regulemos, veamos exactamente también con el territorio cuáles son las zonas donde se pueden implantar este tipo de energías. Y finalmente, yo creo que es importante este debate, lo que pasa es que esto para otro podcast, que hoy estaré encantado de acompañarte, y es todo el tema de los centros de datos. Ahora hay un debate muy interesante en Estados Unidos, que yo creo que también ha sido uno de los elementos de rechazo al Partido Republicano y de victoria del Partido Demócrata, de dónde y qué recursos utilizan los centros de datos. Y eso es otro debate, pero yo creo que España, de nuevo, ahí se ha situado en términos de sostenibilidad y de soberanía del dato a la vanguardia de Europa.",
+   "marks": [
+    [
+     0,
+     4451.0
+    ],
+    [
+     29,
+     4453.2
+    ],
+    [
+     65,
+     4456.3
+    ],
+    [
+     128,
+     4461.5
+    ],
+    [
+     146,
+     4462.9
+    ],
+    [
+     221,
+     4466.0
+    ],
+    [
+     254,
+     4468.7
+    ],
+    [
+     294,
+     4470.2
+    ],
+    [
+     354,
+     4473.2
+    ],
+    [
+     416,
+     4476.3
+    ],
+    [
+     434,
+     4477.0
+    ],
+    [
+     489,
+     4479.6
+    ],
+    [
+     545,
+     4482.7
+    ],
+    [
+     622,
+     4487.5
+    ],
+    [
+     668,
+     4489.7
+    ],
+    [
+     682,
+     4490.8
+    ],
+    [
+     743,
+     4494.4
+    ]
+   ]
+  },
+  {
+   "start": 4498.28,
+   "end": 4506.9,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pues vamos a acabar esta entrevista con la última pregunta ya súper rápida, que la hacemos a todo el mundo y que a mí me encanta hacerle a la gente. No se lo haga de",
+   "marks": [
+    [
+     0,
+     4498.3
+    ],
+    [
+     68,
+     4502.7
+    ],
+    [
+     118,
+     4505.3
+    ],
+    [
+     149,
+     4506.3
+    ]
+   ]
+  },
+  {
+   "start": 4506.9,
+   "end": 4507.48,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "broncano, ¿no?",
+   "marks": [
+    [
+     0,
+     4506.9
+    ]
+   ]
+  },
+  {
+   "start": 4507.62,
+   "end": 4519.0,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "No, no, no, no va a hacer eso, no, espero. Hombre, sería interesante saber cómo invierte un periodista, pero no, no me voy a meter ahí. Bueno, es público. Ah, es público, es verdad. Si lo miramos el otro día, es verdad.",
+   "marks": [
+    [
+     0,
+     4507.6
+    ],
+    [
+     43,
+     4511.2
+    ],
+    [
+     57,
+     4511.7
+    ],
+    [
+     125,
+     4514.0
+    ],
+    [
+     136,
+     4514.5
+    ],
+    [
+     155,
+     4516.3
+    ],
+    [
+     182,
+     4517.3
+    ],
+    [
+     188,
+     4517.7
+    ]
+   ]
+  },
+  {
+   "start": 4519.28,
+   "end": 4521.02,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Yo tengo nada.",
+   "marks": [
+    [
+     0,
+     4519.3
+    ]
+   ]
+  },
+  {
+   "start": 4521.1,
+   "end": 4525.82,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muy interesante, porque aquí hablamos también mucho de educación financiera. Bueno, más allá de eso, ¿cuál es tu siglo favorito y por qué?",
+   "marks": [
+    [
+     0,
+     4521.1
+    ],
+    [
+     77,
+     4523.1
+    ],
+    [
+     88,
+     4523.5
+    ]
+   ]
+  },
+  {
+   "start": 4526.74,
+   "end": 4530.22,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, yo creo que es el siglo XXI. Claramente es el siglo XXI. Es que no vale decir",
+   "marks": [
+    [
+     0,
+     4526.7
+    ],
+    [
+     36,
+     4528.8
+    ],
+    [
+     59,
+     4529.4
+    ],
+    [
+     64,
+     4529.9
+    ]
+   ]
+  },
+  {
+   "start": 4529.88,
+   "end": 4531.28,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "el XXI...",
+   "marks": [
+    [
+     0,
+     4529.9
+    ]
+   ]
+  },
+  {
+   "start": 4531.28,
+   "end": 4532.34,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No, porque yo creo que...",
+   "marks": [
+    [
+     0,
+     4531.3
+    ]
+   ]
+  },
+  {
+   "start": 4532.34,
+   "end": 4536.1,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Todo el mundo dice el XXI porque es cuando mejor se ha vivido y todo mejor, pero...",
+   "marks": [
+    [
+     0,
+     4532.3
+    ],
+    [
+     55,
+     4534.4
+    ]
+   ]
+  },
+  {
+   "start": 4536.1,
+   "end": 4596.58,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No, no por eso, pero yo creo que desde el punto de vista político, Borja, yo creo que es un siglo y es una década tan importante, tan necesaria y tan interesante Desde el punto de vista de las revoluciones que estamos viviendo y la necesidad de construir contratos sociales nuevos, que para alguien que ama la política, como es mi caso, es un momento súper interesante. Ahora que estamos hablando tanto de inteligencia artificial, que quizá esto lo hemos dejado un poco para el futuro, la intervención pública, la regulación a escala supranacional, regional, en el caso europeo y también nacional, a mí me anima. Es decir, creo que son debates que realmente son muy de fondo, son muy de construcción de la sociedad presente y futura y que exigen un compromiso político redoblado, ¿no? Entonces, bueno, a ver, probablemente sea lo esperable, lo previsible, pero realmente estamos viviendo un momento que para alguien que ama la política, como es mi caso, es un momento muy interesante y muy necesario estar comprometido.",
+   "marks": [
+    [
+     0,
+     4536.1
+    ],
+    [
+     51,
+     4537.9
+    ],
+    [
+     107,
+     4540.9
+    ],
+    [
+     180,
+     4544.7
+    ],
+    [
+     255,
+     4548.9
+    ],
+    [
+     328,
+     4552.7
+    ],
+    [
+     370,
+     4557.1
+    ],
+    [
+     403,
+     4558.8
+    ],
+    [
+     475,
+     4561.4
+    ],
+    [
+     562,
+     4568.9
+    ],
+    [
+     613,
+     4574.0
+    ],
+    [
+     623,
+     4574.2
+    ],
+    [
+     684,
+     4578.7
+    ],
+    [
+     749,
+     4583.1
+    ],
+    [
+     785,
+     4584.7
+    ],
+    [
+     841,
+     4587.9
+    ],
+    [
+     920,
+     4591.4
+    ],
+    [
+     984,
+     4594.5
+    ]
+   ]
+  },
+  {
+   "start": 4597.06,
+   "end": 4601.28,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Perfecto, pues ya estaríamos. Si quieres despedirte de la gente, tienes tu cámara a tu disposición.",
+   "marks": [
+    [
+     0,
+     4597.1
+    ],
+    [
+     30,
+     4598.1
+    ],
+    [
+     75,
+     4600.3
+    ]
+   ]
+  },
+  {
+   "start": 4600.96,
+   "end": 4641.0,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Bueno, yo lo que diría es que vimos, por ejemplo, al Papa León XIV participar en el proceso electoral de la Smith Term y recogiendo un poco el guante de lo que dijo Patti Smith cuando recogió el Premio Princesa de Asturias, como sabéis ella es una cantautora estadounidense, lo importante es el voto, ahora lo importante es el voto y creo que efectivamente lo importante es que la gente vaya a votar, que vote lo que quiera, pero que vote, La legitimidad con la que debe contar el próximo gobierno tiene que ser total y absoluta para afrontar los grandes debates que tenemos por delante.",
+   "marks": [
+    [
+     0,
+     4601.0
+    ],
+    [
+     58,
+     4606.7
+    ],
+    [
+     121,
+     4611.0
+    ],
+    [
+     184,
+     4614.2
+    ],
+    [
+     259,
+     4619.6
+    ],
+    [
+     332,
+     4623.9
+    ],
+    [
+     394,
+     4627.9
+    ],
+    [
+     459,
+     4633.0
+    ],
+    [
+     520,
+     4638.0
+    ]
+   ]
+  },
+  {
+   "start": 4641.24,
+   "end": 4660.02,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Bueno, pues con esa reflexión acabamos la entrevista. Muchísimas gracias por habernos acompañado y al resto también gracias por habernos visto un día más en Memorias de Pez y esperamos seguir la campaña a tope y recordemos también que el día de las elecciones vamos a hacer un especial para seguirlas en directo. Así que nada, muchas gracias.",
+   "marks": [
+    [
+     0,
+     4641.2
+    ],
+    [
+     54,
+     4643.4
+    ],
+    [
+     86,
+     4644.6
+    ],
+    [
+     154,
+     4648.9
+    ],
+    [
+     212,
+     4653.6
+    ],
+    [
+     277,
+     4656.8
+    ],
+    [
+     313,
+     4658.9
+    ]
+   ]
+  },
+  {
+   "start": 4660.46,
+   "end": 4662.56,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Pedro Sánchez, nos vemos en",
+   "marks": [
+    [
+     0,
+     4660.5
+    ]
+   ]
+  },
+  {
+   "start": 4662.56,
+   "end": 4663.6,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "otra ocasión, espero.",
+   "marks": [
+    [
+     0,
+     4662.6
+    ]
+   ]
+  },
+  {
+   "start": 4663.68,
+   "end": 4665.36,
+   "label": "SPEAKER_01",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Claro que sí, encantado, un placer.",
+   "marks": [
+    [
+     0,
+     4663.7
+    ]
+   ]
+  }
+ ]
+}

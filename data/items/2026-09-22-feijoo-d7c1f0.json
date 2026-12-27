@@ -1,0 +1,4177 @@
+{
+ "id": "2026-09-22-feijoo-d7c1f0",
+ "date": "2026-09-22",
+ "expected_person": "Alberto Núñez Feijóo",
+ "kind": "other",
+ "outlet": "Partido Popular YouTube",
+ "title": "DIRECTO 🔵 Feijóo junto a Manfred Weber y Juan Jesús Vivas ofrecen una rueda de prensa desde Ceuta",
+ "url": "https://www.youtube.com/watch?v=foqYo207ubw",
+ "language": "es",
+ "duration_s": 6855.15,
+ "sha256": "3817fa9caf0ef738d8446a06b736d9698d175cf7e5d72f72dfd8c720ad531f3a",
+ "fetched_at": "2026-10-26T16:24:01+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T12:16:12+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_02": {
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "decision": "match",
+   "reason": "sim 0.92, next 0.45",
+   "talk_s": 960.0
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.35 < 0.65",
+   "talk_s": 386.9
+  },
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.32 < 0.65",
+   "talk_s": 53.1
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.31 < 0.65",
+   "talk_s": 86.0
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.27 < 0.65",
+   "talk_s": 49.7
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "unknown",
+   "reason": "best sim 0.26 < 0.65",
+   "talk_s": 914.0
+  },
+  "SPEAKER_06": {
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "decision": "unknown",
+   "reason": "best sim 0.22 < 0.65",
+   "talk_s": 375.1
+  }
+ },
+ "turns": [
+  {
+   "start": 3102.99,
+   "end": 3108.77,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Moody, cuando puedas. Que ya estamos dentro, ¿eh? Nosotros estamos.",
+   "marks": [
+    [
+     0,
+     3103.0
+    ],
+    [
+     22,
+     3104.0
+    ],
+    [
+     50,
+     3107.9
+    ]
+   ]
+  },
+  {
+   "start": 3109.23,
+   "end": 3151.52,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Buenas tardes a todos. Un apoyo para el sonido, por favor.",
+   "marks": [
+    [
+     0,
+     3109.2
+    ],
+    [
+     23,
+     3149.2
+    ]
+   ]
+  },
+  {
+   "start": 3157.28,
+   "end": 3157.94,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Ya?",
+   "marks": [
+    [
+     0,
+     3157.3
+    ]
+   ]
+  },
+  {
+   "start": 3170.17,
+   "end": 3361.48,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Sí, buenas tardes a todos. Señor presidente nacional del Partido Popular, señor presidente del Partido Popular Europeo, Señoras y señores, señora secretaria general del Partido Popular, compañeros y amigos, miembros de los medios de comunicación, bienvenidos a esta comparecencia que coincide con la cuarta vez que el presidente Feijóo visita nuestra ciudad. El presidente Feijóo desde el primer momento tuvo una cosa clara en relación con la situación La situación que vive Ceuta y también desde el primer momento nos la puso de manifiesto y era la necesidad de implicar a las instituciones de la Unión Europea en el asunto y básicamente por tres razones. La primera de ellas, y es la más elemental, porque somos Europa. Es más, sí, sí, sí, sí, ahora, ahora, bueno, pues decía que el presidente Feijóo, desde la primera vez que nos visitó, que fue prácticamente al día siguiente de haber ocurrido la invasión, Manifestó que había que trasladar a Europa este asunto, que había que buscar la implicación de Europa. Y esto lo argumentaba en tres razones de mucho peso. La primera de ellas, y más elemental, es la",
+   "marks": [
+    [
+     0,
+     3170.2
+    ],
+    [
+     27,
+     3173.0
+    ],
+    [
+     80,
+     3177.2
+    ],
+    [
+     169,
+     3182.4
+    ],
+    [
+     259,
+     3190.2
+    ],
+    [
+     329,
+     3197.1
+    ],
+    [
+     359,
+     3200.4
+    ],
+    [
+     409,
+     3203.6
+    ],
+    [
+     475,
+     3207.9
+    ],
+    [
+     541,
+     3212.8
+    ],
+    [
+     604,
+     3217.7
+    ],
+    [
+     657,
+     3223.5
+    ],
+    [
+     671,
+     3224.7
+    ],
+    [
+     722,
+     3229.7
+    ],
+    [
+     734,
+     3305.3
+    ],
+    [
+     804,
+     3339.2
+    ],
+    [
+     870,
+     3343.7
+    ],
+    [
+     947,
+     3349.6
+    ],
+    [
+     1014,
+     3354.1
+    ],
+    [
+     1016,
+     3354.7
+    ],
+    [
+     1067,
+     3358.6
+    ],
+    [
+     1081,
+     3359.8
+    ]
+   ]
+  },
+  {
+   "start": 3366.44,
+   "end": 3367.94,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "parte singular de Europa.",
+   "marks": [
+    [
+     0,
+     3366.4
+    ]
+   ]
+  },
+  {
+   "start": 3368.86,
+   "end": 4086.78,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "¿Por qué singular y estratégica? Porque somos, junto con Melilla, la única frontera terrestre que tiene África en Europa. La segunda cuestión porque Europa es una de las claves, una de las fortalezas con las que cuenta Ceuta para su estabilidad, para su seguridad y para su prosperidad. Y la tercera porque de alguna manera había que suplir a lo que el Gobierno de la Nación estaba haciendo en relación con esta situación. El Gobierno de la Nación, y luego trataré de justificarlo brevemente, está teniendo un comportamiento que me atrevo a calificar de incomprensible, salvo que las razones no se puedan confesar, y en cualquier caso inaceptable. Como digo, trataré luego de explicarme. Pero eso que manifestó el presidente Feijóo, esa voluntad, se convirtió en hechos de una manera inmediata. El presidente Feijóo activó al Partido Popular Europeo para que la versión de Ceuta, de todos los ceutíes o de la inmensa mayoría de los ceutíes, fuera conocida en Europa y para que Europa efectivamente se implicara en el asunto. Contamos con la colaboración incondicional desde el primer momento del presidente, de la secretaria general, se lo tomaron con interés, yo diría que hasta con entusiasmo, y creo que en un corto periodo de tiempo, En un corto espacio de tiempo ha habido resultados tangibles y de una profunda importancia, de un calado grande, histórico me atrevería a decir, para el presente y para el porvenir de nuestra ciudad. Porque ha habido pronunciamientos y resoluciones, tanto del Parlamento Europeo como de la propia Presidenta de la Comisión, que dejan claras algunas cosas que son vitales para el futuro de nuestra ciudad. Entre ellas me voy a permitir destacar algunas. Ha quedado claro de una manera inequívoca que Ceuta y Melilla son España y que por serlo son, por tanto, Europa. de la Unión Europea. Ha quedado claro que lo ocurrido en los días 30 y 31 en nuestra ciudad se corresponde con la utilización de la presión migratoria como herramienta para vulnerar la integridad territorial de nuestras fronteras, la integridad territorial de España y la integridad territorial de Europa. Ha quedado claro que detrás de lo ocurrido están las autoridades marroquíes, ya sea por acción, ya sea por omisión. Ha quedado claro que respetar nuestras fronteras es una condición indispensable para poder mantener con Europa unas relaciones fructíferas de colaboración y cooperación por parte de cualquiera. Y ha quedado claro que tanto el Gobierno de España como lo que proceda el Gobierno de Marruecos, cumpliendo con el Pacto Europeo de Migración y Asilo, tienen que intentar lograr cuanto antes, sin más dilación, que Ceuta vuelva a la normalidad, a través de la única vía posible. Y es el retorno, la devolución de todos los que entraron de manera ilegal en nuestra ciudad y aún permanecen en la misma. Esta es la única manera que Ceuta tiene de volver a la normalidad. También ha quedado claro que la Unión Europea precisa de mecanismos que permitan una respuesta ágil e inmediata a situaciones como las que aquí se han producido. Y por último, también ha quedado claro que Ceuta es una sociedad que es ejemplo de madurez, de solidaridad y de convivencia entre personas de diferentes credos, culturas y orígenes. Por todo ello, querido presidente, querida secretaria general, queridos miembros del Parlamento Europeo, en nombre de todos los ceutíes, nuestro más sincero reconocimiento y agradecimiento. Yo antes decía que el Gobierno de la Nación está teniendo un comportamiento incomprensible e inaceptable. No me voy a detener en la cantidad de razones que justifican este argumento, esta afirmación que acabo de hacer, que es grave sin duda alguna. Tendría muchísimos, pero voy a destacar algunos que me parece que hacen irrefutable e indiscutible lo que acabo de afirmar. El Gobierno de la Nación, en los días previos a que se produjera la invasión, desatendió las llamadas de urgencia y de auxilio que hicimos y no prestó atención a los informes de organismos muy solventes que anticipaban lo que se iba a producir. Es decir, el Gobierno de la Nación no tenía ningún plan para tratar de evitar lo que ocurrió, pese a que lo que ocurrió, solo que de menos envergadura, ya se había producido en mayo de 2021. No había plan, pero si había plan, ¿por qué no se aplicó? No sé cuál de las dos cosas es más grave. El Gobierno de la Nación no utilizó en las horas claves, en las horas inmediatamente posteriores a las que se produce la invasión, en los días inmediatamente posteriores a los que se produce la invasión, no utilizó las capacidades legales y diplomáticas que tenía a su alcance para recuperar la normalidad, para reparar el daño causado. Para que esta situación que estamos viviendo ahora no se enquistara. No lo hizo. No lo hizo entonces y no lo sigue haciendo ahora porque a día de hoy, habiendo transcurrido más de 50 días desde la invasión, todavía no sabemos qué número de personas han quedado, No sabemos quiénes han quedado, no sabemos cuál es el horizonte temporal para volver a la normalidad y no sabemos cuándo se van a iniciar las obras que permitan el blindaje de la frontera ante situaciones de esta índole. Por todo ello, yo afirmo con toda rotundidad, y me duele hacerlo, que el Gobierno de la Nación no ha cumplido con sus obligaciones constitucionales de Protección de la Seguridad de los Ceutíes Y de proteger la seguridad de los Ceutíes y nuestra integridad territorial no es algo que afecte exclusivamente a Ceuta, es algo que afecta a toda España y es algo que afecta a toda Europa. No lo estamos pasando bien, no sabemos muy bien qué es lo que se pretende. Presidente, evidentemente los ceutíes pensamos en algunas opciones, ninguna de ellas nos gusta porque pensamos que igual se quiere utilizar a Ceuta como un escenario para un nuevo elemento de confrontación, un nuevo elemento de división, un nuevo elemento de polarización en torno a la política migratoria, Cuando en realidad lo que aquí ha ocurrido es que la crisis migratoria es una consecuencia de haber sufrido una invasión, una invasión que ha tenido gravísimas consecuencias y tiene gravísimas consecuencias en nuestra ciudad, porque los ceutíes se han visto privados de la seguridad en todos los aspectos, se han visto privados de la tranquilidad y se han visto privados de la libertad, y esto conviene que se sepa. Y conviene que se sepa en Ceuta, que ya lo sufrimos, que se sepa en toda España y que se sepa en toda Europa. La segunda opción sería, no lo van a conseguir, pero puede que lo estén pretendiendo, acabar con la paciencia de los ceutíes hasta el agotamiento, hasta la derrota, hasta el destierro, pero no lo van a conseguir. Y la tercera, alguna referencia nos ha llegado, de convertir a Ceuta en un megacentro de estancia temporal de inmigrantes, de tal manera que el número de inmigrantes que acoja a Ceuta sea equivalente al 15% de toda su población. No lo vamos a consentir tampoco porque sería la muerte de nuestra ciudad. No lo tenemos fácil, es evidente, pero estoy convencido de que vamos a salir adelante. Gracias, señor presidente. Una determinación imprescindible pero que no debe de ser ajena y no lo es a la violencia Nosotros no compartimos la violencia venga de donde venga Nosotros condenamos la violencia venga de donde venga La inmensa mayoría de los ceutíes condenan la violencia cualquiera que sea el signo que la misma tenga Contamos con otra fortaleza muy importante y es el apoyo del resto de España Recto de España ha asumido, pese a que el Gobierno ha intentado evitar, pero lo ha asumido, que Ceuta no se rinde, que Ceuta se defiende, que Ceuta es España. Contamos con el compromiso de nuestros cuerpos y fuerzas de seguridad, de nuestros militares, de nuestros sanitarios, de todas las personas que están dando lo mejor de sí mismos para que salgamos de esta situación. Y estoy convencido de que contamos con el respaldo del Partido Popular de España y del Partido Popular de Europa. Convencido. Además, es un compromiso que he podido detectar, y no miento, es un compromiso auténtico, es un compromiso sincero, y es un compromiso que está por encima de los intereses partidistas y de los intereses electorales que pueda tener el Partido Popular. El Partido Popular ha entendido gracias al liderazgo en España del presidente Feijóo y al liderazgo en Europa del presidente Weber que aquí hay algo más, que esto no se trata solamente de intereses partidistas, que lo que está en juego aquí es la integridad territorial y la soberanía de España España y, por tanto, del conjunto de Europa. Que lo que está en juego aquí es la piedra angular de nuestra Constitución, porque nuestra Constitución se basa en España. España como patria común e indivisible de todos los españoles. Eso es lo que está en juego aquí. Y no me puedo reprimir de subrayar este hecho en un lugar como este, porque este lugar en donde estamos y que acoge esta comparecencia se llama Adolfo Suárez. Gracias, señor presidente.",
+   "marks": [
+    [
+     0,
+     3368.9
+    ],
+    [
+     33,
+     3372.2
+    ],
+    [
+     75,
+     3375.9
+    ],
+    [
+     122,
+     3380.6
+    ],
+    [
+     156,
+     3383.8
+    ],
+    [
+     212,
+     3388.7
+    ],
+    [
+     287,
+     3394.7
+    ],
+    [
+     346,
+     3399.8
+    ],
+    [
+     412,
+     3404.2
+    ],
+    [
+     423,
+     3404.6
+    ],
+    [
+     493,
+     3409.7
+    ],
+    [
+     576,
+     3419.4
+    ],
+    [
+     648,
+     3425.3
+    ],
+    [
+     688,
+     3429.5
+    ],
+    [
+     725,
+     3431.9
+    ],
+    [
+     795,
+     3439.4
+    ],
+    [
+     798,
+     3440.3
+    ],
+    [
+     873,
+     3448.0
+    ],
+    [
+     932,
+     3452.3
+    ],
+    [
+     1011,
+     3458.8
+    ],
+    [
+     1025,
+     3460.6
+    ],
+    [
+     1092,
+     3466.1
+    ],
+    [
+     1164,
+     3472.6
+    ],
+    [
+     1227,
+     3477.2
+    ],
+    [
+     1299,
+     3481.5
+    ],
+    [
+     1374,
+     3488.2
+    ],
+    [
+     1438,
+     3492.4
+    ],
+    [
+     1525,
+     3499.1
+    ],
+    [
+     1597,
+     3503.7
+    ],
+    [
+     1643,
+     3507.2
+    ],
+    [
+     1662,
+     3508.3
+    ],
+    [
+     1691,
+     3510.4
+    ],
+    [
+     1737,
+     3513.2
+    ],
+    [
+     1796,
+     3517.4
+    ],
+    [
+     1804,
+     3517.7
+    ],
+    [
+     1825,
+     3518.4
+    ],
+    [
+     1861,
+     3520.8
+    ],
+    [
+     1918,
+     3525.4
+    ],
+    [
+     2012,
+     3531.2
+    ],
+    [
+     2099,
+     3536.6
+    ],
+    [
+     2110,
+     3537.1
+    ],
+    [
+     2163,
+     3540.6
+    ],
+    [
+     2226,
+     3545.8
+    ],
+    [
+     2237,
+     3546.9
+    ],
+    [
+     2326,
+     3552.3
+    ],
+    [
+     2408,
+     3558.3
+    ],
+    [
+     2420,
+     3560.0
+    ],
+    [
+     2476,
+     3564.7
+    ],
+    [
+     2549,
+     3569.8
+    ],
+    [
+     2620,
+     3574.8
+    ],
+    [
+     2685,
+     3579.2
+    ],
+    [
+     2698,
+     3580.0
+    ],
+    [
+     2746,
+     3584.8
+    ],
+    [
+     2813,
+     3588.4
+    ],
+    [
+     2820,
+     3589.0
+    ],
+    [
+     2872,
+     3593.5
+    ],
+    [
+     2887,
+     3594.8
+    ],
+    [
+     2944,
+     3597.9
+    ],
+    [
+     3022,
+     3602.6
+    ],
+    [
+     3049,
+     3603.8
+    ],
+    [
+     3088,
+     3606.7
+    ],
+    [
+     3156,
+     3612.2
+    ],
+    [
+     3231,
+     3619.3
+    ],
+    [
+     3235,
+     3620.1
+    ],
+    [
+     3336,
+     3629.1
+    ],
+    [
+     3421,
+     3635.8
+    ],
+    [
+     3482,
+     3640.9
+    ],
+    [
+     3527,
+     3645.8
+    ],
+    [
+     3562,
+     3648.4
+    ],
+    [
+     3640,
+     3653.0
+    ],
+    [
+     3670,
+     3655.4
+    ],
+    [
+     3710,
+     3657.8
+    ],
+    [
+     3782,
+     3663.5
+    ],
+    [
+     3794,
+     3664.3
+    ],
+    [
+     3842,
+     3668.0
+    ],
+    [
+     3913,
+     3673.4
+    ],
+    [
+     3983,
+     3679.6
+    ],
+    [
+     4039,
+     3682.8
+    ],
+    [
+     4049,
+     3683.5
+    ],
+    [
+     4110,
+     3689.1
+    ],
+    [
+     4169,
+     3693.4
+    ],
+    [
+     4230,
+     3698.8
+    ],
+    [
+     4233,
+     3699.3
+    ],
+    [
+     4288,
+     3703.8
+    ],
+    [
+     4291,
+     3704.4
+    ],
+    [
+     4330,
+     3707.8
+    ],
+    [
+     4345,
+     3709.9
+    ],
+    [
+     4415,
+     3716.6
+    ],
+    [
+     4488,
+     3720.9
+    ],
+    [
+     4561,
+     3725.5
+    ],
+    [
+     4637,
+     3732.3
+    ],
+    [
+     4667,
+     3735.2
+    ],
+    [
+     4712,
+     3737.4
+    ],
+    [
+     4736,
+     3739.1
+    ],
+    [
+     4748,
+     3740.9
+    ],
+    [
+     4770,
+     3743.4
+    ],
+    [
+     4840,
+     3748.1
+    ],
+    [
+     4904,
+     3753.1
+    ],
+    [
+     4977,
+     3758.3
+    ],
+    [
+     5043,
+     3762.1
+    ],
+    [
+     5105,
+     3765.1
+    ],
+    [
+     5150,
+     3768.9
+    ],
+    [
+     5175,
+     3770.4
+    ],
+    [
+     5238,
+     3775.7
+    ],
+    [
+     5318,
+     3781.2
+    ],
+    [
+     5385,
+     3789.0
+    ],
+    [
+     5464,
+     3793.3
+    ],
+    [
+     5518,
+     3797.3
+    ],
+    [
+     5533,
+     3800.1
+    ],
+    [
+     5581,
+     3803.9
+    ],
+    [
+     5608,
+     3805.2
+    ],
+    [
+     5658,
+     3809.5
+    ],
+    [
+     5732,
+     3815.4
+    ],
+    [
+     5800,
+     3820.8
+    ],
+    [
+     5883,
+     3827.0
+    ],
+    [
+     5949,
+     3832.7
+    ],
+    [
+     6023,
+     3838.2
+    ],
+    [
+     6108,
+     3843.5
+    ],
+    [
+     6185,
+     3849.3
+    ],
+    [
+     6249,
+     3852.9
+    ],
+    [
+     6318,
+     3857.4
+    ],
+    [
+     6331,
+     3858.2
+    ],
+    [
+     6371,
+     3861.0
+    ],
+    [
+     6425,
+     3864.6
+    ],
+    [
+     6441,
+     3866.8
+    ],
+    [
+     6489,
+     3871.4
+    ],
+    [
+     6558,
+     3875.8
+    ],
+    [
+     6634,
+     3883.3
+    ],
+    [
+     6654,
+     3884.2
+    ],
+    [
+     6702,
+     3888.8
+    ],
+    [
+     6777,
+     3893.9
+    ],
+    [
+     6838,
+     3897.1
+    ],
+    [
+     6883,
+     3901.0
+    ],
+    [
+     6895,
+     3901.9
+    ],
+    [
+     6957,
+     3906.6
+    ],
+    [
+     6963,
+     3907.3
+    ],
+    [
+     7034,
+     3912.5
+    ],
+    [
+     7044,
+     3912.7
+    ],
+    [
+     7071,
+     3943.7
+    ],
+    [
+     7124,
+     3947.3
+    ],
+    [
+     7184,
+     3952.0
+    ],
+    [
+     7260,
+     3956.6
+    ],
+    [
+     7339,
+     3961.7
+    ],
+    [
+     7403,
+     3966.1
+    ],
+    [
+     7461,
+     3970.4
+    ],
+    [
+     7529,
+     3974.7
+    ],
+    [
+     7590,
+     3979.1
+    ],
+    [
+     7611,
+     3981.5
+    ],
+    [
+     7660,
+     3984.1
+    ],
+    [
+     7742,
+     3990.1
+    ],
+    [
+     7807,
+     3993.5
+    ],
+    [
+     7826,
+     3994.7
+    ],
+    [
+     7877,
+     3998.4
+    ],
+    [
+     7940,
+     4003.0
+    ],
+    [
+     7952,
+     4004.0
+    ],
+    [
+     8017,
+     4009.8
+    ],
+    [
+     8091,
+     4014.4
+    ],
+    [
+     8167,
+     4018.9
+    ],
+    [
+     8203,
+     4022.3
+    ],
+    [
+     8243,
+     4025.4
+    ],
+    [
+     8313,
+     4029.9
+    ],
+    [
+     8372,
+     4033.8
+    ],
+    [
+     8444,
+     4038.0
+    ],
+    [
+     8512,
+     4045.8
+    ],
+    [
+     8543,
+     4047.7
+    ],
+    [
+     8573,
+     4049.2
+    ],
+    [
+     8655,
+     4055.5
+    ],
+    [
+     8666,
+     4056.6
+    ],
+    [
+     8729,
+     4060.4
+    ],
+    [
+     8763,
+     4061.8
+    ],
+    [
+     8777,
+     4063.0
+    ],
+    [
+     8844,
+     4069.6
+    ],
+    [
+     8914,
+     4074.9
+    ],
+    [
+     8922,
+     4075.2
+    ]
+   ]
+  },
+  {
+   "start": 4105.78,
+   "end": 4545.95,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Gracias, señor presidente. 54 días y la situación de Ceuta es una situación impropia de un territorio europeo. Siguen trascendiendo imágenes de caos, de noticias de inseguridad, los ceutis están cada vez más desesperados. 54 días después, esto sigue sin resolverse. Como ha hecho el presidente Vivas y su gobierno, quiero empezar trasladando la solidaridad con todas las víctimas de la agresión sufrida anoche. En la ciudad, entre ellas una diputada en la Asamblea, nuestra más firme condena en democracia, en la violencia, no tiene cabida, bajo ninguna circunstancia. Y por hecho también para trasladar nuestro apoyo público a los militares que han sufrido las agresiones de las personas que han invadido esta ciudad, Algunos de ellos recuperándose en el Hospital Militar de Madrid. Y así, por supuesto, también nuestra solidaridad con los ceutís anónimos, con los ciudadanos de esta ciudad, por el recrudecimiento de la inseguridad que están viviendo en los últimos casi dos meses. Efectivamente, Ceuta, lo decía el presidente, está viviendo probablemente los momentos más difíciles desde que tenemos memoria, Pero Ceuta está respondiendo con un civismo mayoritariamente que nos llena de satisfacción y orgullo, como con ciudadanos y españoles. Y por tanto, este civismo de la inmensa mayoría de los ciudadanos de Ceuta no se puede empañar por ninguna actitud o por ningún comportamiento de algunos. En democracia no hay ninguna causa, ninguna discrepancia, ninguna protesta que pueda justificar un acto de violencia. Como les decía y como ustedes pueden comprobar, lo importante de esta visita es que hoy no he venido solo. Vengo acompañado del presidente del primer partido de Europa, el presidente del Partido Popular Europeo, de Manfred Weber, Agradezco a la vicepresidenta alemana y a la vicepresidenta española de este partido, en el caso de la vicepresidenta española, secretaria general, además, del Partido Popular Europeo, Dolors Montserrat. Gracias por venir. Gracias por venir porque el lugar de los líderes está sobre el terreno. Gracias por constatar la magnitud de esta crisis. Y lo más importante, gracias por demostrar que Europa está con Ceuta y hoy Europa está en Ceuta. Con la resolución del Parlamento, acreditamos que Europa estaba con Ceuta, pero con la presencia del presidente Manfred Weber, de los vicepresidentes del grupo mayoritario de la Cámara, se acredita que Europa está en Ceuta. A lo largo de estas semanas, los ceutís y el conjunto de los españoles estamos sufriendo todo lo que un gobierno no debería hacer ante una situación como esta. Primero no prevenirla, a pesar de que fue avisado por los servidos de inteligencia, por la Comisaría de Extranjería de la Policía y por el presidente Vivas. Después minimizarla, yéndose de vacaciones de forma inmediata. Más tarde no querer dar una respuesta rápida, eficaz y definitiva. Y finalmente buscar a quien responsabilizar de su propia incompetencia. En esto están actualmente. Quiero detenerme en esto, porque señalar al presidente Vivas es miserable. Y no lo digo simplemente por defender al presidente democrático de la ciudad, o defender a un colega de un partido. No, no. Lo digo porque el presidente Vivas es un servidor del pueblo ceutí y un servidor del Estado. El presidente Vivas lo vio venir, entendió la magnitud de lo que podía ocurrir, avisó de todo ello y ha estado con las botas puestas en todo momento, por encima de sí mismo, por encima de su familia y por encima de su salud. La mayoría de los españoles lo tenemos muy claro. Al presidente Vivas no hay que pedirle cuentas, hay que darle las gracias. Y hay que darle las gracias porque ha estado al pie del cañón cuando los máximos responsables de la frontera se han ido. Querido Manfred, este abandono y su resultado, que es lo que has visto esta mañana junto con los vicepresidentes en la playa del trampolín, con vuestros propios ojos, Gracias, señor presidente. Las del norte, las del este, las del oeste o las del sur. No hay por qué ocultar que no ha sido sencillo hacer entender a nuestro partido en Bruselas, a la totalidad de nuestro partido, que esto no era un problema local. Yo no lo niego. No ha sido fácil. ¿Por qué? Porque ¿cómo pedirle a Europa que mire para Ceuta si el gobierno de España mira para otro lado? Gracias, señor presidente. Efectivamente hemos llevado la voz de Ceuta a Europa. Hemos explicado objetivamente los hechos. Hemos pedido que Europa no ignore lo que está pasando en su territorio. Y tengo que decir que Europa sí ha respondido. Ha respondido a la Comisión, ha respondido el Parlamento y ha respondido",
+   "marks": [
+    [
+     0,
+     4105.8
+    ],
+    [
+     27,
+     4137.2
+    ],
+    [
+     66,
+     4141.0
+    ],
+    [
+     111,
+     4145.7
+    ],
+    [
+     153,
+     4148.1
+    ],
+    [
+     222,
+     4154.9
+    ],
+    [
+     230,
+     4155.7
+    ],
+    [
+     266,
+     4160.0
+    ],
+    [
+     302,
+     4161.9
+    ],
+    [
+     383,
+     4165.5
+    ],
+    [
+     411,
+     4167.2
+    ],
+    [
+     453,
+     4170.1
+    ],
+    [
+     527,
+     4176.3
+    ],
+    [
+     569,
+     4180.3
+    ],
+    [
+     612,
+     4182.1
+    ],
+    [
+     680,
+     4187.5
+    ],
+    [
+     756,
+     4193.4
+    ],
+    [
+     784,
+     4195.9
+    ],
+    [
+     837,
+     4199.3
+    ],
+    [
+     916,
+     4205.5
+    ],
+    [
+     984,
+     4209.2
+    ],
+    [
+     1075,
+     4213.0
+    ],
+    [
+     1156,
+     4221.7
+    ],
+    [
+     1236,
+     4231.2
+    ],
+    [
+     1247,
+     4233.4
+    ],
+    [
+     1302,
+     4236.0
+    ],
+    [
+     1368,
+     4240.1
+    ],
+    [
+     1402,
+     4242.5
+    ],
+    [
+     1460,
+     4246.6
+    ],
+    [
+     1520,
+     4251.0
+    ],
+    [
+     1535,
+     4252.0
+    ],
+    [
+     1604,
+     4255.7
+    ],
+    [
+     1627,
+     4259.1
+    ],
+    [
+     1678,
+     4261.8
+    ],
+    [
+     1760,
+     4268.9
+    ],
+    [
+     1836,
+     4276.3
+    ],
+    [
+     1918,
+     4280.5
+    ],
+    [
+     1954,
+     4282.4
+    ],
+    [
+     1973,
+     4286.4
+    ],
+    [
+     2001,
+     4289.0
+    ],
+    [
+     2045,
+     4292.1
+    ],
+    [
+     2070,
+     4294.9
+    ],
+    [
+     2095,
+     4297.1
+    ],
+    [
+     2142,
+     4300.4
+    ],
+    [
+     2192,
+     4308.1
+    ],
+    [
+     2199,
+     4308.8
+    ],
+    [
+     2279,
+     4312.9
+    ],
+    [
+     2367,
+     4319.3
+    ],
+    [
+     2416,
+     4324.6
+    ],
+    [
+     2427,
+     4325.5
+    ],
+    [
+     2495,
+     4330.1
+    ],
+    [
+     2565,
+     4333.8
+    ],
+    [
+     2576,
+     4335.6
+    ],
+    [
+     2630,
+     4339.6
+    ],
+    [
+     2706,
+     4343.3
+    ],
+    [
+     2733,
+     4345.5
+    ],
+    [
+     2785,
+     4349.6
+    ],
+    [
+     2796,
+     4351.0
+    ],
+    [
+     2863,
+     4355.2
+    ],
+    [
+     2935,
+     4360.3
+    ],
+    [
+     2943,
+     4361.2
+    ],
+    [
+     2962,
+     4364.9
+    ],
+    [
+     3026,
+     4368.5
+    ],
+    [
+     3037,
+     4370.9
+    ],
+    [
+     3104,
+     4376.3
+    ],
+    [
+     3153,
+     4381.0
+    ],
+    [
+     3161,
+     4381.7
+    ],
+    [
+     3228,
+     4386.9
+    ],
+    [
+     3254,
+     4389.6
+    ],
+    [
+     3297,
+     4393.7
+    ],
+    [
+     3355,
+     4399.9
+    ],
+    [
+     3418,
+     4404.2
+    ],
+    [
+     3472,
+     4407.6
+    ],
+    [
+     3479,
+     4409.6
+    ],
+    [
+     3529,
+     4412.3
+    ],
+    [
+     3543,
+     4412.8
+    ],
+    [
+     3604,
+     4415.3
+    ],
+    [
+     3606,
+     4415.5
+    ],
+    [
+     3666,
+     4419.1
+    ],
+    [
+     3725,
+     4424.9
+    ],
+    [
+     3742,
+     4425.9
+    ],
+    [
+     3801,
+     4430.1
+    ],
+    [
+     3878,
+     4434.2
+    ],
+    [
+     3919,
+     4464.9
+    ],
+    [
+     3952,
+     4467.1
+    ],
+    [
+     3977,
+     4468.7
+    ],
+    [
+     4004,
+     4470.3
+    ],
+    [
+     4072,
+     4475.0
+    ],
+    [
+     4140,
+     4479.0
+    ],
+    [
+     4156,
+     4480.4
+    ],
+    [
+     4174,
+     4482.1
+    ],
+    [
+     4184,
+     4482.9
+    ],
+    [
+     4197,
+     4483.8
+    ],
+    [
+     4259,
+     4487.4
+    ],
+    [
+     4280,
+     4490.2
+    ],
+    [
+     4307,
+     4520.3
+    ],
+    [
+     4342,
+     4522.0
+    ],
+    [
+     4361,
+     4523.9
+    ],
+    [
+     4403,
+     4528.6
+    ],
+    [
+     4420,
+     4530.2
+    ],
+    [
+     4475,
+     4533.9
+    ],
+    [
+     4483,
+     4534.8
+    ],
+    [
+     4522,
+     4537.8
+    ],
+    [
+     4551,
+     4539.9
+    ]
+   ]
+  },
+  {
+   "start": 4545.95,
+   "end": 4548.65,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "el grupo mayoritario del Parlamento Europeo.",
+   "marks": [
+    [
+     0,
+     4545.9
+    ]
+   ]
+  },
+  {
+   "start": 4549.19,
+   "end": 5089.87,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Ha respondido a la Comisión y yo le agradezco mucho a la presidenta von der Leyen que en el debate del Estado de la Unión hubiera dicho que atacar a Ceuta es atacar a Europa. Y también le agradezco al comisario de Migraciones con el que estuve la semana pasada, donde coincidimos ambos que la prioridad de Europa en este momento es conseguir el retorno inmediato de todas las personas, con independencia de su edad o condición, hacia el país de donde han venido. También ha respondido el Parlamento Europeo. Efectivamente, esa resolución es un documento histórico. El Parlamento Europeo ha dicho que va a defender Ceuta y Melilla, que son territorios europeos, que son frontera europea y que un ataque a cualquiera de los dos supone un ataque a la integridad territorial de Europa y a la soberanía de Europa. Y como se puede ver, ha respondido nuestro partido, el partido mayoritario, con un mensaje inequívoco. Europa está aquí. Gracias Manfred, gracias vicepresidentes, gracias Dolors por hacer lo posible y por el esfuerzo de todas estas semanas. Y no puede ser de otro modo. ¿Por qué? Porque tenemos que cumplir con nuestro deber. Lo sorprendente es que el gobierno no esté liderando la necesaria presencia europea y tenga que hacerlo la oposición. Ceuta es una frontera europea, Ceuta es una ciudad europea y es una comunidad de ciudadanos europeos. Y es el gobierno de España el que le corresponde defender los derechos de los ciudadanos españoles, estén donde estén. Y por tanto es sorprendente que el gobierno español no se dé cuenta que Múnich, Roma, Varsovia son tan europeas como Ceuta y Melilla. Por eso Europa tiene que estar aquí. Y yo quiero añadir algo. Vamos a hacer todo lo necesario para que Europa no se vaya. Y quiero concretar en qué se traduce esta afirmación. Primera propuesta. Ceuta y Melilla, insisto, son territorio europeo porque son territorio español. Todos los canales diplomáticos europeos deben activarse para defender la españolidad y la europeidad de estos territorios. Insisto, todos los canales diplomáticos de la Unión Europea. Segundo lugar, la legislación europea. Tanto el Pacto de Migración y Asilo como el Reglamento de Retorno permite el retorno de todos los que entraron irregularmente y permite hacerlo de forma inmediata. Es incomprensible que se hayan ignorado los mecanismos de crisis que permiten una gestión agilizada de retornos si se instan a Bruselas. Y es incomprensible que tampoco se haya solicitado un refuerzo de funcionarios europeos. La presencia de frontes no solo es una presencia de una agencia europea de fronteras y costas, es la explicitación de que las autoridades europeas están en la frontera europea, defendiendo y protegiendo su frontera. En tercer lugar, esta frontera, insisto, como frontera europea necesita protección y España debe contar, primero, con ayuda económica para ampliar el espigón del Tarjal y, segundo, con presencia de Frontex. Y esa presencia de Frontex tiene que ser permanente, visible y continuada en el tiempo. Cuarta propuesta. Efectivamente, cualquier puerta de entrada a Europa tiene que tener un estatus consolidado. El PP ha garantizado la presencia permanente de Ceuta y Mereya en el Comité de las Regiones. Y es que el presidente de Ceuta, a partir de ahora, hablará con sus colegas del conjunto de las regiones europeas, de tú a tú, con el mismo protagonismo y con la misma presencia. Esto conlleva a completar con mejoras en la financiación europea que Ceuta ha de recibir. Por eso proponemos que Ceuta y Melilla tengan un estatuto similar a los de las regiones ultraperiféricas. Y en segundo lugar, que tengan un papel prioritario en el reparto de fondos europeos. Y quinta y última medida. Europa tiene que contribuir a lo más importante. No solamente a solucionar el retorno de las 13.000 personas que todavía continúan irregularmente en Europa, sino que tiene que contribuir a que esto no vuelva a ocurrir. Y esta crisis trasciende la dimensión migratoria, lo sabemos desde el primer instante. No estamos hablando de un problema migratorio, estamos hablando de la transgresión, de la integridad de Europa, de la soberanía de un Estado miembro y no debemos en ningún caso de perder de vista este fenómeno. Bueno, ahora bien, yo agradezco la idea que la Comisión ha puesto sobre la mesa de aprobar un mecanismo de emergencias que evite este caos. Un mecanismo de emergencias ante crisis de circunstancias o características similares para activar mecanismos de retornos inmediatos de todos los ciudadanos que entren en un Estado europeo y del fortalecimiento efectivo y real de la frontera europea cuando es atacada. Estas cinco cosas les puedo asegurar que es lo que debería solicitar el Gobierno de España y Europa. Pero también les puedo asegurar que yo lo voy a hacer. Las cinco cosas que he planteado desde esta ciudad para todos los ceutíes. Insisto, le doy las gracias al presidente Mafre, le voy a pasar la palabra, pero me gustaría añadir dos cosas más. Primero, quiero que los ciudadanos sepan que como presidente del primer partido de España volveré todas las veces que sean necesarias. Defender a tu país no consiste en aparecer cuando lleguen las cámaras, consiste en defenderlo todos los días. La invasión del 30 de julio duró dos días. Sus consecuencias ya se han extendido a dos meses. Gracias, señor presidente. Política, económica, reputacional, política y de autoestima. Ahora bien, yo creo que de esto vamos a salir más conscientes. Más conscientes de nuestras fortalezas, como la solidaridad mostrada por millones de españoles el 2 de septiembre. Les aseguro que a mí también me sorprendió. El presidente Vivas lo acaba de referir. Ni el más optimista pensaba que en todas las plazas de los ayuntamientos, de la inmensa mayoría de las ciudades y villas españolas, el 2 de septiembre, desde Bilbao a Pamplona, desde Barcelona a Santiago de Compostela, desde allí a Valencia o Madrid o el Sur, pudiesen salir tantos millones de personas a la calle para defender Ceuta. Estas son las fortalezas de las que hemos sido conscientes, pero también hay debilidades y de estas debilidades debemos recuperarnos. También les digo que no saldremos mejores por haber sufrido esto. Saldremos mejores si somos capaces de evitarlo en el futuro. Y les doy mi palabra, mi compromiso personal y político, que trabajaré para conseguirlo. Con los españoles, con un gobierno que sí defiende el interés general y con la ayuda europea. Por eso es tan importante que el presidente Manfred y los vicepresidentes estén hoy aquí. Y si les parece, le paso la palabra al presidente del Partido Popular Europeo. Muchas gracias.",
+   "marks": [
+    [
+     0,
+     4549.2
+    ],
+    [
+     57,
+     4551.9
+    ],
+    [
+     116,
+     4554.3
+    ],
+    [
+     175,
+     4559.6
+    ],
+    [
+     177,
+     4560.2
+    ],
+    [
+     247,
+     4564.0
+    ],
+    [
+     321,
+     4569.2
+    ],
+    [
+     404,
+     4575.0
+    ],
+    [
+     463,
+     4579.0
+    ],
+    [
+     508,
+     4581.8
+    ],
+    [
+     554,
+     4583.9
+    ],
+    [
+     565,
+     4585.6
+    ],
+    [
+     622,
+     4591.5
+    ],
+    [
+     695,
+     4598.6
+    ],
+    [
+     759,
+     4601.5
+    ],
+    [
+     809,
+     4606.2
+    ],
+    [
+     819,
+     4607.5
+    ],
+    [
+     900,
+     4612.7
+    ],
+    [
+     912,
+     4614.9
+    ],
+    [
+     930,
+     4617.6
+    ],
+    [
+     997,
+     4622.4
+    ],
+    [
+     1050,
+     4627.1
+    ],
+    [
+     1055,
+     4627.8
+    ],
+    [
+     1079,
+     4629.2
+    ],
+    [
+     1089,
+     4630.0
+    ],
+    [
+     1120,
+     4631.1
+    ],
+    [
+     1135,
+     4633.2
+    ],
+    [
+     1191,
+     4636.4
+    ],
+    [
+     1253,
+     4641.8
+    ],
+    [
+     1266,
+     4642.6
+    ],
+    [
+     1334,
+     4646.4
+    ],
+    [
+     1355,
+     4647.6
+    ],
+    [
+     1404,
+     4650.1
+    ],
+    [
+     1474,
+     4656.1
+    ],
+    [
+     1480,
+     4657.2
+    ],
+    [
+     1546,
+     4661.9
+    ],
+    [
+     1608,
+     4670.9
+    ],
+    [
+     1616,
+     4671.7
+    ],
+    [
+     1645,
+     4673.4
+    ],
+    [
+     1670,
+     4675.9
+    ],
+    [
+     1678,
+     4676.7
+    ],
+    [
+     1730,
+     4679.4
+    ],
+    [
+     1739,
+     4681.8
+    ],
+    [
+     1784,
+     4684.6
+    ],
+    [
+     1803,
+     4686.7
+    ],
+    [
+     1820,
+     4688.3
+    ],
+    [
+     1883,
+     4691.7
+    ],
+    [
+     1914,
+     4694.1
+    ],
+    [
+     1993,
+     4703.9
+    ],
+    [
+     2006,
+     4704.7
+    ],
+    [
+     2067,
+     4710.0
+    ],
+    [
+     2082,
+     4711.1
+    ],
+    [
+     2106,
+     4712.4
+    ],
+    [
+     2150,
+     4714.2
+    ],
+    [
+     2232,
+     4719.3
+    ],
+    [
+     2270,
+     4722.2
+    ],
+    [
+     2310,
+     4724.9
+    ],
+    [
+     2385,
+     4731.1
+    ],
+    [
+     2407,
+     4732.6
+    ],
+    [
+     2458,
+     4736.2
+    ],
+    [
+     2496,
+     4738.1
+    ],
+    [
+     2531,
+     4741.1
+    ],
+    [
+     2597,
+     4746.4
+    ],
+    [
+     2685,
+     4753.1
+    ],
+    [
+     2712,
+     4754.8
+    ],
+    [
+     2767,
+     4760.4
+    ],
+    [
+     2851,
+     4767.1
+    ],
+    [
+     2919,
+     4774.6
+    ],
+    [
+     2921,
+     4775.3
+    ],
+    [
+     2996,
+     4780.2
+    ],
+    [
+     3007,
+     4781.6
+    ],
+    [
+     3025,
+     4784.7
+    ],
+    [
+     3083,
+     4787.1
+    ],
+    [
+     3117,
+     4790.8
+    ],
+    [
+     3162,
+     4793.8
+    ],
+    [
+     3210,
+     4795.7
+    ],
+    [
+     3215,
+     4796.3
+    ],
+    [
+     3278,
+     4800.5
+    ],
+    [
+     3341,
+     4804.6
+    ],
+    [
+     3389,
+     4809.2
+    ],
+    [
+     3415,
+     4812.3
+    ],
+    [
+     3479,
+     4817.7
+    ],
+    [
+     3483,
+     4818.6
+    ],
+    [
+     3551,
+     4824.2
+    ],
+    [
+     3585,
+     4826.4
+    ],
+    [
+     3625,
+     4829.7
+    ],
+    [
+     3671,
+     4833.6
+    ],
+    [
+     3697,
+     4836.1
+    ],
+    [
+     3746,
+     4840.9
+    ],
+    [
+     3772,
+     4842.7
+    ],
+    [
+     3846,
+     4849.4
+    ],
+    [
+     3907,
+     4853.0
+    ],
+    [
+     3916,
+     4854.2
+    ],
+    [
+     3986,
+     4858.7
+    ],
+    [
+     4003,
+     4860.4
+    ],
+    [
+     4070,
+     4864.6
+    ],
+    [
+     4137,
+     4869.1
+    ],
+    [
+     4199,
+     4874.6
+    ],
+    [
+     4214,
+     4875.8
+    ],
+    [
+     4270,
+     4880.1
+    ],
+    [
+     4337,
+     4886.7
+    ],
+    [
+     4354,
+     4888.9
+    ],
+    [
+     4414,
+     4894.2
+    ],
+    [
+     4511,
+     4901.9
+    ],
+    [
+     4581,
+     4906.2
+    ],
+    [
+     4623,
+     4911.0
+    ],
+    [
+     4651,
+     4913.1
+    ],
+    [
+     4716,
+     4916.0
+    ],
+    [
+     4724,
+     4916.5
+    ],
+    [
+     4779,
+     4922.3
+    ],
+    [
+     4845,
+     4928.2
+    ],
+    [
+     4854,
+     4929.6
+    ],
+    [
+     4912,
+     4932.1
+    ],
+    [
+     4969,
+     4937.1
+    ],
+    [
+     4985,
+     4938.1
+    ],
+    [
+     5059,
+     4940.9
+    ],
+    [
+     5104,
+     4945.2
+    ],
+    [
+     5126,
+     4947.3
+    ],
+    [
+     5208,
+     4952.7
+    ],
+    [
+     5214,
+     4953.9
+    ],
+    [
+     5257,
+     4957.1
+    ],
+    [
+     5275,
+     4958.6
+    ],
+    [
+     5308,
+     4968.4
+    ],
+    [
+     5335,
+     4993.3
+    ],
+    [
+     5356,
+     4993.6
+    ],
+    [
+     5396,
+     4997.9
+    ],
+    [
+     5428,
+     5000.3
+    ],
+    [
+     5459,
+     5002.6
+    ],
+    [
+     5507,
+     5006.8
+    ],
+    [
+     5574,
+     5010.4
+    ],
+    [
+     5586,
+     5011.2
+    ],
+    [
+     5618,
+     5014.2
+    ],
+    [
+     5650,
+     5015.8
+    ],
+    [
+     5659,
+     5016.3
+    ],
+    [
+     5714,
+     5023.0
+    ],
+    [
+     5791,
+     5028.4
+    ],
+    [
+     5863,
+     5035.4
+    ],
+    [
+     5928,
+     5040.4
+    ],
+    [
+     5994,
+     5048.0
+    ],
+    [
+     6000,
+     5049.1
+    ],
+    [
+     6071,
+     5052.8
+    ],
+    [
+     6128,
+     5057.4
+    ],
+    [
+     6152,
+     5058.7
+    ],
+    [
+     6194,
+     5062.0
+    ],
+    [
+     6232,
+     5064.9
+    ],
+    [
+     6255,
+     5065.8
+    ],
+    [
+     6300,
+     5069.0
+    ],
+    [
+     6344,
+     5073.1
+    ],
+    [
+     6379,
+     5076.1
+    ],
+    [
+     6438,
+     5081.1
+    ],
+    [
+     6442,
+     5081.6
+    ],
+    [
+     6518,
+     5085.0
+    ],
+    [
+     6528,
+     5085.7
+    ],
+    [
+     6578,
+     5088.4
+    ],
+    [
+     6607,
+     5089.5
+    ]
+   ]
+  },
+  {
+   "start": 5096.96,
+   "end": 5111.04,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Presidente Fivas, Presidente Feijóo, dear colleagues from the European Parliament, ladies and gentlemen, our first message of our presence today is that Ceuta is Spain and Ceuta is Europe. Y que Ceuta es Europa.",
+   "marks": [
+    [
+     0,
+     5097.0
+    ],
+    [
+     94,
+     5102.2
+    ],
+    [
+     162,
+     5107.9
+    ],
+    [
+     189,
+     5110.0
+    ]
+   ]
+  },
+  {
+   "start": 5112.18,
+   "end": 5126.96,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y lo que ha ocurrido... Ah, vale, es que no... Simultáneo, vale, simultáneo, me ha dicho que lo hagamos simultáneo.",
+   "marks": [
+    [
+     0,
+     5112.2
+    ],
+    [
+     24,
+     5120.8
+    ],
+    [
+     47,
+     5124.2
+    ],
+    [
+     65,
+     5125.2
+    ]
+   ]
+  },
+  {
+   "start": 5129.2,
+   "end": 5135.68,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Nuestro primer mensaje es que Ceuta es España y",
+   "marks": [
+    [
+     0,
+     5129.2
+    ]
+   ]
+  },
+  {
+   "start": 5135.68,
+   "end": 5136.74,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "que Ceuta es Europa.",
+   "marks": [
+    [
+     0,
+     5135.7
+    ]
+   ]
+  },
+  {
+   "start": 5137.48,
+   "end": 5139.12,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Esa es la",
+   "marks": [
+    [
+     0,
+     5137.5
+    ]
+   ]
+  },
+  {
+   "start": 5139.12,
+   "end": 5150.5,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "razón por la que enviamos un mensaje muy fuerte de solidaridad de Europa con Ceuta, porque ellos llevan todo el peso sobre su espalda.",
+   "marks": [
+    [
+     0,
+     5139.1
+    ],
+    [
+     66,
+     5144.6
+    ]
+   ]
+  },
+  {
+   "start": 5150.5,
+   "end": 5155.18,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Y, primeramente, quiero decir mi",
+   "marks": [
+    [
+     0,
+     5150.5
+    ]
+   ]
+  },
+  {
+   "start": 5155.18,
+   "end": 5156.54,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "pleno respeto al",
+   "marks": [
+    [
+     0,
+     5155.2
+    ]
+   ]
+  },
+  {
+   "start": 5156.54,
+   "end": 5159.3,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "trabajo del presidente Vivas las últimas semanas y meses.",
+   "marks": [
+    [
+     0,
+     5156.5
+    ]
+   ]
+  },
+  {
+   "start": 5160.26,
+   "end": 5168.06,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y ha venido al Parlamento Europeo, se ha presentado y ha explicado exactamente qué es",
+   "marks": [
+    [
+     0,
+     5160.3
+    ],
+    [
+     67,
+     5166.4
+    ]
+   ]
+  },
+  {
+   "start": 5168.06,
+   "end": 5169.1,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "lo que está ocurriendo,",
+   "marks": [
+    [
+     0,
+     5168.1
+    ]
+   ]
+  },
+  {
+   "start": 5169.18,
+   "end": 5170.34,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "la situación que está ocurriendo",
+   "marks": [
+    [
+     0,
+     5169.2
+    ]
+   ]
+  },
+  {
+   "start": 5170.34,
+   "end": 5172.72,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "en Ceuta, lo que está",
+   "marks": [
+    [
+     0,
+     5170.3
+    ]
+   ]
+  },
+  {
+   "start": 5172.72,
+   "end": 5178.06,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "ocurriendo con la gente de Ceuta. Y agradezco su contribución",
+   "marks": [
+    [
+     0,
+     5172.7
+    ],
+    [
+     34,
+     5176.6
+    ]
+   ]
+  },
+  {
+   "start": 5178.06,
+   "end": 5181.7,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "y es la base para",
+   "marks": [
+    [
+     0,
+     5178.1
+    ]
+   ]
+  },
+  {
+   "start": 5181.7,
+   "end": 5194.74,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "este gran éxito, para obtener la resolución del Parlamento Europeo, en el que 339 compañeros votaron en favor de la resolución iniciada por el Partido Popular Europeo,",
+   "marks": [
+    [
+     0,
+     5181.7
+    ],
+    [
+     74,
+     5186.8
+    ],
+    [
+     143,
+     5193.6
+    ]
+   ]
+  },
+  {
+   "start": 5194.74,
+   "end": 5201.96,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Especialmente por parte de nuestros colegas que están en",
+   "marks": [
+    [
+     0,
+     5194.7
+    ]
+   ]
+  },
+  {
+   "start": 5201.96,
+   "end": 5203.9,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "el Parlamento Europeo Nos",
+   "marks": [
+    [
+     0,
+     5202.0
+    ]
+   ]
+  },
+  {
+   "start": 5203.9,
+   "end": 5210.24,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "ha dicho que lo haga simultáneo Europa está ahí y Europa",
+   "marks": [
+    [
+     0,
+     5203.9
+    ]
+   ]
+  },
+  {
+   "start": 5210.24,
+   "end": 5220.76,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "está aquí apoyándole Igualmente quiero subrayar que para la gente en toda Europa ellos tienen la esperanza, una respuesta muy fuerte",
+   "marks": [
+    [
+     0,
+     5210.2
+    ],
+    [
+     74,
+     5217.0
+    ]
+   ]
+  },
+  {
+   "start": 5222.76,
+   "end": 5223.82,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Y que las",
+   "marks": [
+    [
+     0,
+     5222.8
+    ]
+   ]
+  },
+  {
+   "start": 5223.82,
+   "end": 5229.2,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "llegadas ilegales no son aceptables. Y que el Partido Popular de España ya",
+   "marks": [
+    [
+     0,
+     5223.8
+    ],
+    [
+     37,
+     5225.0
+    ],
+    [
+     72,
+     5229.1
+    ]
+   ]
+  },
+  {
+   "start": 5229.12,
+   "end": 5231.0,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "ha mostrado este tipo de compromiso.",
+   "marks": [
+    [
+     0,
+     5229.1
+    ]
+   ]
+  },
+  {
+   "start": 5238.22,
+   "end": 5241.88,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Quiero referirme a Grecia, en la que",
+   "marks": [
+    [
+     0,
+     5238.2
+    ]
+   ]
+  },
+  {
+   "start": 5241.88,
+   "end": 5243.58,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "la situación es muy difícil.",
+   "marks": [
+    [
+     0,
+     5241.9
+    ]
+   ]
+  },
+  {
+   "start": 5243.58,
+   "end": 5244.12,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Qué pasa con los inmigrantes",
+   "marks": [
+    [
+     0,
+     5243.6
+    ]
+   ]
+  },
+  {
+   "start": 5243.8,
+   "end": 5246.82,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "ilegales que llegan a la frontera griega con la Turquía?",
+   "marks": [
+    [
+     0,
+     5243.8
+    ]
+   ]
+  },
+  {
+   "start": 5248.76,
+   "end": 5252.06,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Mr. Weber, me están diciendo que lo hagan consecutivamente.",
+   "marks": [
+    [
+     0,
+     5248.8
+    ],
+    [
+     4,
+     5249.7
+    ]
+   ]
+  },
+  {
+   "start": 5254.92,
+   "end": 5268.74,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Ok, está bien para mí. Entonces, en la frontera griega, tuvimos una situación en la que Mitsotakis fue fuerte y claro para proteger nuestro continente contra las ataques de Erdogan, donde también los inmigrantes fueron vandalizados.",
+   "marks": [
+    [
+     0,
+     5254.9
+    ],
+    [
+     23,
+     5257.7
+    ],
+    [
+     68,
+     5260.0
+    ],
+    [
+     140,
+     5264.2
+    ]
+   ]
+  },
+  {
+   "start": 5274.42,
+   "end": 5293.72,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Tuvimos la misma situación en Grecia, en el que dimos un fuerte mensaje, una fuerte respuesta al ataque de la inmigración por parte de Erdogan. y en Polonia con Lukashenko,",
+   "marks": [
+    [
+     0,
+     5274.4
+    ],
+    [
+     64,
+     5282.1
+    ],
+    [
+     135,
+     5286.8
+    ],
+    [
+     144,
+     5287.7
+    ]
+   ]
+  },
+  {
+   "start": 5293.9,
+   "end": 5300.9,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "y en Finlandia con los ataques",
+   "marks": [
+    [
+     0,
+     5293.9
+    ]
+   ]
+  },
+  {
+   "start": 5300.9,
+   "end": 5328.94,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "de Putin a la frontera finlandesa. Y simplemente los líderes de esos países dieron la respuesta correcta y adecuada al haber utilizado la migración como un arma.",
+   "marks": [
+    [
+     0,
+     5300.9
+    ],
+    [
+     35,
+     5316.4
+    ],
+    [
+     69,
+     5319.9
+    ],
+    [
+     148,
+     5328.2
+    ]
+   ]
+  },
+  {
+   "start": 5330.24,
+   "end": 5353.14,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Y ahora, permítame suprallar la importancia",
+   "marks": [
+    [
+     0,
+     5330.2
+    ]
+   ]
+  },
+  {
+   "start": 5353.14,
+   "end": 5397.06,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "de la acción por parte del presidente del Partido Popular, Feijóo, que ha mostrado todo su empeño en defender a Ceuta, algo que no ha hecho el Gobierno Central. Y para compartir con usted la situación más amplia en Europa, Y simplemente que tomen nota que 22 países de la Unión Europea han criticado públicamente al Gobierno Central Español.",
+   "marks": [
+    [
+     0,
+     5353.1
+    ],
+    [
+     71,
+     5358.0
+    ],
+    [
+     131,
+     5362.2
+    ],
+    [
+     161,
+     5368.0
+    ],
+    [
+     201,
+     5370.7
+    ],
+    [
+     266,
+     5390.8
+    ]
+   ]
+  },
+  {
+   "start": 5397.2,
+   "end": 5430.46,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "El Gobierno Español está incluso aislado entre los partidos socialistas porque Frederiksen, uno de los líderes socialistas en Dinamarca, inició esta letra. Y es también claro que esta crisis de migración tiene que ver con los señales mezclados de Madrid sobre la legalización de los inmigrantes aquí en España.",
+   "marks": [
+    [
+     0,
+     5397.2
+    ],
+    [
+     92,
+     5402.8
+    ],
+    [
+     156,
+     5418.6
+    ],
+    [
+     161,
+     5419.3
+    ],
+    [
+     226,
+     5423.1
+    ],
+    [
+     303,
+     5429.2
+    ]
+   ]
+  },
+  {
+   "start": 5430.64,
+   "end": 5482.46,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y eso también está relacionado con las señales ambiguas que está enviando el gobierno español con respecto a la legalización de los inmigrantes que han llegado a España. Y también hay que tomar en cuenta que hubo advertencias y el Gobierno español no tomó en cuenta las advertencias previas a la invasión. Y al contrario, quiero mostrarle y demostrarle que Europa está actuando. Le hemos pedido a la Comisión Europea que provea los apoyos de emergencia de",
+   "marks": [
+    [
+     0,
+     5430.6
+    ],
+    [
+     74,
+     5435.0
+    ],
+    [
+     148,
+     5441.1
+    ],
+    [
+     170,
+     5450.6
+    ],
+    [
+     208,
+     5452.7
+    ],
+    [
+     283,
+     5457.8
+    ],
+    [
+     306,
+     5463.7
+    ],
+    [
+     357,
+     5467.9
+    ],
+    [
+     379,
+     5474.2
+    ],
+    [
+     428,
+     5478.5
+    ]
+   ]
+  },
+  {
+   "start": 5482.46,
+   "end": 5486.58,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "140 millones de euros.",
+   "marks": [
+    [
+     0,
+     5482.5
+    ]
+   ]
+  },
+  {
+   "start": 5495.7,
+   "end": 5508.46,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y también hemos pedido a la Comisión Europea, a la señora von der Leyen, que responda con un nuevo marco o instrumento de emergencia, de respuesta a la crisis, que",
+   "marks": [
+    [
+     0,
+     5495.7
+    ],
+    [
+     62,
+     5500.1
+    ],
+    [
+     134,
+     5506.1
+    ]
+   ]
+  },
+  {
+   "start": 5508.46,
+   "end": 5512.28,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "lo ha propuesto ahora",
+   "marks": [
+    [
+     0,
+     5508.5
+    ]
+   ]
+  },
+  {
+   "start": 5512.28,
+   "end": 5513.42,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "mismo la Comisión Europea.",
+   "marks": [
+    [
+     0,
+     5512.3
+    ]
+   ]
+  },
+  {
+   "start": 5518.06,
+   "end": 5526.42,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Y tenemos ahora mismo ya el nuevo pacto migratorio desde este verano, que",
+   "marks": [
+    [
+     0,
+     5518.1
+    ],
+    [
+     70,
+     5525.6
+    ]
+   ]
+  },
+  {
+   "start": 5526.42,
+   "end": 5530.64,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "significa que Marruecos es un tercer país seguro y",
+   "marks": [
+    [
+     0,
+     5526.4
+    ]
+   ]
+  },
+  {
+   "start": 5530.64,
+   "end": 5537.9,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "que después de los procedimientos podemos",
+   "marks": [
+    [
+     0,
+     5530.6
+    ]
+   ]
+  },
+  {
+   "start": 5537.9,
+   "end": 5543.84,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "enviar, retornar a los inmigrantes inmediatamente de retorno y de vuelta a Marruecos.",
+   "marks": [
+    [
+     0,
+     5537.9
+    ],
+    [
+     75,
+     5543.4
+    ]
+   ]
+  },
+  {
+   "start": 5547.64,
+   "end": 5550.7,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Finalmente, Frontex está presente, tarde,",
+   "marks": [
+    [
+     0,
+     5547.6
+    ]
+   ]
+  },
+  {
+   "start": 5550.72,
+   "end": 5556.56,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "pero por lo menos ya están presentes.",
+   "marks": [
+    [
+     0,
+     5550.7
+    ]
+   ]
+  },
+  {
+   "start": 5560.66,
+   "end": 5567.1,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Y tengo que",
+   "marks": [
+    [
+     0,
+     5560.7
+    ]
+   ]
+  },
+  {
+   "start": 5567.1,
+   "end": 5658.34,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "agradecerle especialmente al presidente Feijóo que él quiere llevar a cabo estas acciones conjuntamente con Europa y con Frontex sobre el terreno. ¿Qué es lo que hay que hacer ahora? Un retorno rápido e inmediato de los inmigrantes que están presentes en Ceuta. Las tiendas de campaña tienen que ser desalojadas. Tenemos que llevar a cabo las inscripciones y registros legales. y, posteriormente, el retorno completo de todos y cada uno de los inmigrantes. Y también le pido al Reino de Marruecos que cumplan con sus compromisos como socio clave de la Unión Europea. Por eso le doy las gracias una vez más, presidente Feijóo, por estar tan cercano al pueblo de Ceuta. Y también mi agradecimiento y mi gracias al presidente Vivas por su extraordinario y excepcional trabajo que ha llevado a cabo durante estos últimos 50 años. Y él es una voz potente del pueblo de Ceuta.",
+   "marks": [
+    [
+     0,
+     5567.1
+    ],
+    [
+     81,
+     5571.2
+    ],
+    [
+     147,
+     5584.2
+    ],
+    [
+     155,
+     5584.7
+    ],
+    [
+     183,
+     5585.5
+    ],
+    [
+     216,
+     5588.1
+    ],
+    [
+     262,
+     5592.0
+    ],
+    [
+     292,
+     5594.0
+    ],
+    [
+     313,
+     5595.6
+    ],
+    [
+     369,
+     5603.0
+    ],
+    [
+     378,
+     5603.5
+    ],
+    [
+     440,
+     5608.8
+    ],
+    [
+     457,
+     5616.9
+    ],
+    [
+     509,
+     5622.1
+    ],
+    [
+     567,
+     5631.8
+    ],
+    [
+     575,
+     5632.8
+    ],
+    [
+     640,
+     5636.0
+    ],
+    [
+     668,
+     5643.7
+    ],
+    [
+     709,
+     5647.0
+    ],
+    [
+     788,
+     5650.8
+    ],
+    [
+     826,
+     5654.2
+    ],
+    [
+     842,
+     5656.0
+    ]
+   ]
+  },
+  {
+   "start": 5735.6,
+   "end": 5785.97,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Gracias. El presidente Díaz me gustaría preguntarle también si en algún momento se plantea activar los mecanismos de solidaridad entre las comunidades autónomas para que todos los que no puedan volver a Marruecos puedan repartir de alguna manera con la península y aliviar la presión que ahora mismo está surgiendo de las ciudades.",
+   "marks": [
+    [
+     0,
+     5735.6
+    ],
+    [
+     9,
+     5766.6
+    ],
+    [
+     80,
+     5771.5
+    ],
+    [
+     166,
+     5777.1
+    ],
+    [
+     232,
+     5781.4
+    ],
+    [
+     300,
+     5784.9
+    ]
+   ]
+  },
+  {
+   "start": 5809.63,
+   "end": 5819.61,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Gracias a todos",
+   "marks": [
+    [
+     0,
+     5809.6
+    ]
+   ]
+  },
+  {
+   "start": 5819.61,
+   "end": 5864.47,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "los amigos marroquíes, estoy seguro que entenderán que solo podemos solventar este problema como amigos y solo. Y también tenemos que tomar en cuenta que es más de gran importancia como los acuerdos comerciales, seguridad y otro que interesan a ambas partes. Y obviamente, si no podemos estabilizar nuestras fronteras, habrá consecuencias obvias.",
+   "marks": [
+    [
+     0,
+     5819.6
+    ],
+    [
+     83,
+     5825.3
+    ],
+    [
+     112,
+     5842.4
+    ],
+    [
+     150,
+     5844.5
+    ],
+    [
+     224,
+     5849.5
+    ],
+    [
+     259,
+     5857.6
+    ],
+    [
+     299,
+     5860.6
+    ]
+   ]
+  },
+  {
+   "start": 5868.87,
+   "end": 5880.97,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "De ambos lados, el presidente Sánchez en Madrid, pero también las autoridades marroquíes deben ver que una situación incontrolable de un poder lleva a más de 100 víctimas.",
+   "marks": [
+    [
+     0,
+     5868.9
+    ],
+    [
+     78,
+     5874.0
+    ],
+    [
+     151,
+     5879.3
+    ]
+   ]
+  },
+  {
+   "start": 5881.51,
+   "end": 5916.19,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y también tenemos que tomar en cuenta, lo tienen que tomar en cuenta tanto el gobierno de Sánchez como el gobierno marroquí, Y que si no se estabiliza la frontera ocurren incidentes como los más de 100 personas que han fallecido. Los socialistas en Europa siempre me atacan, a mí personalmente, que hay que hacerlo de una forma humanitaria.",
+   "marks": [
+    [
+     0,
+     5881.5
+    ],
+    [
+     62,
+     5887.7
+    ],
+    [
+     131,
+     5891.9
+    ],
+    [
+     198,
+     5898.1
+    ],
+    [
+     230,
+     5909.5
+    ],
+    [
+     275,
+     5912.4
+    ]
+   ]
+  },
+  {
+   "start": 5922.05,
+   "end": 5929.67,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Lo siento mucho",
+   "marks": [
+    [
+     0,
+     5922.1
+    ]
+   ]
+  },
+  {
+   "start": 5929.67,
+   "end": 5940.85,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "a mis amigos socialistas, pero en Grecia cero víctimas y el control de las fronteras evita las víctimas mortales y de otro tipo.",
+   "marks": [
+    [
+     0,
+     5929.7
+    ],
+    [
+     68,
+     5935.9
+    ]
+   ]
+  },
+  {
+   "start": 5940.85,
+   "end": 6056.71,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Ahora, muchas gracias por la pregunta. Creo que este es un asunto que estuvo resuelto desde el primer momento. Como bien decía antes el presidente Feijóo, aquí lo importante es determinar el diagnóstico de lo que ha ocurrido y la solución más eficaz una vez partiendo de ese diagnóstico. Y la solución más eficaz y la única que se concibe desde el primer momento, tanto por parte de la Comisión Europea como por parte del Gobierno de la ciudad, y me atrevería a decir, porque estuve en una comisión informativa del Parlamento Europeo relativa a asuntos internos, libertades y seguridad, La realidad era que Ceuta solo podía recuperar la normalidad mediante el retorno a Marruecos de todas las personas que aquí entraron de manera ilegal los días 30 y 31 de julio, vulnerando nuestra frontera y de manera masiva. Y tiene sentido común también que así se haga, porque hacer lo contrario significaría no actuar en beneficio de la seguridad futura de Ceuta. Porque, mire, si resulta que por este procedimiento de una entrada masiva e ilegal resulta que lo que se le concede a las personas que llegan es un pasaporte para el resto de España y del resto de Europa, El día 30 y 31 de julio tuvimos 80.000 o 100.000. Dentro de poco podemos tener 200.000, 300.000, no sabemos cuánto.",
+   "marks": [
+    [
+     0,
+     5940.9
+    ],
+    [
+     39,
+     5958.7
+    ],
+    [
+     66,
+     5960.5
+    ],
+    [
+     111,
+     5965.9
+    ],
+    [
+     136,
+     5967.2
+    ],
+    [
+     213,
+     5972.1
+    ],
+    [
+     275,
+     5977.7
+    ],
+    [
+     288,
+     5978.4
+    ],
+    [
+     339,
+     5985.1
+    ],
+    [
+     408,
+     5991.5
+    ],
+    [
+     469,
+     5995.5
+    ],
+    [
+     553,
+     6001.0
+    ],
+    [
+     634,
+     6008.3
+    ],
+    [
+     706,
+     6012.9
+    ],
+    [
+     764,
+     6016.7
+    ],
+    [
+     812,
+     6021.1
+    ],
+    [
+     842,
+     6023.1
+    ],
+    [
+     911,
+     6030.4
+    ],
+    [
+     954,
+     6033.4
+    ],
+    [
+     983,
+     6035.3
+    ],
+    [
+     1052,
+     6040.8
+    ],
+    [
+     1112,
+     6043.8
+    ],
+    [
+     1166,
+     6047.1
+    ],
+    [
+     1209,
+     6051.6
+    ],
+    [
+     1216,
+     6052.3
+    ]
+   ]
+  },
+  {
+   "start": 6056.71,
+   "end": 6058.53,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "Y por otra parte,",
+   "marks": [
+    [
+     0,
+     6056.7
+    ]
+   ]
+  },
+  {
+   "start": 6058.55,
+   "end": 6125.35,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "no sería consecuente con el intento absolutamente necesario de desactivar de cara a futuro la instrumentalización de la presión migratoria para vulnerar la integridad territorial de nuestro país y para desestabilizar Ceuta. La única vía posible para alcanzar la normalidad y se debe de hacer cuanto antes es el retorno de los que llegaron a Marruecos porque, como digo, cualquier otra cosa sería negativa, incluso, como bien ha precisado el presidente Manfred, sería negativa también para algo que nos importa mucho, que es la integridad física de las personas. Nosotros estamos defendiendo la integridad de nuestro territorio, estamos defendiendo la soberanía de España, pero no por eso no nos duelen los 100 muertos que esta situación ha generado. Por tanto, también pensando en eso, hay que desactivar la utilización de la presión migratoria como herramienta para vulnerar la integridad territorial y desestabilizar, en este caso, a Ceuta.",
+   "marks": [
+    [
+     0,
+     6058.6
+    ],
+    [
+     82,
+     6065.9
+    ],
+    [
+     167,
+     6072.0
+    ],
+    [
+     224,
+     6076.3
+    ],
+    [
+     245,
+     6078.9
+    ],
+    [
+     308,
+     6082.9
+    ],
+    [
+     380,
+     6087.7
+    ],
+    [
+     461,
+     6094.2
+    ],
+    [
+     527,
+     6098.4
+    ],
+    [
+     562,
+     6099.9
+    ],
+    [
+     616,
+     6104.4
+    ],
+    [
+     691,
+     6109.5
+    ],
+    [
+     750,
+     6114.4
+    ],
+    [
+     761,
+     6115.0
+    ],
+    [
+     834,
+     6119.2
+    ],
+    [
+     928,
+     6124.4
+    ]
+   ]
+  },
+  {
+   "start": 6148.6,
+   "end": 6205.0,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Buscan los retornos para que CEU se recupere la normalidad. La ministra de Infancia ha insistido hoy en que muchos de sus menores se van a quedar. Lo ha dicho en la entrevista a la Academia, se ha dicho, se quieren quedar y se van a quedar, la inmensa mayoría de menores. Quería preguntarle por ese choque y por esa entusiasma, por esas competencias y por esas palabras de la ministra de Infancia que está diciendo que se van a quedar. Y continúo con el presidente del Partido Popular, con el señor Feijóo. Usted sabe que también en estos días el debate es constante con la legislación europea encima de la mesa. El gobierno de España está diciendo que no se puede devolver. Me gustaría que también nos trasladara lo que ha abordado la delegación del Partido Popular Europeo y si creen que efectivamente se podría procedencia a todos los retornos y por qué el gobierno no lo hace. Y ya aprovechando la solución, ¿cómo se hace una delegación europea que viene a la ciudad como la de Esteuta, de Señor Pérez y de los representantes del Partido Popular?",
+   "marks": [
+    [
+     0,
+     6148.6
+    ],
+    [
+     60,
+     6151.9
+    ],
+    [
+     72,
+     6152.3
+    ],
+    [
+     133,
+     6155.3
+    ],
+    [
+     147,
+     6156.2
+    ],
+    [
+     191,
+     6157.9
+    ],
+    [
+     244,
+     6160.5
+    ],
+    [
+     272,
+     6162.3
+    ],
+    [
+     316,
+     6165.3
+    ],
+    [
+     388,
+     6169.0
+    ],
+    [
+     436,
+     6171.0
+    ],
+    [
+     451,
+     6172.3
+    ],
+    [
+     507,
+     6175.1
+    ],
+    [
+     522,
+     6176.1
+    ],
+    [
+     594,
+     6180.5
+    ],
+    [
+     613,
+     6181.2
+    ],
+    [
+     656,
+     6183.1
+    ],
+    [
+     675,
+     6184.8
+    ],
+    [
+     724,
+     6187.7
+    ],
+    [
+     804,
+     6191.5
+    ],
+    [
+     869,
+     6195.4
+    ],
+    [
+     881,
+     6196.3
+    ],
+    [
+     930,
+     6198.6
+    ],
+    [
+     994,
+     6202.5
+    ]
+   ]
+  },
+  {
+   "start": 6205.12,
+   "end": 6206.1,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "El presidente de la Unión",
+   "marks": [
+    [
+     0,
+     6205.1
+    ]
+   ]
+  },
+  {
+   "start": 6206.02,
+   "end": 6206.94,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Europea, señor Movel, sabemos",
+   "marks": [
+    [
+     0,
+     6206.0
+    ]
+   ]
+  },
+  {
+   "start": 6206.94,
+   "end": 6209.58,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "que ha estado en la playa de San Polín.",
+   "marks": [
+    [
+     0,
+     6206.9
+    ]
+   ]
+  },
+  {
+   "start": 6209.78,
+   "end": 6228.92,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Me gustaría pedirle una opinión también personal. ¿Qué ha visto usted de aquí? Si me parece comparable a otras cosas que ha visto. Y si usted ha comprometido el apoyo de todo el Partido Popular Europeo para continuar con esa presión en las instituciones europeas que le demanda el presidente de la Unión Europea. Gracias.",
+   "marks": [
+    [
+     0,
+     6209.8
+    ],
+    [
+     50,
+     6213.2
+    ],
+    [
+     73,
+     6214.3
+    ],
+    [
+     79,
+     6214.7
+    ],
+    [
+     131,
+     6218.3
+    ],
+    [
+     133,
+     6218.8
+    ],
+    [
+     202,
+     6223.0
+    ],
+    [
+     278,
+     6227.5
+    ],
+    [
+     313,
+     6228.9
+    ]
+   ]
+  },
+  {
+   "start": 6242.16,
+   "end": 6387.92,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "En realidad yo creo que aquí ha habido un cambio de postura por parte de la ministra porque nosotros cuando empezamos a tratar cómo debíamos abordar esta cuestión, la ministra estaba de acuerdo en que la prioridad consistía en el regrupamiento familiar. La familia, siempre pensando en el interés del menor. En segundo lugar, un tutor. Y si no está la familia y no está el tutor, pues que una institución de acreditada solvencia en la acogida se hiciera cargo de esta tutela de los menores. Esto, desde el primer momento, y aquí hay testigos que pueden aseverar y confirmar lo que yo estoy diciendo. Por tanto, nosotros no hemos cambiado de criterio. Además, esto viene acompañado de una explícita y me atrevería a decir que reiterada manifestaciones por parte de las autoridades marroquíes de que están dispuestas a acoger los menores. Pues si resulta que la prioridad, el interés del menor es el regrupamiento, si resulta que Marruecos está dispuesto a colaborar, pues activemos los mecanismos necesarios para que así sea. de la Comisión Europea, de hecho nosotros le planteamos en la visita que nos propició el Partido Popular a Europa, le planteamos a la Comisión que se constituyera un grupo de trabajo entre el Gobierno de España, la Comisión Europea y Marruecos, encargado de solventar los obstáculos que impedían poder conseguir este objetivo, que es un objetivo absolutamente prioritario en defensa del interés del menor. El problema es que Marruecos no colabora todo lo que debiera a la hora de emitir los informes correspondientes sobre la situación familiar del menor. Bueno, si hay voluntad por parte de Marruecos y se dice que la hay, pues que elabore esos informes. Y así yo creo que todos cumpliríamos con el objetivo. Por tanto, las contradicciones no son nuestras. En todo caso, se me ocurren dos cosas. Es una pura especulación, y perdónenme que las diga. Una, que la colaboración de Marrocos sea simplemente para quedar bien, cosa que la espero, y la otra que haya un intento de desviar toda esta cuestión en el asunto de los menores cuando el trasfondo es que el Ceuta ha sufrido una invasión.",
+   "marks": [
+    [
+     0,
+     6242.2
+    ],
+    [
+     60,
+     6245.0
+    ],
+    [
+     132,
+     6250.8
+    ],
+    [
+     204,
+     6256.1
+    ],
+    [
+     254,
+     6258.5
+    ],
+    [
+     289,
+     6262.5
+    ],
+    [
+     308,
+     6263.6
+    ],
+    [
+     336,
+     6265.7
+    ],
+    [
+     349,
+     6266.6
+    ],
+    [
+     408,
+     6272.2
+    ],
+    [
+     478,
+     6277.6
+    ],
+    [
+     491,
+     6278.1
+    ],
+    [
+     546,
+     6282.0
+    ],
+    [
+     600,
+     6284.8
+    ],
+    [
+     620,
+     6285.7
+    ],
+    [
+     651,
+     6288.5
+    ],
+    [
+     698,
+     6292.0
+    ],
+    [
+     768,
+     6296.9
+    ],
+    [
+     837,
+     6301.2
+    ],
+    [
+     845,
+     6301.8
+    ],
+    [
+     916,
+     6306.1
+    ],
+    [
+     1007,
+     6311.7
+    ],
+    [
+     1025,
+     6312.5
+    ],
+    [
+     1070,
+     6313.9
+    ],
+    [
+     1140,
+     6318.4
+    ],
+    [
+     1208,
+     6322.6
+    ],
+    [
+     1283,
+     6329.3
+    ],
+    [
+     1362,
+     6333.9
+    ],
+    [
+     1431,
+     6343.0
+    ],
+    [
+     1446,
+     6345.1
+    ],
+    [
+     1505,
+     6349.9
+    ],
+    [
+     1581,
+     6353.3
+    ],
+    [
+     1591,
+     6354.1
+    ],
+    [
+     1649,
+     6357.0
+    ],
+    [
+     1681,
+     6359.1
+    ],
+    [
+     1718,
+     6361.2
+    ],
+    [
+     1735,
+     6362.6
+    ],
+    [
+     1783,
+     6365.5
+    ],
+    [
+     1791,
+     6366.1
+    ],
+    [
+     1822,
+     6369.2
+    ],
+    [
+     1861,
+     6371.5
+    ],
+    [
+     1875,
+     6372.0
+    ],
+    [
+     1933,
+     6376.0
+    ],
+    [
+     1988,
+     6379.6
+    ],
+    [
+     2054,
+     6383.9
+    ]
+   ]
+  },
+  {
+   "start": 6395.36,
+   "end": 6671.34,
+   "label": "SPEAKER_02",
+   "person": "feijoo",
+   "name": "Alberto Núñez Feijóo (PP)",
+   "text": "El presidente Vivas ha expresado el contexto y los principios que inspiran cómo podemos y cómo debemos solventar esta crisis. Por una parte tenemos reglamento de retorno, el pacto de migración y asilo, que permite una gestión agilizada, si además los retornos se instan a Bruselas, cosa que el gobierno no ha hecho. Por otra parte tenemos un comunicado oficial del gobierno marroquí, en donde refiere que está dispuesto, por supuesto, a aceptar todos los ciudadanos que han entrado en Ceuta. Y dice, todos los ciudadanos marroquíes, los ciudadanos de terceros países y todos los menores. Por tanto, lo dice en un comunicado oficial el gobierno marroquí. Y además le traslada al Parlamento Europeo, en los mismos términos, su voluntad inequívoca de aceptar, no solamente a sus nacionales, sino a extranjeros, a ciudadanos de otros países que utilizando Marruecos han entrado en España, han entrado en Europa. Y insisten los menores para devolvérselos a sus padres. La cuestión es que el gobierno español tiene que hacer su trabajo. Su trabajo en el ámbito legal y en el ámbito diplomático. Si un país ofrece recoger, aceptar todos sus menores, sus adultos, sean o no marroquíes, en el ámbito diplomático hay que activar esa solución. Y el gobierno central, no nos olvidemos, le corresponde a competencia exclusiva la filiación de los menores y la identificación de los mayores, de los adultos. Por lo tanto, ¿qué es lo que falla aquí? Porque el gobierno no cumple. Y llevamos dos meses, no llevamos dos días, ni dos semanas, llevamos dos meses. Y si no tiene funcionarios suficientes, puede pedir refuerzo a los funcionarios europeos que están dispuestos. Vuelvo a reiterar, activar todos los mecanismos diplomáticos bilaterales, España-Marrúcos-Marrúcos-España, activar los mecanismos diplomáticos europeos, cumplir el Pacto de Migración y Asilo, el reglamento de retorno y tomar buena nota del comunicado oficial del gobierno marroquí. Cuestión distinta es que haya interés, haya desidia o haya probablemente una estrategia, que es ampliar este conflicto, cronificar este conflicto y buscar un culpable. El culpable, como usted sabe, nunca es el competente, porque el competente se ha convertido en un incompetente. Y parece ser que ahora el culpable de esta invasión en Ceuta es el presidente de la ciudad de Ceuta. Comprenderá que no tiene ningún sentido. Y acabo. El señor Manfred ha dicho una cosa que creo que es muy importante. Y es que cuando se produce esta invasión, 22 primeros ministros europeos, a instancia de la Presidenta de Italia y de la Presidenta Socialdemócrata de Dinamarca, hacen un comunicado contundente en contra de la política migratoria de España, en contra del efecto llamada que produce esta política migratoria, y, por tanto, en contra de la actitud de la política y del contenido de la política española en el ámbito de la migración. Y, yo se lo agradezco, hacen hincapié desde el primer instante de que Ceuta es Europa. Mire, si hay interés, si los cárceles diplomáticos se activan, si nos coordinamos con Europa, estoy convencido de que hubiéramos hallado una solución hace ya semanas. Si no hay interés, si el objetivo es cronificar y si sigue la displicencia en este asunto, pues al final me da la sensación que va a ocurrir lo que ha ocurrido con el apagón, lo que ha ocurrido con el accidente de la AVE, lo que ha ocurrido con la huelga médica, lo que ha ocurrido con la huelga de profesores, que el gobierno se desentiende de sus competencias. Y busca siempre un responsable fuera de las competencias exclusivas del gobierno. Y eso es lamentable.",
+   "marks": [
+    [
+     0,
+     6395.4
+    ],
+    [
+     75,
+     6403.1
+    ],
+    [
+     126,
+     6407.4
+    ],
+    [
+     148,
+     6408.8
+    ],
+    [
+     218,
+     6416.5
+    ],
+    [
+     291,
+     6422.6
+    ],
+    [
+     316,
+     6423.9
+    ],
+    [
+     361,
+     6426.2
+    ],
+    [
+     437,
+     6432.6
+    ],
+    [
+     492,
+     6435.6
+    ],
+    [
+     506,
+     6437.3
+    ],
+    [
+     588,
+     6443.6
+    ],
+    [
+     654,
+     6447.3
+    ],
+    [
+     656,
+     6447.8
+    ],
+    [
+     734,
+     6452.6
+    ],
+    [
+     810,
+     6458.8
+    ],
+    [
+     889,
+     6462.9
+    ],
+    [
+     908,
+     6463.6
+    ],
+    [
+     964,
+     6468.3
+    ],
+    [
+     1031,
+     6473.0
+    ],
+    [
+     1089,
+     6477.5
+    ],
+    [
+     1092,
+     6478.1
+    ],
+    [
+     1163,
+     6486.3
+    ],
+    [
+     1233,
+     6491.4
+    ],
+    [
+     1235,
+     6492.1
+    ],
+    [
+     1316,
+     6496.3
+    ],
+    [
+     1384,
+     6501.0
+    ],
+    [
+     1393,
+     6501.8
+    ],
+    [
+     1434,
+     6504.3
+    ],
+    [
+     1444,
+     6505.3
+    ],
+    [
+     1464,
+     6506.4
+    ],
+    [
+     1511,
+     6511.5
+    ],
+    [
+     1544,
+     6513.4
+    ],
+    [
+     1590,
+     6516.5
+    ],
+    [
+     1655,
+     6521.7
+    ],
+    [
+     1674,
+     6522.7
+    ],
+    [
+     1774,
+     6530.8
+    ],
+    [
+     1861,
+     6537.4
+    ],
+    [
+     1937,
+     6543.4
+    ],
+    [
+     2014,
+     6551.1
+    ],
+    [
+     2095,
+     6560.4
+    ],
+    [
+     2105,
+     6560.7
+    ],
+    [
+     2169,
+     6568.0
+    ],
+    [
+     2217,
+     6571.4
+    ],
+    [
+     2240,
+     6572.8
+    ],
+    [
+     2301,
+     6576.8
+    ],
+    [
+     2318,
+     6579.1
+    ],
+    [
+     2359,
+     6581.5
+    ],
+    [
+     2368,
+     6582.3
+    ],
+    [
+     2371,
+     6582.8
+    ],
+    [
+     2435,
+     6585.9
+    ],
+    [
+     2509,
+     6591.1
+    ],
+    [
+     2583,
+     6596.9
+    ],
+    [
+     2665,
+     6603.4
+    ],
+    [
+     2743,
+     6607.6
+    ],
+    [
+     2798,
+     6614.6
+    ],
+    [
+     2866,
+     6617.2
+    ],
+    [
+     2932,
+     6622.2
+    ],
+    [
+     2953,
+     6625.2
+    ],
+    [
+     3004,
+     6631.0
+    ],
+    [
+     3082,
+     6635.6
+    ],
+    [
+     3120,
+     6638.2
+    ],
+    [
+     3145,
+     6640.5
+    ],
+    [
+     3216,
+     6646.2
+    ],
+    [
+     3268,
+     6651.6
+    ],
+    [
+     3331,
+     6655.8
+    ],
+    [
+     3386,
+     6659.7
+    ],
+    [
+     3450,
+     6662.7
+    ],
+    [
+     3483,
+     6664.0
+    ],
+    [
+     3527,
+     6667.9
+    ],
+    [
+     3565,
+     6670.4
+    ]
+   ]
+  },
+  {
+   "start": 6676.85,
+   "end": 6683.63,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "El mejor lugar para los",
+   "marks": [
+    [
+     0,
+     6676.9
+    ]
+   ]
+  },
+  {
+   "start": 6683.63,
+   "end": 6712.69,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "inmigrantes menores no acompañados es con sus madres y con sus padres. Y por eso tenemos que utilizar todas las herramientas que tengamos a mano para retornar a los miembros de las familias. A los menas hay que tratarlos de una forma especial, son un grupo especialmente vulnerable.",
+   "marks": [
+    [
+     0,
+     6683.6
+    ],
+    [
+     71,
+     6693.8
+    ],
+    [
+     140,
+     6697.3
+    ],
+    [
+     191,
+     6707.3
+    ],
+    [
+     203,
+     6708.8
+    ]
+   ]
+  },
+  {
+   "start": 6712.69,
+   "end": 6719.05,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Pero, de nuevo, espero que las",
+   "marks": [
+    [
+     0,
+     6712.7
+    ]
+   ]
+  },
+  {
+   "start": 6719.05,
+   "end": 6724.81,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "autoridades marroquíes cumplan con sus compromisos de excepcionarlo.",
+   "marks": [
+    [
+     0,
+     6719.1
+    ]
+   ]
+  },
+  {
+   "start": 6725.13,
+   "end": 6731.73,
+   "label": "SPEAKER_06",
+   "person": null,
+   "name": "Hablante sin identificar 6",
+   "text": "Y me ha preguntado",
+   "marks": [
+    [
+     0,
+     6725.1
+    ]
+   ]
+  },
+  {
+   "start": 6731.73,
+   "end": 6835.07,
+   "label": "SPEAKER_05",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "cuáles han sido mis emociones cuando he estado viendo la situación in situ. ¿Quién ha contado a los inmigrantes esas noticias falsas que vais a poder entrar en Europa? Y siento mucho que estas personas se crean esas fake news, esas noticias falsas. Y la segunda emoción, tengo que reconocer, es que han pasado cinco semanas y si eso hubiese ocurrido en cualquier otro país europeo, pues no creo que hubiesen actuado de la misma forma y hubiesen aceptado esa situación durante el periodo de tiempo mencionado. Y la tercera emoción, pues esa emoción está especialmente relacionada con las mujeres. ¿Qué están sintiendo las mujeres? Porque creo que la seguridad de las mujeres, pues tiene que estar afectada y sobre todo el sentimiento de esas mujeres, pues su libertad ha quedado ciertamente de alguna forma.",
+   "marks": [
+    [
+     0,
+     6731.7
+    ],
+    [
+     70,
+     6736.5
+    ],
+    [
+     76,
+     6744.9
+    ],
+    [
+     142,
+     6752.7
+    ],
+    [
+     168,
+     6756.5
+    ],
+    [
+     205,
+     6763.9
+    ],
+    [
+     249,
+     6780.9
+    ],
+    [
+     277,
+     6783.6
+    ],
+    [
+     341,
+     6789.1
+    ],
+    [
+     416,
+     6794.2
+    ],
+    [
+     487,
+     6798.4
+    ],
+    [
+     509,
+     6818.1
+    ],
+    [
+     567,
+     6822.2
+    ],
+    [
+     596,
+     6823.8
+    ],
+    [
+     630,
+     6825.7
+    ],
+    [
+     646,
+     6826.9
+    ],
+    [
+     713,
+     6830.9
+    ],
+    [
+     790,
+     6834.5
+    ]
+   ]
+  }
+ ]
+}

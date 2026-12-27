@@ -1,0 +1,186 @@
+{
+ "id": "2026-10-25-colau-6c31db",
+ "date": "2026-10-25",
+ "expected_person": "Ada Colau",
+ "kind": "other",
+ "outlet": "EL PAÍS YouTube",
+ "title": "Ada Colau (Frente Amplio) acusa al PSOE de limitarse a “gestionar la desigualdad”",
+ "url": "https://www.youtube.com/watch?v=kUrX-or2oKM",
+ "language": "es",
+ "duration_s": 99.24,
+ "sha256": "ebea89a23d87b4d73eb7fe2725e3ee06547aca69c209450bc40b7bfe385925e5",
+ "fetched_at": "2026-10-26T16:44:55+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T16:59:28+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "sim 0.86, next 0.31",
+   "talk_s": 46.2
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.41 < 0.65",
+   "talk_s": 36.7
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 50.0,
+   "label": "SPEAKER_00",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "text": "Luego está el proyecto del Partido Socialista, que si es por ellos y gobiernan solos, ya sabemos lo que hacen, que es gestionar la desigualdad. Y es verdad que mantienen servicios públicos, es verdad que hacen algunos proyectos sociales, pero jamás combaten la desigualdad. Jamás se enfrentan a los especuladores, jamás le han parado los pies a los 33.000 millonarios que hay en este país a costa de la clase social trabajadora. Ahora, ellos se resignan a la desigualdad y se limitan a gestionarla. Pues bien, aquí el Frente Amplio ha hecho este esfuerzo enorme de unidad popular, que no va a parar de crecer y crecer como estamos viendo hoy aquí en Móstoles, para ni normalizar la desigualdad ni gestionar la desigualdad. Hemos venido a reducir la desigualdad a mínimos históricos.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     67,
+     5.8
+    ],
+    [
+     131,
+     10.1
+    ],
+    [
+     144,
+     10.9
+    ],
+    [
+     210,
+     14.6
+    ],
+    [
+     274,
+     18.8
+    ],
+    [
+     295,
+     20.1
+    ],
+    [
+     356,
+     24.8
+    ],
+    [
+     416,
+     27.5
+    ],
+    [
+     429,
+     28.2
+    ],
+    [
+     486,
+     32.9
+    ],
+    [
+     499,
+     33.7
+    ],
+    [
+     562,
+     38.0
+    ],
+    [
+     618,
+     40.7
+    ],
+    [
+     694,
+     44.6
+    ],
+    [
+     723,
+     46.3
+    ],
+    [
+     771,
+     49.0
+    ]
+   ]
+  },
+  {
+   "start": 51.1,
+   "end": 92.76,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Los pensionistas, las pensionistas, ya han cumplido con su obligación. Ahora nos toca a nosotros y a nosotras cumplir con la nuestra. Vamos a equiparar las pensiones al salario mínimo interprofesional y vamos a fijar la edad máxima de jubilación en los 65 años, porque se puede, porque se debe y porque es lo correcto. Lo que es insostenible en España no es el sistema público de pensiones, lo que es insostenible en España es la desigualdad y la especulación inmobiliaria. Claro que hay que repartir la riqueza, pero eso no pasa por quitarles a quienes han trabajado toda su vida lo que les corresponde. Pasa por redistribuir la riqueza y hacer que pague más el que más tiene.",
+   "marks": [
+    [
+     0,
+     51.1
+    ],
+    [
+     71,
+     54.9
+    ],
+    [
+     81,
+     55.6
+    ],
+    [
+     134,
+     57.4
+    ],
+    [
+     142,
+     58.3
+    ],
+    [
+     220,
+     62.5
+    ],
+    [
+     286,
+     66.4
+    ],
+    [
+     319,
+     72.4
+    ],
+    [
+     345,
+     74.0
+    ],
+    [
+     414,
+     78.9
+    ],
+    [
+     474,
+     82.4
+    ],
+    [
+     488,
+     83.3
+    ],
+    [
+     554,
+     86.5
+    ],
+    [
+     605,
+     89.1
+    ],
+    [
+     627,
+     90.4
+    ]
+   ]
+  }
+ ]
+}

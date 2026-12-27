@@ -1,0 +1,770 @@
+{
+ "id": "2026-09-02-abascal-f51df6",
+ "date": "2026-09-02",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "🔴 DIRECTO | SANTIAGO ABASCAL: Desde la Concentración en Defensa de Ceuta",
+ "url": "https://www.youtube.com/watch?v=_ppCYr9QEMk",
+ "language": "es",
+ "duration_s": 1370.0,
+ "sha256": "847725d3fd2646b0477aabbaa85c986446d358a08fd478fe862b62e11d3f5634",
+ "fetched_at": "2026-10-26T16:38:32+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T17:51:40+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.81, next 0.33",
+   "talk_s": 378.5
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 10s of speech",
+   "talk_s": 10.4
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "too_short",
+   "reason": "only 12s of speech",
+   "talk_s": 11.9
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.25 < 0.65",
+   "talk_s": 59.6
+  }
+ },
+ "turns": [
+  {
+   "start": 748.6,
+   "end": 904.69,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Muy buenas tardes, muchas gracias por su presencia y por su atención. Estamos hoy aquí para apoyar al pueblo de Ceuta, en primer lugar porque Ceuta es España y porque los ceutíes han sido abandonados y traicionados por el presidente del gobierno. Y en segundo lugar porque lo que sucede en Ceuta es el futuro de lo que sucederá en muchos barrios, En muchos pueblos y en muchas ciudades españolas, si no nos levantamos para remediarlo. Estamos en manos de un gobierno lacayo que actúa al servicio de un gobierno extranjero. Y eso es un peligro no solo para los ciudadanos de Ceuta, sino para el conjunto de los españoles en cualquier rincón de nuestra patria. Estamos en manos de un traidor que sirve a los intereses de los enemigos de España desde el minuto uno en que fue elegido hasta el último minuto si los españoles logramos expulsarle. Y eso es algo que todavía no está hecho. Pero la permanencia de Pedro Sánchez en el poder es una auténtica amenaza no solo para el sistema democrático, para unas elecciones libres, para los derechos más básicos de los españoles, Para la soberanía nacional hoy en manos de gobiernos extranjeros y para la integridad territorial de España amenazada muy especialmente en Ceuta y Melilla por los amos de Pedro Sánchez. Pero también lo es para la prosperidad de las familias y por supuesto para la seguridad en las calles, muy especialmente la de las mujeres. Por eso estamos aquí, para apoyar a nuestros compatriotas de Ceuta y para decir que tenemos que estar todos unidos en contra de este gobierno que ha traicionado a los españoles. Muchísimas gracias. El Gobierno hace mucho que engaña a los españoles absolutamente con todo. Lo ha hecho con sus pactos, lo ha hecho con las leyes que han servido para indultar a los golpistas en Cataluña. El Gobierno ha mentido sistemáticamente desde que llegó al poder y lo ha hecho, por supuesto, con la corrupción que rodea al entorno personal y al entorno político de Pedro Sánchez. Nadie puede confiar en este Gobierno, nadie puede confiar en las cifras que da este Gobierno, nadie puede confiar en nada de lo que diga ningún ministro de este Gobierno.",
+   "marks": [
+    [
+     0,
+     748.6
+    ],
+    [
+     70,
+     757.9
+    ],
+    [
+     135,
+     761.5
+    ],
+    [
+     202,
+     765.7
+    ],
+    [
+     247,
+     767.5
+    ],
+    [
+     276,
+     769.3
+    ],
+    [
+     331,
+     772.9
+    ],
+    [
+     403,
+     776.7
+    ],
+    [
+     435,
+     779.4
+    ],
+    [
+     478,
+     783.7
+    ],
+    [
+     523,
+     787.2
+    ],
+    [
+     543,
+     788.2
+    ],
+    [
+     606,
+     792.5
+    ],
+    [
+     659,
+     795.1
+    ],
+    [
+     679,
+     797.4
+    ],
+    [
+     742,
+     801.9
+    ],
+    [
+     804,
+     805.9
+    ],
+    [
+     842,
+     809.2
+    ],
+    [
+     871,
+     810.8
+    ],
+    [
+     883,
+     811.4
+    ],
+    [
+     935,
+     814.6
+    ],
+    [
+     1015,
+     818.5
+    ],
+    [
+     1089,
+     822.3
+    ],
+    [
+     1169,
+     826.3
+    ],
+    [
+     1239,
+     831.3
+    ],
+    [
+     1257,
+     832.2
+    ],
+    [
+     1303,
+     834.0
+    ],
+    [
+     1378,
+     837.9
+    ],
+    [
+     1397,
+     839.0
+    ],
+    [
+     1442,
+     841.9
+    ],
+    [
+     1512,
+     845.7
+    ],
+    [
+     1575,
+     848.7
+    ],
+    [
+     1586,
+     849.2
+    ],
+    [
+     1595,
+     878.7
+    ],
+    [
+     1663,
+     881.6
+    ],
+    [
+     1669,
+     882.0
+    ],
+    [
+     1717,
+     885.9
+    ],
+    [
+     1782,
+     888.7
+    ],
+    [
+     1785,
+     889.0
+    ],
+    [
+     1855,
+     891.8
+    ],
+    [
+     1926,
+     895.7
+    ],
+    [
+     1964,
+     897.6
+    ],
+    [
+     2002,
+     899.0
+    ],
+    [
+     2070,
+     902.0
+    ]
+   ]
+  },
+  {
+   "start": 904.69,
+   "end": 905.33,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Por qué se",
+   "marks": [
+    [
+     0,
+     904.7
+    ]
+   ]
+  },
+  {
+   "start": 910.84,
+   "end": 947.4,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "ha exonerado el presidente del gobierno? Conclusión, Pedro Sánchez está al servicio, como la callo, del gobierno, del régimen de Marruecos y no al servicio de los españoles.",
+   "marks": [
+    [
+     0,
+     910.8
+    ],
+    [
+     41,
+     940.2
+    ],
+    [
+     85,
+     942.8
+    ],
+    [
+     147,
+     946.5
+    ]
+   ]
+  },
+  {
+   "start": 947.44,
+   "end": 948.88,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿De qué rey flipes esto debe ir a Ceuta?",
+   "marks": [
+    [
+     0,
+     947.4
+    ]
+   ]
+  },
+  {
+   "start": 949.1,
+   "end": 985.22,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Yo no voy a entrar de ninguna manera en ninguno de los debates que plantea Pedro Sánchez en este momento. Lo que puedo decir es que con un gobierno distinto las cosas habrían sido de otra manera y que hoy Ceuta no estaría invadida. No por una invasión migratoria, que nosotros denunciamos permanentemente, en este caso por una invasión a secas. Una invasión que es parte de la guerra híbrida que promueve Marruecos contra España con el aliento, con la ayuda, con la complicidad y con el silencio en este momento del presidente del Gobierno de España, que es un traidor. Y por eso pedimos que se active el artículo 102 en el Congreso. Los 33 diputados de Vox lo tienen claro y esperamos que los diputados del resto de los grupos se puedan sumar a esta iniciativa.",
+   "marks": [
+    [
+     0,
+     949.1
+    ],
+    [
+     55,
+     951.2
+    ],
+    [
+     106,
+     954.0
+    ],
+    [
+     125,
+     954.7
+    ],
+    [
+     188,
+     957.2
+    ],
+    [
+     232,
+     959.4
+    ],
+    [
+     252,
+     960.5
+    ],
+    [
+     338,
+     965.0
+    ],
+    [
+     345,
+     965.3
+    ],
+    [
+     405,
+     968.4
+    ],
+    [
+     478,
+     971.6
+    ],
+    [
+     543,
+     974.5
+    ],
+    [
+     570,
+     975.6
+    ],
+    [
+     602,
+     977.1
+    ],
+    [
+     634,
+     979.2
+    ],
+    [
+     661,
+     981.0
+    ],
+    [
+     728,
+     983.8
+    ]
+   ]
+  },
+  {
+   "start": 985.56,
+   "end": 990.7,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Era un fuego artificial ese artículo 102, esa propuesta? Se nos lo dijo el otro día, que era un fuego artificial.",
+   "marks": [
+    [
+     0,
+     985.6
+    ],
+    [
+     58,
+     989.3
+    ],
+    [
+     68,
+     989.6
+    ]
+   ]
+  },
+  {
+   "start": 991.64,
+   "end": 1032.72,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, que el señor Semper diga lo que quiera. Yo creo que el Partido Popular se equivoca en esto. Yo espero que el Partido Popular rectifique y sobre todo a la luz de lo que se está publicando en estos momentos, de los informes policiales que están ya en manos de los jueces. Creo que es más que suficiente para que este debate se produzca en el Congreso, el debate sobre la traición de Pedro Sánchez. Creo que los diputados tenemos el deber de cumplir con nuestras obligaciones y que a los españoles no se les hurte este debate. Hay algunos que siempre quieren que el trabajo lo hagan los jueces y yo también quiero que el trabajo de defensa de la legalidad lo hagan los jueces, pero creo que los diputados y los senadores también tenemos responsabilidades. Creo que aquellos que hemos sido elegidos por los españoles tenemos el deber de cumplir con nuestra obligación.",
+   "marks": [
+    [
+     0,
+     991.6
+    ],
+    [
+     47,
+     993.8
+    ],
+    [
+     59,
+     994.1
+    ],
+    [
+     99,
+     996.8
+    ],
+    [
+     124,
+     998.6
+    ],
+    [
+     178,
+     1002.1
+    ],
+    [
+     253,
+     1005.2
+    ],
+    [
+     277,
+     1006.1
+    ],
+    [
+     313,
+     1008.2
+    ],
+    [
+     376,
+     1011.3
+    ],
+    [
+     403,
+     1012.3
+    ],
+    [
+     446,
+     1014.7
+    ],
+    [
+     512,
+     1017.8
+    ],
+    [
+     531,
+     1018.4
+    ],
+    [
+     581,
+     1020.5
+    ],
+    [
+     644,
+     1023.0
+    ],
+    [
+     709,
+     1025.6
+    ],
+    [
+     760,
+     1028.0
+    ],
+    [
+     793,
+     1029.2
+    ]
+   ]
+  },
+  {
+   "start": 1032.86,
+   "end": 1043.9,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Señora Abascal, estamos en directo para el canal 24 horas. Ayer el Partido Popular dijo que esta concentración debía de ser apartidista. Su portavoz en el Congreso acusó al PP de tibieza. ¿Qué opina usted?",
+   "marks": [
+    [
+     0,
+     1032.9
+    ],
+    [
+     59,
+     1035.8
+    ],
+    [
+     67,
+     1036.4
+    ],
+    [
+     137,
+     1039.6
+    ],
+    [
+     149,
+     1040.5
+    ],
+    [
+     188,
+     1043.4
+    ]
+   ]
+  },
+  {
+   "start": 1044.48,
+   "end": 1062.94,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Bueno, yo no creo que mi portavoz en el Congreso le acusara de tibieza porque se pidiera una concentración apartidista. Esta concentración es de todos los españoles que hoy estamos unidos contra este gobierno traidor y en defensa de los ceutíes que han sido abandonados por el gobierno, lo que no es incompatible con el que el Partido Popular actúe con tibieza en muchas ocasiones y también en esta.",
+   "marks": [
+    [
+     0,
+     1044.5
+    ],
+    [
+     60,
+     1047.3
+    ],
+    [
+     120,
+     1050.0
+    ],
+    [
+     145,
+     1051.2
+    ],
+    [
+     219,
+     1055.1
+    ],
+    [
+     287,
+     1058.2
+    ],
+    [
+     349,
+     1061.0
+    ]
+   ]
+  },
+  {
+   "start": 1063.3,
+   "end": 1069.54,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿Consideran que hoy es un punto de inflexión de cara a un frente común que definitivamente derroque a este gobierno?",
+   "marks": [
+    [
+     0,
+     1063.3
+    ],
+    [
+     58,
+     1066.5
+    ]
+   ]
+  },
+  {
+   "start": 1070.32,
+   "end": 1124.86,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Yo creo que todos los momentos son importantes. Realmente vivimos muchos momentos dramáticos, preocupantes, indignantes durante esta legislatura, pero no me atrevo a señalar que haya un punto de inflexión. Yo creo que este es un año decisivo, es un año histórico en el que los españoles nos lo jugamos todo. No solo que Ceuta y Melilla sigan siendo españolas, sino que nos jugamos incluso el sistema democrático. Yo creo que Pedro Sánchez es un psicópata peligroso, creo que está absolutamente desatado. No hay más que ver sus entrevistas, no hay más que ver los gestos en sus intervenciones para estar muy preocupados de la pervivencia del sistema democrático en España. Pedro Sánchez va a hacer cualquier cosa, como ha hecho hasta ahora para acceder al poder, pero ahora para permanecer en el poder a cualquier precio. Y nosotros desde luego no nos llevamos a engaños sobre eso, no tenemos ninguna duda de lo que Sánchez es capaz. Otros quizás sí, y por eso pedimos que se active el artículo 102 de la Constitución.",
+   "marks": [
+    [
+     0,
+     1070.3
+    ],
+    [
+     48,
+     1073.4
+    ],
+    [
+     82,
+     1074.8
+    ],
+    [
+     174,
+     1081.2
+    ],
+    [
+     206,
+     1082.4
+    ],
+    [
+     229,
+     1083.3
+    ],
+    [
+     291,
+     1086.6
+    ],
+    [
+     308,
+     1087.4
+    ],
+    [
+     360,
+     1090.7
+    ],
+    [
+     413,
+     1093.0
+    ],
+    [
+     431,
+     1093.6
+    ],
+    [
+     504,
+     1098.6
+    ],
+    [
+     511,
+     1099.1
+    ],
+    [
+     570,
+     1103.0
+    ],
+    [
+     649,
+     1106.7
+    ],
+    [
+     672,
+     1107.7
+    ],
+    [
+     721,
+     1109.8
+    ],
+    [
+     792,
+     1112.9
+    ],
+    [
+     821,
+     1114.2
+    ],
+    [
+     860,
+     1116.0
+    ],
+    [
+     923,
+     1120.0
+    ],
+    [
+     933,
+     1120.5
+    ],
+    [
+     982,
+     1123.1
+    ]
+   ]
+  },
+  {
+   "start": 1124.86,
+   "end": 1131.36,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¿También ha habido en la Unión Europea tratado España como un diálogo y Ucrania como relación con Rusia?",
+   "marks": [
+    [
+     0,
+     1124.9
+    ],
+    [
+     70,
+     1129.6
+    ]
+   ]
+  },
+  {
+   "start": 1132.58,
+   "end": 1157.84,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Yo soy enemigo de hacer similitudes, pero creo que necesitamos el respaldo de la Unión Europea. En primer lugar, porque las fronteras de España también son las fronteras de la Unión Europea. Y yo creo que esto no lo podemos tomar a broma. No solo se está produciendo ahora un ataque a la integridad territorial de España, sino que permanentemente se está produciendo un ataque al conjunto de los europeos, Gracias a todos por su atención.",
+   "marks": [
+    [
+     0,
+     1132.6
+    ],
+    [
+     75,
+     1138.3
+    ],
+    [
+     96,
+     1139.6
+    ],
+    [
+     144,
+     1141.8
+    ],
+    [
+     191,
+     1144.0
+    ],
+    [
+     205,
+     1144.7
+    ],
+    [
+     239,
+     1146.3
+    ],
+    [
+     267,
+     1147.8
+    ],
+    [
+     347,
+     1150.7
+    ],
+    [
+     416,
+     1155.1
+    ]
+   ]
+  },
+  {
+   "start": 1184.9,
+   "end": 1185.42,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Gracias por traición.",
+   "marks": [
+    [
+     0,
+     1184.9
+    ]
+   ]
+  },
+  {
+   "start": 1185.78,
+   "end": 1189.64,
+   "label": "SPEAKER_01",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Esa es una de las cosas que tendremos que saber cuanto antes. Muchísimas gracias.",
+   "marks": [
+    [
+     0,
+     1185.8
+    ],
+    [
+     62,
+     1189.0
+    ]
+   ]
+  }
+ ]
+}

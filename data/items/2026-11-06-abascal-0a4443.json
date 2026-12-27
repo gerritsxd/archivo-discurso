@@ -1,0 +1,332 @@
+{
+ "id": "2026-11-06-abascal-0a4443",
+ "date": "2026-11-06",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "SANTIAGO ABASCAL saluda a CIENTOS de personas QUE SE QUEDAN FUERA del ACTO en GRANADA: ¡AFORO LLENO!",
+ "url": "https://www.youtube.com/watch?v=Gu7Rfgqrsgc",
+ "language": "es",
+ "duration_s": 238.04,
+ "sha256": "742dd6ee8940b490d4c76f94083ac9247da887083b9df3968e52d3251d85848d",
+ "fetched_at": "2026-11-10T08:39:45+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:47:58+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.68, next 0.40",
+   "talk_s": 181.4
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 4.6
+  }
+ },
+ "turns": [
+  {
+   "start": 21.23,
+   "end": 61.17,
+   "label": "SPEAKER_00",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Buenas noches, yo quiero en primer lugar daros las gracias a todos por vuestra presencia, pero quiero pediros disculpas por la imposibilidad de que entréis todos como consecuencia de las exigencias de los aforos. Creo que a pesar de que hoy no podáis entrar, debéis iros con una sensación de alegría porque es muy significativo la movilización que se está produciendo en toda España. En todos los lugares de España venimos de Perú, donde estuvimos anoche, ayer por la mañana en Albacete, el día anterior en Ciudad Real, y en todos los lugares de España hay una gigantesca movilización porque estamos absolutamente hartos de la mafia que nos gobierna, que nos ha traicionado, que se ha corrompido y que ha mentido a nuestra patria.",
+   "marks": [
+    [
+     0,
+     21.2
+    ],
+    [
+     67,
+     25.1
+    ],
+    [
+     148,
+     29.2
+    ],
+    [
+     213,
+     33.6
+    ],
+    [
+     222,
+     34.4
+    ],
+    [
+     279,
+     38.0
+    ],
+    [
+     356,
+     43.0
+    ],
+    [
+     384,
+     43.9
+    ],
+    [
+     426,
+     45.1
+    ],
+    [
+     495,
+     49.6
+    ],
+    [
+     557,
+     52.4
+    ],
+    [
+     641,
+     57.1
+    ],
+    [
+     705,
+     60.0
+    ]
+   ]
+  },
+  {
+   "start": 61.17,
+   "end": 63.25,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "El día 29 de noviembre",
+   "marks": [
+    [
+     0,
+     61.2
+    ]
+   ]
+  },
+  {
+   "start": 68.02,
+   "end": 222.34,
+   "label": "SPEAKER_00",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "nos lo jugamos todo. El día 29 de noviembre no afrontamos unas elecciones cualquiera en un país democrático normal. El día 29 de noviembre no nos enfrentamos a un gobierno decadente. Nos enfrentamos a una mafia que ha traicionado a los españoles, muy especialmente el Ceuta, que ha promovido una invasión migratoria, que ha expoliado fiscalmente a los autónomos, a las familias, a las clases medias y que se ha corrompido hasta el límite. Hoy todo el entorno del presidente del gobierno, su familia, sus amigos, sus compañeros de partido, están en prisión o procesados. Hasta el chofe estaba pringado, absolutamente todos, con consecuencias gravísimas para nuestra sociedad. Con consecuencias de muerte en los trenes por la corrupción, con consecuencias gravísimas para la juventud que hoy no tiene acceso a la vivienda y que el sueldo que reciben no les permite independizarse. Eso es todo lo que queremos cambiar. No va a ser fácil. El que diga lo contrario está mintiendo, pero podéis estar seguros de nuestra determinación absoluta. Si hemos llegado hasta aquí después de ocho años muy difíciles, ha sido gracias a vuestro aliento y a vuestra presencia. Nosotros en solitario no podríamos haberlo hecho. Ahí dentro hay un auditorio absolutamente lleno y vosotros hoy no habéis podido entrar y algunas personas se han ido como consecuencia de la joda. Para defraudaros me tengo que defraudar a mí mismo, porque yo no he hecho una encuesta para ver qué es lo que tengo que decir. Yo lo que digo es porque lo siento y lo que sostengo es porque creo que es lo mejor para España. Ya sé que no todos están de acuerdo con nosotros, pero creemos que estamos defendiendo el bien común y lo que os pido es que os mantengáis alerta hasta el día 29 de noviembre, que desconfiéis de las encuestas porque son nuestro peor enemigo Y que sepamos que lo que hay enfrente no es un gobierno normal, no es un partido normal, es una mafia siniestra, corrupta, traidora y mentirosa que nos ha robado la prosperidad, la libertad, la seguridad en nuestras calles y que quiere sustituir a los españoles. El mejor ejemplo es lo que está ocurriendo en Ceuta, que ha sido absolutamente entregada a una invasión de Marruecos con el silencio absoluto de Pedro Sánchez, que hoy es el candidato de Marruecos a las elecciones del 29 de noviembre. Nosotros queremos representar a España y para ello contamos con vuestro aliento. Gracias por estar aquí y ¡Adelante españoles!",
+   "marks": [
+    [
+     0,
+     68.0
+    ],
+    [
+     21,
+     71.8
+    ],
+    [
+     63,
+     74.9
+    ],
+    [
+     116,
+     78.1
+    ],
+    [
+     139,
+     79.7
+    ],
+    [
+     183,
+     83.5
+    ],
+    [
+     211,
+     85.3
+    ],
+    [
+     282,
+     89.5
+    ],
+    [
+     365,
+     93.6
+    ],
+    [
+     428,
+     97.8
+    ],
+    [
+     439,
+     98.5
+    ],
+    [
+     500,
+     102.2
+    ],
+    [
+     570,
+     107.2
+    ],
+    [
+     576,
+     107.6
+    ],
+    [
+     675,
+     114.8
+    ],
+    [
+     754,
+     120.7
+    ],
+    [
+     820,
+     123.9
+    ],
+    [
+     879,
+     127.6
+    ],
+    [
+     886,
+     128.0
+    ],
+    [
+     916,
+     129.5
+    ],
+    [
+     935,
+     130.8
+    ],
+    [
+     942,
+     131.2
+    ],
+    [
+     1027,
+     138.0
+    ],
+    [
+     1037,
+     138.2
+    ],
+    [
+     1101,
+     141.9
+    ],
+    [
+     1158,
+     145.5
+    ],
+    [
+     1170,
+     146.7
+    ],
+    [
+     1208,
+     148.7
+    ],
+    [
+     1256,
+     151.5
+    ],
+    [
+     1321,
+     154.2
+    ],
+    [
+     1355,
+     157.0
+    ],
+    [
+     1395,
+     158.0
+    ],
+    [
+     1451,
+     168.2
+    ],
+    [
+     1482,
+     169.1
+    ],
+    [
+     1500,
+     170.7
+    ],
+    [
+     1557,
+     173.3
+    ],
+    [
+     1579,
+     174.7
+    ],
+    [
+     1615,
+     177.1
+    ],
+    [
+     1685,
+     180.2
+    ],
+    [
+     1741,
+     183.5
+    ],
+    [
+     1820,
+     187.4
+    ],
+    [
+     1876,
+     190.8
+    ],
+    [
+     1952,
+     195.8
+    ],
+    [
+     2024,
+     199.3
+    ],
+    [
+     2083,
+     201.9
+    ],
+    [
+     2092,
+     202.8
+    ],
+    [
+     2162,
+     206.9
+    ],
+    [
+     2234,
+     211.4
+    ],
+    [
+     2301,
+     215.1
+    ],
+    [
+     2318,
+     216.4
+    ],
+    [
+     2378,
+     219.3
+    ],
+    [
+     2399,
+     220.6
+    ]
+   ]
+  }
+ ]
+}

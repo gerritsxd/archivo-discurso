@@ -1,0 +1,666 @@
+{
+ "id": "2026-10-28-sanchez-c9d915",
+ "date": "2026-10-28",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "La Moncloa YouTube",
+ "title": "Pedro Sánchez realiza una declaración desde el Puesto de Mando Avanzado en Urda",
+ "url": "https://www.youtube.com/watch?v=VRtvoqaMm-k",
+ "language": "es",
+ "duration_s": 760.01,
+ "sha256": "d8f5fbfac4c6b070c95a3e64b98f954fcbf42e52dde782a2f02c4237f3d068a3",
+ "fetched_at": "2026-10-28T17:19:48+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T17:24:50+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.89, next 0.24",
+   "talk_s": 296.9
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.18 < 0.65",
+   "talk_s": 178.0
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.34 < 0.65",
+   "talk_s": 26.7
+  },
+  "SPEAKER_05": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 5s of speech",
+   "talk_s": 5.3
+  },
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "too_short",
+   "reason": "only 7s of speech",
+   "talk_s": 7.3
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "unknown",
+   "reason": "best sim 0.17 < 0.65",
+   "talk_s": 33.7
+  }
+ },
+ "turns": [
+  {
+   "start": 139.57,
+   "end": 173.45,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "text": "Quiero agradecer a todas las instituciones que desde el primer momento se han puesto a disposición de este terrible accidente que hemos sufrido todos los españoles porque al final a todos nos afecta y se han puesto en marcha todas las instituciones, todos los medios, se han movilizado todos los medios, hemos visto todos los medios que tenemos aquí para atender a todos los afectados. Así que muchas gracias a toda la gente que ha intervenido durante este terrible accidente que hemos sufrido.",
+   "marks": [
+    [
+     0,
+     139.6
+    ],
+    [
+     74,
+     144.6
+    ],
+    [
+     150,
+     149.5
+    ],
+    [
+     208,
+     153.6
+    ],
+    [
+     286,
+     159.0
+    ],
+    [
+     355,
+     164.2
+    ],
+    [
+     386,
+     166.7
+    ],
+    [
+     419,
+     168.6
+    ]
+   ]
+  },
+  {
+   "start": 176.0,
+   "end": 202.76,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Sí, buenos días. Muchísimas gracias a todos por vuestro trabajo. Y yo lo único que quiero es tener unas palabras de solidaridad con los familiares de esta tremenda tragedia que nos ha tocado vivir hoy. Yo creo que es momento de estar con ellos y nada más, apoyarles y bueno, pues en lo que a mí respecta, pues mi pueblo está a su disposición para lo que necesiten. Muchísimas gracias.",
+   "marks": [
+    [
+     0,
+     176.0
+    ],
+    [
+     17,
+     177.5
+    ],
+    [
+     65,
+     181.2
+    ],
+    [
+     70,
+     182.4
+    ],
+    [
+     136,
+     187.3
+    ],
+    [
+     202,
+     192.6
+    ],
+    [
+     205,
+     193.0
+    ],
+    [
+     266,
+     197.1
+    ],
+    [
+     320,
+     200.2
+    ],
+    [
+     365,
+     202.2
+    ]
+   ]
+  },
+  {
+   "start": 206.0,
+   "end": 387.28,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Muchísimas gracias, presidente. AVE y el resto lógicamente en IRIOS. Está en estos momentos interviniendo la jueza de manera que en el momento en que ella autorice seguirán las labores también de los bomberos para poder, con ayuda de las grúas y de la unidad militar de emergencia, poder todavía investigar si hay más fallecidos, en todo caso fallecidos, debajo de algún vagón o en los amasijos de hierros en que se han quedado. Sobre el sistema sanitario que se ha desplegado y tengo que agradecer y mucho la coordinación con las comunidades autónomas tanto Castilla y León, Madrid, Andalucía, en definitiva se nos ha puesto a disposición también Valencia a estas alturas y estando todavía en la fase aguda que estamos, el balance de atendidos alcanzaría unos 53 de rango amarillo Es decir, razonablemente atendibles en los hospitales. 15 en código rojo, por consiguiente con estado de gravedad. De hecho, según estábamos en la reunión, nos han comunicado el fallecimiento de uno más. Y el resto son en atención leve. Quedan, me parece, que solo 4 o 5 personas en el centro deportivo de Urda y están ya operativas y atendiendo a las familias, y la Asistencia Psicosocial que está movilizada a través de los servicios de la Comunidad Autónoma, de Cruz Roja y también de la propia Guardia Civil. Se van a movilizar unidades de investigación canina, primero para intentar localizar si hubiera todavía víctimas con vida y eventualmente seguirán los trabajos de investigación a lo largo de esta tarde, de esta noche y los días que sean necesarios Gracias a todos ustedes también por su disposición y por su atención y gracias de verdad de corazón a todos los servicios que se han movilizado, tanto de protección civil como de GACAN, como por supuesto el sistema sanitario, la Guardia Civil con un despliegue tremendo, la UME desde el primer momento y a todas las autoridades del Estado con el presidente que hablé esta mañana, con su majestad el Rey también y con distintos líderes políticos, también el jefe de la oposición y muchísimos presidentes de comunidades autónomas. Lo agradezco de corazón porque la llamada ha sido automática y poniendo todos los medios posibles a nuestra disposición. Presidente.",
+   "marks": [
+    [
+     0,
+     206.0
+    ],
+    [
+     32,
+     234.9
+    ],
+    [
+     69,
+     239.0
+    ],
+    [
+     77,
+     239.9
+    ],
+    [
+     146,
+     244.2
+    ],
+    [
+     221,
+     248.0
+    ],
+    [
+     282,
+     251.9
+    ],
+    [
+     362,
+     258.3
+    ],
+    [
+     416,
+     262.2
+    ],
+    [
+     429,
+     264.0
+    ],
+    [
+     485,
+     269.5
+    ],
+    [
+     568,
+     273.2
+    ],
+    [
+     640,
+     278.2
+    ],
+    [
+     708,
+     283.4
+    ],
+    [
+     782,
+     292.0
+    ],
+    [
+     837,
+     296.2
+    ],
+    [
+     860,
+     299.6
+    ],
+    [
+     897,
+     301.1
+    ],
+    [
+     938,
+     303.3
+    ],
+    [
+     986,
+     306.6
+    ],
+    [
+     1001,
+     307.9
+    ],
+    [
+     1019,
+     309.5
+    ],
+    [
+     1062,
+     311.8
+    ],
+    [
+     1128,
+     318.6
+    ],
+    [
+     1201,
+     323.6
+    ],
+    [
+     1267,
+     326.8
+    ],
+    [
+     1295,
+     328.9
+    ],
+    [
+     1340,
+     333.5
+    ],
+    [
+     1419,
+     340.4
+    ],
+    [
+     1498,
+     345.4
+    ],
+    [
+     1559,
+     353.1
+    ],
+    [
+     1625,
+     356.6
+    ],
+    [
+     1694,
+     359.8
+    ],
+    [
+     1769,
+     364.1
+    ],
+    [
+     1837,
+     366.7
+    ],
+    [
+     1904,
+     370.6
+    ],
+    [
+     1970,
+     373.9
+    ],
+    [
+     2049,
+     377.1
+    ],
+    [
+     2072,
+     377.7
+    ],
+    [
+     2133,
+     381.4
+    ],
+    [
+     2193,
+     386.8
+    ]
+   ]
+  },
+  {
+   "start": 389.29,
+   "end": 700.78,
+   "label": "SPEAKER_00",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Muchas gracias, presidente, y gracias también a los alcaldes por su solidaridad y por extensión a los vecinos, tanto de Llévenes como de Urda, que desde el primer minuto se han volcado para atender a las víctimas de esta terrible tragedia. Hoy España está de luto, toda España está de luto y expresamos toda nuestra solidaridad y toda nuestra empatía con los familiares de las víctimas y también los heridos que aún permanecen hospitalizados a los que esperamos que tengan una pronta recuperación. Porque detrás de cada una de las personas que hoy ha fallecido hay vidas rotas, hay familias quebradas, hay angustia también de aquellas familias que todavía no saben cuál es el paradero de su familiar y por supuesto hay mucho dolor, mucho dolor que lógicamente el conjunto de la sociedad española comparte. Desde el Gobierno de España quisiera decir lo siguiente. En primer lugar, que nuestra principal prioridad, como bien han comentado antes los alcaldes y el presidente de la Junta de Comunidades de Castilla-La Mancha, son las víctimas, son sus familiares. Es el encontrar, ojalá, al mayor número de personas vivas y el atender desde el punto de vista material y desde el punto de vista psicológico a los heridos y a los familiares de las víctimas de esta terrible tragedia. En segundo lugar, como bien ha dicho antes el presidente y los alcaldes, creo que es muy importante subrayar el servicio público, la extraordinaria profesionalidad de todo el servicio de emergencias, de protección civil, y por supuesto también la extraordinaria cooperación y coordinación que ha habido entre todas las instituciones. Desde la Protección Civil, por supuesto, pero también al Gobierno Autonómico de Castilla-La Mancha, a la Diputación de Toledo, al Ayuntamiento de Urda, por supuesto de Llévenes, y como ha dicho antes el Presidente, a todas las comunidades autónomas, también otras diputaciones que me consta se han volcado para poder dar una respuesta pronta a esta tragedia. El segundo de nuestros objetivos, por supuesto, es el de esclarecer qué es lo que ha sucedido, por qué ha sucedido esta tragedia. Hoy el ministro de Transportes, en coordinación también con el ministro del Interior que me acompaña y yo mismo, hemos tratado de conocer cuál es el origen de esta tragedia, de este terrible accidente. Me consta que la Comisión Independiente de Accidentes Ferroviarios y, como bien antes comentaba el presidente Page, las autoridades judiciales están haciendo su labor, pero también, lógicamente, el propio Ministerio está tratando de conocer cuáles son las causas, el origen, el porqué de esta terrible tragedia. Y vamos a llegar hasta el final. Y si ha habido negligencias, se sabrá. Y si ha habido fallos en el sistema de seguridad, se responderán con total contundencia. Porque es evidente que hemos sufrido dos terribles tragedias en un mismo año, en la alta velocidad. Muy probablemente todo indica a que el origen de los dos accidentes nada tiene que ver, pero eso no me corresponde a mí decirlo, A la Comisión Independiente de Accidentes Ferroviarios, por supuesto a la labor de la justicia y la investigación y el examen que haga en este caso ADIF y RENFE y todo el sistema ferroviario, pero lo que está claro es que si tenemos, como debemos, reforzar aún más la seguridad para volver a reconstruir la confianza en nuestro sistema ferroviario de alta velocidad, se hará, porque lo que no es asumible para un país como España, es sufrir dos accidentes ferroviarios de alta velocidad en un mismo año como hemos sufrido. Por tanto, se tomarán todas las medidas que se consideren oportuno y con total contundencia para reconstruir esa confianza en nuestro sistema de alta velocidad y, por supuesto, para garantizar aún más la seguridad de nuestros conciudadanos que utilicen este servicio. Y finalmente, si quisiera también trasladar, lo he hablado con el presidente de la Junta de Comunidades de Castilla-La Mancha, esta tarde, por supuesto, procederemos a la declaración de tres días de luto oficial, como hicimos también con el accidente ferroviario de Adamuz. El día 29, el día 30 y el día 31. Como he dicho antes, al principio de esta breve intervención, España está de luto, abraza a sus víctimas y desde luego el Gobierno de España y todo el Estado está con las víctimas y también con los familiares de las mismas. Y por supuesto agradecer a los medios de comunicación toda la información que han estado trasladando a los ciudadanos y especialmente a las víctimas y a los familiares de esas víctimas para poder conocer el estado de sus seres queridos. Nada más y muchas gracias.",
+   "marks": [
+    [
+     0,
+     389.3
+    ],
+    [
+     80,
+     394.3
+    ],
+    [
+     143,
+     397.6
+    ],
+    [
+     204,
+     401.0
+    ],
+    [
+     240,
+     402.8
+    ],
+    [
+     277,
+     406.6
+    ],
+    [
+     351,
+     412.9
+    ],
+    [
+     416,
+     417.6
+    ],
+    [
+     498,
+     423.3
+    ],
+    [
+     505,
+     423.9
+    ],
+    [
+     565,
+     429.4
+    ],
+    [
+     648,
+     435.8
+    ],
+    [
+     706,
+     441.6
+    ],
+    [
+     778,
+     445.6
+    ],
+    [
+     806,
+     447.2
+    ],
+    [
+     863,
+     452.0
+    ],
+    [
+     943,
+     455.8
+    ],
+    [
+     1010,
+     459.3
+    ],
+    [
+     1060,
+     463.1
+    ],
+    [
+     1084,
+     466.8
+    ],
+    [
+     1146,
+     471.6
+    ],
+    [
+     1208,
+     475.6
+    ],
+    [
+     1278,
+     479.6
+    ],
+    [
+     1341,
+     483.6
+    ],
+    [
+     1426,
+     490.9
+    ],
+    [
+     1505,
+     495.7
+    ],
+    [
+     1593,
+     500.0
+    ],
+    [
+     1612,
+     500.7
+    ],
+    [
+     1678,
+     504.6
+    ],
+    [
+     1755,
+     510.3
+    ],
+    [
+     1815,
+     513.5
+    ],
+    [
+     1903,
+     517.4
+    ],
+    [
+     1971,
+     523.6
+    ],
+    [
+     2043,
+     529.2
+    ],
+    [
+     2101,
+     533.8
+    ],
+    [
+     2105,
+     534.2
+    ],
+    [
+     2186,
+     538.2
+    ],
+    [
+     2247,
+     542.4
+    ],
+    [
+     2303,
+     546.5
+    ],
+    [
+     2317,
+     547.7
+    ],
+    [
+     2402,
+     551.7
+    ],
+    [
+     2498,
+     557.9
+    ],
+    [
+     2570,
+     562.8
+    ],
+    [
+     2615,
+     567.9
+    ],
+    [
+     2638,
+     568.9
+    ],
+    [
+     2648,
+     570.1
+    ],
+    [
+     2687,
+     573.2
+    ],
+    [
+     2695,
+     573.9
+    ],
+    [
+     2776,
+     579.7
+    ],
+    [
+     2849,
+     585.9
+    ],
+    [
+     2876,
+     588.1
+    ],
+    [
+     2915,
+     591.2
+    ],
+    [
+     2976,
+     594.5
+    ],
+    [
+     3061,
+     599.7
+    ],
+    [
+     3121,
+     604.1
+    ],
+    [
+     3173,
+     608.5
+    ],
+    [
+     3239,
+     613.4
+    ],
+    [
+     3312,
+     620.0
+    ],
+    [
+     3391,
+     623.8
+    ],
+    [
+     3450,
+     627.8
+    ],
+    [
+     3528,
+     632.6
+    ],
+    [
+     3597,
+     637.7
+    ],
+    [
+     3678,
+     643.2
+    ],
+    [
+     3754,
+     646.8
+    ],
+    [
+     3796,
+     649.1
+    ],
+    [
+     3844,
+     653.8
+    ],
+    [
+     3911,
+     657.1
+    ],
+    [
+     3987,
+     663.6
+    ],
+    [
+     4062,
+     667.4
+    ],
+    [
+     4070,
+     667.8
+    ],
+    [
+     4104,
+     671.8
+    ],
+    [
+     4109,
+     672.2
+    ],
+    [
+     4181,
+     676.0
+    ],
+    [
+     4245,
+     680.2
+    ],
+    [
+     4302,
+     683.2
+    ],
+    [
+     4328,
+     684.1
+    ],
+    [
+     4369,
+     686.9
+    ],
+    [
+     4448,
+     690.4
+    ],
+    [
+     4518,
+     696.0
+    ],
+    [
+     4565,
+     699.8
+    ],
+    [
+     4583,
+     700.5
+    ]
+   ]
+  }
+ ]
+}

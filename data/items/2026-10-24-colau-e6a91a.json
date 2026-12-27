@@ -14,20 +14,20 @@
   "asr": "faster-whisper large-v3 (float16)",
   "diarization": "pyannote/speaker-diarization-community-1",
   "voiceprint_threshold": 0.65,
-  "processed_at": "2026-10-25T22:37:02+00:00",
+  "processed_at": "2026-10-26T14:38:23+00:00",
   "reviewed": false
  },
  "speakers": {
   "SPEAKER_01": {
-   "person": null,
-   "name": "Hablante sin identificar 1",
-   "decision": "too_short",
-   "reason": "only 19s of speech",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
+   "decision": "match",
+   "reason": "short (19s) but clear: sim 0.85, next 0.41",
    "talk_s": 18.6
   },
   "SPEAKER_00": {
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "decision": "too_short",
    "reason": "only 15s of speech",
    "talk_s": 14.7
@@ -39,7 +39,7 @@
    "end": 15.54,
    "label": "SPEAKER_00",
    "person": null,
-   "name": "Hablante sin identificar 2",
+   "name": "Hablante sin identificar 1",
    "text": "Y continúan las reacciones a las palabras de Feijóo sobre el futuro del Ministerio de Igualdad. Esta vez han sido los miembros de Frente Amplio, en concreto Ada Colau. Advierten al líder de la oposición que el Ministerio no es ni opción ni opinión.",
    "marks": [
     [
@@ -72,8 +72,8 @@
    "start": 17.06,
    "end": 35.98,
    "label": "SPEAKER_01",
-   "person": null,
-   "name": "Hablante sin identificar 1",
+   "person": "colau",
+   "name": "Ada Colau (Frente Amplio)",
    "text": "No vamos a dar ni un paso atrás en la agenda feminista de este país. El Ministerio de Igualdad no es una opinión ni es una opción. Que ayer el señor Feijóo volvía a situar su agenda asimilándose al programa de Vox diciendo que cuestionaba de nuevo el derecho al aborto, cosa que no vamos a permitir, o que quería cargarse el ministro.",
    "marks": [
     [

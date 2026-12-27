@@ -1,0 +1,165 @@
+{
+ "id": "2026-10-26-abascal-c124d9",
+ "date": "2026-10-26",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "VOX España YouTube",
+ "title": "SANTIAGO ABASCAL en IBIZA: \"Es la hora de la RECONSTRUCCIÓN NACIONAL\"",
+ "url": "https://www.youtube.com/watch?v=toADkHcW60A",
+ "language": "es",
+ "duration_s": 65.92,
+ "sha256": "bead7a434bb3a0e4a75f3ad82c97a61e1408b40a0287d566308e7b883c4183f0",
+ "fetched_at": "2026-10-26T14:34:30+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T14:36:24+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_00": {
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "decision": "match",
+   "reason": "sim 0.89, next 0.42",
+   "talk_s": 62.3
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 65.72,
+   "label": "SPEAKER_00",
+   "person": "abascal",
+   "name": "Santiago Abascal (Vox)",
+   "text": "Mucho bailecito, mucha camiseta, mucha sonrisa fingida, mucho que van como una moto, pero están desesperados. Y mientras ellos están a lo suyo, a ver cómo ganan de cualquier manera, pues la gente está jodida. Los españoles están peor de lo que han estado en muchos años. Y ellos están a la desesperada a tapar todo eso y a amordazarnos a nosotros, a que nuestro discurso no se escuche. ¿Y por qué quieren exactamente que no se escuche? Porque ya no cuela esto de la ultraderecha, los fascistas, bueno, esto se lo creen cuatro gotarates, ¿no? Pero la mayor parte de la gente, la gente normal, no se lo cree. Y por eso nosotros podemos venir aquí y pedir el voto a todos los españoles, a los que se abstenían porque estaban hasta el gorro de todos, a los que habían votado al PP, a los que habían votado al PSOE, a los que habían votado a Podemos. Nos está votando gente que había apostado por distintas fuerzas políticas. Y a nosotros eso no nos importa, al contrario, nos emociona. Nos emociona profundamente poder llamar a una tarea de reconstrucción nacional a tantos españoles, independientemente del lugar de procedencia, independientemente de las ideologías, Independientemente del sexo y de cualquier otra condición. Y eso es lo que estamos logrando entre todos juntos. ¿Por qué? Porque el mensaje este es de sentido común.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     79,
+     5.5
+    ],
+    [
+     110,
+     8.1
+    ],
+    [
+     146,
+     9.8
+    ],
+    [
+     209,
+     12.1
+    ],
+    [
+     213,
+     12.3
+    ],
+    [
+     271,
+     16.1
+    ],
+    [
+     273,
+     16.2
+    ],
+    [
+     336,
+     19.3
+    ],
+    [
+     386,
+     21.3
+    ],
+    [
+     397,
+     21.7
+    ],
+    [
+     436,
+     23.2
+    ],
+    [
+     463,
+     24.5
+    ],
+    [
+     542,
+     29.0
+    ],
+    [
+     598,
+     31.4
+    ],
+    [
+     607,
+     31.7
+    ],
+    [
+     656,
+     33.9
+    ],
+    [
+     722,
+     36.5
+    ],
+    [
+     778,
+     39.2
+    ],
+    [
+     835,
+     40.9
+    ],
+    [
+     846,
+     41.7
+    ],
+    [
+     910,
+     44.7
+    ],
+    [
+     921,
+     45.4
+    ],
+    [
+     982,
+     48.4
+    ],
+    [
+     1063,
+     52.4
+    ],
+    [
+     1183,
+     58.2
+    ],
+    [
+     1223,
+     60.8
+    ],
+    [
+     1239,
+     61.3
+    ],
+    [
+     1276,
+     63.4
+    ],
+    [
+     1286,
+     63.7
+    ],
+    [
+     1312,
+     65.0
+    ]
+   ]
+  }
+ ]
+}

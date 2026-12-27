@@ -1,0 +1,2141 @@
+{
+ "id": "2026-09-23-sanchez-f82474",
+ "date": "2026-09-23",
+ "expected_person": "Pedro Sánchez",
+ "kind": "other",
+ "outlet": "La Moncloa YouTube",
+ "title": "Pedro Sánchez participa en el 'Encuentro del grupo de Defensores de los ODS'",
+ "url": "https://www.youtube.com/watch?v=XpdHqBvn_54",
+ "language": "es",
+ "duration_s": 1830.01,
+ "sha256": "d02cbf66760b91f8f1c9174bb7879d171ba9151feb576dedb31bfc1aa31f8147",
+ "fetched_at": "2026-10-26T16:11:51+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-28T11:58:42+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_04": {
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "decision": "match",
+   "reason": "sim 0.67, next 0.17",
+   "talk_s": 316.4
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.17 < 0.65",
+   "talk_s": 59.6
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.21 < 0.65",
+   "talk_s": 257.0
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "unknown",
+   "reason": "best sim 0.12 < 0.65",
+   "talk_s": 560.3
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.09 < 0.65",
+   "talk_s": 497.2
+  }
+ },
+ "turns": [
+  {
+   "start": 0.56,
+   "end": 14.92,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Entonces, el Primer Ministro Motley, empecemos con usted. Los compromisos están ahí, desde Bridgetown hasta Sevilla. ¿Cuál es el único obstáculo más grande entre las reformas que se han acordado en papel y el dinero que se ha llegado a las personas que lo necesitan?",
+   "marks": [
+    [
+     0,
+     0.6
+    ],
+    [
+     58,
+     4.9
+    ],
+    [
+     85,
+     5.9
+    ],
+    [
+     117,
+     7.5
+    ],
+    [
+     162,
+     10.4
+    ],
+    [
+     220,
+     13.2
+    ]
+   ]
+  },
+  {
+   "start": 15.14,
+   "end": 15.76,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "La voluntad política.",
+   "marks": [
+    [
+     0,
+     15.1
+    ]
+   ]
+  },
+  {
+   "start": 17.46,
+   "end": 19.18,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Yo iba a decir, no digas voluntad política.",
+   "marks": [
+    [
+     0,
+     17.5
+    ]
+   ]
+  },
+  {
+   "start": 19.44,
+   "end": 143.14,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Pero es. Y donde hay una voluntad, hay una manera. Y, francamente, es la ausencia de esa voluntad que está causando el problema. ¡Gracias! Gracias a todos por su participación. Latin American Development Bank, y en Viena, en junio, 16 instituciones financieras se unieron con 74 países del mundo en los V20 y firmaron el Compacto de Vulnerabilidad a Viabilidad, que se trata de ampliar la cantidad de dinero que tenemos a altas tasas de interés durante más de un tiempo, Jeff Sachs, que ha estado llamando a Jeffrey por esto por el más largo tiempo, Gracias a todos por su participación en este evento.",
+   "marks": [
+    [
+     0,
+     19.4
+    ],
+    [
+     9,
+     20.5
+    ],
+    [
+     51,
+     22.6
+    ],
+    [
+     67,
+     24.1
+    ],
+    [
+     129,
+     41.4
+    ],
+    [
+     139,
+     57.4
+    ],
+    [
+     177,
+     87.0
+    ],
+    [
+     215,
+     89.0
+    ],
+    [
+     290,
+     97.8
+    ],
+    [
+     362,
+     103.0
+    ],
+    [
+     422,
+     106.3
+    ],
+    [
+     487,
+     110.9
+    ],
+    [
+     550,
+     138.0
+    ]
+   ]
+  },
+  {
+   "start": 143.16,
+   "end": 160.06,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Gracias a todos por su participación.",
+   "marks": [
+    [
+     0,
+     143.2
+    ]
+   ]
+  },
+  {
+   "start": 173.16,
+   "end": 208.94,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "En particular, probablemente el G7 tendrá que responder por mucho más, pero al mismo tiempo, los otros países, China, Rusia, todos ellos no pueden absorberse de la discusión. Y la realidad es que estamos tratando de apuntarnos hacia atrás y decir, oh, porque es un momento de policrisis, no podemos aplicar recursos allí, pero podemos luchar, podemos obtener nueva maquinaria, podemos hacer todo lo demás, Gracias a todos, podemos justificar por qué las tasas de interés deberían subir y compensar a algunas personas que están ganando beneficios extraordinarios en el momento en que deberían mostrar la misericordia y no un enfoque a la vida.",
+   "marks": [
+    [
+     0,
+     173.2
+    ],
+    [
+     76,
+     177.8
+    ],
+    [
+     147,
+     181.8
+    ],
+    [
+     175,
+     183.5
+    ],
+    [
+     216,
+     187.1
+    ],
+    [
+     288,
+     190.5
+    ],
+    [
+     377,
+     196.8
+    ],
+    [
+     450,
+     199.4
+    ],
+    [
+     521,
+     202.7
+    ],
+    [
+     603,
+     206.6
+    ]
+   ]
+  },
+  {
+   "start": 210.1,
+   "end": 220.06,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Presidente Sánchez, ¿qué necesitamos financieramente para hacer que los objetivos de desarrollo sostenible sean más efectivos y alcanzables en los años que permanecen antes de 2030 y luego no muchos?",
+   "marks": [
+    [
+     0,
+     210.1
+    ],
+    [
+     96,
+     214.4
+    ],
+    [
+     173,
+     218.7
+    ]
+   ]
+  },
+  {
+   "start": 220.06,
+   "end": 298.98,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Por supuesto que necesitamos esa voluntad política, como decía Mia, y creo que Sevilla fue un paso muy importante para avanzar en esta dirección. En Sevilla lanzamos 130 compromisos, acciones específicas, y hasta ahora hemos traído un progreso de aproximadamente 100 de estas acciones. Por ejemplo, esta iniciativa de la alianza de depto post-close, por supuesto, el depto swap para el desarrollo financiero, y por supuesto, el club de Sevilla para la acción para reunirse y tratar de crear sinergias con otros compañeros. Y creo que el otro tema que me gustaría destacar es la necesidad, una necesidad clara, especialmente hoy que escuchamos diferentes discursos hablando del contrario, del oposito, creo que es muy importante mantener la idea de que necesitamos cooperar más internacionalmente cuando taxamos, taxamos corporaciones, taxamos a personas súper ricas.",
+   "marks": [
+    [
+     0,
+     220.1
+    ],
+    [
+     75,
+     226.4
+    ],
+    [
+     146,
+     235.6
+    ],
+    [
+     232,
+     242.6
+    ],
+    [
+     286,
+     248.0
+    ],
+    [
+     315,
+     250.7
+    ],
+    [
+     378,
+     257.5
+    ],
+    [
+     449,
+     265.0
+    ],
+    [
+     523,
+     273.2
+    ],
+    [
+     578,
+     277.4
+    ],
+    [
+     677,
+     284.7
+    ],
+    [
+     748,
+     289.2
+    ],
+    [
+     854,
+     298.4
+    ]
+   ]
+  },
+  {
+   "start": 312.66,
+   "end": 316.12,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Gracias a todos",
+   "marks": [
+    [
+     0,
+     312.7
+    ]
+   ]
+  },
+  {
+   "start": 316.12,
+   "end": 316.24,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "por su participación.",
+   "marks": [
+    [
+     0,
+     316.1
+    ]
+   ]
+  },
+  {
+   "start": 330.26,
+   "end": 358.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "y la Secretaría de Salud.",
+   "marks": [
+    [
+     0,
+     330.3
+    ]
+   ]
+  },
+  {
+   "start": 358.98,
+   "end": 429.1,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "La financiación, la arquitectura y lo que tenemos que hacer para cambiar eso, y Sevilla hizo una gran cantidad para poner algunos de los elementos claves de lo que tiene que suceder, sea con los MDB, sea con el sector privado, sea tratando de conseguir capital. El Banco de Desarrollo Africano, junto con otras instituciones, dijo que necesitamos un framework de financiación africana. En el mundo estamos hablando de 4 trillones de dólares para los SDGs, 2.7 trillones están siendo gastos, como Mirosia ya dijo, en conflicto. Pero los trillones fuera del continente, en otros instrumentos, en otras instituciones, es ahora lo que el continente está hablando de traer de vuelta. Traer de vuelta para que los asuntos que encuentras en África puedan ahora ser investidos. Así que eso para mí me da confianza de que por primera vez las instituciones africanas no están esperando por una prescripción. El segundo es que el sector privado ha decidido que en realidad vamos a seedar nuestra riqueza en África, no fuera del continente. Y eso se ha hecho por un billionaire riqueño que está obteniendo tracción, porque de repente todo el mundo está buscando, si ha hecho tanto dinero, ahora está vestiendo esa oportunidad en el continente.",
+   "marks": [
+    [
+     0,
+     359.0
+    ],
+    [
+     73,
+     362.1
+    ],
+    [
+     137,
+     365.0
+    ],
+    [
+     200,
+     368.3
+    ],
+    [
+     262,
+     371.5
+    ],
+    [
+     271,
+     372.5
+    ],
+    [
+     360,
+     377.2
+    ],
+    [
+     386,
+     378.6
+    ],
+    [
+     433,
+     381.1
+    ],
+    [
+     504,
+     386.2
+    ],
+    [
+     527,
+     387.5
+    ],
+    [
+     577,
+     391.3
+    ],
+    [
+     659,
+     395.2
+    ],
+    [
+     679,
+     396.2
+    ],
+    [
+     720,
+     398.2
+    ],
+    [
+     770,
+     401.1
+    ],
+    [
+     790,
+     402.2
+    ],
+    [
+     860,
+     405.4
+    ],
+    [
+     898,
+     407.2
+    ],
+    [
+     934,
+     408.8
+    ],
+    [
+     1004,
+     413.5
+    ],
+    [
+     1029,
+     415.0
+    ],
+    [
+     1066,
+     417.6
+    ],
+    [
+     1141,
+     421.8
+    ],
+    [
+     1217,
+     428.2
+    ]
+   ]
+  },
+  {
+   "start": 429.72,
+   "end": 432.32,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Es un billionaire nigeriano? Por supuesto, yo vengo de",
+   "marks": [
+    [
+     0,
+     429.7
+    ],
+    [
+     30,
+     431.1
+    ]
+   ]
+  },
+  {
+   "start": 432.32,
+   "end": 442.1,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Nigeria, pero creo que lo que está capturando la imaginación es la salida del IPO que hizo el otro día a la persona ordinaria,",
+   "marks": [
+    [
+     0,
+     432.3
+    ],
+    [
+     67,
+     438.2
+    ]
+   ]
+  },
+  {
+   "start": 442.92,
+   "end": 443.88,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "La gente que ahora",
+   "marks": [
+    [
+     0,
+     442.9
+    ]
+   ]
+  },
+  {
+   "start": 443.4,
+   "end": 523.38,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "ve que ellos también tienen la propiedad de lo que ahora va a ser una gran cantidad de desarrollo para ellos. Van a ser trabajos, va a haber una oportunidad que la gente esperará para pasar por el conflicto porque hay una alternativa. Hay muchas bromas de TikTok y cartunas sobre él que lo muestran preguntándole a una persona pobre, ¿por qué estás tocando mi vehículo? La truca que lleva el petróleo y la pobre persona le dice que es su truca. Así que la gente siente una propiedad en ese negocio. Si pudiéramos traducir eso, y aquí es donde se complica, la voluntad política para mí es sobre el liderazgo, y hay muy pocos líderes que tienen la oportunidad de hacer cosas que no hacen nada sobre ellas, y los que no tienen la oportunidad es donde está todo el liderazgo. Pero aquí creo que necesitamos ver que todos los ciudadanos digan eso a sus líderes, Gracias a todos",
+   "marks": [
+    [
+     0,
+     443.4
+    ],
+    [
+     60,
+     448.9
+    ],
+    [
+     110,
+     451.3
+    ],
+    [
+     120,
+     451.7
+    ],
+    [
+     190,
+     455.0
+    ],
+    [
+     235,
+     457.6
+    ],
+    [
+     263,
+     458.9
+    ],
+    [
+     334,
+     462.7
+    ],
+    [
+     370,
+     464.3
+    ],
+    [
+     401,
+     466.4
+    ],
+    [
+     445,
+     470.8
+    ],
+    [
+     453,
+     471.3
+    ],
+    [
+     499,
+     475.3
+    ],
+    [
+     527,
+     477.0
+    ],
+    [
+     588,
+     479.8
+    ],
+    [
+     658,
+     484.7
+    ],
+    [
+     714,
+     488.0
+    ],
+    [
+     772,
+     491.3
+    ],
+    [
+     782,
+     491.9
+    ],
+    [
+     848,
+     497.2
+    ]
+   ]
+  },
+  {
+   "start": 523.38,
+   "end": 527.52,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "por su participación.",
+   "marks": [
+    [
+     0,
+     523.4
+    ]
+   ]
+  },
+  {
+   "start": 529.96,
+   "end": 573.78,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Gracias. Yo sé que vamos a hablar de AI más tarde, pero yo solo quiero hablar de la oportunidad de eso. Pero ahora mismo, creo que África está mostrando su camino en la financiación y ha tomado esa hoja de Sevilla. Ha tomado esa hoja de Bridgetown porque hemos tratado los MDBs, hemos tratado la IMF.",
+   "marks": [
+    [
+     0,
+     530.0
+    ],
+    [
+     9,
+     557.8
+    ],
+    [
+     56,
+     559.9
+    ],
+    [
+     104,
+     561.6
+    ],
+    [
+     122,
+     562.3
+    ],
+    [
+     187,
+     565.8
+    ],
+    [
+     215,
+     567.8
+    ],
+    [
+     255,
+     570.4
+    ]
+   ]
+  },
+  {
+   "start": 573.94,
+   "end": 593.62,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Así que, en esencial, es sobre la economía estúpida, ¿verdad? Siempre, siempre es sobre la economía. Primer Ministro Sánchez, mirando de vuelta a Sevilla, ¿cuál es la única lección que debería cambiar cómo abordamos la financiación a continuación? Especialmente con los gastos militares aumentando y las tensiones geopolíticas profundizando, ¿qué necesita cambiar sobre cómo financiamos los SDGs?",
+   "marks": [
+    [
+     0,
+     573.9
+    ],
+    [
+     62,
+     576.5
+    ],
+    [
+     79,
+     577.3
+    ],
+    [
+     101,
+     578.1
+    ],
+    [
+     155,
+     580.2
+    ],
+    [
+     232,
+     585.3
+    ],
+    [
+     248,
+     585.8
+    ],
+    [
+     327,
+     589.0
+    ]
+   ]
+  },
+  {
+   "start": 594.7,
+   "end": 596.38,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Para mí, las",
+   "marks": [
+    [
+     0,
+     594.7
+    ]
+   ]
+  },
+  {
+   "start": 596.38,
+   "end": 606.08,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "prioridades políticas, precisamente en las sociedades occidentales, en los países y gobiernos",
+   "marks": [
+    [
+     0,
+     596.4
+    ]
+   ]
+  },
+  {
+   "start": 606.08,
+   "end": 606.36,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "occidentales.",
+   "marks": [
+    [
+     0,
+     606.1
+    ]
+   ]
+  },
+  {
+   "start": 606.08,
+   "end": 692.7,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Ahora, vengo de un país, España, que pertenece a la Unión Europea, y, por supuesto, tenemos la amenaza de Rusia y la guerra en Ucrania, pero, por supuesto, estamos contra no solo esa guerra ilegal, sino la guerra en Irán y, por supuesto, lo que está pasando en Gaza, en Palestina. Así que creo que, primero de todo, necesitamos cambiar nuestras prioridades políticas en las sociedades occidentales y para eso necesitamos que los gobiernos se engajen más en temas globales, pero también sociedades que entiendan que la geopolítica también afecta directamente a sus vidas diarias. Gracias a todos por su participación en este evento. y el desarrollo económico de estos países. Así que puedo dar muchos ejemplos, pero diría que la gran lección que para mí fue Sevilla, fue una luz para cambiar las prioridades políticas, especialmente cuando se trata de sociedades occidentales y gobiernos occidentales.",
+   "marks": [
+    [
+     0,
+     606.1
+    ],
+    [
+     67,
+     609.4
+    ],
+    [
+     127,
+     612.8
+    ],
+    [
+     203,
+     618.0
+    ],
+    [
+     261,
+     622.6
+    ],
+    [
+     281,
+     624.1
+    ],
+    [
+     336,
+     626.1
+    ],
+    [
+     425,
+     632.1
+    ],
+    [
+     501,
+     637.4
+    ],
+    [
+     579,
+     645.3
+    ],
+    [
+     587,
+     646.7
+    ],
+    [
+     632,
+     673.8
+    ],
+    [
+     658,
+     674.9
+    ],
+    [
+     675,
+     676.9
+    ],
+    [
+     725,
+     679.8
+    ],
+    [
+     783,
+     685.2
+    ],
+    [
+     877,
+     690.8
+    ]
+   ]
+  },
+  {
+   "start": 693.64,
+   "end": 708.86,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Veo que las ruedas están girando, pero déjame preguntarte esto primero. Usted ha sido una de las voces principales, presidente Motley, en llamar a la reforma del sistema financiero global. ¿Dónde deberían enfocarse los líderes en su energía ahora, cambiando las reglas o los incentivos que determinan dónde fluye el capital?",
+   "marks": [
+    [
+     0,
+     693.6
+    ],
+    [
+     72,
+     696.1
+    ],
+    [
+     78,
+     696.3
+    ],
+    [
+     147,
+     699.5
+    ],
+    [
+     189,
+     701.5
+    ],
+    [
+     230,
+     704.0
+    ],
+    [
+     307,
+     708.4
+    ]
+   ]
+  },
+  {
+   "start": 732.34,
+   "end": 855.38,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Gracias a todos por su participación. Todos nos dijeron que íbamos a obtener eso de las peticiones concesionales, etc. Pero el mercado nunca te lo dará. Fuimos al mercado el año pasado, en junio, y ganamos 500 millones de dólares de Estados Unidos y recibimos pausas de deuda y clases de pandemia en esas bonas, ganadas en el mercado internacional, haciendo espectáculos de carretera de Boston a Nueva York, de Londres a París. Así que tenemos que parar de creer que estas cosas son imposibles Y si los líderes pueden tomar acciones donde puedan, entonces eso inspira a otros a creer que podemos tener esto integrado en todo el lugar. El compacto de vía a vía es tan importante porque no puedes pagar para instituciones serias con dinero de 10 y 12 años. Y sigo haciendo el punto de que la propiedad de casa se convirtió en revolucionario cuando la gente tenía acceso a morgajas porque se borraban en términos y condiciones que reflejaban la vida del asset. Gracias a todos por su participación. En toda consciencia, ¿puedes encargar a la gente de más tasas de interés porque hay un mayor riesgo? Es exactamente cuando deberías ayudarles y funciona al contrario de cada religión que tenemos.",
+   "marks": [
+    [
+     0,
+     732.3
+    ],
+    [
+     38,
+     761.5
+    ],
+    [
+     69,
+     763.6
+    ],
+    [
+     119,
+     766.6
+    ],
+    [
+     144,
+     767.7
+    ],
+    [
+     153,
+     768.2
+    ],
+    [
+     206,
+     771.4
+    ],
+    [
+     276,
+     775.0
+    ],
+    [
+     349,
+     779.5
+    ],
+    [
+     421,
+     782.9
+    ],
+    [
+     428,
+     783.4
+    ],
+    [
+     483,
+     786.8
+    ],
+    [
+     560,
+     791.3
+    ],
+    [
+     625,
+     795.7
+    ],
+    [
+     635,
+     796.4
+    ],
+    [
+     685,
+     799.5
+    ],
+    [
+     749,
+     804.3
+    ],
+    [
+     755,
+     804.9
+    ],
+    [
+     808,
+     807.6
+    ],
+    [
+     886,
+     811.4
+    ],
+    [
+     958,
+     816.1
+    ],
+    [
+     996,
+     846.1
+    ],
+    [
+     1036,
+     848.0
+    ],
+    [
+     1097,
+     850.7
+    ],
+    [
+     1179,
+     855.1
+    ]
+   ]
+  },
+  {
+   "start": 856.72,
+   "end": 895.48,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Creo que esa es una línea de aplausos. DSG, para demasiados países el progreso todavía se siente fuera de alcance. ¿Qué va a costar para transformar los compromisos financieros de hoy en resultados que la gente puede ver y sentir? Es decir, ese es el punto de los SDGs, ¿no? ¡Gracias!",
+   "marks": [
+    [
+     0,
+     856.7
+    ],
+    [
+     39,
+     863.4
+    ],
+    [
+     67,
+     864.8
+    ],
+    [
+     115,
+     866.9
+    ],
+    [
+     132,
+     867.8
+    ],
+    [
+     211,
+     870.5
+    ],
+    [
+     231,
+     871.6
+    ],
+    [
+     264,
+     873.5
+    ],
+    [
+     275,
+     894.1
+    ]
+   ]
+  },
+  {
+   "start": 914.46,
+   "end": 1051.5,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Gracias a todos por su participación. Gracias a todos por su atención. A menudo en esas habitaciones los países desarrollados están cerrados. Puede que estén en la G20, pero en la G20 hay un par de países muy grandes que son del sur. La G7 tiene que tomar esto en cuenta, y a menudo la gente no está en esas habitaciones. Y aún así tienen mucho impacto en el sistema financiero, en los bancos de desarrollo multilaterales. y Banco Nacional. No creo que podamos obtener esos recursos sin que se realicen algunos cambios que necesitan no solo el liderazgo político, sino algunos líderes, como lo hicimos hace una década o más en la crisis financiera, para tomar algunas decisiones. Hemos tenido eso con el SDR, como uno o dos países que hicieron eso, pero de alguna manera ese último millón adicional no sucedió. ¿Quiénes serán los advocados de una nueva narrativa en la que los 4 o 5 millones de personas que hablamos importan? Y si miras la retórica o los discursos que tuvimos en la sala hoy, es muy preocupante. Es preocupante que en las Naciones Unidas hoy tengamos un discurso que salga hablando de la anihilación de la gente en una institución que se ha instalado en el fondo de una guerra para que no haya más guerras y para que haya paz. ¿Qué estamos pensando? Y estamos hablando de los SDGs, 2030 está alrededor de la esquina. Así que cuando me dices la financiación, la financiación está en las manos de muy pocos y necesita salir.",
+   "marks": [
+    [
+     0,
+     914.5
+    ],
+    [
+     38,
+     945.8
+    ],
+    [
+     71,
+     964.1
+    ],
+    [
+     142,
+     967.1
+    ],
+    [
+     152,
+     967.7
+    ],
+    [
+     198,
+     970.8
+    ],
+    [
+     234,
+     973.3
+    ],
+    [
+     256,
+     977.1
+    ],
+    [
+     308,
+     981.3
+    ],
+    [
+     322,
+     982.2
+    ],
+    [
+     382,
+     987.2
+    ],
+    [
+     423,
+     988.2
+    ],
+    [
+     441,
+     988.6
+    ],
+    [
+     461,
+     989.8
+    ],
+    [
+     536,
+     996.9
+    ],
+    [
+     611,
+     1000.6
+    ],
+    [
+     680,
+     1005.4
+    ],
+    [
+     686,
+     1005.9
+    ],
+    [
+     744,
+     1008.2
+    ],
+    [
+     811,
+     1012.7
+    ],
+    [
+     820,
+     1013.1
+    ],
+    [
+     879,
+     1018.4
+    ],
+    [
+     927,
+     1020.5
+    ],
+    [
+     941,
+     1021.8
+    ],
+    [
+     1001,
+     1025.5
+    ],
+    [
+     1014,
+     1026.2
+    ],
+    [
+     1081,
+     1031.0
+    ],
+    [
+     1149,
+     1035.7
+    ],
+    [
+     1204,
+     1038.0
+    ],
+    [
+     1245,
+     1040.7
+    ],
+    [
+     1268,
+     1042.5
+    ],
+    [
+     1335,
+     1046.7
+    ],
+    [
+     1404,
+     1049.7
+    ]
+   ]
+  },
+  {
+   "start": 1051.74,
+   "end": 1060.84,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Voy a decir que vengo de un país que recientemente ha sido excluido de la sala y estoy refiriendo a la G20. Pero esa es una conversación para otra vez. DSG, déjame simplemente engañarte con usted un",
+   "marks": [
+    [
+     0,
+     1051.7
+    ],
+    [
+     59,
+     1054.0
+    ],
+    [
+     108,
+     1057.4
+    ],
+    [
+     117,
+     1058.0
+    ],
+    [
+     152,
+     1059.5
+    ],
+    [
+     196,
+     1060.6
+    ]
+   ]
+  },
+  {
+   "start": 1060.84,
+   "end": 1060.84,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "poco.",
+   "marks": [
+    [
+     0,
+     1060.8
+    ]
+   ]
+  },
+  {
+   "start": 1061.0,
+   "end": 1070.62,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Hay un aumento de la movilidad en la medida de la medida de progreso más allá del GDP. Si hicimos ese cambio, ¿qué debería cambiar? ¿Y cómo definimos y financiamos una agenda de SDG?",
+   "marks": [
+    [
+     0,
+     1061.0
+    ],
+    [
+     57,
+     1062.7
+    ],
+    [
+     87,
+     1063.7
+    ],
+    [
+     123,
+     1066.0
+    ],
+    [
+     132,
+     1066.7
+    ]
+   ]
+  },
+  {
+   "start": 1071.52,
+   "end": 1114.5,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, la agenda de SDG, el core de ella, ha tenido nuestras transiciones a un ambiente verde, azul, azul, turco. Quiero decir, la sostenibilidad, ¿verdad? Y la sostenibilidad hoy en día es recompensada por la GDP, donde el combustible fósil es recompensado por eso. Así que lo que estamos tratando de decir es que traemos esos temas que ofrecen sostenibilidad, traemos bienestar, traemos todos los temas que al final del día son sobre dignidad humana y el precio de eso hoy es demasiado alto porque estamos mediendo de una manera que da incentivos para lo que no deberíamos estar haciendo y lo que necesitamos son desincentivos en el GDP+, son muchos desincentivos para lo que no es tan bueno.",
+   "marks": [
+    [
+     0,
+     1071.5
+    ],
+    [
+     61,
+     1075.4
+    ],
+    [
+     114,
+     1078.0
+    ],
+    [
+     147,
+     1079.5
+    ],
+    [
+     156,
+     1079.8
+    ],
+    [
+     215,
+     1083.7
+    ],
+    [
+     267,
+     1088.2
+    ],
+    [
+     282,
+     1088.5
+    ],
+    [
+     362,
+     1093.6
+    ],
+    [
+     430,
+     1098.0
+    ],
+    [
+     493,
+     1102.5
+    ],
+    [
+     561,
+     1108.1
+    ],
+    [
+     635,
+     1110.8
+    ]
+   ]
+  },
+  {
+   "start": 1117.62,
+   "end": 1119.02,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Gracias.",
+   "marks": [
+    [
+     0,
+     1117.6
+    ]
+   ]
+  },
+  {
+   "start": 1150.28,
+   "end": 1206.98,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Gracias a todos por su participación en este evento. ¡Gracias! Para mis ciudadanos y para el resto de los ciudadanos del mundo.",
+   "marks": [
+    [
+     0,
+     1150.3
+    ],
+    [
+     53,
+     1192.6
+    ],
+    [
+     63,
+     1204.5
+    ],
+    [
+     72,
+     1204.8
+    ]
+   ]
+  },
+  {
+   "start": 1207.62,
+   "end": 1214.58,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Yo diría, Primer Ministro, que eres un muy buen comunicador, así que me pregunto, como lo has hecho, conectando esos puntos con las personas. Dime un país",
+   "marks": [
+    [
+     0,
+     1207.6
+    ],
+    [
+     69,
+     1210.5
+    ],
+    [
+     142,
+     1214.5
+    ]
+   ]
+  },
+  {
+   "start": 1214.48,
+   "end": 1266.04,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "que tiene 300 millones en vez de 300 mil. Pero para las personas... Porque es ahí que puedo hacer una diferencia. Y Amina ha hecho el punto. El problema es que donde la liderazgo viene del sur global, no tienen la capacidad o el poder. Y hay un desbalance de poder. Y si me quieren ser muy precisos y muy brutales, la misma mensuría que genera la esclavitud es la misma mensuría que mantiene el desbalance en el medio ambiente global, mantiene el desbalance en la estructura de poder en esta organización, mantiene el desbalance en la estructura de poder en las instituciones financieras internacionales. Institucionales. ¿Cómo me puedes decir que es correcto tener un Consejo de Seguridad que no tenga un representante de África como derecho o que no tenga un representante de los estados de desarrollo de las pequeñas islas que constituyen una cuarta de los estados mundiales? Algo es fundamentalmente malo y todos lo sabemos, pero ¿qué estamos haciendo sobre ello? Hablando con usted y ampliando eso",
+   "marks": [
+    [
+     0,
+     1214.5
+    ],
+    [
+     42,
+     1218.3
+    ],
+    [
+     56,
+     1219.4
+    ],
+    [
+     68,
+     1219.8
+    ],
+    [
+     114,
+     1221.1
+    ],
+    [
+     125,
+     1221.6
+    ],
+    [
+     141,
+     1222.3
+    ],
+    [
+     189,
+     1225.3
+    ],
+    [
+     236,
+     1228.7
+    ],
+    [
+     245,
+     1229.4
+    ],
+    [
+     266,
+     1230.1
+    ],
+    [
+     305,
+     1232.2
+    ],
+    [
+     379,
+     1236.8
+    ],
+    [
+     458,
+     1241.9
+    ],
+    [
+     532,
+     1245.6
+    ],
+    [
+     605,
+     1247.6
+    ],
+    [
+     622,
+     1248.2
+    ],
+    [
+     631,
+     1248.9
+    ],
+    [
+     697,
+     1251.1
+    ],
+    [
+     761,
+     1253.9
+    ],
+    [
+     842,
+     1257.3
+    ],
+    [
+     879,
+     1259.1
+    ],
+    [
+     917,
+     1260.9
+    ],
+    [
+     968,
+     1263.8
+    ],
+    [
+     989,
+     1264.8
+    ]
+   ]
+  },
+  {
+   "start": 1266.04,
+   "end": 1272.44,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "por todo el mundo. Hablando con usted y ampliando eso por todo el mundo.",
+   "marks": [
+    [
+     0,
+     1266.0
+    ],
+    [
+     19,
+     1267.8
+    ]
+   ]
+  },
+  {
+   "start": 1304.56,
+   "end": 1326.54,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "¡Gracias! La inequidad, incluso cuando promete crear oportunidades para otras personas. Estas son cosas reales que no pueden ser decididas por los brokers de poder que obtienen los intereses y hacen el dinero y los beneficios a la exclusión de todos los demás en el mundo. Esta es una conversación global y las personas no pueden ser excluidas de ella.",
+   "marks": [
+    [
+     0,
+     1304.6
+    ],
+    [
+     10,
+     1307.6
+    ],
+    [
+     88,
+     1312.4
+    ],
+    [
+     94,
+     1312.9
+    ],
+    [
+     158,
+     1316.5
+    ],
+    [
+     226,
+     1319.3
+    ],
+    [
+     273,
+     1321.9
+    ],
+    [
+     281,
+     1322.6
+    ]
+   ]
+  },
+  {
+   "start": 1325.94,
+   "end": 1347.02,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "So, from the French Revolution to this question, Prime Minister, and I'm going to allow you to end with a flourish. We've got 55 seconds left. As we get closer to 2030, should our focus be solely, and it's an interesting question, should it be solely on accelerating delivery towards that deadline on today's agenda, or is it time to start preparing for what comes next? Both. No, I think that we have to deliver.",
+   "marks": [
+    [
+     0,
+     1325.9
+    ],
+    [
+     73,
+     1329.5
+    ],
+    [
+     116,
+     1331.3
+    ],
+    [
+     129,
+     1331.9
+    ],
+    [
+     143,
+     1332.9
+    ],
+    [
+     189,
+     1335.9
+    ],
+    [
+     267,
+     1339.4
+    ],
+    [
+     334,
+     1344.1
+    ],
+    [
+     371,
+     1345.6
+    ],
+    [
+     377,
+     1345.8
+    ],
+    [
+     397,
+     1346.6
+    ]
+   ]
+  },
+  {
+   "start": 1347.8,
+   "end": 1436.62,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Four years in politics is a universe, so we need to focus. Y, por supuesto, las causas de la lucha contra la desigualdad, la igualdad de género, la transición verde, el cambio climático. Estas son las causas que van a ir más allá de 2030. Pero para mí, echo lo que Nia dijo, creo que es muy importante saber que esto es una lucha política, no una lucha ideológica, sino una lucha política. La agenda 2030 es una agenda política, porque muchas veces encontramos a personas, a representantes políticos que dicen que esta agenda 2030 es para la elite global, y precisamente es lo contrario, esta es la agenda para la gente normal, y creo que con ejemplos concretos y con políticas concretas tenemos que luchar contra esta narrativa. Y, por cierto, esta Agenda 2030 no solo es para países con menos desarrollo, sino que también en sociedades occidentales necesitamos la Agenda 2030 domésticamente. Y esto es algo que también necesitamos expandir este mensaje, crear esta asociación con la academia, con los empresarios, con las uniones de comercio, con la sociedad civil, para expandir el mensaje dentro de las sociedades occidentales de que la Agenda 2030 es para el bien de la gente ordinaria, también de esas sociedades.",
+   "marks": [
+    [
+     0,
+     1347.8
+    ],
+    [
+     59,
+     1354.5
+    ],
+    [
+     125,
+     1358.8
+    ],
+    [
+     187,
+     1362.9
+    ],
+    [
+     201,
+     1363.6
+    ],
+    [
+     239,
+     1366.3
+    ],
+    [
+     253,
+     1367.3
+    ],
+    [
+     312,
+     1372.5
+    ],
+    [
+     380,
+     1376.4
+    ],
+    [
+     390,
+     1376.7
+    ],
+    [
+     461,
+     1379.9
+    ],
+    [
+     534,
+     1385.0
+    ],
+    [
+     599,
+     1390.8
+    ],
+    [
+     664,
+     1396.1
+    ],
+    [
+     730,
+     1400.8
+    ],
+    [
+     745,
+     1401.9
+    ],
+    [
+     812,
+     1408.9
+    ],
+    [
+     894,
+     1414.8
+    ],
+    [
+     901,
+     1415.6
+    ],
+    [
+     982,
+     1422.4
+    ],
+    [
+     1052,
+     1425.4
+    ],
+    [
+     1134,
+     1430.8
+    ],
+    [
+     1192,
+     1433.9
+    ]
+   ]
+  },
+  {
+   "start": 1442.08,
+   "end": 1474.94,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Porque hablamos de la voluntad política y de la manera en que se va, pero él ha vivido y ha mostrado que la civilización solo ocurre porque fue apoyado por la civilización. ¿Qué pasa? El modo en el que se tratan los migrantes en España es solo porque tiene la voluntad política de tratarlos de manera diferente. Y por eso se muestra, por la manera en la que se está caminando, que es posible hacer la cosa correcta, mientras al mismo tiempo proporcionando a sus ciudadanos y asegurándose de que las poblaciones de Europa que están declinando y que están creciendo no desmantelan el potencial de crecimiento de Europa.",
+   "marks": [
+    [
+     0,
+     1442.1
+    ],
+    [
+     62,
+     1445.1
+    ],
+    [
+     121,
+     1448.8
+    ],
+    [
+     173,
+     1451.6
+    ],
+    [
+     184,
+     1453.0
+    ],
+    [
+     192,
+     1454.4
+    ],
+    [
+     251,
+     1458.2
+    ],
+    [
+     312,
+     1460.8
+    ],
+    [
+     322,
+     1461.4
+    ],
+    [
+     381,
+     1464.2
+    ],
+    [
+     458,
+     1467.9
+    ],
+    [
+     531,
+     1470.2
+    ],
+    [
+     610,
+     1474.7
+    ]
+   ]
+  },
+  {
+   "start": 1474.94,
+   "end": 1491.98,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "He sido dado un extra dos minutos para hablar sobre la IA, así que tal vez vamos a ir hacia abajo, al panel, Primer Ministro, ¿Quieres empezar? No hay pregunta, ¿dónde está la IA?",
+   "marks": [
+    [
+     0,
+     1474.9
+    ],
+    [
+     59,
+     1483.6
+    ],
+    [
+     116,
+     1487.1
+    ],
+    [
+     144,
+     1488.3
+    ]
+   ]
+  },
+  {
+   "start": 1492.1,
+   "end": 1493.4,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "Le voy a responder con una pregunta.",
+   "marks": [
+    [
+     0,
+     1492.1
+    ]
+   ]
+  },
+  {
+   "start": 1494.3,
+   "end": 1494.98,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Quieres empezar?",
+   "marks": [
+    [
+     0,
+     1494.3
+    ]
+   ]
+  },
+  {
+   "start": 1495.26,
+   "end": 1524.88,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "En el siglo XX no podríamos permitir a una compañía privada proponer un arsenal nuclear, ¿podríamos hacer eso en el siglo XXI con una herramienta? AI, esta inteligencia y sus implicaciones, no solo económicas, sino sociales y de seguridad, implicaciones para toda la humanidad. Esa es la gran pregunta que necesitamos responder.",
+   "marks": [
+    [
+     0,
+     1495.3
+    ],
+    [
+     69,
+     1502.3
+    ],
+    [
+     134,
+     1511.1
+    ],
+    [
+     147,
+     1512.4
+    ],
+    [
+     224,
+     1517.5
+    ],
+    [
+     278,
+     1522.8
+    ],
+    [
+     293,
+     1523.7
+    ]
+   ]
+  },
+  {
+   "start": 1525.08,
+   "end": 1527.16,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Si era un coche, necesitábamos un seatbelt.",
+   "marks": [
+    [
+     0,
+     1525.1
+    ]
+   ]
+  },
+  {
+   "start": 1527.68,
+   "end": 1545.32,
+   "label": "SPEAKER_04",
+   "person": "sanchez",
+   "name": "Pedro Sánchez (PSOE)",
+   "text": "No, necesitábamos una regulación. Joseph Stiglitz hizo un muy buen punto en su último artículo en el Financial Times. ¿Tenemos una agenda para la AI, que significa competencia, regulación y redistribución? Y yo estoy de acuerdo con eso.",
+   "marks": [
+    [
+     0,
+     1527.7
+    ],
+    [
+     34,
+     1529.3
+    ],
+    [
+     76,
+     1532.4
+    ],
+    [
+     118,
+     1538.2
+    ],
+    [
+     146,
+     1540.3
+    ],
+    [
+     206,
+     1544.3
+    ],
+    [
+     228,
+     1545.1
+    ]
+   ]
+  },
+  {
+   "start": 1545.4,
+   "end": 1577.54,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "Y solo agregaría que en el momento en que tenemos la sala de la ciudad global, para irnos a Nueva York sin acordarnos de la misma manera que hemos hecho, no vamos a tener que tener cada país en la tierra, pero necesitamos tener la mayoría de los países diciendo que nos acordamos de que debe haber regulación, Gracias a todos los que han participado en esta reunión, hemos establecido una tasa de trabajo para obtener el framework para ello, y queremos que todos los países, a finales de este año, pongan en marcha sus reglamentos domésticos sin prejuicio de lo que pueda ser acordado internacionalmente.",
+   "marks": [
+    [
+     0,
+     1545.4
+    ],
+    [
+     58,
+     1548.9
+    ],
+    [
+     121,
+     1554.0
+    ],
+    [
+     181,
+     1556.6
+    ],
+    [
+     246,
+     1559.9
+    ],
+    [
+     320,
+     1563.8
+    ],
+    [
+     394,
+     1566.0
+    ],
+    [
+     463,
+     1569.9
+    ],
+    [
+     531,
+     1574.2
+    ]
+   ]
+  },
+  {
+   "start": 1578.08,
+   "end": 1578.8,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Finalmente, la ONU.",
+   "marks": [
+    [
+     0,
+     1578.1
+    ]
+   ]
+  },
+  {
+   "start": 1579.52,
+   "end": 1650.7,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "La ONU está haciendo algo sobre esto. Creo que hemos enfrentado un gran empuje de personas de las que nunca lo esperábamos, de traer la gobernación aquí, de traer la ciencia aquí y de traer el diálogo. y, más recientemente, lo que significa ser humano en la edad de la IA. Más bien, como estamos reuniéndonos aquí ahora, el Consejo de Seguridad está reuniéndose sobre la IA. Y creo que eso ha sucedido en la última semana, cuando hubo todos estos señales de que esto no es algo que solo se le daría a algunas empresas. Sabes, tuvimos un tratado nuclear, necesitamos un tratado de IA. Y eso es lo que está siendo discutido ahora mismo, en la parte de abajo. Gracias a todos por su participación. Esa conversación no estaba aquí hace una semana, la tenemos hoy. Buena U.N.",
+   "marks": [
+    [
+     0,
+     1579.5
+    ],
+    [
+     38,
+     1581.9
+    ],
+    [
+     67,
+     1583.0
+    ],
+    [
+     133,
+     1586.6
+    ],
+    [
+     193,
+     1589.5
+    ],
+    [
+     202,
+     1590.0
+    ],
+    [
+     263,
+     1595.0
+    ],
+    [
+     273,
+     1595.8
+    ],
+    [
+     332,
+     1598.5
+    ],
+    [
+     375,
+     1600.7
+    ],
+    [
+     393,
+     1602.1
+    ],
+    [
+     462,
+     1606.2
+    ],
+    [
+     519,
+     1609.4
+    ],
+    [
+     584,
+     1612.8
+    ],
+    [
+     590,
+     1613.5
+    ],
+    [
+     650,
+     1615.9
+    ],
+    [
+     657,
+     1627.4
+    ],
+    [
+     695,
+     1646.5
+    ],
+    [
+     727,
+     1647.6
+    ],
+    [
+     760,
+     1649.9
+    ]
+   ]
+  },
+  {
+   "start": 1683.68,
+   "end": 1729.56,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "y dependemos de ellos por lo que están haciendo. La mayoría está ahí en este mundo. En realidad, la mayor mayoría. Pero viste al oponente esta mañana. Así que usaría una palabra diferente, las dos palabras, no es la voluntad política, sino los Estados Unidos. Este es un problema serio. Pero la mayor mayoría del mundo quiere paz, quiere que la UNE funcione, ¡Gracias!",
+   "marks": [
+    [
+     0,
+     1683.7
+    ],
+    [
+     49,
+     1687.9
+    ],
+    [
+     65,
+     1689.3
+    ],
+    [
+     84,
+     1690.9
+    ],
+    [
+     115,
+     1693.0
+    ],
+    [
+     129,
+     1694.0
+    ],
+    [
+     151,
+     1695.7
+    ],
+    [
+     207,
+     1698.8
+    ],
+    [
+     260,
+     1702.0
+    ],
+    [
+     271,
+     1702.9
+    ],
+    [
+     287,
+     1704.5
+    ],
+    [
+     342,
+     1709.3
+    ]
+   ]
+  },
+  {
+   "start": 1753.46,
+   "end": 1758.26,
+   "label": "SPEAKER_01",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Gracias por estar con nosotros y gracias por la richa discusión. Nos vemos mañana mismo.",
+   "marks": [
+    [
+     0,
+     1753.5
+    ],
+    [
+     65,
+     1756.6
+    ],
+    [
+     69,
+     1756.7
+    ]
+   ]
+  }
+ ]
+}

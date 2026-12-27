@@ -1,0 +1,928 @@
+{
+ "id": "2026-09-28-montero-c8f95b",
+ "date": "2026-09-28",
+ "expected_person": "Irene Montero",
+ "kind": "other",
+ "outlet": "Podemos YouTube",
+ "title": "Sí se puede expropiar a los fondos buitre - Entrevista de Irene Montero en TVE",
+ "url": "https://www.youtube.com/watch?v=uD3MtlZ0M_8",
+ "language": "es",
+ "duration_s": 515.61,
+ "sha256": "e26fd4f201eaade1d04290e997c79c01f898fb41e11bdcb5aaf469f3714299de",
+ "fetched_at": "2026-10-26T16:39:11+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-10-26T18:12:51+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_01": {
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "decision": "match",
+   "reason": "sim 0.91, next 0.39",
+   "talk_s": 339.6
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.58 < 0.65",
+   "talk_s": 161.6
+  }
+ },
+ "turns": [
+  {
+   "start": 0.0,
+   "end": 2.4,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Irene Montero, eurodiputada, ¿cómo estás? Bienvenida.",
+   "marks": [
+    [
+     0,
+     0.0
+    ],
+    [
+     42,
+     2.0
+    ]
+   ]
+  },
+  {
+   "start": 2.4,
+   "end": 2.56,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Buenos días.",
+   "marks": [
+    [
+     0,
+     2.4
+    ]
+   ]
+  },
+  {
+   "start": 3.74,
+   "end": 18.36,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Irene, estábamos viendo La Puerta del Sol, entonces voy a empezar por ahí porque tú eres hija también del 15M, de alguna forma, ¿no? ¿Qué paralelismos ves entre el escenario de hoy en día y el escenario que se vivió hace 15 años en esa plaza madrileña?",
+   "marks": [
+    [
+     0,
+     3.7
+    ],
+    [
+     70,
+     7.9
+    ],
+    [
+     133,
+     12.0
+    ],
+    [
+     193,
+     14.7
+    ]
+   ]
+  },
+  {
+   "start": 18.68,
+   "end": 38.8,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Yo creo que son los momentos de más esperanza, ¿no? Es la imagen de la mejor España, de lo mejor de nuestro país, de lo mejor de nuestra sociedad. En realidad, esos momentos en los que la gente recuerda el aprendizaje más importante de cualquier ser humano, que es que si las cosas son injustas hay que organizarse y luchar juntas para cambiarlas.",
+   "marks": [
+    [
+     0,
+     18.7
+    ],
+    [
+     52,
+     21.1
+    ],
+    [
+     58,
+     22.0
+    ],
+    [
+     117,
+     25.5
+    ],
+    [
+     147,
+     26.5
+    ],
+    [
+     185,
+     28.3
+    ],
+    [
+     262,
+     33.7
+    ],
+    [
+     324,
+     37.7
+    ]
+   ]
+  },
+  {
+   "start": 39.18,
+   "end": 59.72,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Vamos a entrar en la parte política, porque como sabemos aquí luego hay que hacer un encaje de bolillos, de números y de distintas formaciones. El presidente del gobierno, Pedro Sánchez, decía este fin de semana que está a contrarreloj trabajando con todos los grupos parlamentarios para intentar que ese decreto de vivienda, Cuando llegue al Congreso, no pase como con el anterior, ¿cómo están las conversaciones con Podemos ahora mismo?",
+   "marks": [
+    [
+     0,
+     39.2
+    ],
+    [
+     68,
+     42.2
+    ],
+    [
+     131,
+     46.2
+    ],
+    [
+     144,
+     46.9
+    ],
+    [
+     212,
+     49.3
+    ],
+    [
+     297,
+     53.7
+    ],
+    [
+     366,
+     56.8
+    ]
+   ]
+  },
+  {
+   "start": 60.24,
+   "end": 135.94,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "A ver, yo creo que esta fuerza social no se puede contener en una negociación partidista. Entiendo que eso es lo que quiera el Partido Socialista y el presidente del gobierno, pero lo que hay aquí son millones de personas, cientos de miles manifestándose, miles acampando, que están diciendo un mensaje muy claro y es el negocio de la vivienda se acabó. Entonces, esto es lo que hay que hacer. Lo que hay que hacer es prohibir la venta para especular, prohibir los desahucios sin alternativa habitacional, expropiar las viviendas a los fondos buitre y bajar el precio de los alquileres. No basta congelarlos, porque si tú congelas algo que está por las nubes, sigue por las nubes. Esto es muy sencillo, es lo que hay que hacer y es la fuerza social que está empujando para que se acabe esta gravísima crisis de vivienda que está impidiendo a la gente vivir con dignidad. Las casas son para vivir y hay una fuerza social suficiente para conseguir esto, diga lo que diga la negociación de partidos. Este es un momento en el que ya esa negociación está desbordada y de verdad esta fuerza social no cabe en un real decreto, no cabe en una negociación partidista. Hay que resolver ya la crisis de vivienda hasta que se acabe.",
+   "marks": [
+    [
+     0,
+     60.2
+    ],
+    [
+     59,
+     65.4
+    ],
+    [
+     90,
+     68.1
+    ],
+    [
+     127,
+     69.5
+    ],
+    [
+     197,
+     72.7
+    ],
+    [
+     283,
+     80.0
+    ],
+    [
+     344,
+     83.5
+    ],
+    [
+     354,
+     86.0
+    ],
+    [
+     394,
+     88.2
+    ],
+    [
+     401,
+     88.7
+    ],
+    [
+     476,
+     92.8
+    ],
+    [
+     558,
+     97.6
+    ],
+    [
+     587,
+     98.8
+    ],
+    [
+     631,
+     101.3
+    ],
+    [
+     681,
+     104.4
+    ],
+    [
+     689,
+     105.1
+    ],
+    [
+     742,
+     108.1
+    ],
+    [
+     811,
+     112.1
+    ],
+    [
+     871,
+     115.2
+    ],
+    [
+     881,
+     115.9
+    ],
+    [
+     952,
+     120.1
+    ],
+    [
+     997,
+     123.1
+    ],
+    [
+     1016,
+     124.0
+    ],
+    [
+     1078,
+     127.3
+    ],
+    [
+     1135,
+     131.7
+    ],
+    [
+     1159,
+     133.0
+    ],
+    [
+     1211,
+     135.8
+    ]
+   ]
+  },
+  {
+   "start": 136.34,
+   "end": 151.42,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero, eurodiputada, estará de acuerdo conmigo en que la forma de canalizar ese descontento social es a través de la ejecución política, de llevar a cabo adelante medidas que de verdad puedan cambiar cosas. No cualquier medida. Entonces, ¿han hablado con el gobierno? ¿No han hablado? ¿Están hablando? ¿No están hablando?",
+   "marks": [
+    [
+     0,
+     136.3
+    ],
+    [
+     75,
+     139.5
+    ],
+    [
+     146,
+     143.0
+    ],
+    [
+     206,
+     146.1
+    ],
+    [
+     219,
+     146.4
+    ],
+    [
+     227,
+     147.0
+    ],
+    [
+     267,
+     149.8
+    ],
+    [
+     284,
+     150.5
+    ],
+    [
+     301,
+     150.9
+    ]
+   ]
+  },
+  {
+   "start": 151.42,
+   "end": 211.6,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Sí, sí, durante muchos años y también ahora estamos trasladando en público y en privado lo que creemos que hay que hacer que es acabar con el negocio de la vivienda porque eso es lo que está pidiendo una inmensísima mayoría social en las calles y eso pasa, como te decía, por bajar el precio de los alquileres y el precio de la vivienda, por expropiar las viviendas a los fondos buitre y por prohibir la compra para especular, no solo a los fondos buitre sino a cualquier particular o empresa que pretenda comprar para especular ¿Qué es un acuerdo de mínimos?",
+   "marks": [
+    [
+     0,
+     151.4
+    ],
+    [
+     75,
+     156.0
+    ],
+    [
+     128,
+     158.9
+    ],
+    [
+     186,
+     161.6
+    ],
+    [
+     257,
+     165.3
+    ],
+    [
+     315,
+     168.3
+    ],
+    [
+     386,
+     171.7
+    ],
+    [
+     448,
+     174.7
+    ],
+    [
+     529,
+     210.8
+    ]
+   ]
+  },
+  {
+   "start": 211.8,
+   "end": 214.56,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Bueno, si hay unos mínimos, entiendo que es más que nada.",
+   "marks": [
+    [
+     0,
+     211.8
+    ]
+   ]
+  },
+  {
+   "start": 214.76,
+   "end": 306.84,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "¿Les sirve a la gente en la calle que haya un acuerdo de mínimos? Es que las cosas no están para mínimos. Las cosas están para arreglar el problema, no para poner un parche. Si no, no habría gente acampada, si no, no habría cientos de miles de personas en la calle, si no, no habría millones de personas que cada vez que les preguntan dicen sí, yo no quiero que la gente y las empresas especulen con la vivienda, quiero que las casas sean para vivir. Las cosas no están para mínimos. Yo entiendo que como otras muchas veces nos tienen muy acostumbradas, el gobierno está negociando primero con Junts y con el PNV para generar el relato de que no dan los números y hacerle un trágala a la gente que está en la calle defendiendo el derecho a la vivienda y decir, bueno, es que no se podía hacer otra cosa. Pues a lo mejor esta vez el trágala hay que hacérselo a los especuladores. Y a lo mejor esta vez el trágala lo tienen que tener aquellos partidos que están representando los intereses de los rentistas y especuladores Lo que pasa además es que a mí ya me genera mucha indignación que lo realista siempre sea lo que beneficia al fuerte y perjudica al débil.",
+   "marks": [
+    [
+     0,
+     214.8
+    ],
+    [
+     54,
+     217.1
+    ],
+    [
+     66,
+     217.8
+    ],
+    [
+     106,
+     219.9
+    ],
+    [
+     116,
+     220.4
+    ],
+    [
+     174,
+     224.2
+    ],
+    [
+     181,
+     224.8
+    ],
+    [
+     244,
+     227.6
+    ],
+    [
+     308,
+     230.6
+    ],
+    [
+     365,
+     233.0
+    ],
+    [
+     434,
+     236.4
+    ],
+    [
+     451,
+     237.2
+    ],
+    [
+     484,
+     238.9
+    ],
+    [
+     500,
+     240.5
+    ],
+    [
+     582,
+     244.2
+    ],
+    [
+     639,
+     247.7
+    ],
+    [
+     694,
+     250.1
+    ],
+    [
+     754,
+     252.2
+    ],
+    [
+     804,
+     254.6
+    ],
+    [
+     811,
+     255.3
+    ],
+    [
+     879,
+     259.6
+    ],
+    [
+     932,
+     262.5
+    ],
+    [
+     1021,
+     298.0
+    ],
+    [
+     1071,
+     302.5
+    ]
+   ]
+  },
+  {
+   "start": 307.78,
+   "end": 308.3,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "No, no, en este",
+   "marks": [
+    [
+     0,
+     307.8
+    ]
+   ]
+  },
+  {
+   "start": 308.3,
+   "end": 309.8,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "caso lo que estoy haciendo es poner encima de la",
+   "marks": [
+    [
+     0,
+     308.3
+    ]
+   ]
+  },
+  {
+   "start": 309.8,
+   "end": 311.92,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "mesa lo que dice cada partido político. Claro, pero",
+   "marks": [
+    [
+     0,
+     309.8
+    ],
+    [
+     40,
+     311.3
+    ]
+   ]
+  },
+  {
+   "start": 311.92,
+   "end": 385.08,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "¿por qué lo realista siempre es que la banca no devuelva el dinero del rescate bancario? Por ejemplo, ayer un ministro del gobierno, Óscar Puente, decía es que no tiene nadie ni idea, solo yo y el Partido Socialista tenemos idea ¿Por qué el Estado tiene dinero para rescatar a la banca y no para rescatar a las familias? ¿De verdad es tan difícil plantear una expropiación a los fondos buitre que están haciendo negocio con la vivienda? No, simplemente es una excusa para decir que no se puede, que nos devuelva la banca. La banca no solamente le debe 100.000 euros a los ciudadanos y las ciudadanas, es que además están teniendo beneficios récord, beneficios récord de 35.000 millones, solamente con eso pagamos las expropiaciones, porque lo realista siempre es lo que beneficia a los de siempre y no a la mayoría, yo creo que esas normas tienen que cambiar y efectivamente cuando hay una presión social de este tipo y una acampada que está llenando la Plaza del Sol con tanta dignidad, pues efectivamente lo mismo el trágala esta vez no se lo hace nada.",
+   "marks": [
+    [
+     0,
+     311.9
+    ],
+    [
+     60,
+     316.2
+    ],
+    [
+     89,
+     317.7
+    ],
+    [
+     139,
+     320.4
+    ],
+    [
+     194,
+     324.5
+    ],
+    [
+     266,
+     342.1
+    ],
+    [
+     321,
+     344.9
+    ],
+    [
+     325,
+     345.3
+    ],
+    [
+     397,
+     349.5
+    ],
+    [
+     437,
+     350.8
+    ],
+    [
+     472,
+     352.8
+    ],
+    [
+     522,
+     355.1
+    ],
+    [
+     531,
+     356.1
+    ],
+    [
+     589,
+     358.6
+    ],
+    [
+     672,
+     363.9
+    ],
+    [
+     760,
+     369.0
+    ],
+    [
+     807,
+     371.6
+    ],
+    [
+     882,
+     375.2
+    ],
+    [
+     942,
+     378.1
+    ],
+    [
+     1016,
+     383.2
+    ]
+   ]
+  },
+  {
+   "start": 385.1,
+   "end": 387.62,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Cree que puede prolongarse la acampada en la Puerta del Sol?",
+   "marks": [
+    [
+     0,
+     385.1
+    ]
+   ]
+  },
+  {
+   "start": 387.76,
+   "end": 424.76,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Si así lo deciden, contarán con nuestro apoyo, por supuesto que sí, porque solamente con movilización social se van a cambiar las cosas. Si es que date cuenta que ni con una acampada y con movilizaciones masivas el gobierno está escuchando. Están tratando de poner un parche, están tratando de contener la movilización. Nunca contienen a los especuladores. ¿Por qué no contienen a Junts y al PNV en sus demandas de rebajar las exigencias para acabar con el negocio de la vivienda? No, siempre hay que contener a la gente, pues oye, de verdad, que es que las casas son para vivir, que es que hay que acabar con este negocio ya, y si quieren hacer negocio que vendan relojes, que es un negocio también muy lucrativo.",
+   "marks": [
+    [
+     0,
+     387.8
+    ],
+    [
+     68,
+     390.8
+    ],
+    [
+     137,
+     393.9
+    ],
+    [
+     140,
+     393.9
+    ],
+    [
+     204,
+     397.6
+    ],
+    [
+     241,
+     400.4
+    ],
+    [
+     282,
+     402.2
+    ],
+    [
+     320,
+     404.3
+    ],
+    [
+     357,
+     406.5
+    ],
+    [
+     366,
+     407.0
+    ],
+    [
+     423,
+     411.4
+    ],
+    [
+     481,
+     414.1
+    ],
+    [
+     493,
+     414.6
+    ],
+    [
+     550,
+     417.7
+    ],
+    [
+     606,
+     419.7
+    ],
+    [
+     674,
+     423.1
+    ]
+   ]
+  },
+  {
+   "start": 424.92,
+   "end": 431.8,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Entonces, por quedarme yo con el titular, Podemos no se va a mover de donde está, no está dispuesto a modificar su posición en nada.",
+   "marks": [
+    [
+     0,
+     424.9
+    ],
+    [
+     61,
+     427.7
+    ],
+    [
+     127,
+     431.5
+    ]
+   ]
+  },
+  {
+   "start": 431.96,
+   "end": 436.64,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "La posición de Podemos es la de la gente, sí, la de la mayoría social que quiere que se acabe el negocio de la vivienda.",
+   "marks": [
+    [
+     0,
+     432.0
+    ],
+    [
+     52,
+     434.2
+    ],
+    [
+     111,
+     436.3
+    ]
+   ]
+  },
+  {
+   "start": 436.64,
+   "end": 454.92,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Una última pregunta señora Montero, con respecto a la izquierda, en las últimas semanas hemos visto que usted proponía ser candidata para unas primarias abiertas, quería primero preguntarle que recepción ha tenido, está teniendo su propuesta a la izquierda, a la izquierda del PSOE digamos Yo creo que es la única forma de que",
+   "marks": [
+    [
+     0,
+     436.6
+    ],
+    [
+     72,
+     441.4
+    ],
+    [
+     153,
+     445.5
+    ],
+    [
+     242,
+     450.5
+    ],
+    [
+     302,
+     453.7
+    ]
+   ]
+  },
+  {
+   "start": 454.92,
+   "end": 478.12,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "las cosas vayan bien y creo que es lo que tenemos que hacer. Pasar página, acabar ya con el bucle infinito de las preguntas de la izquierda, tener unas primarias en las que pueda participar todo el mundo, en las que pueda votar todo el mundo y ofrecer una propuesta para hacer política institucional que acompañe esta fuerza social tan digna y de tanta esperanza.",
+   "marks": [
+    [
+     0,
+     454.9
+    ],
+    [
+     54,
+     459.1
+    ],
+    [
+     61,
+     460.1
+    ],
+    [
+     124,
+     463.6
+    ],
+    [
+     195,
+     466.7
+    ],
+    [
+     252,
+     470.6
+    ],
+    [
+     336,
+     476.8
+    ]
+   ]
+  },
+  {
+   "start": 478.52,
+   "end": 493.48,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "En ese espacio hay más nombres, yo que sé, pienso en Rufián, en Urtasun, si fuera candidata en esas primarias y las ganase ya sabemos lo que pasaría, pero si fuera candidata en esas primarias y no las ganase estaría dispuesta a integrarse con otras formaciones en un frente amplio.",
+   "marks": [
+    [
+     0,
+     478.5
+    ],
+    [
+     61,
+     483.5
+    ],
+    [
+     126,
+     487.7
+    ],
+    [
+     194,
+     490.3
+    ],
+    [
+     267,
+     493.2
+    ]
+   ]
+  },
+  {
+   "start": 493.48,
+   "end": 509.7,
+   "label": "SPEAKER_01",
+   "person": "montero",
+   "name": "Irene Montero (Podemos)",
+   "text": "Claro, eso es lo bueno de las primarias, participa todo el mundo, jugamos todas con las mismas reglas del juego y quien gana asume el liderazgo y el resto colabora, claro, porque de eso van las primarias, de construir un equipo donde cada uno y cada una ocupa el lugar que la gente le da. Irene",
+   "marks": [
+    [
+     0,
+     493.5
+    ],
+    [
+     66,
+     495.9
+    ],
+    [
+     131,
+     500.0
+    ],
+    [
+     194,
+     505.1
+    ],
+    [
+     260,
+     508.2
+    ],
+    [
+     289,
+     509.4
+    ]
+   ]
+  },
+  {
+   "start": 509.7,
+   "end": 513.12,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Montero, eurodiputada de Podemos, muchas gracias por habernos acompañado a la hora de la una. Gracias a vosotras.",
+   "marks": [
+    [
+     0,
+     509.7
+    ],
+    [
+     83,
+     512.7
+    ],
+    [
+     94,
+     513.0
+    ]
+   ]
+  }
+ ]
+}

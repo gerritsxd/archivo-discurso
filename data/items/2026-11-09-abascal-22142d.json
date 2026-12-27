@@ -1,0 +1,1569 @@
+{
+ "id": "2026-11-09-abascal-22142d",
+ "date": "2026-11-09",
+ "expected_person": "Santiago Abascal",
+ "kind": "other",
+ "outlet": "RTVE Play - La Revuelta",
+ "title": "La Revuelta | ¿Por qué cambió el público en la entrevista de Abascal?",
+ "url": "https://www.rtve.es/play/videos/la-revuelta/cambio-publico-entrevista-abascal/17307053/",
+ "language": "es",
+ "duration_s": 554.88,
+ "sha256": "7a873b88b2f1911df988288dfe3fd6ceba4e2ff7df544b9168e5674e640fbcad",
+ "fetched_at": "2026-11-10T08:50:01+00:00",
+ "pipeline": {
+  "asr": "faster-whisper large-v3 (float16)",
+  "diarization": "pyannote/speaker-diarization-community-1",
+  "voiceprint_threshold": 0.65,
+  "processed_at": "2026-11-10T14:09:35+00:00",
+  "reviewed": false
+ },
+ "speakers": {
+  "SPEAKER_04": {
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "decision": "unknown",
+   "reason": "best sim 0.35 < 0.65",
+   "talk_s": 33.2
+  },
+  "SPEAKER_03": {
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "decision": "unknown",
+   "reason": "best sim 0.34 < 0.65",
+   "talk_s": 53.6
+  },
+  "SPEAKER_00": {
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "decision": "too_short",
+   "reason": "only 6s of speech",
+   "talk_s": 5.8
+  },
+  "SPEAKER_02": {
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "decision": "unknown",
+   "reason": "best sim 0.29 < 0.65",
+   "talk_s": 301.7
+  },
+  "SPEAKER_01": {
+   "person": null,
+   "name": "Hablante sin identificar 5",
+   "decision": "too_short",
+   "reason": "only 8s of speech",
+   "talk_s": 7.9
+  }
+ },
+ "turns": [
+  {
+   "start": 55.92,
+   "end": 66.82,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No se escuche. Muchas gracias. Muchas gracias. Una señora por ahí me ha gritado guapo, lo agradezco de verdad. Sí, esa señora es encantadora. ¿Qué tal? ¿Cómo estáis, Sergio? ¿Qué tal esta gente? ¿Cómo...? Bien, público...",
+   "marks": [
+    [
+     0,
+     55.9
+    ],
+    [
+     15,
+     57.2
+    ],
+    [
+     31,
+     57.9
+    ],
+    [
+     47,
+     58.7
+    ],
+    [
+     69,
+     59.5
+    ],
+    [
+     111,
+     60.7
+    ],
+    [
+     142,
+     62.1
+    ],
+    [
+     152,
+     63.8
+    ],
+    [
+     174,
+     64.7
+    ],
+    [
+     195,
+     65.6
+    ],
+    [
+     205,
+     65.9
+    ]
+   ]
+  },
+  {
+   "start": 66.82,
+   "end": 70.56,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "¿Habéis pasado buen rato? Sí, yo creo... Bueno, se les ha hecho un poco largo a lo mejor.",
+   "marks": [
+    [
+     0,
+     66.8
+    ],
+    [
+     26,
+     67.8
+    ],
+    [
+     41,
+     68.7
+    ],
+    [
+     64,
+     69.8
+    ]
+   ]
+  },
+  {
+   "start": 71.5,
+   "end": 72.56,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Se les ha hecho largo, ¿eh?",
+   "marks": [
+    [
+     0,
+     71.5
+    ]
+   ]
+  },
+  {
+   "start": 72.78,
+   "end": 73.78,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Se les ha hecho largo esto.",
+   "marks": [
+    [
+     0,
+     72.8
+    ]
+   ]
+  },
+  {
+   "start": 74.42,
+   "end": 74.74,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¡Oh!",
+   "marks": [
+    [
+     0,
+     74.4
+    ]
+   ]
+  },
+  {
+   "start": 76.86,
+   "end": 79.44,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Nada, son... ¡Adiós, Sergio! Lo ha hecho bien, Sergio, ¿no? Sí.",
+   "marks": [
+    [
+     0,
+     76.9
+    ],
+    [
+     13,
+     77.5
+    ],
+    [
+     29,
+     78.1
+    ],
+    [
+     60,
+     79.2
+    ]
+   ]
+  },
+  {
+   "start": 85.56,
+   "end": 89.41,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Gracias. Pero, pero...",
+   "marks": [
+    [
+     0,
+     85.6
+    ],
+    [
+     9,
+     88.8
+    ]
+   ]
+  },
+  {
+   "start": 89.41,
+   "end": 90.79,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Gracias a Gonzalo. ¿Por qué?",
+   "marks": [
+    [
+     0,
+     89.4
+    ],
+    [
+     19,
+     90.4
+    ]
+   ]
+  },
+  {
+   "start": 91.15,
+   "end": 93.05,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Gonzalo hablaba despacio, en las pausas, claro.",
+   "marks": [
+    [
+     0,
+     91.2
+    ]
+   ]
+  },
+  {
+   "start": 93.55,
+   "end": 99.53,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Pero, ¿por qué? ¿Qué ha pasado con Gonzalo? ¿Es este hombre? No, este señor se llama José. Está aquí porque... Pues nos hace gracia su nombre.",
+   "marks": [
+    [
+     0,
+     93.5
+    ],
+    [
+     16,
+     94.5
+    ],
+    [
+     44,
+     95.2
+    ],
+    [
+     61,
+     96.1
+    ],
+    [
+     65,
+     96.3
+    ],
+    [
+     91,
+     97.4
+    ],
+    [
+     111,
+     98.3
+    ],
+    [
+     132,
+     99.3
+    ]
+   ]
+  },
+  {
+   "start": 99.53,
+   "end": 103.21,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Cómo ha llegado hasta aquí? ¿Cómo ha llegado hasta aquí José? Pues ha llegado por una empresa",
+   "marks": [
+    [
+     0,
+     99.5
+    ],
+    [
+     29,
+     101.0
+    ],
+    [
+     63,
+     102.1
+    ],
+    [
+     68,
+     102.3
+    ]
+   ]
+  },
+  {
+   "start": 103.21,
+   "end": 103.61,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "que lo ha traído.",
+   "marks": [
+    [
+     0,
+     103.2
+    ]
+   ]
+  },
+  {
+   "start": 105.09,
+   "end": 106.21,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, ahora comentaremos esto.",
+   "marks": [
+    [
+     0,
+     105.1
+    ]
+   ]
+  },
+  {
+   "start": 107.05,
+   "end": 117.01,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "José, no sabemos mucho de él porque no ha hablado mucho, la verdad. ¿Pero entonces? Pues que ha hecho gracia. ¿Ha caído en el micro José? Un momento, déjale a ver. Es verdad que está muy tumbado, parece que le ha dado un telele.",
+   "marks": [
+    [
+     0,
+     107.0
+    ],
+    [
+     60,
+     109.8
+    ],
+    [
+     68,
+     110.3
+    ],
+    [
+     84,
+     111.1
+    ],
+    [
+     110,
+     113.1
+    ],
+    [
+     126,
+     113.7
+    ],
+    [
+     138,
+     114.0
+    ],
+    [
+     164,
+     114.9
+    ],
+    [
+     187,
+     116.0
+    ]
+   ]
+  },
+  {
+   "start": 117.03,
+   "end": 120.19,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "José, ¿cómo ha sido? ¿Cómo ha sido? Cuéntame la experiencia.",
+   "marks": [
+    [
+     0,
+     117.0
+    ],
+    [
+     21,
+     119.3
+    ],
+    [
+     36,
+     119.7
+    ]
+   ]
+  },
+  {
+   "start": 120.93,
+   "end": 123.67,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pues nada, estabais sentados y me han preguntado.",
+   "marks": [
+    [
+     0,
+     120.9
+    ]
+   ]
+  },
+  {
+   "start": 125.41,
+   "end": 125.81,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¿Y?",
+   "marks": [
+    [
+     0,
+     125.4
+    ]
+   ]
+  },
+  {
+   "start": 126.11,
+   "end": 130.89,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Y nada, bien, he contestado. Has sido educado, ¿no?",
+   "marks": [
+    [
+     0,
+     126.1
+    ],
+    [
+     29,
+     129.1
+    ]
+   ]
+  },
+  {
+   "start": 131.11,
+   "end": 134.11,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Una pregunta-respuesta y la gente con eso se ha identificado contigo. Sí.",
+   "marks": [
+    [
+     0,
+     131.1
+    ],
+    [
+     70,
+     133.9
+    ]
+   ]
+  },
+  {
+   "start": 134.69,
+   "end": 135.51,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Por lo visto.",
+   "marks": [
+    [
+     0,
+     134.7
+    ]
+   ]
+  },
+  {
+   "start": 135.77,
+   "end": 140.09,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Vale, vale, vale. ¿Estás bien? ¿Tienes alguna petición para el programa? ¿Lo habías visto antes?",
+   "marks": [
+    [
+     0,
+     135.8
+    ],
+    [
+     18,
+     136.7
+    ],
+    [
+     31,
+     137.3
+    ],
+    [
+     73,
+     138.8
+    ],
+    [
+     77,
+     139.2
+    ]
+   ]
+  },
+  {
+   "start": 141.19,
+   "end": 141.59,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "En su puta vida.",
+   "marks": [
+    [
+     0,
+     141.2
+    ]
+   ]
+  },
+  {
+   "start": 144.63,
+   "end": 152.99,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Te voy a ser sincero y no. No pasa nada, no pasa nada, hay gente que viene y viene acompañado de alguien igual que sí que le gusta y tal y bueno.",
+   "marks": [
+    [
+     0,
+     144.6
+    ],
+    [
+     27,
+     148.4
+    ],
+    [
+     49,
+     149.4
+    ],
+    [
+     115,
+     151.9
+    ]
+   ]
+  },
+  {
+   "start": 153.09,
+   "end": 156.95,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Oye, es como un intercambio de parejas, los de los hormigueros se vienen aquí y los de aquí",
+   "marks": [
+    [
+     0,
+     153.1
+    ],
+    [
+     66,
+     155.7
+    ]
+   ]
+  },
+  {
+   "start": 156.95,
+   "end": 157.23,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "se van a los hormigueros.",
+   "marks": [
+    [
+     0,
+     156.9
+    ]
+   ]
+  },
+  {
+   "start": 157.79,
+   "end": 158.71,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Lo hemos mezclado efectivamente.",
+   "marks": [
+    [
+     0,
+     157.8
+    ]
+   ]
+  },
+  {
+   "start": 159.77,
+   "end": 162.93,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Creo que José pensaba que ahora iban a salir las hormigas, a lo mejor se ha llevado un disgusto.",
+   "marks": [
+    [
+     0,
+     159.8
+    ],
+    [
+     61,
+     162.1
+    ]
+   ]
+  },
+  {
+   "start": 163.51,
+   "end": 165.83,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Joder, yo pensaba que a ti te iban a cambiar por Vito Quiles, fíjate.",
+   "marks": [
+    [
+     0,
+     163.5
+    ],
+    [
+     54,
+     165.2
+    ]
+   ]
+  },
+  {
+   "start": 167.19,
+   "end": 205.92,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Yo estoy contento hoy de tener a mucha gente de vosotros que igual no habíais visto el programa en directo, porque sabéis que estamos aquí en televisión. A ver, si no lo gritáis vos. ¿Por qué es el día que más flojo se ha dicho esto? No puede ser que con vosotros sea el día que más flojo se diga Televisión Española. ¿Lo digo otra vez? ¿Estamos muy orgullosos de estar aquí en Televisión? Está José flipando ahora mismo. Este es mi programa. Ha insinuado, creo que hay que comentar antes de que entre el invitado. Sabéis quién es el invitado de hoy, ¿no?",
+   "marks": [
+    [
+     0,
+     167.2
+    ],
+    [
+     61,
+     169.5
+    ],
+    [
+     134,
+     172.2
+    ],
+    [
+     154,
+     174.6
+    ],
+    [
+     183,
+     181.4
+    ],
+    [
+     192,
+     182.0
+    ],
+    [
+     234,
+     185.6
+    ],
+    [
+     243,
+     186.0
+    ],
+    [
+     297,
+     187.8
+    ],
+    [
+     318,
+     189.4
+    ],
+    [
+     337,
+     190.9
+    ],
+    [
+     375,
+     192.4
+    ],
+    [
+     390,
+     197.6
+    ],
+    [
+     422,
+     199.5
+    ],
+    [
+     443,
+     202.8
+    ],
+    [
+     446,
+     203.1
+    ],
+    [
+     515,
+     205.0
+    ]
+   ]
+  },
+  {
+   "start": 208.13,
+   "end": 209.61,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pues os vais a llevar una sorpresa.",
+   "marks": [
+    [
+     0,
+     208.1
+    ]
+   ]
+  },
+  {
+   "start": 210.69,
+   "end": 236.95,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "¡Viene el taburete hoy, vais a flipar! ¡Hache! ¡Hache! Ahí estamos comentando esto del público y demás, porque no se oculta, hemos estado hablando con el equipo del invitado y demás, candidato a la presidencia del Gobierno. Ellos nos pidieron... Bueno, digamos que había un cierto temor a aquel público habitual del programa, de tendencia, como todos sabéis, muy conocida. Es una pena,",
+   "marks": [
+    [
+     0,
+     210.7
+    ],
+    [
+     39,
+     213.7
+    ],
+    [
+     47,
+     214.2
+    ],
+    [
+     55,
+     216.3
+    ],
+    [
+     78,
+     217.9
+    ],
+    [
+     147,
+     220.4
+    ],
+    [
+     214,
+     224.6
+    ],
+    [
+     224,
+     225.9
+    ],
+    [
+     246,
+     227.8
+    ],
+    [
+     289,
+     231.3
+    ],
+    [
+     373,
+     235.9
+    ]
+   ]
+  },
+  {
+   "start": 236.97,
+   "end": 239.09,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "porque íbamos a meter tres pateras de subsaharianos aquí.",
+   "marks": [
+    [
+     0,
+     237.0
+    ]
+   ]
+  },
+  {
+   "start": 241.09,
+   "end": 265.93,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, se temía un poco que dificultase la conversación habitual en la entrevista y que rompiese un poco el ritmo de entrevista política con eso, entonces nos solicitaron encargarse ellos de la gestión del público, creo que lo han hecho a través de una agencia, pero bueno, el equipo del invitado lo ha hecho así. A nosotros nos ha parecido bien, ahora explicaremos también los detalles de por qué. Así que, bienvenidos, esta es la revuelta, espero que os guste. Déjame, déjame esto, sí.",
+   "marks": [
+    [
+     0,
+     241.1
+    ],
+    [
+     71,
+     244.0
+    ],
+    [
+     141,
+     247.8
+    ],
+    [
+     220,
+     251.4
+    ],
+    [
+     277,
+     253.2
+    ],
+    [
+     314,
+     256.1
+    ],
+    [
+     341,
+     257.0
+    ],
+    [
+     399,
+     259.9
+    ],
+    [
+     421,
+     261.5
+    ],
+    [
+     463,
+     265.0
+    ]
+   ]
+  },
+  {
+   "start": 268.54,
+   "end": 277.4,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "La verdad es que el público ha sido muy majo. Han sido majos, ¿no? Hay una cantidad de patillas.",
+   "marks": [
+    [
+     0,
+     268.5
+    ],
+    [
+     46,
+     274.8
+    ],
+    [
+     55,
+     275.7
+    ],
+    [
+     67,
+     276.3
+    ]
+   ]
+  },
+  {
+   "start": 278.74,
+   "end": 290.28,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Bueno, mi caro, es que la patilla... No es fácil llevar la patilla gorda. Cuando hay entrevistas a políticos, que yo ya también, a ver si se acaban ya las entrevistas a políticos, yo estoy hasta los huevos ya. No hoy por lo de hoy, por todos los días.",
+   "marks": [
+    [
+     0,
+     278.7
+    ],
+    [
+     37,
+     280.5
+    ],
+    [
+     59,
+     281.4
+    ],
+    [
+     74,
+     282.7
+    ],
+    [
+     131,
+     284.6
+    ],
+    [
+     195,
+     286.5
+    ],
+    [
+     210,
+     287.8
+    ],
+    [
+     246,
+     290.1
+    ]
+   ]
+  },
+  {
+   "start": 290.44,
+   "end": 291.22,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Mañana te viene otra.",
+   "marks": [
+    [
+     0,
+     290.4
+    ]
+   ]
+  },
+  {
+   "start": 291.34,
+   "end": 291.9,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Y mañana hay otra.",
+   "marks": [
+    [
+     0,
+     291.3
+    ]
+   ]
+  },
+  {
+   "start": 292.92,
+   "end": 293.98,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Creo que falta uno todavía.",
+   "marks": [
+    [
+     0,
+     292.9
+    ]
+   ]
+  },
+  {
+   "start": 294.44,
+   "end": 295.7,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Hay una persona que todavía no he contestado.",
+   "marks": [
+    [
+     0,
+     294.4
+    ]
+   ]
+  },
+  {
+   "start": 295.8,
+   "end": 296.82,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "¿Te refieres a Feijóo?",
+   "marks": [
+    [
+     0,
+     295.8
+    ]
+   ]
+  },
+  {
+   "start": 299.28,
+   "end": 310.12,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Feijóo no se está haciendo cordón sanitario, pero bueno, ya veremos por ahora. Siempre que no se habéis visto estos días, siempre que hay entrevistas políticas de las elecciones, me pongo aquí el pin de la bandera de nuestro país, ¿no?",
+   "marks": [
+    [
+     0,
+     299.3
+    ],
+    [
+     72,
+     302.9
+    ],
+    [
+     79,
+     303.6
+    ],
+    [
+     138,
+     305.3
+    ],
+    [
+     206,
+     309.3
+    ]
+   ]
+  },
+  {
+   "start": 311.02,
+   "end": 329.36,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "No pincha. No pincha. Si quieres te dejo... Gonzalo te dejo una bandera de España que te cubre todo el cuerpo, ¿eh? Españita.",
+   "marks": [
+    [
+     0,
+     311.0
+    ],
+    [
+     11,
+     322.9
+    ],
+    [
+     22,
+     323.7
+    ],
+    [
+     44,
+     324.6
+    ],
+    [
+     64,
+     325.7
+    ],
+    [
+     116,
+     329.0
+    ]
+   ]
+  },
+  {
+   "start": 333.81,
+   "end": 348.69,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "También nos gusta, los rojos nos gusta también España, no os preocupéis, estamos orgullosos también del país. Bienvenido al invitado. ¿Está por aquí esperando? Tiro para adelante, Ricardo.",
+   "marks": [
+    [
+     0,
+     333.8
+    ],
+    [
+     73,
+     339.7
+    ],
+    [
+     110,
+     343.4
+    ],
+    [
+     134,
+     345.9
+    ],
+    [
+     160,
+     347.9
+    ]
+   ]
+  },
+  {
+   "start": 349.09,
+   "end": 350.65,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Con todos ustedes, Pablo Iglesias.",
+   "marks": [
+    [
+     0,
+     349.1
+    ]
+   ]
+  },
+  {
+   "start": 352.27,
+   "end": 355.21,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Uf, te imaginas que es toda una emboscada esta gente.",
+   "marks": [
+    [
+     0,
+     352.3
+    ]
+   ]
+  },
+  {
+   "start": 356.23,
+   "end": 361.61,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, la emboscada va a ser ellos, a nosotros. Tienen un orden de desocupo ahí fuera, ya verán, nos van a dar una jupa aquí, nos van a dar un palizón.",
+   "marks": [
+    [
+     0,
+     356.2
+    ],
+    [
+     45,
+     358.1
+    ],
+    [
+     61,
+     358.6
+    ],
+    [
+     117,
+     360.4
+    ]
+   ]
+  },
+  {
+   "start": 363.73,
+   "end": 410.54,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Voy a beber un trago de agua. Un aplauso hoy en la revuelta para el candidato a la presidencia, Santiago Abascal. Vaya, ya podrás, Santiago. Vaya entrada, se han levantado, te han gritado presidente. La única dificultad eres tú. No pasó. Literalmente. Bueno, escucha. No pasó ni con... Tienes guardaespaldas también. Sí, estos dos que no tienen... Bueno, Grison tiene un poco de fuerza, pero Ricardo ni me dio.",
+   "marks": [
+    [
+     0,
+     363.7
+    ],
+    [
+     30,
+     364.9
+    ],
+    [
+     51,
+     366.0
+    ],
+    [
+     114,
+     394.0
+    ],
+    [
+     131,
+     394.9
+    ],
+    [
+     141,
+     395.8
+    ],
+    [
+     200,
+     398.6
+    ],
+    [
+     209,
+     399.0
+    ],
+    [
+     229,
+     399.9
+    ],
+    [
+     238,
+     402.9
+    ],
+    [
+     252,
+     404.8
+    ],
+    [
+     268,
+     405.5
+    ],
+    [
+     286,
+     406.7
+    ],
+    [
+     317,
+     407.7
+    ],
+    [
+     348,
+     408.8
+    ],
+    [
+     368,
+     409.2
+    ]
+   ]
+  },
+  {
+   "start": 411.18,
+   "end": 411.92,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Urbán, es lo que tengo.",
+   "marks": [
+    [
+     0,
+     411.2
+    ]
+   ]
+  },
+  {
+   "start": 412.06,
+   "end": 414.04,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Pero yo, si me pones ahí a ver si no pone, también me vale.",
+   "marks": [
+    [
+     0,
+     412.1
+    ],
+    [
+     51,
+     413.8
+    ]
+   ]
+  },
+  {
+   "start": 415.12,
+   "end": 417.78,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Este va con todo, este va con todo. Ya veo que quieres repetir.",
+   "marks": [
+    [
+     0,
+     415.1
+    ],
+    [
+     36,
+     416.5
+    ],
+    [
+     55,
+     417.4
+    ]
+   ]
+  },
+  {
+   "start": 417.92,
+   "end": 418.86,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Sí, sí, yo repito.",
+   "marks": [
+    [
+     0,
+     417.9
+    ]
+   ]
+  },
+  {
+   "start": 419.72,
+   "end": 507.04,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "He contado, he dado detalle, porque creo que como es una cosa anómala, excepcional hoy la composición del público, tú estás al tanto de la historia como ha sido, ¿no? Yo entendía que es cierto que el público nuestro podía, digamos, igual interferir, abuchear, silbar y tal. Bueno, vosotros conocéis mejor a vuestro público, yo no. Bueno, perdón, el público nuestro... ¿Quieres ya reflexiones desde el principio? Sí, no pasa nada. El público nuestro actual, que creo realmente que te habría recibido... No, mal no, te habría recibido, yo creo que habría habido algún abucheo, habría habido algún silbido, posiblemente me habrían apoyado más a mí. Igual me invita tarde y digo que entreviste a otro. Igual no vas. Lo que te decía es que el público nuestro, antiguamente en la resistencia, creo que había una representación estadística más general de cómo es la composición estadística de España. Había gente de derechas, de izquierdas y tal, pero es cierto que como estuvisteis bastantes meses diciendo que esto era un panfleto stalinista... ¿Hemos dicho eso nosotros? Prácticamente.",
+   "marks": [
+    [
+     0,
+     419.7
+    ],
+    [
+     62,
+     422.3
+    ],
+    [
+     136,
+     426.6
+    ],
+    [
+     167,
+     427.5
+    ],
+    [
+     197,
+     429.0
+    ],
+    [
+     274,
+     434.6
+    ],
+    [
+     281,
+     435.1
+    ],
+    [
+     331,
+     437.0
+    ],
+    [
+     357,
+     438.3
+    ],
+    [
+     368,
+     438.7
+    ],
+    [
+     412,
+     441.7
+    ],
+    [
+     430,
+     442.7
+    ],
+    [
+     433,
+     442.8
+    ],
+    [
+     502,
+     449.6
+    ],
+    [
+     510,
+     450.3
+    ],
+    [
+     582,
+     453.0
+    ],
+    [
+     646,
+     487.1
+    ],
+    [
+     655,
+     487.5
+    ],
+    [
+     698,
+     489.7
+    ],
+    [
+     712,
+     490.3
+    ],
+    [
+     715,
+     490.7
+    ],
+    [
+     787,
+     493.3
+    ],
+    [
+     859,
+     497.3
+    ],
+    [
+     894,
+     498.4
+    ],
+    [
+     940,
+     499.5
+    ],
+    [
+     1014,
+     502.9
+    ],
+    [
+     1040,
+     505.7
+    ],
+    [
+     1067,
+     506.8
+    ]
+   ]
+  },
+  {
+   "start": 507.36,
+   "end": 509.62,
+   "label": "SPEAKER_03",
+   "person": null,
+   "name": "Hablante sin identificar 2",
+   "text": "Luego lo comentamos despacio.",
+   "marks": [
+    [
+     0,
+     507.4
+    ]
+   ]
+  },
+  {
+   "start": 509.72,
+   "end": 521.92,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "Es verdad que se polarizó mucho la percepción del programa por parte de la gente en España. Es cierto que viró un poquito más antes de que venía público más de izquierdas y tal, y habría provocado esto. En fin, ya está, yo encantado que estéis aquí. O sea, que",
+   "marks": [
+    [
+     0,
+     509.7
+    ],
+    [
+     69,
+     513.5
+    ],
+    [
+     92,
+     514.1
+    ],
+    [
+     126,
+     515.9
+    ],
+    [
+     187,
+     517.8
+    ],
+    [
+     203,
+     519.2
+    ]
+   ]
+  },
+  {
+   "start": 521.8,
+   "end": 523.06,
+   "label": "SPEAKER_00",
+   "person": null,
+   "name": "Hablante sin identificar 3",
+   "text": "la culpa del público que tenéis es nuestra.",
+   "marks": [
+    [
+     0,
+     521.8
+    ]
+   ]
+  },
+  {
+   "start": 523.36,
+   "end": 544.5,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "No, la culpa no, estamos muy contentos, muy agradecidos. Bueno, y luego hay una parte también, que te soy sincero al respecto, entre otros motivos por los que estoy contento que venga esta gente hoy, es porque creo que también ayuda a que... O sea, a mí no me gustaría que la entrevista luego acabase en que tú te excusases en que el público nuestro te había bucheado, te había silbado y tal, y de esta manera yo creo que también nos activamos esta posibilidad.",
+   "marks": [
+    [
+     0,
+     523.4
+    ],
+    [
+     57,
+     527.0
+    ],
+    [
+     72,
+     528.1
+    ],
+    [
+     139,
+     531.4
+    ],
+    [
+     203,
+     533.6
+    ],
+    [
+     242,
+     536.2
+    ],
+    [
+     257,
+     537.0
+    ],
+    [
+     324,
+     540.0
+    ],
+    [
+     388,
+     542.0
+    ],
+    [
+     449,
+     544.1
+    ]
+   ]
+  },
+  {
+   "start": 544.5,
+   "end": 545.44,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "Me parece razonable,",
+   "marks": [
+    [
+     0,
+     544.5
+    ]
+   ]
+  },
+  {
+   "start": 545.44,
+   "end": 545.88,
+   "label": "SPEAKER_02",
+   "person": null,
+   "name": "Hablante sin identificar 4",
+   "text": "pero que tampoco",
+   "marks": [
+    [
+     0,
+     545.4
+    ]
+   ]
+  },
+  {
+   "start": 545.88,
+   "end": 549.44,
+   "label": "SPEAKER_04",
+   "person": null,
+   "name": "Hablante sin identificar 1",
+   "text": "griten presidente, presidente e interrumpan todo el rato. Si es posible.",
+   "marks": [
+    [
+     0,
+     545.9
+    ],
+    [
+     58,
+     548.8
+    ]
+   ]
+  }
+ ]
+}
