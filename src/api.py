@@ -10,6 +10,8 @@ GET  /api/item/<id>
 GET  /api/daily[?date=YYYY-MM-DD]       today's 5 quotes (no answers)
 POST /api/guess {"date": "...", "n": 0, "guess": "abascal"}   -> answer + source
 POST /api/ask {"q": "..."}             answer from the archive's quotes only (DeepSeek, daily cap; src/ask.py)
+POST /api/report {"item_id": "...", "t": 123|null, "kind": "persona|texto|minuto|otro", "note": "..."}
+                                        a reader flags an error -> data/reports.db (review: src/reports.py)
 GET  /api/claims?person=&type=promesa|dato|ataque|postura&topic=&insult=1&target=&q=&limit=&offset=
 GET  /api/contradictions[?person=]      possible contradictions (both quotes + sources)
 GET  /api/analysis                      counts per candidate: types, topics, attack targets, insults
@@ -38,6 +40,12 @@ ROUNDS = 5
 LAUNCH = "2026-10-25"  # puzzle no. 1
 DB_PATH = ROOT / "data" / "archivo.db"
 LOCK = threading.Lock()  # daily picks are written once; serialise that write
+# readers' error reports live in their own file: archivo.db is rebuilt from scratch on every run
+REPORTS_PATH = ROOT / "data" / "reports.db"
+REPORT_LOCK = threading.Lock()
+REPORT_KINDS = {"persona", "texto", "minuto", "otro"}  # wrong speaker, wrong words, wrong time, other
+REPORT_NOTE_MAX = 1000
+REPORTS_PER_DAY = 300  # global cap, on top of nginx's per-IP limit
 
 
 FOLD = str.maketrans("áéíóúüàèìòùïçñÁÉÍÓÚÜÀÈÌÒÙÏÇÑ", "aeiouuaeiouicnaeiouuaeiouicn")
@@ -56,6 +64,14 @@ def connect(ro=False):
     """Read-only unless the request must write (only the daily game's picks are ever written)."""
     db = sqlite3.connect(f"file:{DB_PATH}?mode={'ro' if ro else 'rw'}", uri=True, timeout=10)
     db.row_factory = sqlite3.Row
+    return db
+
+
+def reports_db():
+    db = sqlite3.connect(REPORTS_PATH, timeout=10)
+    db.execute("""CREATE TABLE IF NOT EXISTS reports (
+        id INTEGER PRIMARY KEY, created TEXT NOT NULL, item_id TEXT NOT NULL, t INTEGER, kind TEXT NOT NULL,
+        note TEXT, speaker TEXT, excerpt TEXT, status TEXT NOT NULL DEFAULT 'open', resolution TEXT, resolved TEXT)""")
     return db
 
 
@@ -169,6 +185,8 @@ class Handler(BaseHTTPRequestHandler):
         path = re.sub(r"^/discurso", "", urlparse(self.path).path).rstrip("/")
         if path == "/api/ask":
             return self.ask()
+        if path == "/api/report":
+            return self.report()
         if path != "/api/guess":
             return self.send({"error": "not found"}, 404)
         try:
@@ -193,6 +211,44 @@ class Handler(BaseHTTPRequestHandler):
                        "date": row["item_date"], "start": row["start"],
                        "link": source_link(row["url"], row["start"])},
         })
+
+    def report(self):
+        """A reader flags an error. Stored for human review in reports.db, never published as-is;
+        no IP, no browser data. The turn's text is copied from the archive at report time, so
+        the report still makes sense after the item is reprocessed."""
+        try:
+            n = int(self.headers.get("Content-Length", 0))
+            body = json.loads(self.rfile.read(min(n, 4096)) or b"{}")
+            item_id, kind = str(body["item_id"])[:80], str(body["kind"])
+            t = None if body.get("t") is None else int(body["t"])
+            note = re.sub(r"[\x00-\x08\x0b-\x1f\x7f]", "", str(body.get("note") or "")).strip()[:REPORT_NOTE_MAX]
+        except (ValueError, KeyError, TypeError, json.JSONDecodeError):
+            return self.send({"error": "bad request"}, 400)
+        if kind not in REPORT_KINDS or (kind == "otro" and not note):
+            return self.send({"error": "bad request"}, 400)
+        with connect(ro=True) as db:
+            row = db.execute("SELECT json FROM items WHERE id=?", (item_id,)).fetchone()
+        if not row:
+            return self.send({"error": "not found"}, 404)
+        excerpt, speaker = "", ""
+        if t is not None:
+            d = json.loads(row["json"])
+            # same turn the page shows: first non-empty turn starting in that second (export_site.py)
+            turn = next((x for x in d.get("turns") or []
+                         if str(x.get("text") or "").strip() and int(float(x.get("start") or 0)) == t), None)
+            if not turn:
+                return self.send({"error": "not found"}, 404)
+            sp = (d.get("speakers") or {}).get(str(turn.get("label")), {})
+            excerpt, speaker = str(turn.get("text") or "")[:2000], str(sp.get("name") or turn.get("label") or "")
+        now = datetime.now(MADRID)
+        with REPORT_LOCK, reports_db() as rdb:
+            if rdb.execute("SELECT count(*) FROM reports WHERE created >= ?",
+                           (now.date().isoformat(),)).fetchone()[0] >= REPORTS_PER_DAY:
+                return self.send({"error": "Hoy ya hemos recibido muchos avisos. Inténtalo mañana."}, 429)
+            rdb.execute("INSERT INTO reports (created, item_id, t, kind, note, speaker, excerpt) VALUES (?,?,?,?,?,?,?)",
+                        (now.isoformat(timespec="seconds"), item_id, t, kind, note, speaker, excerpt))
+            rdb.commit()
+        self.send({"ok": True}, 201)
 
     def ask(self):
         if not os.environ.get("DEEPSEEK_API_KEY"):
@@ -422,12 +478,13 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    global DB_PATH
+    global DB_PATH, REPORTS_PATH
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, default=8431)
     ap.add_argument("--db", default=str(DB_PATH))
     args = ap.parse_args()
     DB_PATH = Path(args.db)
+    REPORTS_PATH = DB_PATH.parent / "reports.db"
     ThreadingHTTPServer(("127.0.0.1", args.port), Handler).serve_forever()
 
 

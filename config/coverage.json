@@ -1,0 +1,15 @@
+{
+  "_comment": "Audited coverage for the banner. have = known appearances with a recording in the archive, from the coverage audit (m0/COVERAGE_AUDIT.md); known = have + the gaps in config/known_gaps.json dated in [from, to]. `after` is the later window from the 2026-11-10 audit: `have` there counts recordings, so it is an upper limit. Update after every audit; never estimate.",
+  "from": "2026-10-05",
+  "to": "2026-10-26",
+  "have": 80,
+  "audit": "m0/COVERAGE_AUDIT.md, sección 2026-10-26 gap hunt (+ el Short de Montero del 22 oct)",
+  "after": {
+    "from": "2026-10-27",
+    "to": "2026-11-09",
+    "have": 39,
+    "known": 76,
+    "audit": "m0/COVERAGE_AUDIT.md, section 2026-11-10 gap hunt"
+  },
+  "ends": "2026-11-09"
+}

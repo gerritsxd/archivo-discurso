@@ -14,3 +14,14 @@ site/
 # voiceprints are biometric data (GDPR art. 9): never published, kept private
 voiceprints/
 .env*
+# readers' error reports: private, reviewed by hand (src/reports.py); lives on the VPS
+data/reports.db
+# local notes and run state
+promo/
+tasks/
+STATUS.md
+deploy/pc_sync_hidden.vbs
+config/gpu_guard.json
+data/gpu_runner.lock
+data/gpu_runner_status.json
+data/backfill.stamp

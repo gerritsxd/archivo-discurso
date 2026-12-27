@@ -62,6 +62,9 @@ def kind_of(url):
     # broadcasters' own clip files: Atresmedia news pages (laSexta, Antena 3, Onda Cero), Europa Press
     if re.search(r"^https://(dpvclip\.(lasexta|antena3|ondacero)\.(com|es)|video\d*\.europapress\.net)/", url)             and url.split("?")[0].lower().endswith(".mp4"):
         return "direct_video"
+    # Onda Cero podcast feed: the mp3 path sits in the query string (?programa=...&origen=/....mp3&...)
+    if url.startswith("https://triton-vod.ondacero.es/?") and re.search(r"[?&]origen=/[^&]+\.mp3(&|$)", url):
+        return "direct"
     if url.split("?")[0].lower().endswith((".mp3", ".m4a", ".aac", ".ogg")) or "/play.mp3" in url:
         return "direct"
     return None
@@ -110,6 +113,8 @@ def main():
     ap.add_argument("--inventory", default=str(ROOT / "m0" / "inventory.csv"))
     ap.add_argument("--only", choices=["youtube", "direct", "rtve", "moncloa", "direct_video"])
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--allow-shorts", action="store_true",
+                    help="fetch /shorts/ URLs too (hand-picked rows in data/manual.csv: no other copy exists)")
     ap.add_argument("--no-wav", action="store_true",
                     help="archive the original file only (VPS: no ffmpeg, the PC makes the wav)")
     args = ap.parse_args()
@@ -120,7 +125,7 @@ def main():
     for r in rows:
         kind = kind_of(r.get("url", ""))
         text = (r.get("outlet", "") + " " + r.get("notes", "")).lower()
-        if not kind or any(s in text for s in SKIP) or "/shorts/" in r.get("url", ""):
+        if not kind or any(s in text for s in SKIP) or ("/shorts/" in r.get("url", "") and not args.allow_shorts):
             skipped += 1
             continue
         if args.only and kind != args.only:

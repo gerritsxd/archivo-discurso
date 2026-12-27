@@ -131,6 +131,31 @@ def date_es(d):
         return esc(d or "fecha desconocida")
 
 
+def coverage_bar(items=()):
+    """The big coverage strip under the banner. Every number comes from an audit in
+    config/coverage.json: have = appearances with a recording, known = have + the listed gaps.
+    `after` is a later window with its own audit. New items never raise the percentage by
+    themselves, because the appearances that are missing would not be counted."""
+    f = ROOT / "config" / "coverage.json"
+    if not f.exists():
+        return ""
+    c = json.loads(f.read_text(encoding="utf-8"))
+    gf = ROOT / "config" / "known_gaps.json"
+    gaps = json.loads(gf.read_text(encoding="utf-8")) if gf.exists() else []
+    frm, to = c["from"], c["to"]
+    have = int(c["have"])
+    n_gaps = sum(1 for g in gaps if frm <= g["date"] <= to)
+    known = have + n_gaps
+    pct = math.floor(100 * have / known) if known else 0   # round down: never claim more than we have
+    a = c.get("after")
+    more = (f' Después, hasta el {date_es(a["to"])}, hay como mucho {a["have"]} de {a["known"]}.' if a else "")
+    end = f' El archivo termina el {date_es(c["ends"])}.' if c.get("ends") else ""
+    return (f'<div class="cov" role="note"><div class="wrap cov-in"><span class="cov-pct">{pct} %</span>'
+            f'<span class="cov-txt">de las apariciones públicas conocidas de los candidatos entre el '
+            f'{date_es(frm)} y el {date_es(to)} están en el archivo ({have} de {known}).'
+            f'{more}{end} <a href="{{root}}como-funciona.html#huecos">Qué falta y por qué</a>.</span></div></div>')
+
+
 def num_es(n):
     return f"{n:,}".replace(",", ".")
 
@@ -292,6 +317,7 @@ def page(root, title, body, active="", desc="", body_attrs=""):
 </head>
 <body{body_attrs}>
 <div class="banner" role="note">{esc(BANNER)}</div>
+{COVERAGE_BAR.replace("{root}", root)}
 <header class="mast">
   <div class="wrap mast-in">
     <a class="brand" href="{root}index.html">{esc(SITE_NAME)}</a>
@@ -339,14 +365,15 @@ def item_meta_line(it):
 # ---------------------------------------------------------------- build
 
 def build(items_dir, people_path, out, vp_dir):
-    global ASSET_V, GENERATED
+    global ASSET_V, GENERATED, COVERAGE_BAR
     people = load_people(people_path)
     items = load_items(items_dir, people)
     voiceprints = {p.stem for p in vp_dir.glob("*.json")} if vp_dir.exists() else set()
     GENERATED = datetime.now(timezone.utc).astimezone().strftime("%d/%m/%Y %H:%M")
+    COVERAGE_BAR = coverage_bar(items)
 
     web = ROOT / "web"
-    assets = {n: (web / n).read_text(encoding="utf-8") for n in ("style.css", "search.js", "juego.js", "home.js", "analisis.js")}
+    assets = {n: (web / n).read_text(encoding="utf-8") for n in ("style.css", "search.js", "juego.js", "home.js", "analisis.js", "report.js")}
     ASSET_V = hashlib.sha1("".join(assets.values()).encode()).hexdigest()[:8]
 
     candidates = sorted((pid for pid, p in people.items() if p["kind"] == "candidate"),
@@ -477,7 +504,7 @@ def build_home(ctx):
 <section class="hero">
   <p class="kicker">Elecciones generales · 29 de noviembre de 2026</p>
   <h1>Todo lo que dicen en público los candidatos, transcrito y con enlace al segundo exacto.</h1>
-  <p class="lede">Mítines, entrevistas y ruedas de prensa del líder de cada partido nacional (Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal, Ada Colau e Irene Montero) desde el 5 de octubre: el objetivo es tener todo lo que dicen en público, no una selección. Un programa transcribe el audio, reconoce quién habla por su voz y enlaza cada frase al momento exacto del vídeo o audio original, para que puedas comprobarla.</p>
+  <p class="lede">Mítines, entrevistas y ruedas de prensa del líder de cada partido nacional (Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal, Ada Colau e Irene Montero) desde el 5 de octubre, día de la convocatoria, y ahora también de las semanas anteriores: el objetivo es tener todo lo que dicen en público, no una selección. Un programa transcribe el audio, reconoce quién habla por su voz y enlaza cada frase al momento exacto del vídeo o audio original, para que puedas comprobarla.</p>
   {search_form("", big=True, placeholder="Busca lo que han dicho: vivienda, pensiones, salario mínimo…")}
   <div class="howto">
     <a class="ht" href="buscar.html"><span class="ht-t">Buscar</span><span class="ht-x">Escribe una palabra o una frase entre comillas y verás quién la dijo, cuándo y dónde, con la pregunta que le hicieron.</span></a>
@@ -630,7 +657,7 @@ def build_item(ctx, it):
         ts = int(t["start"])
         aid = f' id="t-{ts}"' if ts not in used else ""
         used.add(ts)
-        turns.append(f'<div class="{cls}"{aid}><div class="th">{src_link(it, t["start"])}{name}</div>'
+        turns.append(f'<div class="{cls}"{aid} data-t="{ts}"><div class="th">{src_link(it, t["start"])}{name}</div>'
                      f'<p>{esc(t["text"])}</p></div>')
     src = (f'<a href="{esc(it["url"])}" rel="noopener noreferrer" target="_blank">{esc(it["outlet"] or it["url"])}</a>'
            if it["url"] else esc(it["outlet"]) + " (sin enlace)")
@@ -642,7 +669,7 @@ def build_item(ctx, it):
                    key=lambda p: sort_key_name(people[p]["name"]))
     cand_links = ", ".join(f'<a href="../c/{esc(p)}.html">{esc(people[p]["name"])}</a>' for p in cands) or "ninguno identificado"
     body = f"""
-<article class="item">
+<article class="item" data-id="{esc(it["id"])}">
 <p class="kicker">{esc(KIND_ES.get(it["kind"], it["kind"]))} · {date_es(it["date"])}</p>
 <h1 class="ptitle">{esc(it["title"])}</h1>
 <dl class="meta-dl">
@@ -670,7 +697,9 @@ def build_item(ctx, it):
 <div class="transcript">
 {"".join(turns) or '<p class="empty">Sin texto.</p>'}
 </div>
-</article>"""
+<div class="rep-item" id="rep-item"><p class="note">¿Una frase atribuida a quien no la dijo, mal transcrita o en otro minuto? Usa «¿Algún error?» junto a esa intervención, o avisa aquí de un error en toda la aparición.</p></div>
+</article>
+<script src="../assets/report.js?v={ASSET_V}" defer></script>"""
     return page(root, it["title"], body, desc=f"Transcripción automática: {it['title']}")
 
 
@@ -745,8 +774,14 @@ def build_how(ctx, web):
     vp_names = ", ".join(esc(ctx["people"][v]["name"]) for v in vps if v in ctx["people"]) or "ninguna"
     contact = (f'<a href="mailto:{esc(CONTACT_EMAIL)}">{esc(CONTACT_EMAIL)}</a>' if CONTACT_EMAIL
                else f'<a href="{ISSUES_URL}">esta página</a> (necesita una cuenta gratuita de GitHub; el correo de correcciones se publicará antes de abrir el archivo al público)')
+    gaps_file = ROOT / "config" / "known_gaps.json"   # appearances we know of but have no recording of
+    gaps = json.loads(gaps_file.read_text(encoding="utf-8")) if gaps_file.exists() else []
+    gaps_html = ("<ul>" + "".join(
+        f'<li><strong>{esc(ctx["people"].get(g["person"], {}).get("name", g["person"]))}</strong>, '
+        f'{date_es(g["date"])}: {esc(g["what"])}. <span class="note">{esc(g["why"])}.</span></li>'
+        for g in sorted(gaps, key=lambda g: g["date"])) + "</ul>") if gaps else "<p>Ninguna por ahora.</p>"
     rep = {"{{N_ITEMS}}": num_es(len(ctx["items"])), "{{HOURS}}": hours_es(ctx["total_secs"]),
-           "{{VOICEPRINTS}}": vp_names, "{{CONTACT}}": contact}
+           "{{VOICEPRINTS}}": vp_names, "{{CONTACT}}": contact, "{{GAPS}}": gaps_html}
     for k, v in rep.items():
         frag = frag.replace(k, v)
     return page("", "Cómo funciona", frag, "como")
@@ -769,6 +804,7 @@ def build_game(ctx):
 
 
 ASSET_V = "0"
+COVERAGE_BAR = ""
 GENERATED = ""
 
 

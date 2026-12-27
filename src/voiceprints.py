@@ -29,6 +29,9 @@ PEOPLE = ROOT / "config" / "people.json"
 THRESHOLD = 0.65   # minimum cosine similarity to accept a name (0.55 let two PSOE-rally voices through as Colau, sim 0.58-0.59)
 MARGIN = 0.10      # best match must beat the second best by this much
 MIN_TALK_S = 20    # speakers with less speech than this are too short to judge
+# ...unless the voice is unmistakable: a short news clip of a candidate (10-20 s) is named only with a
+# much stricter match. Added 2026-10-26: it named 7 speakers, each checked by content and right.
+SHORT_MIN_S, SHORT_THRESHOLD, SHORT_MARGIN = 10, 0.80, 0.35
 
 
 def load(path):
@@ -88,7 +91,9 @@ def identify(diar_path, out_path):
         cands = [(s, p) for s, p in scores[lab] if p not in taken]
         best = cands[0] if cands else (0.0, None)
         second = cands[1][0] if len(cands) > 1 else 0.0
-        if talk < MIN_TALK_S:
+        if talk < MIN_TALK_S and talk >= SHORT_MIN_S and best[0] >= SHORT_THRESHOLD and best[0] - second >= SHORT_MARGIN:
+            decision, reason = "match", f"short ({talk:.0f}s) but clear: sim {best[0]:.2f}, next {second:.2f}"
+        elif talk < MIN_TALK_S:
             decision, reason = "too_short", f"only {talk:.0f}s of speech"
         elif best[0] >= THRESHOLD and best[0] - second >= MARGIN:
             decision, reason = "match", f"sim {best[0]:.2f}, next {second:.2f}"

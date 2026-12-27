@@ -1,7 +1,7 @@
 <article class="prose">
 <p class="kicker">Método</p>
 <h1 class="ptitle">Cómo funciona</h1>
-<p class="lede">Este archivo recoge lo que dicen en público los principales candidatos a las elecciones generales del 29 de noviembre de 2026, desde el día de la convocatoria (5 de octubre). Publica texto y marcas de tiempo, y enlaza cada frase con su fuente original para que cualquiera pueda comprobarla.</p>
+<p class="lede">Este archivo recoge lo que dicen en público los principales candidatos a las elecciones generales del 29 de noviembre de 2026, desde el día de la convocatoria (5 de octubre), y estamos añadiendo lo que dijeron en las semanas anteriores. Publica texto y marcas de tiempo, y enlaza cada frase con su fuente original para que cualquiera pueda comprobarla.</p>
 
 <p>Hoy contiene {{N_ITEMS}} apariciones y {{HOURS}} de audio. Todo el proceso es automático y todavía no lo revisa ninguna persona: por eso cada página avisa de que la transcripción está sin revisar.</p>
 
@@ -25,10 +25,15 @@
     <tr><td>Velocidad</td><td class="num">10,6× tiempo real</td><td>Una tarjeta gráfica doméstica (RTX 3060 Ti).</td></tr>
     <tr><td>Parecido de voz, misma persona</td><td class="num">0,96</td><td>Feijóo en COPE frente a Feijóo en la SER: otro estudio, otra emisora, otro día.</td></tr>
     <tr><td>Parecido de voz, personas distintas</td><td class="num">0,14–0,40</td><td>Todas las parejas vistas hasta ahora.</td></tr>
-    <tr><td>Umbral para poner un nombre</td><td class="num">≥ 0,55</td><td>Y al menos 0,10 por encima de la segunda huella más parecida, con 20 s de voz como mínimo.</td></tr>
+    <tr><td>Umbral para poner un nombre</td><td class="num">≥ 0,65</td><td>Y al menos 0,10 por encima de la segunda huella más parecida, con 20 s de voz como mínimo.</td></tr>
   </tbody>
 </table>
 <p class="note">Estas cifras salen de muy pocas grabaciones (una para la transcripción, dos para las voces). Hay que repetirlas con mítines, entrevistas por teléfono y televisión antes de confiar del todo en el umbral. El objetivo es que al menos el 99 % de las frases publicadas estén bien atribuidas.</p>
+
+<h2 id="huecos">Lo que falta</h2>
+<p>Intentamos recoger todo lo que dicen en público desde el 5 de octubre. Estas apariciones sabemos que existieron, pero no están en el archivo porque no hay una grabación que podamos citar. No las añadimos a partir de textos de prensa: cada cita del archivo sale de una grabación. Si conoces una grabación de alguna, <a href="#correcciones">avísanos</a>.</p>
+{{GAPS}}
+<p>Esta lista llega hasta el 26 de octubre. Entre el 27 de octubre y el 9 de noviembre encontramos 76 apariciones, y en el archivo hay como mucho 39. El archivo termina el 9 de noviembre. No están ni el final de la campaña ni los debates.</p>
 
 <h2>Errores conocidos</h2>
 <ul>
@@ -42,7 +47,8 @@
 </ul>
 
 <h2 id="correcciones">Comunicar un error</h2>
-<p>Si una frase está mal transcrita o atribuida a quien no la dijo, escríbenos a {{CONTACT}}. Indica el enlace de la aparición y el minuto (cada turno tiene su marca de tiempo). Las correcciones se harán en menos de 48 horas y quedarán en un registro público de cambios.</p>
+<p>Cada intervención de una transcripción tiene un botón <strong>«¿Algún error?»</strong>. Elige qué está mal (no lo dijo esa persona, el texto está mal transcrito, el minuto no coincide u otra cosa) y, si quieres, escribe qué debería poner. Al final de cada aparición hay otro botón para errores que afectan a toda la aparición. El aviso llega con el enlace, el minuto y el texto tal como estaba; no hace falta dar nombre ni correo. Una persona lo comprueba con la fuente original antes de cambiar nada: un aviso no modifica el archivo por sí solo.</p>
+<p>También puedes escribirnos a {{CONTACT}}. Las correcciones se harán en menos de 48 horas y quedarán en un registro público de cambios.</p>
 
 <h2>El juego diario</h2>
 <p>«¿Quién lo dijo?» elige cada día cinco frases de candidatos identificados, iguales para todos. Se descartan las frases que contienen el nombre del candidato o de su partido, porque darían la respuesta. Después de cada respuesta se muestra la fuente en el minuto exacto. Las frases salen de la misma transcripción automática que el resto del archivo, con los mismos errores posibles. El resultado y la racha se guardan solo en tu navegador; el servidor no guarda quién juega.</p>

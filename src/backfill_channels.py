@@ -13,6 +13,7 @@ import csv
 import os
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -23,6 +24,7 @@ sys.path.insert(0, str(ROOT / "src"))
 import discover  # noqa: E402  (shares the name matching and the "candidate speaking" rule)
 
 OUT = ROOT / "data" / "queue_backfill.csv"
+PAUSE_META = 12  # seconds after each single-video lookup
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
@@ -44,20 +46,24 @@ def list_tab(channel_id, tab, max_items):
 
 
 def exact_meta(url):
-    """upload date + duration from the video page (flat listings often lack the date)"""
+    """upload date, duration and original title from the video page. Flat listings give only an
+    approximate date (seen 2026-10-26: whole weeks collapsed onto one day) and an auto-translated
+    title, so every kept row is checked here (one request per video, spaced out)."""
     env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
     r = subprocess.run([sys.executable, "-m", "yt_dlp", "--skip-download", "--no-warnings", "-q",
                         "--extractor-args", "youtube:lang=es",
-                        "--print", "%(upload_date|)s	%(duration|)s", url],
+                        "--print", "%(upload_date|)s	%(duration|)s	%(title|)s", url],
                        capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120, env=env)
-    parts = (r.stdout.strip().splitlines() or [""])[-1].split("	")
-    return (parts + ["", ""])[:2]
+    time.sleep(PAUSE_META)
+    parts = (r.stdout.strip().splitlines() or [""])[-1].split("	", 2)
+    return (parts + ["", "", ""])[:3]
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", default="2026-10-05")
     ap.add_argument("--max", type=int, default=60, help="items per channel tab to look at")
+    ap.add_argument("--pause", type=float, default=20, help="seconds between channel tabs (YouTube rate-limits bursts)")
     args = ap.parse_args()
     since = args.since.replace("-", "")
 
@@ -74,6 +80,7 @@ def main():
     for kind, c in sources:
         n_tab = 0
         for tab in ("videos", "streams"):
+            time.sleep(args.pause)
             for date, vid, dur, title in list_tab(c["channel_id"], tab, args.max):
                 n_tab += 1
                 if date and date < since:
@@ -84,11 +91,10 @@ def main():
                 names = who(title)
                 if not names or (kind == "broadcast" and not discover.speaks(title)):
                     continue
-                if not date or not dur:
-                    d2, dur2 = exact_meta(url)
-                    date, dur = d2 or date, dur2 or dur
-                    if not date or date < since:
-                        continue
+                d2, dur2, t2 = exact_meta(url)
+                date, dur, title = d2 or date, dur2 or dur, t2 or title
+                if not date or date < since or not who(title):
+                    continue
                 try:
                     minutes = round(float(dur) / 60, 1) if dur else ""
                 except ValueError:
@@ -102,7 +108,7 @@ def main():
                             "notes": f"backfill {datetime.now(timezone.utc).date()}" +
                                      "",
                             "file": "backfill"})
-        print(f"{c['name'][:30]:<30} {n_tab:4d} listed")
+        print(f"{c['name'][:30]:<30} {n_tab:4d} listed", flush=True)
 
     first = not OUT.exists()
     with open(OUT, "a", encoding="utf-8", newline="") as f:

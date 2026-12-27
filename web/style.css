@@ -390,3 +390,32 @@ section .search { margin-top: 1rem; }
 .tex { margin: 0.4rem 0; }
 .tex summary { cursor: pointer; font: 600 0.875rem/1.6 var(--sans); }
 .tex .ctx { margin: 0.6rem 0; }
+
+/* error reports ("¿Algún error?", report.js) */
+button.rep {
+  margin-left: auto; min-height: 2rem; padding: 0 0.6rem; background: none; color: var(--muted);
+  border: 1px solid var(--rule); font: 400 0.75rem/1 var(--sans); letter-spacing: 0;
+}
+button.rep:hover { background: var(--paper-2); color: var(--ink); border-color: var(--ink-2); }
+button.rep:disabled { cursor: default; border-color: transparent; background: none; color: var(--muted); }
+.rep-item { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--rule); max-width: 46rem; }
+.rep-item button.rep { margin-left: 0; }
+.repf { margin: 0.8rem 0 0.4rem; padding: 0.9rem 1rem; background: var(--paper-2); border: 1px solid var(--rule); max-width: 40rem; font: 400 0.875rem/1.45 var(--sans); }
+.repf fieldset { border: 0; margin: 0 0 0.6rem; padding: 0; }
+.repf legend { font-weight: 600; margin-bottom: 0.4rem; padding: 0; }
+.repf fieldset label { display: flex; align-items: center; gap: 0.5rem; min-height: 2rem; }
+.repf input[type=radio] { width: 1.05rem; height: 1.05rem; margin: 0; accent-color: var(--ink); }
+.repf .repl { display: block; margin-bottom: 0.3rem; }
+.repf textarea { width: 100%; box-sizing: border-box; font: 400 0.9375rem/1.45 var(--sans); color: var(--ink); background: var(--paper); border: 1px solid var(--rule); padding: 0.5rem; }
+.repf .note { margin: 0.5rem 0; }
+.repb { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.repb button { min-height: 2.5rem; }
+.repb button.ghost { background: none; color: var(--ink); }
+.repb button.ghost:hover { background: var(--paper); }
+
+/* coverage strip under the banner (export_site.coverage_bar) */
+.cov { border-bottom: 1px solid var(--rule-strong); background: var(--paper-2); }
+.cov-in { display: flex; align-items: center; gap: 1rem; padding: 0.7rem 0; font: 400 0.9375rem/1.4 var(--sans); }
+.cov-pct { font: 600 2.25rem/1 var(--serif); letter-spacing: -0.02em; flex: none; font-variant-numeric: tabular-nums; }
+.cov-now { font-weight: 600; }
+@media (max-width: 559px) { .cov-in { gap: 0.75rem; font-size: 0.875rem; } .cov-pct { font-size: 1.75rem; } }
